@@ -5,27 +5,27 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 27.11.2026 kl. 21:32</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 30.11.2026 kl. 08:50</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
 <p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.10.2026</span></p>
 <form class="hero-search search-field" action="reports/" method="get" role="search"><label class="sr-only" for="hero-search-input">Leita í málum</label><input class="search-input" id="hero-search-input" type="search" name="q" placeholder="Leita í málum og skjalasafni" enterkeyhint="search" autocomplete="off"></form>
 </div>
 <div class="status-card">
-<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>27.11.2026</span></p>
-<p class="status-total"><span class="status-total-num">379</span> <span class="status-total-label">virk mál</span></p>
+<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>30.11.2026</span></p>
+<p class="status-total"><span class="status-total-num">390</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
 <li data-severity="critical">Aðkallandi <b>22</b></li>
 <li data-severity="important">Mikilvæg <b>79</b></li>
-<li data-severity="monitor">Til eftirlits <b>278</b></li>
+<li data-severity="monitor">Til eftirlits <b>289</b></li>
 </ul>
 </div>
 </section>
 
 <section class="facts">
 <div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.10.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">27.11.2026 kl. 21:29</p></div>
-<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">76 af 85 í lagi</a> &middot; 9 með frávik</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">30.11.2026 kl. 08:46</p></div>
+<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">79 af 85 í lagi</a> &middot; 6 með frávik</p></div>
 </section>
 
 <nav class="quick" aria-label="Flýtileiðir">
@@ -91,70 +91,67 @@ Flokkunin ræður því hvort vindorkuverin geti farið áfram til leyfisveiting
 
 <p class="section-lede">Nýjustu færslurnar sem eru nú virkar í kerfinu.</p>
 
-<div class="issue-item" id="skagafjordur_5872" data-region="nordurland" data-source="skagafjordur vegagerdin" data-date="2026-11-27" data-category="skipulagsmál;vegagerð;umhverfismat" data-severity="important">
-<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">26.11.2026</span></p>
-<h3><a href="https://www.skagafjordur.is/is/fundargerdir/skipulagsnefnd/5872">Aðalskipulagsbreyting vegna náma fyrir Fljótagöng og Siglufjarðarveg í Fljótum</a></h3>
-<p class="source-title">26.11.2026 - Skipulagsnefnd</p>
-<p class="dek">Vegagerðin vill stækka tvær námur og opna þrjár nýjar. Skipulagsnefnd leggur til að breytingin verði unnin.</p>
-<p class="summary">Skipulagsnefnd Skagafjarðar leggur til við sveitarstjórn að heimilað verði að vinna breytingu á <strong>Aðalskipulagi Skagafjarðar 2025–2040</strong> að ósk Vegagerðarinnar. Breytingin á að tryggja efni í endurbyggingu Siglufjarðarvegar frá Stafá til Siglufjarðar og í ný Fljótagöng. Í henni felst stækkun námanna Hraun í Fljótum (D-44) og Reykjarhóll laxeldisstöð (E-15) og þrjár nýjar námur: Gimbraklettar, Móskóganáma og Skálá við Sléttuhlíðarveg.
-Mat á umhverfisáhrifum vegaframkvæmdarinnar stendur yfir og þar er fjallað nánar um efnistökuna. Aðrir liðir fundarins, byggingarreitur fyrir viðbyggingu fjóss að Sólheimum og stofnun lóðar utan um eldra íbúðarhús á Þorleifsstöðum, varða þegar byggð svæði á landbúnaðarlandi.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Tillaga nefndarinnar fer til afgreiðslu í sveitarstjórn Skagafjarðar (mál nr. 2611201). Ef hún er samþykkt verður breytingin unnin samkvæmt 30. gr. skipulagslaga nr. 123/2010. Þá verður hún kynnt og auglýst og gefst þá kostur á athugasemdum. Umhverfismat framkvæmdarinnar er í vinnslu. Fundargerðin er á <a href="https://www.skagafjordur.is/is/fundargerdir/skipulagsnefnd/5872" target="_blank" rel="noopener noreferrer">vef Skagafjarðar</a>.</p>
-<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
-<li id="vegagerdin_ibuafundur-um-fyrirhugud-fljotagong" data-severity="monitor"><span class="related-date">27.11.2026</span> <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/ibuafundur-um-fyrirhugud-fljotagong">Vegagerðin kynnir fyrirhuguð Fljótagöng á íbúafundi á Siglufirði</a> <span class="related-meta">Vegagerðin · Til eftirlits</span></li>
-</ol></details>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Vegagerð, Umhverfismat</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skagafjordur.is">Skagafjörður</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 26.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Fljót og Sléttuhlíð, Skagafirði (Siglufjarðarvegur frá Stafá til Siglufjarðar)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
-</div>
-<div class="issue-item" id="vegagerdin_ny-tilbod-fra-bjodendum-i-bru-yfir-djupafjord" data-region="landsvitt" data-source="vegagerdin" data-date="2026-11-27" data-category="vegagerð" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">27.11.2026</span></p>
-<h3><a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/ny-tilbod-fra-bjodendum-i-bru-yfir-djupafjord">Vegagerðin óskar eftir nýjum tilboðum í brú yfir Djúpafjörð í Gufudalssveit</a></h3>
-<p class="source-title">Ný tilboð frá bjóðendum í brú yfir Djúpafjörð</p>
-<p class="dek">Báðum fyrri tilboðunum var hafnað. Eftir samkeppnisviðræður hafa báðir bjóðendur verið beðnir um ný tilboð.</p>
-<p class="summary">Vegagerðin hefur lokið samkeppnisviðræðum við þá tvo verktaka sem buðu í smíði brúar yfir Djúpafjörð í Gufudalssveit. Báðum upphaflegu tilboðunum var hafnað og nú hefur verið óskað eftir nýjum tilboðum frá báðum bjóðendum.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Ný tilboð hafa verið kölluð inn frá báðum bjóðendum. Fréttina má lesa á <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/ny-tilbod-fra-bjodendum-i-bru-yfir-djupafjord" target="_blank" rel="noopener noreferrer">vef Vegagerðarinnar</a>. Textinn sem barst er styttur og þar kemur hvorki fram tímaáætlun né frestur.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Vegagerð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://vegagerdin.is">Vegagerðin</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 27.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Djúpifjörður, Gufudalssveit, Reykhólahreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
-</div>
-<div class="issue-item" id="orkustofnun_verkefnisstjorn-5-afanga-rammaaaetlunar-lykur-storfum" data-region="landsvitt" data-source="orkustofnun" data-date="2026-11-27" data-category="orkuframkvæmdir;náttúruvernd" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">27.11.2026</span></p>
-<h3><a href="https://uos.is/frettir/verkefnisstjorn-5-afanga-rammaaaetlunar-lykur-storfum">Verkefnisstjórn 5. áfanga rammaáætlunar skilar lokaskýrslu til ráðherra</a></h3>
-<p class="source-title">Verkefnisstjórn 5. áfanga lýkur störfum</p>
-<p class="dek">Starfi verkefnisstjórnarinnar, sem hófst 2021, er lokið. Lokaskýrslan tekur saman helstu verkefni og niðurstöður tímabilsins.</p>
-<p class="summary">Verkefnisstjórn 5. áfanga verndar- og orkunýtingaráætlunar var skipuð í apríl 2021 til fjögurra ára. Hún hefur nú lokið störfum og tekið saman lokaskýrslu um helstu verkefni sín og niðurstöður á tímabilinu. Hún afhenti umhverfis-, orku- og loftslagsráðherra skýrsluna formlega á fundi 6. maí.
+<div class="issue-item" id="lbl_2026_219_29" data-region="landsvitt" data-source="logbirtingablad" data-date="2026-11-30" data-category="náttúruvernd;fuglalíf" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.11.2026</span></p>
+<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-219-2026.pdf">Æðarvarp í Hergilsey og Hergilseyjarlöndum í Reykhólahreppi friðlýst</a></h3>
+<p class="source-title">Lbl. 219/2026: Auglýsing um friðlýsingu æðarvarps í umdæmi Sýslumannsins á Vestfjörðum</p>
+<p class="dek">Skot eru bönnuð nær varpinu en 2 km og net nær en 250 m frá 15. apríl til 14. júlí ár hvert. Friðlýsingin gildir í 10 ár.</p>
+<p class="summary">Sýslumaðurinn á Vestfjörðum hefur friðlýst æðarvarp í landi Hergilseyjar í Reykhólahreppi (L139580) að beiðni landeiganda. Friðlýsingin byggist á 18. gr. laga nr. 64/1994 og reglugerð nr. 252/1996. Hún nær til Hergilseyjar og tuga eyja, hólma og skerja í Hergilseyjarlöndum í Breiðafirði, þar á meðal Hróaldseyjar, Sandeyjar, Reykeyjar, Oddleifseyjar og Hrauneyja.
 
-Í fréttinni kemur ekki fram hvaða virkjunarkosti skýrslan fjallar um eða hvernig þeir eru flokkaðir. Skýrslan er hluti af grunni rammaáætlunar, sem ræður því hvaða landsvæði fara í orkunýtingu og hver eru vernduð.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Lokaskýrslan er birt með <a href="https://uos.is/frettir/verkefnisstjorn-5-afanga-rammaaaetlunar-lykur-storfum" target="_blank" rel="noopener noreferrer">frétt Umhverfis- og orkustofnunar</a>. Enginn umsagnarfrestur kemur fram.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Orkuframkvæmdir, Náttúruvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uos.is">Umhverfis- og orkustofnun (UOS)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 27.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+Friðlýsingin gildir frá 15. apríl til 14. júlí ár hvert. Á þeim tíma eru öll skot bönnuð nær varpinu en 2 km, nema brýna nauðsyn beri til. Óheimilt er að leggja net í sjó nær varpinu en 250 m frá stórstraumsfjörumáli án leyfis varpeiganda. Einnig er óviðkomandi umferð, röskun og óþarfa hávaði bannaður innan svæðisins. Friðlýsingin gildir í 10 ár frá birtingu í Lögbirtingablaðinu.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Auglýsingin birtist í <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-219-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaðinu, 219. tbl. 2026</a>. Þar kemur ekki fram neinn frestur til athugasemda.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Náttúruvernd, Fuglalíf</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hergilsey og Hergilseyjarlönd, Breiðafirði, Reykhólahreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
 </div>
-<div class="issue-item" id="skipgatt_5715" data-region="landsvitt" data-source="skipulagsgatt" data-date="2026-11-27" data-category="skipulagsmál" data-severity="monitor">
+<div class="issue-item" id="stjornartidindi_b_fa77ef45-c5d2-4f2c-82ea-d5667c795737" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-11-27" data-category="fiskeldi og sjávarútvegur;líffræðilegur fjölbreytileiki" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">27.11.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1360/">Nýtt deiliskipulag með fjórum nýjum byggingarreitum á Dýrfinnustöðum í Skagafirði</a></h3>
-<p class="source-title">[1360/2026] Dýrfinnustaðir í Skagafirði</p>
-<p class="dek">Fjórum nýjum byggingarreitum er bætt við núverandi bæjartorfu. Umsagnarfrestur er til 17. janúar 2027.</p>
-<p class="deadline" data-deadline="2027-01-17"><strong>Frestur:</strong> <span class="deadline-date">17.01.2027</span></p>
-<p class="summary">Sveitarstjórn Skagafjarðar samþykkti 23. nóvember 2026 að auglýsa tillögu að nýju deiliskipulagi fyrir Dýrfinnustaði í Skagafirði. Tillagan sýnir uppbyggingu í kringum íbúðarhús og útihús/skemmu sem fyrir eru í landi jarðarinnar, og bætast þar við fjórir nýir byggingarreitir ásamt helstu skilmálum.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Tillagan er auglýst frá 2. desember 2026 til og með 17. janúar 2027. Skila skal umsögnum skriflega í gegnum <a href="https://www.skipulagsgatt.is/issues/2026/1360/" target="_blank" rel="noopener noreferrer">Skipulagsgáttina, mál nr. 1360/2026</a>, til skipulagsfulltrúa í Ráðhúsinu, Skagfirðingabraut 17–21, 550 Sauðárkróki, eða á netfangið skipulagsfulltrui@skagafjordur.is. Tillagan er sett fram á uppdrætti með greinargerð (verknúmer 26090, dags. 10.11.2026, unnin af Landslagi) og er einnig aðgengileg á www.skagafjordur.is.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 27.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Dýrfinnustaðir, Skagafirði</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
-</div>
-<div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11371" data-region="sudurland" data-source="urskurdarnefnd" data-date="2026-11-26" data-category="skipulagsmál;mengun;ferðaþjónusta" data-severity="important">
-<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">26.11.2026</span></p>
-<h3><a href="https://uua.is/urleits/uua2611019-reykjalundur/">ÚUA vísar frá kæru á deiliskipulagi garðyrkjustöðvar á Reykjalundi í Grímsnesi</a></h3>
-<p class="source-title">UUA2611019  Reykjalundur</p>
-<p class="dek">Kæran barst of snemma: deiliskipulagið hefur ekki enn tekið gildi og er til yfirferðar hjá HMS.</p>
-<p class="summary">Úrskurðarnefnd umhverfis- og auðlindamála <strong>vísaði frá</strong> kæru eins eigenda Reykjaness í Grímsnesi á samþykkt sveitarstjórnar Grímsnes- og Grafningshrepps frá 4. nóvember 2026 á deiliskipulagi landbúnaðarsvæðis á Reykjalundi. Nefndin tók kæruna ekki til efnislegrar meðferðar. Ástæðan er að tillagan er enn til lögmætisathugunar hjá Húsnæðis-, mannvirkja- og skipulagsstofnun og auglýsing um gildistöku hefur ekki birst í B-deild Stjórnartíðinda. Því liggur ekki fyrir kæranleg lokaákvörðun.
-Samkvæmt deiliskipulaginu á að stækka garðyrkjustöð á jörðinni og auka framleiðslu. Þar á einnig að reka ferðaþjónustu með gistingu fyrir allt að 20 gesti og reisa íbúðar- og starfsmannahúsnæði. Kærandi krafðist þess að gróðurhús á reit B8 yrði fært og lækkað og að þar yrði ekki rekin ferðaþjónusta. Hann vísaði meðal annars til ljósmengunar, skerðingar á útsýni og aukinnar umferðar.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Deiliskipulagið bíður yfirferðar Húsnæðis-, mannvirkja- og skipulagsstofnunar skv. 42. gr. skipulagslaga. Það tekur gildi þegar auglýsing birtist í B-deild Stjórnartíðinda, og frá þeirri birtingu er eins mánaðar kærufrestur til ÚUA. Úrskurðurinn er á <a href="https://uua.is/urleits/uua2611019-reykjalundur/" target="_blank" rel="noopener noreferrer">vef ÚUA (mál nr. UUA2611019)</a>.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 26.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Reykjalundur, Grímsnes- og Grafningshreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
-</div>
-<div class="issue-item" id="skipgatt_5712" data-region="sudurland" data-source="skipulagsgatt" data-date="2026-11-26" data-category="skipulagsmál;mengun" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">26.11.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1357/">Hesthúsasvæði og iðnaðarsvæði færð til austast í Vík í Mýrdal</a></h3>
-<p class="source-title">[1357/2026] Hesthúsasvæði og iðnaðarsvæði (ÍÞ2 og I5)</p>
-<p class="dek">Opið svæði OP8 minnkar og iðnaðarsvæði I5 stækkar. Sorpförgun flyst af I5 yfir á I4.</p>
-<p class="deadline" data-deadline="2026-12-18"><strong>Frestur:</strong> <span class="deadline-date">18.12.2026</span></p>
-<p class="summary">Mýrdalshreppur hefur kynnt lýsingu á breytingu á aðalskipulagi sem breytir afmörkun landnotkunarreita austast í Vík, norðan Austurvegar. Hesthúsasvæðið ÍÞ2 færist til vesturs inn á hluta opna svæðisins OP8, sem minnkar jafnmikið. Iðnaðarsvæðið I5 stækkar yfir austasta hluta núverandi ÍÞ2.
+<h3><a href="https://www.island.is/stjornartidindi/nr/fa77ef45-c5d2-4f2c-82ea-d5667c795737">Tímabundið bann við veiðum á skollakoppi í Miðfirði í Húnaflóa</a></h3>
+<p class="source-title">B deild 1294/2026</p>
+<p class="dek">Allar ígulkeraveiðar í Miðfirði eru bannaðar frá 27. nóvember 2026 til 31. ágúst 2027.</p>
+<p class="summary">Atvinnuvegaráðuneytið hefur gefið út reglugerð nr. 1294/2026, sem er 4. breytingin á <a href="https://www.island.is/stjornartidindi/nr/fa77ef45-c5d2-4f2c-82ea-d5667c795737" target="_blank" rel="noopener noreferrer">reglugerð nr. 930/2025 um veiðar á skollakoppi (ígulkerum)</a>. Í reglugerðina bætist bráðabirgðaákvæði um að allar veiðar á skollakoppi séu bannaðar í Miðfirði í Húnaflóa frá og með 27. nóvember 2026 til og með 31. ágúst 2027. Þetta gildir þrátt fyrir almennar heimildir í 6. gr. reglugerðarinnar.
 
-Norðan þjóðvegarins verður I5 almennt iðnaðarsvæði og sorpförgunin sem þar var flyst yfir á iðnaðarsvæði I4. Breytingin minnkar opið svæði í jaðri þéttbýlisins og færir til staðsetningu sorpförgunar.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur um skipulagslýsinguna í <a href="https://www.skipulagsgatt.is/issues/2026/1357/" target="_blank" rel="noopener noreferrer">Skipulagsgátt (mál 1357/2026)</a> er til 18. desember 2026. Málið er á lýsingarstigi og næsta skref er að tillaga að breytingunni verði unnin og auglýst.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 26.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Vík í Mýrdal, austan við byggðina, norðan Austurvegar</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+Í reglugerðinni kemur ekki fram hvers vegna veiðarnar eru bannaðar. Bannið er tímabundið og dregur úr álagi á ígulkerastofninn og botnvistkerfi fjarðarins á meðan það gildir. Reglugerðin byggir á lögum nr. 79/1997, nr. 57/1996 og nr. 116/2006. Hún tók gildi strax og fellur úr gildi eftir 31. ágúst 2027.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Reglugerðin hefur þegar tekið gildi og var ekki auglýst til umsagnar. Hún er birt í B-deild Stjórnartíðinda: <a href="https://www.island.is/stjornartidindi/nr/fa77ef45-c5d2-4f2c-82ea-d5667c795737" target="_blank" rel="noopener noreferrer">Reglugerð nr. 1294/2026</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Fiskeldi og sjávarútvegur, Líffræðilegur fjölbreytileiki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 27.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Miðfjörður í Húnaflóa</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_ee00dc6f-7a38-4325-a52f-4aac607d4d5e" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-11-27" data-category="mengun" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">27.11.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/ee00dc6f-7a38-4325-a52f-4aac607d4d5e">Breyting á REACH-reglugerð: takmarkanir á örplasti og 2,4-dínítrótólúeni</a></h3>
+<p class="source-title">B deild 1286/2026</p>
+<p class="dek">Þrjár EES-gerðir um efnareglur ESB eru innleiddar, þar á meðal takmarkanir á tilbúnum fjölliðuöragnum.</p>
+<p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur gefið út 27. breytingu á <a href="https://www.island.is/stjornartidindi/nr/ee00dc6f-7a38-4325-a52f-4aac607d4d5e" target="_blank" rel="noopener noreferrer">reglugerð nr. 888/2015 um REACH</a>. Með henni eru innleiddar breytingar á XVII. viðauka REACH-reglnanna sem varða <strong>tilbúnar fjölliðuöragnir</strong> (örplast) og 2,4-dínítrótólúen í hlutum. Einnig er innleidd breyting á málsmeðferðarreglum kærunefndar Efnastofnunar Evrópu.
+Takmarkanir á örplasti snúa að mengun sem berst út í umhverfið, meðal annars í vatn og hafið. Reglugerðin er sett með stoð í efnalögum nr. 61/2013 og hefur þegar öðlast gildi.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Reglugerðin var undirrituð 26. nóvember 2026, birt í B-deild Stjórnartíðinda 27. nóvember 2026 og öðlaðist þegar gildi. Hún innleiðir reglugerðir (ESB) 2026/859 og 2026/1168 og framkvæmdarreglugerð (ESB) 2026/1782. Textinn er birtur á <a href="https://www.island.is/stjornartidindi/nr/ee00dc6f-7a38-4325-a52f-4aac607d4d5e" target="_blank" rel="noopener noreferrer">vef Stjórnartíðinda</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 27.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_785a17ef-cf4f-4270-a030-87e999b7c005" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-11-27" data-category="mengun" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">27.11.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/785a17ef-cf4f-4270-a030-87e999b7c005">Undanþágur fyrir blý í raf- og rafeindabúnaði falla úr gildi 2026–2027</a></h3>
+<p class="source-title">B deild 1285/2026</p>
+<p class="dek">Reglugerðin innleiðir þrjár ESB-tilskipanir sem setja lokadagsetningar á undanþágur fyrir blý í lóðningarefnum, gleri, keramík og málmblendi.</p>
+<p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur sett 19. breytingu á <a href="https://www.island.is/stjornartidindi/nr/785a17ef-cf4f-4270-a030-87e999b7c005" target="_blank" rel="noopener noreferrer">reglugerð nr. 630/2014</a> um takmarkanir á notkun hættulegra efna í raf- og rafeindabúnaði (RoHS). Með henni eru tilskipanir (ESB) 2025/1802, 2025/2363 og 2025/2364 innleiddar. Undanþágur fyrir blý í lóðningarefni með háu bræðslumarki, í gler- og keramíkíhlutum og sem málmblendisþátt í stáli, áli og kopar falla úr gildi á tímabilinu 11. desember 2026 til 31. desember 2027.
+
+Fyrir sumar undanþágurnar eru settar strangari kröfur um búnað sem börn geta sett upp í sig, og þar gilda mörk um losun blýs. Reglugerðin þrengir smám saman heimildir til að nota blý í raftækjum og getur til lengri tíma dregið úr blýi í raftækjaúrgangi. Reglugerðin tók þegar gildi.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Reglugerðin var undirrituð 24. nóvember 2026 og birt í B-deild Stjórnartíðinda 27. nóvember 2026. Hún tók gildi strax og byggir á 9. tölul. 1. mgr. 11. gr. efnalaga nr. 61/2013. Textinn er í <a href="https://www.island.is/stjornartidindi/nr/785a17ef-cf4f-4270-a030-87e999b7c005" target="_blank" rel="noopener noreferrer">auglýsingu nr. 1285/2026</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 27.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_8582526b-14c2-48c0-b178-aa14a51e8923" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-11-27" data-category="mengun;líffræðilegur fjölbreytileiki" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">27.11.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/8582526b-14c2-48c0-b178-aa14a51e8923">32. breyting á reglugerð um plöntuverndarvörur: tólf EES-gerðir um virk efni innleiddar</a></h3>
+<p class="source-title">B deild 1284/2026</p>
+<p class="dek">Samþykki nokkurra varnarefna er endurnýjað eða framlengt og þrjú efni eru felld af skrá yfir samþykkt virk efni.</p>
+<p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur sett <a href="https://www.island.is/stjornartidindi/nr/8582526b-14c2-48c0-b178-aa14a51e8923" target="_blank" rel="noopener noreferrer">reglugerð nr. 1284/2026</a>, sem er 32. breytingin á reglugerð nr. 544/2015 um plöntuverndarvörur. Með henni eru tólf EES-gerðir innleiddar. Samþykki fyrir virku efnunum spínósaði, pýrimetaníli, paraffínolíu og pelargónsýru er endurnýjað og bixlósón er samþykkt sem nýtt virkt efni. Samþykkistímabil 19 efna er framlengt, þar á meðal fyrir deltametrín, lambda-sýhalótrín, MCPA, metaldehýð og tebúkónasól.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Reglugerðin öðlaðist þegar gildi við birtingu 27. nóvember 2026 og er sett með stoð í efnalögum nr. 61/2013. Textinn er birtur í <a href="https://www.island.is/stjornartidindi/nr/8582526b-14c2-48c0-b178-aa14a51e8923" target="_blank" rel="noopener noreferrer">B-deild Stjórnartíðinda nr. 1284/2026</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Mengun, Líffræðilegur fjölbreytileiki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 27.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_9a8b806d-0337-4532-bed0-42e5e9ecfb7d" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-11-27" data-category="mengun" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">27.11.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/9a8b806d-0337-4532-bed0-42e5e9ecfb7d">34. breyting á reglugerð um sæfivörur: níu EES-gerðir um virk efni innleiddar</a></h3>
+<p class="source-title">B deild 1283/2026</p>
+<p class="dek">Silfurseólít eru ekki samþykkt, en formaldehýð og DBNPA fá samþykki sem virk efni í sæfivörum</p>
+<p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur gefið út <a href="https://www.island.is/stjornartidindi/nr/9a8b806d-0337-4532-bed0-42e5e9ecfb7d" target="_blank" rel="noopener noreferrer">reglugerð nr. 1283/2026</a>, sem er 34. breytingin á reglugerð nr. 878/2014 um sæfivörur. Með henni eru níu EES-gerðir innleiddar. Silfursinkseólít og silfurseólít eru ekki samþykkt sem virk efni í vöruflokki 4. Formaldehýð, sem er leyst úr paraformaldehýði og 2-hýdroxýprópýlamíni, fær samþykki í vöruflokkum 2, 6, 11, 12 og 13 og DBNPA í vöruflokki 11. Lokadegi samþykkis fyrir saltsýru í vöruflokki 2 er frestað og notkun koltvísýrings sem virks efnis í 6. flokki I. viðauka er takmörkuð.
+Auk þess er gagnaverndartímabil framlengt og skorið úr óleystum andmælum um leyfi fyrir INTEROX Biocidal Product Family 2. Reglugerðin er sett með stoð í efnalögum nr. 61/2013 og hefur þegar tekið gildi. Hún er tæknileg innleiðing á ákvörðunum ESB um notkun hættulegra efna og hefur takmörkuð bein áhrif á náttúru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Reglugerðin öðlaðist gildi við birtingu í B-deild Stjórnartíðinda 27. nóvember 2026. Enginn umsagnarfrestur er tilgreindur. Gögn: <a href="https://www.island.is/stjornartidindi/nr/9a8b806d-0337-4532-bed0-42e5e9ecfb7d" target="_blank" rel="noopener noreferrer">Reglugerð nr. 1283/2026 í Stjórnartíðindum</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 27.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
 </div>
 
 ---
