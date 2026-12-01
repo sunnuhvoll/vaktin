@@ -5,14 +5,15 @@ title: Skjalasafn
 
 <h1>Skjalasafn</h1>
 
-<p><em>Síðast uppfært: 30.11.2026 kl. 08:50</em></p>
+<p><em>Síðast uppfært: 01.12.2026 kl. 02:48</em></p>
 
-<p>Hér eru eldri mál sem eru eldri en virka tímabilið frá <strong>01.10.2026</strong>.</p>
+<p>Hér eru eldri mál sem eru eldri en virka tímabilið frá <strong>01.11.2026</strong>.</p>
 
 <p><a href="../">Til baka í virk mál</a></p>
 
 | Mánuður | Fjöldi mála |
 |---|---:|
+| [október 2026](2026-10/) | 264 |
 | [september 2026](2026-09/) | 200 |
 | [ágúst 2026](2026-08/) | 174 |
 | [júlí 2026](2026-07/) | 168 |
