@@ -5,11 +5,11 @@ title: SUNN
 
 <h1>SUNN — Samtök um náttúruvernd á Norðurlandi</h1>
 
-<p><em>Síðast uppfært: 01.12.2026 kl. 02:48</em></p>
+<p><em>Síðast uppfært: 02.12.2026 kl. 11:07</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong>.</p>
 
-<p>Fjöldi virkra mála: <strong>47</strong> (63 skjöl)</p>
+<p>Fjöldi virkra mála: <strong>53</strong> (73 skjöl)</p>
 
 <div class="severity-section" data-severity="critical">
 <h2>Aðkallandi mál <span class="group-count">6</span></h2>
@@ -96,7 +96,34 @@ Einar E. Einarsson (Framsókn) lét bóka að Skatastaðavirkjun væri „besti 
 </div>
 </div>
 <div class="severity-section" data-severity="important">
-<h2>Mikilvæg mál <span class="group-count">9</span></h2>
+<h2>Mikilvæg mál <span class="group-count">10</span></h2>
+<div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11375" data-region="nordurland" data-source="urskurdarnefnd" data-date="2026-12-01" data-category="skógrækt;umhverfismat;líffræðilegur fjölbreytileiki;fuglalíf;náttúruvernd;vatnsvernd;skipulagsmál" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">01.12.2026</span></p>
+<h3><a href="https://uua.is/urleits/uua2606016-skograekt/">ÚUA vísar frá kæru vegna matsskyldu skógræktar í landi Fagraness í Öxnadal</a></h3>
+<p class="source-title">UUA2606016  Skógrækt í Öxnadal</p>
+<p class="dek">Nágranni var ekki talinn eiga lögvarða hagsmuni. Ákvarðanir um að 74 ha og 92,1 ha skógrækt sé ekki matsskyld standa óhaggaðar.</p>
+<p class="summary">Úrskurðarnefnd umhverfis- og auðlindamála <strong>vísaði frá</strong> kæru eiganda Hóla í Öxnadal. Kært var vegna tveggja ákvarðana: ákvörðunar Skipulagsstofnunar frá 5. febrúar 2021 og ákvörðunar HMS frá 15. maí 2026 um að skógrækt á 74 ha og 92,1 ha svæði í landi Fagraness skuli ekki háð umhverfismati. Nefndin taldi framkvæmdasvæðið liggja allfjarri landareign kæranda og að hann ætti því enga grenndarhagsmuni. Tilmæli HMS um sameiginlega vöktun vistkerfisbreytinga beinist að Hörgársveit og hafi ekki lagagildi gagnvart einstökum landeigendum. Efnisleg afstaða var ekki tekin til matsskyldunnar og ákvarðanirnar standa óbreyttar, svo að skógræktin má halda áfram án umhverfismats.Í ákvörðunum stofnananna kemur fram að skógrækt sé fyrirhuguð eða hafin á fleiri jörðum í Öxnadal, t.d. Engimýri, Geirhildargörðum, Hálsi og Hólum, á rúmlega 10 km kafla. Alls eru áform um um 1200 ha skógrækt í Hörgársveit. Samlegðaráhrifin eru talin verða veruleg á ásýnd og vistkerfi. Náttúrufræðistofnun benti á skörun við svæði 501 á náttúruminjaskrá og á vistgerðir með mjög hátt verndargildi. Heildstætt mat á samlegðaráhrifum, sem stofnanirnar hafa kallað eftir, hefur ekki farið fram.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Úrskurðurinn er endanlegur á stjórnsýslustigi. Ákvarðanir Skipulagsstofnunar frá 5. febrúar 2021 og HMS frá 15. maí 2026 um að skógræktin sé ekki matsskyld standa. Úrskurðurinn er birtur á <a href="https://uua.is/urleits/uua2606016-skograekt/" target="_blank" rel="noopener noreferrer">vef ÚUA (mál UUA2606016)</a>.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
+<li id="urskurdarnefnd__post_type_urleit_posts_p_11374" data-severity="important"><span class="related-date">01.12.2026</span> <a href="https://uua.is/urleits/uua2606014-skograekt/">ÚUA hafnar ógildingu: skógrækt á 92 ha í Fagranesi í Öxnadal ekki háð umhverfismati</a> <span class="related-meta">Úrskurðarnefnd umhverfis- og auðlindamála · Mikilvægt</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skógrækt, Umhverfismat, Líffræðilegur fjölbreytileiki, Fuglalíf, Náttúruvernd, Vatnsvernd, Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 01.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Fagranes í Öxnadal, Hörgársveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="husavik_2185" data-region="nordurland landsvitt" data-source="husavik skipulagsgatt" data-date="2026-12-01" data-category="umhverfismat;skipulagsmál;orkuframkvæmdir;líffræðilegur fjölbreytileiki;mengun;loftslagsmál" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">01.12.2026</span></p>
+<h3><a href="https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/skipulags-og-framkvaemdarad/2185">Norðurþing telur 120 MW gagnaver EyrieDC á Bakka ekki þurfa umhverfismat</a></h3>
+<p class="source-title">Skipulags- og framkvæmdaráð249. fundur - 01.12.2026</p>
+<p class="dek">Gagnaverið á að rísa á grónu mólendi norðan Húsavíkur og þarf allt að 120 MW af raforku.</p>
+<p class="deadline" data-deadline="2026-12-23"><strong>Frestur:</strong> <span class="deadline-date">23.12.2026</span></p>
+<p class="summary">Skipulags- og framkvæmdaráð Norðurþings gaf Húsnæðis-, mannvirkja- og skipulagsstofnun umsögn vegna fyrirspurnar um matsskyldu nýs gagnavers EyrieDC á iðnaðarsvæðinu á Bakka. Gagnaverið verður hannað fyrir allt að 100 MW uppsett afl fyrir tölvubúnað og heildaraflþörf starfseminnar verður allt að 120 MW. Lóðin er í opnu landi, að mestu gróið mólendi með melum, og liggur meðfram þjóðvegi nr. 85. Ráðið telur að nálægðin við veginn dragi úr verndargildi lóðarinnar og að framkvæmdin þurfi ekki að fara í umhverfismat.
+
+Svæðið hefur lengi verið skilgreint sem iðnaðarsvæði í aðalskipulagi og sveitarfélagið kynnir nú deiliskipulagstillögu fyrir 3. áfanga iðnaðarsvæðisins á Bakka, sem tekur mið af framkvæmdinni. Framkvæmdin er háð framkvæmda- og byggingarleyfum frá Norðurþingi. Á fundinum var einnig rætt um refa- og minkaveiði 2027 en þeirri umræðu var frestað.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Húsnæðis-, mannvirkja- og skipulagsstofnun tekur ákvörðun um matsskyldu framkvæmdarinnar. Hana má kæra til ÚUA eftir birtingu. Deiliskipulagstillaga fyrir 3. áfanga iðnaðarsvæðisins á Bakka er í kynningu hjá Norðurþingi. Málsnúmer Norðurþings er 202611103 (<a href="https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/skipulags-og-framkvaemdarad/2185" target="_blank" rel="noopener noreferrer">fundargerð 249. fundar</a>).</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
+<li id="skipgatt_5704" data-severity="important"><span class="related-date">25.11.2026</span> <a href="https://www.skipulagsgatt.is/issues/2026/1349/">Matsskyldutilkynning: 120 MW gagnaver EyrieDC á iðnaðarsvæðinu á Bakka við Húsavík</a> <span class="related-meta">Skipulagsgátt · Mikilvægt</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Umhverfismat, Skipulagsmál, Orkuframkvæmdir, Líffræðilegur fjölbreytileiki, Mengun, Loftslagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.nordurthing.is">Norðurþing (Húsavík)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 01.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Bakki norðan Húsavíkur, Norðurþing</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
 <div class="issue-item" id="skagafjordur_5872" data-region="nordurland" data-source="skagafjordur vegagerdin" data-date="2026-11-27" data-category="skipulagsmál;vegagerð;umhverfismat" data-severity="important">
 <p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">26.11.2026</span></p>
 <h3><a href="https://www.skagafjordur.is/is/fundargerdir/skipulagsnefnd/5872">Aðalskipulagsbreyting vegna náma fyrir Fljótagöng og Siglufjarðarveg í Fljótum</a></h3>
@@ -139,16 +166,6 @@ Mat á umhverfisáhrifum vegaframkvæmdarinnar stendur yfir og þar er fjallað 
 <li id="eyjafjardarsveit_3109" data-severity="important"><span class="related-date">09.11.2026</span> <a href="https://www.esveit.is/eyjafjardarsveit/stjornsysla/skjol-og-utgefid-efni/fundargerdir/skipulagsnefnd/3109">Aðalskipulag Eyjafjarðarsveitar 2025–2037 uppfært eftir 24 athugasemdir</a> <span class="related-meta">Eyjafjarðarsveit · Mikilvægt</span></li>
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Umhverfismat, Vatnsvernd, Vegagerð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.esveit.is">Eyjafjarðarsveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 26.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Eyjafjarðarsveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
-</div>
-<div class="issue-item" id="skipgatt_5704" data-region="landsvitt" data-source="skipulagsgatt" data-date="2026-11-25" data-category="umhverfismat;orkuframkvæmdir;mengun;loftslagsmál" data-severity="important">
-<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">25.11.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1349/">Matsskyldutilkynning: 120 MW gagnaver EyrieDC á iðnaðarsvæðinu á Bakka við Húsavík</a></h3>
-<p class="source-title">[1349/2026] Gagnaver EyrieDC á Bakka</p>
-<p class="dek">Gagnaverið þarf allt að 120 MW af raforku og verður með fullt varaafl á staðnum. Umsagnarfrestur er til 23. desember.</p>
-<p class="deadline" data-deadline="2026-12-23"><strong>Frestur:</strong> <span class="deadline-date">23.12.2026</span></p>
-<p class="summary">EyrieDC hefur tilkynnt Skipulagsstofnun um fyrirhugað gagnaver á um 8,2 ha lóð á iðnaðarsvæðinu á Bakka, norðan Húsavíkur. Stofnunin á eftir að ákveða hvort framkvæmdin þurfi að fara í umhverfismat. Uppsett afl tölvubúnaðar verður allt að 100 MW og heildaraflþörfin allt að 120 MW. Reisa á fjórar byggingar með um 48.000 m² gólffleti alls, og varaaflsvélar verða utanhúss. Gagnaverið tengist 220 kV tengivirki Landsnets á svæðinu.Aflþörfin er mikil og bætist við eftirspurn eftir raforku úr flutningskerfinu. Fullt varaafl á staðnum, líklega með eldsneytisknúnum vélum, getur valdið losun og mengun í rekstri og prófunum. Samkvæmt áætlun hefjast framkvæmdir um mitt ár 2027 og þeim lýkur um mitt ár 2029.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Skipulagsgátt er til 23. desember 2026 (mál nr. 1349/2026): <a href="https://www.skipulagsgatt.is/issues/2026/1349/" target="_blank" rel="noopener noreferrer">Gagnaver EyrieDC á Bakka – tilkynning til ákvörðunar um matsskyldu</a>. Að frestinum liðnum ákveður Skipulagsstofnun hvort framkvæmdin skuli fara í umhverfismat.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Umhverfismat, Orkuframkvæmdir, Mengun, Loftslagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 25.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Iðnaðarsvæðið á Bakka, norðan Húsavíkur, Norðurþingi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
 </div>
 <div class="issue-item" id="husavik_2181" data-region="nordurland" data-source="husavik" data-date="2026-11-24" data-category="orkuframkvæmdir;skipulagsmál;vatnsvernd" data-severity="important">
 <p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">24.11.2026</span></p>
@@ -208,7 +225,68 @@ Einnig var lagt fram minnisblað Vegagerðarinnar um stækkun Sauðárkrókshafn
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">32</span></h2>
+<h2>Til eftirlits <span class="group-count">37</span></h2>
+<div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
+<h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
+<p class="source-title">SveitarstjórnSveitarstjórn fundur nr. 21330. des. 2026</p>
+<p class="dek">Allt að 20 m há malbikunarstöð er fyrirhuguð á iðnaðarlóð þar sem aðalskipulag leyfir 15 m. Frístundalóð á fjarsvæði vatnsverndar á að verða íbúðarlóð.</p>
+<p class="summary">Sveitarstjórn Hörgársveitar fjallaði 30. nóvember 2026 um fyrirspurn Skútabergs ehf. um að koma fyrir færanlegri malbikunarstöð (Amomatic VS2010S) ásamt framleiðslu, geymslu og afgreiðslu malbiks á iðnaðarlóð nr. 21 samkvæmt deiliskipulagi Skúta. Stöðin verður allt að 20 m há en aðalskipulag heimilar mest 15 m. Afgreiðslu var frestað og óskað eftir skýrari uppdráttum og þrívíddarmyndum sem sýna ásýnd stöðvarinnar með jarðvegsmönum. Færsla byggingarreits fyrir bogaskemmu á sömu lóð var samþykkt.
+
+Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr frístundalóð í íbúðarlóð fyrir um 260 m² einbýlishús. Lóðin er á fjarsvæði vatnsverndar og umsækjanda er falið að leita umsagnar Heilbrigðiseftirlits Norðurlands eystra um fráveitu og áhrif á vatnsvernd. Þá var samþykkt óveruleg breyting á deiliskipulagi Lónsbakka: lóðir við Reynihlíð 2–12 stækka um 3 m inn á óbyggt land og gert er ráð fyrir mögulegri göngubrú yfir læk. Erindi um nýjan 4. áfanga íbúðarbyggðar í landi Glæsibæjar var frestað.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Afgreiðslu fyrirspurnar um malbikunarstöðina var frestað þar til skýrari uppdrættir og þrívíddarmyndir berast. Breytingarnar á Fornahvammi og Reynihlíð 2–12 verða grenndarkynntar skv. 44. gr. skipulagslaga nr. 123/2010. Fundargerðin er á <a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213" target="_blank" rel="noopener noreferrer">vef Hörgársveitar</a>.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
+<li id="horgarsveit_skipulagsnefnd-fundur-nr-128" data-severity="monitor"><span class="related-date">26.12.2026</span> <a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/skipulagsnefnd-1/skipulagsnefnd-fundur-nr-128">Fyrirspurn um færanlega malbikunarstöð á iðnaðarsvæði Skúta í Hörgársveit</a> <span class="related-meta">Hörgársveit · Til eftirlits</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="lbl_2026_221_20261130027A" data-region="nordurland" data-source="logbirtingablad" data-date="2026-12-02" data-category="skipulagsmál;orkuframkvæmdir" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">02.12.2026</span></p>
+<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-221-2026.pdf">Stærri byggingarreitur fyrir spennivirki Landsnets á iðnaðarsvæðinu á Bakka</a></h3>
+<p class="source-title">Lbl. 221/2026: Auglýsing um skipulag - Norðurþing</p>
+<p class="dek">Breytingin á að gera kleift að stækka og endurbæta spennivirkið að Tröllabakka 6. Lóðarstærð og byggingarmagn haldast óbreytt.</p>
+<p class="deadline" data-deadline="2027-01-11"><strong>Frestur:</strong> <span class="deadline-date">11.01.2027</span></p>
+<p class="summary">Skipulags- og framkvæmdaráð Norðurþings samþykkti 24. nóvember 2026 að kynna breytingu á deiliskipulagi 1. áfanga iðnaðarsvæðisins á Bakka við Húsavík. Byggingarreitur lóðar spennivirkis Landsnets að Tröllabakka 6 stækkar svo að spennivirkið megi stækka og endurbæta til að mæta raforkuþörf á iðnaðarsvæðinu.
+
+Lóðarstærð og heimilað byggingarmagn breytast ekki. Breytingin nær aðeins til svæðis sem þegar er skipulagt sem iðnaðarsvæði. Hún tengist þó aukinni raforkuþörf og frekari iðnaðaruppbyggingu á Bakka.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Kynningartími er frá 30. nóvember 2026 til 11. janúar 2027. Ábendingum og athugasemdum má skila til Norðurþings í <a href="https://skipulagsgatt.is" target="_blank" rel="noopener noreferrer">Skipulagsgátt</a> undir málsnúmeri 1358/2026 fyrir 11. janúar 2027. Breytingartillagan ásamt greinargerð er á einu A2-blaði og er líka birt á vef Norðurþings (nordurthing.is). Heimild: <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-221-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaðið 221/2026</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Orkuframkvæmdir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 02.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Bakki við Húsavík, Norðurþingi (Tröllabakki 6)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="svalbardsstrond_623" data-region="nordurland" data-source="svalbardsstrond" data-date="2026-12-01" data-category="skipulagsmál;mengun" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">01.12.2026</span></p>
+<h3><a href="https://www.svalbardsstrond.is/is/stjornsysla/fundargerdir/sveitarstjorn/623">Deiliskipulag íbúðarbyggðar á ÍB31 og ÍB32 og Vaðlaborgum B á Svalbarðsströnd</a></h3>
+<p class="source-title">Sveitarstjórn - 01.12.2026</p>
+<p class="dek">Sveitarstjórn staðfesti bókanir skipulagsnefndar um tvö deiliskipulagsmál vegna íbúðarbyggðar. Einnig var ákveðið að greina kostnað við fráveitu á Svalbarðseyri.</p>
+<p class="summary">Á 179. fundi sveitarstjórnar Svalbarðsstrandarhrepps 1. desember 2026 voru staðfestar bókanir skipulagsnefndar um deiliskipulag íbúðarbyggðar á svæðum <strong>ÍB31 og ÍB32</strong> í landi Halllands L152894, Meyjarhóls L152912 og Hátúns L229501. Einnig var staðfest bókun um beiðni um heimild til að vinna deiliskipulag fyrir íbúðarbyggð í <strong>Vaðlaborgum B</strong>. Efni bókananna kemur ekki fram í fundargerðinni. Um er að ræða uppbyggingu íbúðarbyggðar utan þéttbýliskjarnans á Svalbarðseyri, í hlíðum Vaðlaheiðar.
+
+Sveitarstjórn fól sveitarstjóra einnig að láta gera kostnaðargreiningu á fráveitumálum á Svalbarðseyri til framtíðar. Erindi frá Stokkum ehf. um brennslu og förgun búfjár var lagt fram til kynningar. Aðrir liðir fundarins vörðuðu fjárhagsáætlun, styrki, leyfi og fundargerðir og snerta ekki náttúru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Málsnúmer sveitarfélagsins eru S2608001 (ÍB31 og ÍB32) og S2505013 (Vaðlaborgir B). Bókanir koma fram í fundargerð 6. fundar skipulagsnefndar (2611017F). Tillögur að deiliskipulagi verða auglýstar samkvæmt skipulagslögum og þá gefst kostur á athugasemdum. <a href="https://www.svalbardsstrond.is/is/stjornsysla/fundargerdir/sveitarstjorn/623" target="_blank" rel="noopener noreferrer">Fundargerð sveitarstjórnar</a>.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
+<li id="svalbardsstrond_624" data-severity="monitor"><span class="related-date">26.11.2026</span> <a href="https://www.svalbardsstrond.is/is/stjornsysla/fundargerdir/skipulagsnefnd/624">Íbúðarbyggð á ÍB31 og ÍB32 og í Vaðlaborgum B á Svalbarðsströnd</a> <span class="related-meta">Svalbarðsstrandarhreppur · Til eftirlits</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.svalbardsstrond.is">Svalbarðsstrandarhreppur</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 01.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Svalbarðsstrandarhreppur, Svalbarðsströnd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_ac23a334-94e4-4e6c-a9f2-7b2d5d8971db" data-region="nordurland" data-source="stjornartidindi_b" data-date="2026-11-30" data-category="skipulagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.11.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/ac23a334-94e4-4e6c-a9f2-7b2d5d8971db">Stækkun gagnaverssvæðis við Hlíðarvelli og breytt skipulag akstursíþrótta- og skotsvæðis á Glerárdal</a></h3>
+<p class="source-title">B deild 1296/2026</p>
+<p class="dek">Tvær breytingar á deiliskipulagi í útjaðri Akureyrar hafa tekið gildi.</p>
+<p class="deadline" data-deadline="2026-12-30"><strong>Frestur:</strong> <span class="deadline-date">30.12.2026</span></p>
+<p class="summary">Bæjarstjórn Akureyrar samþykkti 20. október 2026 tvær breytingar á deiliskipulagi. Önnur stækkar svæði til uppbyggingar gagnavers á athafnasvæðinu við Hlíðarvelli. Hin varðar deiliskipulag akstursíþrótta- og skotsvæðis á Glerárdal, en efni þeirrar breytingar kemur ekki fram í auglýsingunni.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingarnar tóku gildi við birtingu <a href="https://www.island.is/stjornartidindi/nr/ac23a334-94e4-4e6c-a9f2-7b2d5d8971db" target="_blank" rel="noopener noreferrer">auglýsingar nr. 1296/2026</a> í B-deild Stjórnartíðinda 30. nóvember 2026. Samkvæmt almennum reglum er kærufrestur til ÚUA einn mánuður frá birtingu auglýsingar. Skipulagsgögnin sjálf fylgja ekki auglýsingunni.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hlíðarvellir og Glerárdalur, Akureyri</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_7157d138-3bf6-40c1-931d-810cde410319" data-region="nordurland" data-source="stjornartidindi_b" data-date="2026-11-30" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.11.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/7157d138-3bf6-40c1-931d-810cde410319">Verslunar- og þjónustusvæði VÞ24 í landi Brúarlands í Eyjafjarðarsveit staðfest</a></h3>
+<p class="source-title">B deild 1295/2026</p>
+<p class="dek">Allt að 13 útleiguhús á um 2,7 ha. Íbúðarbyggð ÍB15 minnkar á móti.</p>
+<p class="summary">HMS staðfesti 16. nóvember 2026 breytingu á aðalskipulagi Eyjafjarðarsveitar 2018–2030. Með henni verður til um 2,7 ha verslunar- og þjónustusvæði, VÞ24 Brúnahlíð, í landi Brúarlands, en þar eru áform um að byggja allt að 13 hús til útleigu. Sveitarstjórn samþykkti breytinguna 20. ágúst 2026.
+
+Íbúðarbyggð ÍB15 minnkar sem nemur nýja svæðinu og íbúðum þar fækkar um 10, niður í um 15. Breytingin færir landnotkun á svæði sem þegar var skipulagt fyrir byggð yfir í ferðaþjónustu. Í auglýsingunni koma ekki fram upplýsingar um að svæðið sé á verndarsvæði.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingin var gerð samkvæmt 1. mgr. 36. gr. skipulagslaga nr. 123/2010. Hún tók gildi þegar auglýsingin birtist í B-deild Stjórnartíðinda 30. nóvember 2026, sjá <a href="https://www.island.is/stjornartidindi/nr/7157d138-3bf6-40c1-931d-810cde410319" target="_blank" rel="noopener noreferrer">auglýsingu nr. 1295/2026</a>. Næsta skref er deiliskipulag fyrir uppbygginguna.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Brúarland, Brúnahlíð, Eyjafjarðarsveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
 <div class="issue-item" id="skagafjordur_5873" data-region="nordurland" data-source="skagafjordur" data-date="2026-11-26" data-category="vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">26.11.2026</span></p>
 <h3><a href="https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5873">Drög að nýrri reglugerð um neysluvatn í samráði – kynnt í byggðarráði Skagafjarðar</a></h3>
