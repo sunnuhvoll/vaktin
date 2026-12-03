@@ -5,11 +5,11 @@ title: SUNN
 
 <h1>SUNN — Samtök um náttúruvernd á Norðurlandi</h1>
 
-<p><em>Síðast uppfært: 02.12.2026 kl. 11:07</em></p>
+<p><em>Síðast uppfært: 03.12.2026 kl. 15:16</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong>.</p>
 
-<p>Fjöldi virkra mála: <strong>53</strong> (73 skjöl)</p>
+<p>Fjöldi virkra mála: <strong>58</strong> (78 skjöl)</p>
 
 <div class="severity-section" data-severity="critical">
 <h2>Aðkallandi mál <span class="group-count">6</span></h2>
@@ -96,7 +96,30 @@ Einar E. Einarsson (Framsókn) lét bóka að Skatastaðavirkjun væri „besti 
 </div>
 </div>
 <div class="severity-section" data-severity="important">
-<h2>Mikilvæg mál <span class="group-count">10</span></h2>
+<h2>Mikilvæg mál <span class="group-count">12</span></h2>
+<div class="issue-item" id="skipgatt_5735" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-12-03" data-category="skipulagsmál;orkuframkvæmdir;náttúruvernd" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">03.12.2026</span></p>
+<h3><a href="https://www.skipulagsgatt.is/issues/2026/1380/">Nýjar iðnaðarlóðir við Þeistareykjastöð – breyting á deiliskipulagi</a></h3>
+<p class="source-title">[1380/2026] Deiliskipulag Þeistareykjavirkjunar - breyting</p>
+<p class="dek">Iðnaðarlóðir eiga að nýta varma, raforku og vatn frá jarðvarmavirkjuninni á Þeistareykjum</p>
+<p class="deadline" data-deadline="2026-12-07"><strong>Frestur:</strong> <span class="deadline-date">07.12.2026</span></p>
+<p class="summary">Þingeyjarsveit kynnir tillögu á vinnslustigi að breytingu á deiliskipulagi Þeistareykjavirkjunar. Í henni eru afmarkaðar nýjar iðnaðarlóðir þar sem fyrirtæki geta nýtt innviði og auðlindastrauma svæðisins, svo sem varma, raforku og vatn. Markmiðið er að auka verðmætasköpun og fjölga störfum með nýtingu auðlindastrauma frá Þeistareykjastöð.
+
+Þeistareykir eru jarðhitasvæði utan þéttbýlis, umlukið hraunum og heiðalandi. Ný iðnaðaruppbygging þar getur aukið umfang mannvirkja, vatnstöku og umferð á svæðinu. Í kynningunni kemur ekki fram hvers konar starfsemi er fyrirhuguð eða hversu stórar lóðirnar eru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Skipulagsgátt (mál nr. 1380/2026) er til 7. desember 2026. Þetta er kynning tillögu á vinnslustigi. Síðar verður deiliskipulagstillagan auglýst og þá gefst aftur kostur á athugasemdum. Gögn málsins eru á <a href="https://www.skipulagsgatt.is/issues/2026/1380/" target="_blank" rel="noopener noreferrer">síðu málsins í Skipulagsgátt</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Orkuframkvæmdir, Náttúruvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 03.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Þeistareykir, Þingeyjarsveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="tjorneshreppur_1591" data-region="nordurland" data-source="tjorneshreppur" data-date="2026-12-02" data-category="skipulagsmál;umhverfismat;vegagerð" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">02.12.2026</span></p>
+<h3><a href="https://tjorneshreppur.is/fundargerdir/fundargerd-hreppsnefndar-fra-16-november">Tillaga að nýju aðalskipulagi Tjörneshrepps 2026–2038 send í auglýsingu</a></h3>
+<p class="source-title">Fundargerð hreppsnefndar frá 16. nóvember</p>
+<p class="dek">Hreppsnefnd tók fyrir auglýsingartillögu með umhverfismatsskýrslu og skrá yfir vegi í náttúru Íslands.</p>
+<p class="summary">Á fundi 16. nóvember 2026 lá fyrir hreppsnefnd Tjörneshrepps tillaga að nýju <strong>Aðalskipulagi Tjörneshrepps 2026–2038</strong> til auglýsingar. Tillagan samanstendur af greinargerð, aðalskipulagsuppdrætti, umhverfismatsskýrslu og skrá yfir vegi í náttúru Íslands. Aðalskipulagið mótar landnotkun í öllu sveitarfélaginu, sem er að mestu dreifbýli á Tjörnesi.
+
+Vinnslutillagan var kynnt í Skipulagsgátt frá 27. ágúst til 15. október 2026 (mál nr. 1004/2026) og þá bárust athugasemdir frá 16 aðilum. Í minnisblaði Verkís frá 5. nóvember 2026 eru athugasemdirnar teknar saman og viðbrögð við þeim rakin. Þær voru nýttar við gerð tillögunnar. Í fundargerðinni er ekki bókuð formleg samþykkt um auglýsingu. Aðrir dagskrárliðir (fjárhagsáætlun, styrkir og fleira) varða ekki náttúru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Tillagan að aðalskipulaginu verður auglýst í Skipulagsgátt (mál nr. 1004/2026) og þá gefst kostur á athugasemdum. Frestur hefur ekki verið birtur. Gögn málsins eru greinargerð, aðalskipulagsuppdráttur, umhverfismatsskýrsla, skrá yfir vegi í náttúru Íslands og minnisblað Verkís frá 5. nóvember 2026. Sjá <a href="https://tjorneshreppur.is/fundargerdir/fundargerd-hreppsnefndar-fra-16-november" target="_blank" rel="noopener noreferrer">fundargerð hreppsnefndar</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Umhverfismat, Vegagerð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://tjorneshreppur.is">Tjörneshreppur</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 02.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Tjörneshreppur, Norðurþingi/Norðurlandi eystra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
 <div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11375" data-region="nordurland" data-source="urskurdarnefnd" data-date="2026-12-01" data-category="skógrækt;umhverfismat;líffræðilegur fjölbreytileiki;fuglalíf;náttúruvernd;vatnsvernd;skipulagsmál" data-severity="important">
 <p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">01.12.2026</span></p>
 <h3><a href="https://uua.is/urleits/uua2606016-skograekt/">ÚUA vísar frá kæru vegna matsskyldu skógræktar í landi Fagraness í Öxnadal</a></h3>
@@ -225,7 +248,7 @@ Einnig var lagt fram minnisblað Vegagerðarinnar um stækkun Sauðárkrókshafn
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">37</span></h2>
+<h2>Til eftirlits <span class="group-count">40</span></h2>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
@@ -240,6 +263,28 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
+<div class="issue-item" id="tjorneshreppur_1588" data-region="nordurland" data-source="tjorneshreppur" data-date="2026-12-02" data-category="skipulagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">02.12.2026</span></p>
+<h3><a href="https://tjorneshreppur.is/fundargerdir/fundargerd-hreppsnefndar-13-oktober-2026">Staða vinnu við aðalskipulag Tjörneshrepps kynnt í hreppsnefnd</a></h3>
+<p class="source-title">Fundargerð hreppsnefndar 13. október 2026</p>
+<p class="dek">Oddviti greindi frá gangi mála við aðalskipulagið. Engar ákvarðanir voru teknar.</p>
+<p class="summary">Á fundi hreppsnefndar Tjörneshrepps 13. október 2026 greindi oddviti frá stöðu vinnu við <strong>aðalskipulag Tjörneshrepps</strong>. Í fundargerðinni kemur hvorki fram efni skipulagsins, stefnumörkun um landnotkun né tímasetningar. Aðalskipulagið mun ráða landnotkun í sveitarfélaginu, þar á meðal utan þéttbýlis.
+
+Hreppsnefndin samþykkti einnig fundargerð skipulags- og byggingarnefndar frá 2. september 2026 án þess að efni hennar sé rakið. Aðrir dagskrárliðir voru styrkveitingar og önnur erindi sem snerta ekki náttúru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Engir frestir koma fram í fundargerðinni. Tillaga að aðalskipulagi Tjörneshrepps hefur ekki verið auglýst samkvæmt fundargerðinni. Fundargerðin er birt á <a href="https://tjorneshreppur.is/fundargerdir/fundargerd-hreppsnefndar-13-oktober-2026" target="_blank" rel="noopener noreferrer">vef Tjörneshrepps</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://tjorneshreppur.is">Tjörneshreppur</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 02.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Tjörneshreppur</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="tjorneshreppur_1584" data-region="nordurland" data-source="tjorneshreppur" data-date="2026-12-02" data-category="skipulagsmál;orkuframkvæmdir" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">02.12.2026</span></p>
+<h3><a href="https://tjorneshreppur.is/fundargerdir/fundargerd-skipulags-og-bygginganefndar-fra-12-november-2026">Ný 127 ha lóð, Eyvík 3, stofnuð utan um Köldukvíslarvirkjun á Tjörnesi</a></h3>
+<p class="source-title">Fundargerð Skipulags- og bygginganefndar frá 12. nóvember 2026</p>
+<p class="dek">Nefndin leggur til að lóð Köldukvíslarvirkjunar verði sameinuð nýrri 127,3 ha lóð úr landi Eyvíkur.</p>
+<p class="summary">Skipulags- og byggingarnefnd Tjörneshrepps fjallaði 12. nóvember 2026 um merkjalýsingu sem Efla lagði fram fyrir hönd Köldukvíslar hf. Í henni er sótt um að stofna nýja lóð, Eyvík 3, úr jörðinni Eyvík (L154036). Lóð Köldukvíslarvirkjunar (L212178) á að sameinast nýju lóðinni og verður hún samtals 127,3 ha.
+
+Nefndin mælir með því við hreppsnefnd að erindið verði samþykkt. Í fundargerðinni kemur ekki fram hvort til standi að breyta virkjuninni eða stækka hana. Hins vegar stækkar landið sem fylgir virkjunarlóðinni verulega.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Málið fer til afgreiðslu í hreppsnefnd Tjörneshrepps. Það byggir á umsókn um merkjalýsingu með korti og gervitunglamynd af afmörkun lóðarinnar. Þessi gögn eru ekki birt með <a href="https://tjorneshreppur.is/fundargerdir/fundargerd-skipulags-og-bygginganefndar-fra-12-november-2026" target="_blank" rel="noopener noreferrer">fundargerðinni</a>. Enginn frestur er tilgreindur.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Orkuframkvæmdir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://tjorneshreppur.is">Tjörneshreppur</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 02.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Eyvík, Tjörneshreppur</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
 <div class="issue-item" id="lbl_2026_221_20261130027A" data-region="nordurland" data-source="logbirtingablad" data-date="2026-12-02" data-category="skipulagsmál;orkuframkvæmdir" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">02.12.2026</span></p>
 <h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-221-2026.pdf">Stærri byggingarreitur fyrir spennivirki Landsnets á iðnaðarsvæðinu á Bakka</a></h3>
@@ -251,6 +296,17 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 Lóðarstærð og heimilað byggingarmagn breytast ekki. Breytingin nær aðeins til svæðis sem þegar er skipulagt sem iðnaðarsvæði. Hún tengist þó aukinni raforkuþörf og frekari iðnaðaruppbyggingu á Bakka.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Kynningartími er frá 30. nóvember 2026 til 11. janúar 2027. Ábendingum og athugasemdum má skila til Norðurþings í <a href="https://skipulagsgatt.is" target="_blank" rel="noopener noreferrer">Skipulagsgátt</a> undir málsnúmeri 1358/2026 fyrir 11. janúar 2027. Breytingartillagan ásamt greinargerð er á einu A2-blaði og er líka birt á vef Norðurþings (nordurthing.is). Heimild: <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-221-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaðið 221/2026</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Orkuframkvæmdir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 02.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Bakki við Húsavík, Norðurþingi (Tröllabakki 6)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="hunathing_vestra_336" data-region="nordurland" data-source="hunathing_vestra" data-date="2026-12-02" data-category="skipulagsmál;ferðaþjónusta;umhverfismat" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">02.12.2026</span></p>
+<h3><a href="https://www.hunathing.is/is/stjornsysla/stjornir-og-rad/fundargerdir/skipulagsrad/336">Ferðaþjónustusvæði við Skrúðvang á Laugarbakka – aðal- og deiliskipulag</a></h3>
+<p class="source-title">02.12.2026 - Skipulagsráð - 391. fundur</p>
+<p class="dek">Skipulagsráð vill kynna lýsingu að nýju verslunar- og þjónustusvæði, VÞ-3. Deiliskipulag fyrir um 15 ha bíður á meðan.</p>
+<p class="summary">Skipulagsráð Húnaþings vestra leggur til við sveitarstjórn að lýsing breytingar á aðalskipulagi 2014–2026 verði kynnt. Breytingin skilgreinir nýtt verslunar- og þjónustusvæði, <strong>VÞ-3 Skrúðvang</strong> á Laugarbakka. Þar er gert ráð fyrir áframhaldandi rekstri gróðrarstöðvar og uppbyggingu ferðaþjónustu, m.a. gistingu í smáhýsum. Samhliða breytist afmörkun opinna svæða og annarrar aðliggjandi landnotkunar. Málsmeðferðin fylgir ábendingum HMS í bréfi dags. 21. ágúst 2026.
+
+Deiliskipulagstillagan nær til um 15,1 ha svæðis og felur í sér þjónustuhús, gestahús, tjaldsvæði, bílastæði og gönguleiðir. Hún hefur þegar verið auglýst. Afgreiðslu hennar er frestað þar til lýsingarferli aðalskipulagsbreytingarinnar lýkur. Á sama fundi frestaði ráðið einnig afgreiðslu skipulags- og matslýsingar vegna heildarendurskoðunar aðalskipulags Húnaþings vestra 2027–2039.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Lýsing aðalskipulagsbreytingarinnar verður kynnt almenningi og send HMS og öðrum umsagnaraðilum til umsagnar samkvæmt 1. mgr. 30. gr. skipulagslaga, eftir að sveitarstjórn hefur afgreitt málið. Að loknu lýsingarferli er stefnt að því að tillögur að aðalskipulagsbreytingu og deiliskipulagi verði auglýstar samhliða samkvæmt 31. og 41. gr. skipulagslaga. Málsnúmer sveitarfélagsins eru 2604051 og 2604050. Fundargerðin er á <a href="https://www.hunathing.is/is/stjornsysla/stjornir-og-rad/fundargerdir/skipulagsrad/336" target="_blank" rel="noopener noreferrer">vef Húnaþings vestra</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta, Umhverfismat</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.hunathing.is">Húnaþing vestra</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 02.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Skrúðvangur, Laugarbakka, Húnaþingi vestra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="svalbardsstrond_623" data-region="nordurland" data-source="svalbardsstrond" data-date="2026-12-01" data-category="skipulagsmál;mengun" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">01.12.2026</span></p>
