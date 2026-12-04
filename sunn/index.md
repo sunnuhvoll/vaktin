@@ -5,14 +5,25 @@ title: SUNN
 
 <h1>SUNN — Samtök um náttúruvernd á Norðurlandi</h1>
 
-<p><em>Síðast uppfært: 04.12.2026 kl. 09:01</em></p>
+<p><em>Síðast uppfært: 04.12.2026 kl. 21:07</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong>.</p>
 
-<p>Fjöldi virkra mála: <strong>58</strong> (78 skjöl)</p>
+<p>Fjöldi virkra mála: <strong>61</strong> (84 skjöl)</p>
 
 <div class="severity-section" data-severity="critical">
-<h2>Aðkallandi mál <span class="group-count">6</span></h2>
+<h2>Aðkallandi mál <span class="group-count">7</span></h2>
+<div class="issue-item" id="skipgatt_5739" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-12-04" data-category="orkuframkvæmdir;umhverfismat;vatnsvernd;líffræðilegur fjölbreytileiki;vegagerð" data-severity="critical">
+<p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">04.12.2026</span></p>
+<h3><a href="https://www.skipulagsgatt.is/issues/2026/1384/">Matsáætlun fyrir Tjarnavirkjun II í Eyjafjarðará</a></h3>
+<p class="source-title">[1384/2026] Tjarnavirkjun II í Eyjafjarðará</p>
+<p class="dek">Stífla og inntakslón í Eyjafjarðará. Virkjunin getur tekið allt rennsli árinnar á 4,6 km kafla stóran hluta ársins.</p>
+<p class="deadline" data-deadline="2027-01-04"><strong>Frestur:</strong> <span class="deadline-date">04.01.2027</span></p>
+<p class="summary">Arctic Hydro hf. hefur lagt fram tillögu að matsáætlun fyrir 4–5 MW rennslisvirkjun í Eyjafjarðará í Eyjafjarðarsveit. Virkjunin á að nýta allt að 3,2 m³/s rennsli með 190 m fallhæð. Til hennar þarf 4–5 m háa og 50–60 m langa stíflu með allt að 0,5 ha inntakslóni, 150–200 m² stöðvarhús, allt að 4,6 km langa aðrennslispípu og nýjan veg meðfram pípunni.
+Rennsli Eyjafjarðarár skerðist á um 4,6 km kafla milli stíflu og stöðvarhúss og virkjunin getur tekið allt rennsli árinnar við stífluna stóran hluta ársins. Gert er ráð fyrir allt að 50.000 m³ efnistöku úr tveimur nýjum efnistökusvæðum innan framkvæmdasvæðisins. Framkvæmdin hefur því bein áhrif á vatnafar, lífríki árinnar og landslag í dalnum.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Tillagan að matsáætlun er í kynningu í Skipulagsgátt (mál 1384/2026) og umsagnarfrestur er til 4. janúar 2027. Umsögnum er skilað í gegnum <a href="https://www.skipulagsgatt.is/issues/2026/1384/" target="_blank" rel="noopener noreferrer">Skipulagsgátt</a>. Næsta skref er álit Skipulagsstofnunar á matsáætluninni. Að því loknu verður unnin umhverfismatsskýrsla.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Orkuframkvæmdir, Umhverfismat, Vatnsvernd, Líffræðilegur fjölbreytileiki, Vegagerð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 04.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Eyjafjarðará, Eyjafjarðarsveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
 <div class="issue-item" id="thingeyjarsveit_139" data-region="nordurland" data-source="thingeyjarsveit" data-date="2026-11-26" data-category="skipulagsmál;jökulár;vatnsvernd;vegagerð;náttúruvernd;ferðaþjónusta;orkuframkvæmdir" data-severity="critical">
 <p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">26.11.2026</span></p>
 <h3><a href="https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/sveitarstjorn-thingeyjarsveitar/139">Efnistökusvæði í Skjálfandafljóti í Kinn sett í kynningu sem breyting á aðalskipulagi</a></h3>
@@ -96,7 +107,38 @@ Einar E. Einarsson (Framsókn) lét bóka að Skatastaðavirkjun væri „besti 
 </div>
 </div>
 <div class="severity-section" data-severity="important">
-<h2>Mikilvæg mál <span class="group-count">12</span></h2>
+<h2>Mikilvæg mál <span class="group-count">13</span></h2>
+<div class="issue-item" id="vegagerdin_umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu" data-region="nordurland" data-source="vegagerdin skagafjordur" data-date="2026-12-04" data-category="umhverfismat;vegagerð;skipulagsmál" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">04.12.2026</span></p>
+<h3><a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu">Umhverfismatsskýrsla Fljótaganga milli Fljóta og Siglufjarðar í kynningu</a></h3>
+<p class="source-title">Umhverfismatsskýrsla vegna Siglufjarðarvegar og Fljótaganga í kynningu</p>
+<p class="dek">Jarðgöng á Siglufjarðarvegi milli Nautadals og Hólsdals. Umsagnarfrestur er til 15. janúar 2027.</p>
+<p class="deadline" data-deadline="2027-01-15"><strong>Frestur:</strong> <span class="deadline-date">15.01.2027</span></p>
+<p class="summary">Vegagerðin hefur birt umhverfismatsskýrslu í Skipulagsgáttinni vegna jarðganga á Siglufjarðarvegi (76). Göngin eiga að liggja milli Nautadals í Fljótum og Hólsdals í Siglufirði. Þau koma í stað núverandi vegar um Almenninga.
+
+Framkvæmdin felur í sér jarðgangagerð, nýja vegskála og vegtengingar í báðum dölum. Henni fylgir einnig losun og meðferð mikils magns jarðgangaefnis. Það getur haft áhrif á landslag, gróður, vatnafar og lífríki á framkvæmdasvæðunum.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Umhverfismatsskýrslan er aðgengileg í Skipulagsgáttinni. Þar er hægt að senda inn umsagnir til og með 15. janúar 2027. Nánari upplýsingar eru í <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu" target="_blank" rel="noopener noreferrer">frétt Vegagerðarinnar</a>.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">2</span></summary><ol class="related-list">
+<li id="vegagerdin_ibuafundur-um-fyrirhugud-fljotagong" data-severity="monitor"><span class="related-date">27.11.2026</span> <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/ibuafundur-um-fyrirhugud-fljotagong">Vegagerðin kynnir fyrirhuguð Fljótagöng á íbúafundi á Siglufirði</a> <span class="related-meta">Vegagerðin · Til eftirlits</span></li>
+<li id="skagafjordur_5872" data-severity="important"><span class="related-date">26.11.2026</span> <a href="https://www.skagafjordur.is/is/fundargerdir/skipulagsnefnd/5872">Aðalskipulagsbreyting vegna náma fyrir Fljótagöng og Siglufjarðarveg í Fljótum</a> <span class="related-meta">Skagafjörður · Mikilvægt</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Umhverfismat, Vegagerð, Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://vegagerdin.is">Vegagerðin</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 04.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Nautadalur í Fljótum og Hólsdalur í Siglufirði (Skagafjörður og Fjallabyggð)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="skagafjordur_5875" data-region="nordurland" data-source="skagafjordur" data-date="2026-12-04" data-category="orkuframkvæmdir;umhverfismat;skipulagsmál;vatnsvernd" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">04.12.2026</span></p>
+<h3><a href="https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5875">Skagafjörður gefur umsögn um frumvarp um flýtingu raforkuinnviða og neysluvatnsreglugerð</a></h3>
+<p class="source-title">04.12.2026 - Byggðarráð Skagafjarðar</p>
+<p class="dek">Byggðarráð styður markmið frumvarpsins en vill að hærri stærðarmörk í rammaáætlun dragi ekki úr kröfum um umhverfismat.</p>
+<p class="deadline" data-deadline="2026-12-08"><strong>Frestur:</strong> <span class="deadline-date">08.12.2026</span></p>
+<p class="summary">Byggðarráð Skagafjarðar fjallaði á 220. fundi sínum um frumvarp umhverfis-, orku- og loftslagsráðuneytisins um flýtingu uppbyggingar raforkuinnviða og einföldun leyfisferla (mál nr. 232/2026 í Samráðsgátt). Ráðið styður markmið frumvarpsins en leggur áherslu á að einföldun leyfisferla skerði ekki skipulagsvald sveitarfélaga eða réttindi landeigenda. Það leggur einnig áherslu á að samhliða vinnsla leyfisumsókna og umhverfismats skerði ekki aðkomu sveitarfélaga og að <strong>fyrirhuguð hækkun stærðarmarka virkjunarkosta í rammaáætlun</strong> dragi ekki úr kröfum um fullnægjandi mat á umhverfisáhrifum eða möguleikum almennings til þátttöku.
+
+Byggðarráðið gaf einnig umsögn um drög að reglugerð um neysluvatn (mál nr. 237/2026). Þar óskar það eftir skýrari reglum um eftirlit með litlum heimaveitum í dreifbýli og að hlutverk sveitarfélaga við vatnsvernd og skipulag verði skýrt aðgreint frá reglubundnu eftirliti. Aðrir dagskrárliðir fundarins snerta ekki náttúru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur um drög að reglugerð um neysluvatn (mál nr. 237/2026) í Samráðsgátt er til og með 8. desember 2026. Umsagnarfrestur um frumvarp um flýtingu uppbyggingar raforkuinnviða (mál nr. 232/2026) í Samráðsgátt er til og með 11. desember 2026. Fundargerðin er á <a href="https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5875" target="_blank" rel="noopener noreferrer">vef Skagafjarðar</a>.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
+<li id="skagafjordur_5873" data-severity="monitor"><span class="related-date">26.11.2026</span> <a href="https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5873">Drög að nýrri reglugerð um neysluvatn í samráði – kynnt í byggðarráði Skagafjarðar</a> <span class="related-meta">Skagafjörður · Til eftirlits</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Orkuframkvæmdir, Umhverfismat, Skipulagsmál, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skagafjordur.is">Skagafjörður</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 04.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Skagafjörður</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
 <div class="issue-item" id="skipgatt_5735" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-12-03" data-category="skipulagsmál;orkuframkvæmdir;náttúruvernd" data-severity="important">
 <p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">03.12.2026</span></p>
 <h3><a href="https://www.skipulagsgatt.is/issues/2026/1380/">Nýjar iðnaðarlóðir við Þeistareykjastöð – breyting á deiliskipulagi</a></h3>
@@ -108,6 +150,21 @@ Einar E. Einarsson (Framsókn) lét bóka að Skatastaðavirkjun væri „besti 
 Þeistareykir eru jarðhitasvæði utan þéttbýlis, umlukið hraunum og heiðalandi. Ný iðnaðaruppbygging þar getur aukið umfang mannvirkja, vatnstöku og umferð á svæðinu. Í kynningunni kemur ekki fram hvers konar starfsemi er fyrirhuguð eða hversu stórar lóðirnar eru.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Skipulagsgátt (mál nr. 1380/2026) er til 7. desember 2026. Þetta er kynning tillögu á vinnslustigi. Síðar verður deiliskipulagstillagan auglýst og þá gefst aftur kostur á athugasemdum. Gögn málsins eru á <a href="https://www.skipulagsgatt.is/issues/2026/1380/" target="_blank" rel="noopener noreferrer">síðu málsins í Skipulagsgátt</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Orkuframkvæmdir, Náttúruvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 03.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Þeistareykir, Þingeyjarsveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="husavik_2187" data-region="nordurland" data-source="husavik" data-date="2026-12-03" data-category="vindorka;orkuframkvæmdir;skipulagsmál;náttúruvernd;ferðaþjónusta;fuglalíf;líffræðilegur fjölbreytileiki" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">03.12.2026</span></p>
+<h3><a href="https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/byggdarrad-nordurthings/2187">Byggðarráð Norðurþings svarar athugasemdum vegna vindorkuvers að Hnotasteini</a></h3>
+<p class="source-title">Byggðarráð Norðurþings534. fundur - 03.12.2026</p>
+<p class="dek">Byggðarráð samþykkti svar við erindi um vindorkuverið. Á fundinum var einnig kynnt frumvarp um náttúru- og innviðagjald.</p>
+<p class="summary">Byggðarráð Norðurþings samþykkti 3. desember 2026, með áorðnum breytingum, drög að svari við erindi Elvars Árna Lund. Erindið inniheldur athugasemdir vegna <strong>vindorkuvers að Hnotasteini</strong> (mál 202611013) og sveitarstjóra var falið að svara því. Efni svarsins kemur ekki fram í fundargerðinni en það fylgir sem fylgiskjal. Áheyrnarfulltrúinn Ómar Gunnarsson vék af fundi undir liðnum.
+
+Á fundinum var einnig lögð fram til kynningar beiðni atvinnuveganefndar Alþingis um umsögn um 328. mál, <em>Náttúru- og innviðagjald</em>. Sömuleiðis var kynnt fundargerð 130. fundar svæðisráðs norðursvæðis Vatnajökulsþjóðgarðs. Aðrir liðir fundarins snerta ekki náttúru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Svar Norðurþings við erindinu fylgir fundargerðinni sem fylgiskjal (Svar.erindi.Hnotasteinn.pdf) á <a href="https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/byggdarrad-nordurthings/2187" target="_blank" rel="noopener noreferrer">fundargerðarsíðu byggðarráðs</a>. Frumvarp um náttúru- og innviðagjald (328. mál) er til umsagnar hjá atvinnuveganefnd Alþingis. Umsagnarfrestur kemur ekki fram í fundargerðinni.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">2</span></summary><ol class="related-list">
+<li id="husavik_2182" data-severity="important"><span class="related-date">26.11.2026</span> <a href="https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/byggdarrad-nordurthings/2182">Byggðarráð Norðurþings fær áskoranir um að endurskoða afstöðu til vindorkuvers á Hnotasteini</a> <span class="related-meta">Norðurþing (Húsavík) · Mikilvægt</span></li>
+<li id="husavik_2180" data-severity="important"><span class="related-date">19.11.2026</span> <a href="https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/byggdarrad-nordurthings/2180">Íbúi óskar endurmats Norðurþings á vindorkuveri að Hnotasteini á Hólaheiði</a> <span class="related-meta">Norðurþing (Húsavík) · Mikilvægt</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vindorka, Orkuframkvæmdir, Skipulagsmál, Náttúruvernd, Ferðaþjónusta, Fuglalíf, Líffræðilegur fjölbreytileiki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.nordurthing.is">Norðurþing (Húsavík)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 03.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Norðurþing, Melrakkaslétta (Hnotasteinn)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="tjorneshreppur_1591" data-region="nordurland" data-source="tjorneshreppur" data-date="2026-12-02" data-category="skipulagsmál;umhverfismat;vegagerð" data-severity="important">
 <p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">02.12.2026</span></p>
@@ -146,33 +203,6 @@ Svæðið hefur lengi verið skilgreint sem iðnaðarsvæði í aðalskipulagi o
 <li id="skipgatt_5704" data-severity="important"><span class="related-date">25.11.2026</span> <a href="https://www.skipulagsgatt.is/issues/2026/1349/">Matsskyldutilkynning: 120 MW gagnaver EyrieDC á iðnaðarsvæðinu á Bakka við Húsavík</a> <span class="related-meta">Skipulagsgátt · Mikilvægt</span></li>
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Umhverfismat, Skipulagsmál, Orkuframkvæmdir, Líffræðilegur fjölbreytileiki, Mengun, Loftslagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.nordurthing.is">Norðurþing (Húsavík)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 01.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Bakki norðan Húsavíkur, Norðurþing</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
-</div>
-<div class="issue-item" id="skagafjordur_5872" data-region="nordurland" data-source="skagafjordur vegagerdin" data-date="2026-11-27" data-category="skipulagsmál;vegagerð;umhverfismat" data-severity="important">
-<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">26.11.2026</span></p>
-<h3><a href="https://www.skagafjordur.is/is/fundargerdir/skipulagsnefnd/5872">Aðalskipulagsbreyting vegna náma fyrir Fljótagöng og Siglufjarðarveg í Fljótum</a></h3>
-<p class="source-title">26.11.2026 - Skipulagsnefnd</p>
-<p class="dek">Vegagerðin vill stækka tvær námur og opna þrjár nýjar. Skipulagsnefnd leggur til að breytingin verði unnin.</p>
-<p class="summary">Skipulagsnefnd Skagafjarðar leggur til við sveitarstjórn að heimilað verði að vinna breytingu á <strong>Aðalskipulagi Skagafjarðar 2025–2040</strong> að ósk Vegagerðarinnar. Breytingin á að tryggja efni í endurbyggingu Siglufjarðarvegar frá Stafá til Siglufjarðar og í ný Fljótagöng. Í henni felst stækkun námanna Hraun í Fljótum (D-44) og Reykjarhóll laxeldisstöð (E-15) og þrjár nýjar námur: Gimbraklettar, Móskóganáma og Skálá við Sléttuhlíðarveg.
-Mat á umhverfisáhrifum vegaframkvæmdarinnar stendur yfir og þar er fjallað nánar um efnistökuna. Aðrir liðir fundarins, byggingarreitur fyrir viðbyggingu fjóss að Sólheimum og stofnun lóðar utan um eldra íbúðarhús á Þorleifsstöðum, varða þegar byggð svæði á landbúnaðarlandi.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Tillaga nefndarinnar fer til afgreiðslu í sveitarstjórn Skagafjarðar (mál nr. 2611201). Ef hún er samþykkt verður breytingin unnin samkvæmt 30. gr. skipulagslaga nr. 123/2010. Þá verður hún kynnt og auglýst og gefst þá kostur á athugasemdum. Umhverfismat framkvæmdarinnar er í vinnslu. Fundargerðin er á <a href="https://www.skagafjordur.is/is/fundargerdir/skipulagsnefnd/5872" target="_blank" rel="noopener noreferrer">vef Skagafjarðar</a>.</p>
-<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
-<li id="vegagerdin_ibuafundur-um-fyrirhugud-fljotagong" data-severity="monitor"><span class="related-date">27.11.2026</span> <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/ibuafundur-um-fyrirhugud-fljotagong">Vegagerðin kynnir fyrirhuguð Fljótagöng á íbúafundi á Siglufirði</a> <span class="related-meta">Vegagerðin · Til eftirlits</span></li>
-</ol></details>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Vegagerð, Umhverfismat</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skagafjordur.is">Skagafjörður</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 26.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Fljót og Sléttuhlíð, Skagafirði (Siglufjarðarvegur frá Stafá til Siglufjarðar)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
-</div>
-<div class="issue-item" id="husavik_2182" data-region="nordurland" data-source="husavik" data-date="2026-11-26" data-category="vindorka;orkuframkvæmdir;fuglalíf;líffræðilegur fjölbreytileiki;náttúruvernd;ferðaþjónusta;skipulagsmál" data-severity="important">
-<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">26.11.2026</span></p>
-<h3><a href="https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/byggdarrad-nordurthings/2182">Byggðarráð Norðurþings fær áskoranir um að endurskoða afstöðu til vindorkuvers á Hnotasteini</a></h3>
-<p class="source-title">Byggðarráð Norðurþings533. fundur - 26.11.2026</p>
-<p class="dek">Þrjú erindi krefjast þess að Hnotasteinn fari í verndarflokk vegna rjúpnavarps. Byggðarráð tók enga afstöðu.</p>
-<p class="summary">Byggðarráði Norðurþings bárust þrjú erindi þar sem skorað er á sveitarstjórn að endurskoða afstöðu sína til vindorkuvers á Hólaheiði og Melrakkasléttu og að óska eftir því að <strong>vindorkuverið Hnotasteinn</strong> fari í verndarflokk. Í erindunum kemur fram að Náttúrufræðistofnun Íslands og fuglafræðingar telji að vindmyllur á svæðinu muni hafa slæm áhrif á íslenska rjúpnastofninn, þar sem vindorkuverið er fyrirhugað inni á og rétt við mikilvægustu varpsvæði hans. Byggðarráð þakkaði fyrir erindin en tók enga efnislega afstöðu.
-
-Á sama fundi tók byggðarráð undir bókun svæðisráðs norðursvæðis Vatnajökulsþjóðgarðs um að tryggja raforkutengingu að Dettifossi vestan ár, bæði fyrir grunninnviði og hleðslu rafknúinna ökutækja, en sú framkvæmd yrði innan þjóðgarðsins. Byggðarráð vísaði einnig umræðu um grænar fjárfestingar og orkuskipti til skipulags- og framkvæmdaráðs.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Erindin fylgja fundargerðinni (<em>Samantekt erinda.pdf</em>), sem og <em>Minnisblað um raforkutengingu við Dettifoss að vestan</em>. Mál sveitarfélagsins eru nr. 202611079 (Hnotasteinn) og 202611098 (Dettifoss). <a href="https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/byggdarrad-nordurthings/2182" target="_blank" rel="noopener noreferrer">Fundargerð 533. fundar byggðarráðs</a>. Svæðisráð hefur óskað eftir skriflegri afstöðu Norðurþings og Þingeyjarsveitar til raforkutengingarinnar.</p>
-<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
-<li id="husavik_2180" data-severity="important"><span class="related-date">19.11.2026</span> <a href="https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/byggdarrad-nordurthings/2180">Íbúi óskar endurmats Norðurþings á vindorkuveri að Hnotasteini á Hólaheiði</a> <span class="related-meta">Norðurþing (Húsavík) · Mikilvægt</span></li>
-</ol></details>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vindorka, Orkuframkvæmdir, Fuglalíf, Líffræðilegur fjölbreytileiki, Náttúruvernd, Ferðaþjónusta, Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.nordurthing.is">Norðurþing (Húsavík)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 26.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hólaheiði og Melrakkaslétta, Norðurþingi; Dettifoss að vestan</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="eyjafjardarsveit_3119" data-region="nordurland" data-source="eyjafjardarsveit logbirtingablad" data-date="2026-11-26" data-category="skipulagsmál;umhverfismat;vatnsvernd;vegagerð" data-severity="important">
 <p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">26.11.2026</span></p>
@@ -248,7 +278,7 @@ Einnig var lagt fram minnisblað Vegagerðarinnar um stækkun Sauðárkrókshafn
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">40</span></h2>
+<h2>Til eftirlits <span class="group-count">41</span></h2>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
@@ -262,6 +292,26 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 <li id="horgarsveit_skipulagsnefnd-fundur-nr-128" data-severity="monitor"><span class="related-date">26.12.2026</span> <a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/skipulagsnefnd-1/skipulagsnefnd-fundur-nr-128">Fyrirspurn um færanlega malbikunarstöð á iðnaðarsvæði Skúta í Hörgársveit</a> <span class="related-meta">Hörgársveit · Til eftirlits</span></li>
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="hunathing_vestra_337" data-region="nordurland" data-source="hunathing_vestra" data-date="2026-12-03" data-category="skógrækt" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">03.12.2026</span></p>
+<h3><a href="https://www.hunathing.is/is/stjornsysla/stjornir-og-rad/fundargerdir/umhverfis-veitu-og-framkvaemdarad/337">Samstarfssamningur um skógræktarsvæðið í Kirkjuhvammi á Hvammstanga</a></h3>
+<p class="source-title">03.12.2026 - Umhverfis-, veitu- og framkvæmdaráð - 6. fundur</p>
+<p class="dek">Ráðið leggur til langtímasamning við Skógræktarfélag V-Húnvetninga um uppbyggingu og viðhald svæðisins.</p>
+<p class="summary">Skógræktarfélag Vestur-Húnvetninga óskaði eftir samstarfi við Húnaþing vestra um uppbyggingu og viðhald á skógræktarsvæðinu í Kirkjuhvammi (mál nr. 2611077). Umhverfis-, veitu- og framkvæmdaráð tók jákvætt í erindið og lagði til við sveitarstjórn að gerður yrði samningur við félagið til lengri tíma. Ekki kemur fram í fundargerðinni hvaða uppbygging er fyrirhuguð á svæðinu.
+
+Aðrir dagskrárliðir fundarins vörðuðu viðhald á húsnæði grunnskóla, hitaveitu í Hrútafirði, stöðu verkefna sviðsins og tímabundna umsjón veitna. Þeir snerta ekki náttúruvernd.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Tillaga ráðsins um samning við skógræktarfélagið fer til afgreiðslu í sveitarstjórn Húnaþings vestra. Fundargerðin er birt á <a href="https://www.hunathing.is/is/stjornsysla/stjornir-og-rad/fundargerdir/umhverfis-veitu-og-framkvaemdarad/337" target="_blank" rel="noopener noreferrer">vef Húnaþings vestra</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skógrækt</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.hunathing.is">Húnaþing vestra</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 03.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Kirkjuhvammur, Hvammstangi, Húnaþing vestra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="fjallabyggd_2040" data-region="nordurland" data-source="fjallabyggd" data-date="2026-12-03" data-category="ferðaþjónusta;náttúruvernd" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">03.12.2026</span></p>
+<h3><a href="https://www.fjallabyggd.is/is/stjornsysla/stjornskipulag/fundargerdir/baejarrad-fjallabyggdar/2040">Íbúar á Siglufirði vilja verja útivistarsvæði fyrir þyrluskíðamennsku</a></h3>
+<p class="source-title">03.12.2026 - Bæjarráð Fjallabyggðar</p>
+<p class="dek">Bæjarráð Fjallabyggðar tekur erindið til skoðunar og nefnir að stofnaður verði vinnuhópur með aðilum máls.</p>
+<p class="summary">Um 30 íbúar sendu bæjarráði Fjallabyggðar erindi með tillögu um hvernig koma megi í veg fyrir hávaða frá þyrlum í lágflugi yfir Siglufirði. Þyrlurnar tengjast skíðamennsku í atvinnuskyni til fjalla. Bæjarráð segir að síðastliðinn vetur hafi sveitarfélaginu borist þó nokkrar kvartanir vegna ónæðis af slíku flugi. Ráðið ætlar að skoða málið nánar og til greina kemur að stofna vinnuhóp með aðilum máls til að finna sameiginlega lausn. Bæjarstjóra var falið að taka málið áfram (málsnr. 2611075).</p>
+<p class="action"><strong>Frestir og gögn:</strong> Bæjarstjóri vinnur málið áfram og til greina kemur að stofna vinnuhóp hagsmunaaðila. Enginn frestur er nefndur. Fundargerðin er á <a href="https://www.fjallabyggd.is/is/stjornsysla/stjornskipulag/fundargerdir/baejarrad-fjallabyggdar/2040" target="_blank" rel="noopener noreferrer">vef Fjallabyggðar</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Ferðaþjónusta, Náttúruvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.fjallabyggd.is">Fjallabyggð</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 03.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Siglufjörður, Fjallabyggð (Tröllaskagi)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="tjorneshreppur_1588" data-region="nordurland" data-source="tjorneshreppur" data-date="2026-12-02" data-category="skipulagsmál" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">02.12.2026</span></p>
@@ -342,16 +392,6 @@ Sveitarstjórn fól sveitarstjóra einnig að láta gera kostnaðargreiningu á 
 Íbúðarbyggð ÍB15 minnkar sem nemur nýja svæðinu og íbúðum þar fækkar um 10, niður í um 15. Breytingin færir landnotkun á svæði sem þegar var skipulagt fyrir byggð yfir í ferðaþjónustu. Í auglýsingunni koma ekki fram upplýsingar um að svæðið sé á verndarsvæði.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Breytingin var gerð samkvæmt 1. mgr. 36. gr. skipulagslaga nr. 123/2010. Hún tók gildi þegar auglýsingin birtist í B-deild Stjórnartíðinda 30. nóvember 2026, sjá <a href="https://www.island.is/stjornartidindi/nr/7157d138-3bf6-40c1-931d-810cde410319" target="_blank" rel="noopener noreferrer">auglýsingu nr. 1295/2026</a>. Næsta skref er deiliskipulag fyrir uppbygginguna.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Brúarland, Brúnahlíð, Eyjafjarðarsveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
-</div>
-<div class="issue-item" id="skagafjordur_5873" data-region="nordurland" data-source="skagafjordur" data-date="2026-11-26" data-category="vatnsvernd" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">26.11.2026</span></p>
-<h3><a href="https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5873">Drög að nýrri reglugerð um neysluvatn í samráði – kynnt í byggðarráði Skagafjarðar</a></h3>
-<p class="source-title">26.11.2026 - Byggðarráð Skagafjarðar</p>
-<p class="dek">Atvinnuvegaráðuneytið hefur birt drög að reglugerð um neysluvatn. Umsagnarfrestur er til 8. desember.</p>
-<p class="deadline" data-deadline="2026-12-08"><strong>Frestur:</strong> <span class="deadline-date">08.12.2026</span></p>
-<p class="summary">Á 219. fundi byggðarráðs Skagafjarðar 26. nóvember 2026 var lagt fram samráðsmál Atvinnuvegaráðuneytisins nr. 237/2026, <em>Drög að reglugerð um neysluvatn</em>. Byggðarráð bókaði enga afstöðu til draganna. Reglugerðin nær yfir gæði neysluvatns og eftirlit með því og getur því skipt máli fyrir vernd vatnsbóla og grunnvatns.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur um drögin í Samráðsgátt (mál nr. 237/2026) er til og með 8. desember 2026. Fundargerð byggðarráðs: <a href="https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5873" target="_blank" rel="noopener noreferrer">219. fundur byggðarráðs Skagafjarðar</a>.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skagafjordur.is">Skagafjörður</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 26.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Skagafjörður</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="skipgatt_5708" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-11-25" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">25.11.2026</span></p>

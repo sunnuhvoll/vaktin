@@ -24,7 +24,7 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 | [Umhverfis- og orkustofnun (UOS)](https://uos.is) — Orkumál, nýtingarleyfi og rannsóknarleyfi — áður Orkustofnun | Prismic API | Virkt |
 | [Alþingi](https://www.althingi.is) — Þingmál um umhverfi, orku, náttúruvernd og sjávarútveg | XML API | Virkt |
 | [Vegagerðin](https://vegagerdin.is) — Vegagerð, hafnarframkvæmdir og strandvarnir | RSS | Virkt |
-| [Náttúrufræðistofnun Íslands](https://www.natt.is) — Tegundavernd, válisti og búsvæðarannsóknir | RSS | Virkt |
+| [Náttúrufræðistofnun Íslands](https://www.natt.is) — Tegundavernd, válisti og búsvæðarannsóknir | RSS | Villa |
 | [Matvælastofnun (MAST)](https://www.mast.is) — Fiskeldi, dýraheilbrigði og innflutningur lífvera | RSS | Virkt |
 | [Hafrannsóknastofnun](https://www.hafogvatn.is) — Fiskistofnar, hafrannsóknir og vistkerfi sjávar | RSS | Virkt |
 | [Fiskistofa](https://island.is/s/fiskistofa) — Aflaheimildir, veiðieftirlit og fiskeldisleyfi | GraphQL API | Virkt |
@@ -84,7 +84,7 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 
 | Sveitarfélag | Staða | Athugasemd |
 |---|---|---|
-| [Vesturbyggð](https://www.vesturbyggd.is) | Villa | Látrabjarg — stærsta fuglabjargi Evrópu, Rauðasandur |
+| [Vesturbyggð](https://www.vesturbyggd.is) | Virkt | Látrabjarg — stærsta fuglabjargi Evrópu, Rauðasandur |
 | [Ísafjarðarbær](https://www.isafjordur.is) | Virkt | Hornstrandir náttúruverndarsvæði — stærsta sveitarfélag Vestfjarða |
 | [Bolungarvíkurkaupstaður](https://www.bolungarvik.is) | Virkt |  |
 | [Kaldrananeshreppur](https://www.drangsnes.is) | Virkt | SAMEINING: Sameinast Árneshreppi (samþykkt mars 2026). Sameina færslur þegar nýtt sveitarfélag tekur gildi. Allar fundargerðir á PDF, takmarkað skrap. |
