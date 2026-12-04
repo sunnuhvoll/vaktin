@@ -9,7 +9,7 @@ Yfirlit yfir allar gagnalindir sem Vaktin fylgist með. **23 ríkisstofnanir** o
 
 Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 
-*Síðast uppfært: 03.12.2026*
+*Síðast uppfært: 04.12.2026*
 
 ---
 
@@ -84,7 +84,7 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 
 | Sveitarfélag | Staða | Athugasemd |
 |---|---|---|
-| [Vesturbyggð](https://www.vesturbyggd.is) | Virkt | Látrabjarg — stærsta fuglabjargi Evrópu, Rauðasandur |
+| [Vesturbyggð](https://www.vesturbyggd.is) | Villa | Látrabjarg — stærsta fuglabjargi Evrópu, Rauðasandur |
 | [Ísafjarðarbær](https://www.isafjordur.is) | Virkt | Hornstrandir náttúruverndarsvæði — stærsta sveitarfélag Vestfjarða |
 | [Bolungarvíkurkaupstaður](https://www.bolungarvik.is) | Virkt |  |
 | [Kaldrananeshreppur](https://www.drangsnes.is) | Virkt | SAMEINING: Sameinast Árneshreppi (samþykkt mars 2026). Sameina færslur þegar nýtt sveitarfélag tekur gildi. Allar fundargerðir á PDF, takmarkað skrap. |
@@ -155,8 +155,8 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 |---|---|
 | Ríkisstofnanir | 23 |
 | Sveitarfélög | 62 |
-| Virk | 76 |
-| Vandamál | 9 |
+| Virk | 75 |
+| Vandamál | 10 |
 | **Samtals** | **85** |
 
 ---

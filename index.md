@@ -5,27 +5,27 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 03.12.2026 kl. 15:16</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 04.12.2026 kl. 09:01</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
 <p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.11.2026</span></p>
 <form class="hero-search search-field" action="reports/" method="get" role="search"><label class="sr-only" for="hero-search-input">Leita í málum</label><input class="search-input" id="hero-search-input" type="search" name="q" placeholder="Leita í málum og skjalasafni" enterkeyhint="search" autocomplete="off"></form>
 </div>
 <div class="status-card">
-<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>03.12.2026</span></p>
-<p class="status-total"><span class="status-total-num">290</span> <span class="status-total-label">virk mál</span></p>
+<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>04.12.2026</span></p>
+<p class="status-total"><span class="status-total-num">292</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
 <li data-severity="critical">Aðkallandi <b>14</b></li>
-<li data-severity="important">Mikilvæg <b>59</b></li>
-<li data-severity="monitor">Til eftirlits <b>217</b></li>
+<li data-severity="important">Mikilvæg <b>60</b></li>
+<li data-severity="monitor">Til eftirlits <b>218</b></li>
 </ul>
 </div>
 </section>
 
 <section class="facts">
 <div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.11.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">03.12.2026 kl. 15:10</p></div>
-<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">76 af 85 í lagi</a> &middot; 9 með frávik</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">04.12.2026 kl. 08:57</p></div>
+<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">75 af 85 í lagi</a> &middot; 10 með frávik</p></div>
 </section>
 
 <nav class="quick" aria-label="Flýtileiðir">
@@ -97,6 +97,27 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
+<div class="issue-item" id="orkustofnun_circle-of-life-faer-19-milljarda-styrk" data-region="landsvitt" data-source="orkustofnun" data-date="2026-12-04" data-category="mengun;loftslagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">04.12.2026</span></p>
+<h3><a href="https://uos.is/frettir/circle-of-life-faer-19-milljarda-styrk">Circle of LIFE fær 1,9 milljarða króna LIFE-styrk til innleiðingar hringrásarhagkerfis</a></h3>
+<p class="source-title">Hringrásarhagkerfið á Íslandi fær 1,9 milljarða króna styrk frá Evrópusambandinu</p>
+<p class="dek">Sex ára samstarfsverkefni 16 aðila undir forystu Umhverfis- og orkustofnunar hefst í mars 2027.</p>
+<p class="summary">Verkefnið <strong>Circle of LIFE</strong> hefur fengið vilyrði fyrir 13,6 milljóna evra styrk úr LIFE-áætlun Evrópusambandsins. Markmiðið er að styðja við og flýta innleiðingu stefnunnar <em>Í átt að hringrásarhagkerfi 2021–2032</em>. Til þess á að draga úr myndun úrgangs, bæta nýtingu auðlinda úr heimilis-, iðnaðar- og byggingarúrgangi og efla úrgangstölfræði og græn opinber innkaup.
+
+Meðal aðgerða eru heimajarðgerð, minni matarsóun, nýjar leiðir við gjaldtöku og mælingar á úrgangi og stuðningur við sveitarfélög í úrgangsstjórnun. Umhverfis- og orkustofnun leiðir verkefnið. Meðal samstarfsaðila eru Reykjavíkurborg, Sorpa, Samband íslenskra sveitarfélaga og Umhverfis-, orku- og loftslagsráðuneytið. Í verkefninu felst engin framkvæmd á tilteknu náttúrusvæði.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Verkefnið hefst í mars 2027 og stendur í sex ár. Fréttin er á vef <a href="https://uos.is/frettir/circle-of-life-faer-19-milljarda-styrk" target="_blank" rel="noopener noreferrer">Umhverfis- og orkustofnunar</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Mengun, Loftslagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uos.is">Umhverfis- og orkustofnun (UOS)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 04.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Ísland</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="umhverfisraduneytid_2026-12-03-hringrasarhagkerfid-a-islandi-faer-1-9-milljarda-krona-styrk-fra-evro" data-region="sudurland" data-source="umhverfisraduneytid" data-date="2026-12-03" data-category="mengun;loftslagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">03.12.2026</span></p>
+<h3><a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-03-hringrasarhagkerfid-a-islandi-faer-1-9-milljarda-krona-styrk-fra-evropusambandinu">ESB veitir 1,9 milljarða styrk til hringrásarverkefnisins Circle of LIFE á Íslandi</a></h3>
+<p class="source-title">Hringrásarhagkerfið á Íslandi fær 1,9 milljarða króna styrk frá Evrópusambandinu</p>
+<p class="dek">Sex ára verkefni hefst í mars 2027. Markmiðið er að draga úr úrgangi og flýta innleiðingu stefnu um hringrásarhagkerfi.</p>
+<p class="summary">Verkefnið <strong>Circle of LIFE</strong> hefur fengið vilyrði fyrir 13,6 milljóna evra styrk, um 1,9 milljörðum króna, úr LIFE-áætlun Evrópusambandsins. Það á að styðja við innleiðingu stefnunnar <em>Í átt að hringrásarhagkerfi 2021–2032</em> og draga úr myndun úrgangs. Einnig á að bæta nýtingu auðlinda úr heimilis-, iðnaðar- og byggingarúrgangi og byggja upp innviði, þekkingu og fræðslu.
+Umhverfis- og orkustofnun leiðir verkefnið í samstarfi við umhverfis-, orku- og loftslagsráðuneytið og 15 aðra aðila, þar á meðal Reykjavíkurborg, Sorpu, Úrvinnslusjóð, Samband íslenskra sveitarfélaga og Grímsnes- og Grafningshrepp. Verkefnið stendur í sex ár og hefst í mars 2027.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Verkefnið hefst í mars 2027. Enginn umsagnarfrestur kemur fram. Nánar er sagt frá málinu í <a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-03-hringrasarhagkerfid-a-islandi-faer-1-9-milljarda-krona-styrk-fra-evropusambandinu" target="_blank" rel="noopener noreferrer">frétt ráðuneytisins</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Mengun, Loftslagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.stjornarradid.is/raduneyti/umhverfis-orku-og-loftslagsraduneytid/">Umhverfis-, orku- og loftslagsráðuneytið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 03.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Ísland</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+</div>
 <div class="issue-item" id="althingi_158_370" data-region="landsvitt" data-source="althingi" data-date="2026-12-03" data-category="fiskeldi og sjávarútvegur" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">03.12.2026</span></p>
 <h3><a href="https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&amp;mnr=370">Frumvarp um breytingu á lögum um umgengni um nytjastofna sjávar – vigtun afla</a></h3>
@@ -131,32 +152,6 @@ Reglur um vigtun hafa áhrif á hversu nákvæmlega afli er skráður. Sú skrá
 Í aðalskipulagi er jörðin skilgreind sem landbúnaðarsvæði og flugbraut og ekkert deiliskipulag er þar í gildi. Uppbyggingin eykur ferðaþjónustu og þéttir byggð á landbúnaðarlandi. Aukið kjúklingaeldi getur einnig aukið álag vegna úrgangs og frárennslis. Í gögnunum kemur ekki fram að svæðið sé friðlýst eða sérstaklega viðkvæmt.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Skipulagsgátt (mál 1378/2026) er til 15. janúar 2027. Málið var auglýst að nýju vegna uppfærðra gagna; fyrra mál er nr. 30/2026. Umsagnir og athugasemdir frá fyrri auglýsingu liggja fyrir ásamt viðbrögðum við þeim og uppfærðum gögnum á <a href="https://www.skipulagsgatt.is/issues/2026/1378/" target="_blank" rel="noopener noreferrer">síðu málsins í Skipulagsgátt</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 03.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Einiholt 2 (L180525), Bláskógabyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
-</div>
-<div class="issue-item" id="orkustofnun_auglysing-styrkir-til-loftslagsvaenna-kaelimidla-i-kaeligeymslum-gardyrkjubaenda" data-region="landsvitt" data-source="orkustofnun umhverfisraduneytid" data-date="2026-12-03" data-category="loftslagsmál;mengun" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">03.12.2026</span></p>
-<h3><a href="https://uos.is/frettir/auglysing-styrkir-til-loftslagsvaenna-kaelimidla-i-kaeligeymslum-gardyrkjubaenda">Styrkir Loftslags- og orkusjóðs til að skipta út F-gösum í kæligeymslum garðyrkjubænda</a></h3>
-<p class="source-title">Auglýsing: Styrkir til loftslagsvænna kælimiðla í kæligeymslum garðyrkjubænda</p>
-<p class="dek">Allt að 100 m.kr. eru í boði til að skipta yfir í náttúrulega kælimiðla og draga úr losun F-gasa.</p>
-<p class="summary">Loftslags- og orkusjóður auglýsir styrki til garðyrkjubænda sem skipta út kælikerfum með F-gösum eða ósoneyðandi kælimiðlum, svo sem R404A og R22, fyrir kerfi með náttúrulegum kælimiðlum eins og koldíoxíði, ammoníaki eða própani. Aðrir kælimiðlar eru aðeins leyfðir ef hnatthlýnunarmáttur þeirra (GWP) er að hámarki 675 og ekki er hægt að nota náttúrulegan kælimiðil. Kælimiðli úr eldri kerfum skal skila til endurvinnslu eða eyðingar hjá móttökuaðila með starfsleyfi.
-
-Styrkurinn nemur allt að 40% af styrkhæfum kostnaði og að hámarki 10 m.kr. á hvern umsækjanda. Við mat á umsóknum vegur kostnaðarhagkvæmni 80%, metin sem samdráttur í tonnum koldíoxíðígilda á hverja krónu í styrk, en gæði umsóknar 20%. Átakið miðar að því að draga úr losun gróðurhúsalofttegunda og felur ekki í sér framkvæmdir sem raska náttúru.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Opnað var fyrir umsóknir 1. desember 2026 og umsóknarfrestur er til 3. febrúar 2027 kl. 15:00. Fyrirspurnir má senda á orkusjodur@uos.is. Nánar í <a href="https://uos.is/frettir/auglysing-styrkir-til-loftslagsvaenna-kaelimidla-i-kaeligeymslum-gardyrkjubaenda" target="_blank" rel="noopener noreferrer">auglýsingu Umhverfis- og orkustofnunar</a>.</p>
-<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
-<li id="umhverfisraduneytid_2026-12-02-styrkir-til-endurnyjunar-kaelikerfa-hja-gardyrkjubaendum" data-severity="monitor"><span class="related-date">02.12.2026</span> <a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-02-styrkir-til-endurnyjunar-kaelikerfa-hja-gardyrkjubaendum">Loftslags- og orkusjóður styrkir garðyrkjubændur til að skipta út kælikerfum vegna F-gasa</a> <span class="related-meta">Umhverfis-, orku- og loftslagsráðuneytið · Til eftirlits</span></li>
-</ol></details>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Loftslagsmál, Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uos.is">Umhverfis- og orkustofnun (UOS)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 03.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
-</div>
-<div class="issue-item" id="skipgatt_5732" data-region="sudurland" data-source="skipulagsgatt" data-date="2026-12-03" data-category="skipulagsmál" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">03.12.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1377/">Stækkun grjótnámu E31 á Syðra-Langholti í Hrunamannahreppi</a></h3>
-<p class="source-title">[1377/2026] Syðra-Langholt L172619, grjótnáma, efnistökusvæði E31, deiliskipulagsbreyting - 2611006</p>
-<p class="dek">Heimilað efnistökumagn þrefaldast, úr 45.000 m³ í 138.000 m³, og efnistökusvæðið stækkar í 1,3 ha.</p>
-<p class="deadline" data-deadline="2027-01-15"><strong>Frestur:</strong> <span class="deadline-date">15.01.2027</span></p>
-<p class="summary">Hrunamannahreppur kynnir tillögu að breytingu á deiliskipulagi grjótnámu á efnistökusvæði E31 í landi Syðra-Langholts (L172619). Samkvæmt tillögunni stækkar efnistökusvæðið úr 0,9 ha í 1,3 ha og skipulagssvæðið úr 2,5 ha í 3,2 ha. Greinargerð deiliskipulagsins er jafnframt endurskoðuð.
-
-Heimilað efnistökumagn eykst úr 45.000 m³ í 138.000 m³. Aukin efnistaka hefur í för með sér meira rask á landi og breytingar á landslagi við námuna.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Tillagan er í kynningu í Skipulagsgátt (mál nr. 1377/2026) og frestur til umsagnar er til 15. janúar 2027. Umsögnum er skilað í gegnum <a href="https://www.skipulagsgatt.is/issues/2026/1377/" target="_blank" rel="noopener noreferrer">Skipulagsgátt</a>. Mál sveitarfélagsins er nr. 2611006.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 03.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Syðra-Langholt, Hrunamannahreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
 </div>
 
 ---
