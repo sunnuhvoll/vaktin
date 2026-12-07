@@ -3,12 +3,12 @@
   "source_name": "Vaktin",
   "source_url": "https://vaktin.logverndarsjodur.org/sunn/",
   "feed_url": "https://vaktin.logverndarsjodur.org/sunn/mal.json",
-  "updated_at": "2026-12-04T21:07",
-  "updated_text": "04.12.2026 kl. 21:07",
-  "fetched_at": "2026-12-04T21:07:44+00:00",
+  "updated_at": "2026-12-07T08:45",
+  "updated_text": "07.12.2026 kl. 08:45",
+  "fetched_at": "2026-12-07T08:45:06+00:00",
   "active_since": "2026-11-01",
-  "case_count": 61,
-  "document_count": 84,
+  "case_count": 64,
+  "document_count": 87,
   "issues": [
     {
       "id": "skipgatt_5739",
@@ -255,8 +255,8 @@
       ],
       "source_url": "https://www.thingeyjarsveit.is",
       "source_title": "56. fundur",
-      "deadline": "2026-12-04",
-      "deadline_text": "04.12.2026",
+      "deadline": null,
+      "deadline_text": "",
       "related": [
         {
           "id": "thingeyjarsveit_133",
@@ -1019,6 +1019,108 @@
           "source_name": "Hörgársveit"
         }
       ]
+    },
+    {
+      "id": "lbl_2026_223_20261202013A",
+      "title": "Deiliskipulag Byggðasafnsins í Glaumbæ og stækkun ferðaþjónustusvæðis AF-5",
+      "url": "https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#lbl_2026_223_20261202013A",
+      "date": "2026-12-07",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Lögbirtingablaðið",
+      "latest_date": "2026-12-07",
+      "dek": "Ferðaþjónustusvæðið AF-5 í Glaumbæ á að stækka, uppbyggingarheimildir að aukast og ný aðkoma að koma frá Sauðárkróksbraut.",
+      "summary": "Sveitarstjórn Skagafjarðar hefur auglýst tillögu að deiliskipulagi fyrir Byggðasafn Skagfirðinga í Glaumbæ. Í tillögunni eru byggingarreitir og byggingarskilmálar, bílastæði, stígakerfi og aðgengi að minjasvæðum, auk bættrar vegtengingar við Sauðárkróksbraut (75). Samkvæmt tillögunni á skipulag umhverfisins að stuðla að verndun og varðveislu minja á svæðinu. Samhliða hefur verið auglýst skipulagslýsing fyrir breytingu á aðalskipulagi. Með henni stækkar afþreyingar- og ferðamannasvæðið AF-5, uppbyggingarheimild hækkar og ný aðkoma frá Sauðárkróksbraut bætist við. Framkvæmdirnar eru í dreifbýli Skagafjarðar á svæði sem þegar er nýtt sem safnasvæði.",
+      "action": "Umsagnarfrestur um skipulagslýsingu aðalskipulagsbreytingarinnar er til og með 30. desember 2026. Umsögnum er skilað í Skipulagsgátt undir málsnúmeri 1359/2026. Frestur til að gera athugasemdir við deiliskipulagstillöguna er til og með 17. janúar 2027. Athugasemdum er skilað í Skipulagsgátt undir málsnúmeri 1641/2025. Einnig er hægt að skila skriflegum umsögnum til skipulagsfulltrúa í Ráðhúsinu, Skagfirðingabraut 17–21, 550 Sauðárkróki, eða á netfangið skipulagsfulltrui@skagafjordur.is. Gögnin eru í Skipulagsgátt og á www.skagafjordur.is. Sjá einnig auglýsinguna í Lögbirtingablaðinu.",
+      "categories": [
+        "skipulagsmál",
+        "ferðaþjónusta",
+        "vegagerð"
+      ],
+      "category_labels": [
+        "Skipulagsmál",
+        "Ferðaþjónusta",
+        "Vegagerð"
+      ],
+      "place": "Glaumbær, Skagafirði",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "logbirtingablad"
+      ],
+      "source_url": "https://logbirtingablad.is",
+      "source_title": "Lbl. 223/2026: Auglýsing um skipulag - Skagafjörður",
+      "deadline": "2026-12-30",
+      "deadline_text": "30.12.2026",
+      "related": []
+    },
+    {
+      "id": "lbl_2026_223_20261202016A",
+      "title": "Deiliskipulagstillaga fyrir Dýrfinnustaði í Skagafirði auglýst",
+      "url": "https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#lbl_2026_223_20261202016A",
+      "date": "2026-12-07",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Lögbirtingablaðið",
+      "latest_date": "2026-12-07",
+      "dek": "Fjórum nýjum byggingarreitum bætt við núverandi bæjarhús í dreifbýli. Athugasemdafrestur er til 17. janúar 2027.",
+      "summary": "Sveitarstjórn Skagafjarðar samþykkti 23. nóvember 2026 að auglýsa deiliskipulagstillögu fyrir Dýrfinnustaði í Skagafirði samkvæmt 41. gr. skipulagslaga. Tillagan sýnir uppbyggingu í kringum núverandi íbúðarhús og útihús/skemmu í landi jarðarinnar. Við bætast fjórir nýir byggingarreitir ásamt helstu skilmálum.",
+      "action": "Tillagan er auglýst frá 2. desember 2026 til og með 17. janúar 2027. Umsögnum skal skila skriflega í gegnum Skipulagsgáttina, mál nr. 1360/2026, í síðasta lagi 17. janúar 2027. Einnig má skila þeim til skipulagsfulltrúa í Ráðhúsinu, Skagfirðingabraut 17–21, 550 Sauðárkróki, eða á netfangið skipulagsfulltrui@skagafjordur.is. Tillagan, uppdráttur og greinargerð (verknúmer 26090, dags. 10.11.2026, unnin af Landslagi) eru aðgengileg í Skipulagsgáttinni og á vef Skagafjarðar. Auglýsingin birtist í Lögbirtingablaðinu nr. 223/2026.",
+      "categories": [
+        "skipulagsmál"
+      ],
+      "category_labels": [
+        "Skipulagsmál"
+      ],
+      "place": "Dýrfinnustaðir, Skagafirði",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "logbirtingablad"
+      ],
+      "source_url": "https://logbirtingablad.is",
+      "source_title": "Lbl. 223/2026: Auglýsing um skipulag - Skagafjörður",
+      "deadline": "2027-01-17",
+      "deadline_text": "17.01.2027",
+      "related": []
+    },
+    {
+      "id": "lbl_2026_225_20261204008A",
+      "title": "Deiliskipulag Laxárstöðvar: allt að 10 kúluhús ofan Fnjóskár í Þingeyjarsveit",
+      "url": "https://files.logbirtingablad.is/adverts/issues/2026/lbl-225-2026.pdf",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#lbl_2026_225_20261204008A",
+      "date": "2026-12-07",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Lögbirtingablaðið",
+      "latest_date": "2026-12-07",
+      "dek": "Gistiaðstaða fyrir ferðamenn á flata við Fnjóská. Athugasemdafrestur er til 15. janúar 2027.",
+      "summary": "Sveitarstjórn Þingeyjarsveitar samþykkti 22. október 2026 að auglýsa tillögu að deiliskipulagi Laxárstöðvar samkvæmt 1. mgr. 41. gr. skipulagslaga nr. 123/2010. Landeigandi hyggst byggja upp ferðaþjónustu og koma fyrir allt að 10 litlum kúluhúsum til gistingar á flatanum ofan Fnjóskár. Í auglýsingunni segir að framkvæmdirnar verði afturkræfar og krefjist ekki mikillar varanlegrar uppbyggingar. Svæðið liggur að Fnjóská og nær framkvæmdin því að árbakkanum.",
+      "action": "Frestur til athugasemda er til 15. janúar 2027. Tillagan er aðgengileg í Skipulagsgátt, mál nr. 522/2026, og þar skal athugasemdum skilað. Auglýsingin birtist í Lögbirtingablaðinu nr. 225/2026.",
+      "categories": [
+        "skipulagsmál",
+        "ferðaþjónusta"
+      ],
+      "category_labels": [
+        "Skipulagsmál",
+        "Ferðaþjónusta"
+      ],
+      "place": "Laxárstöð við Fnjóská, Þingeyjarsveit",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "logbirtingablad"
+      ],
+      "source_url": "https://logbirtingablad.is",
+      "source_title": "Lbl. 225/2026: Auglýsing um skipulag - Þingeyjarsveit",
+      "deadline": "2027-01-15",
+      "deadline_text": "15.01.2027",
+      "related": []
     },
     {
       "id": "hunathing_vestra_337",

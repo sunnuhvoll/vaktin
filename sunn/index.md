@@ -5,11 +5,11 @@ title: SUNN
 
 <h1>SUNN — Samtök um náttúruvernd á Norðurlandi</h1>
 
-<p><em>Síðast uppfært: 04.12.2026 kl. 21:07</em></p>
+<p><em>Síðast uppfært: 07.12.2026 kl. 08:45</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong>.</p>
 
-<p>Fjöldi virkra mála: <strong>61</strong> (84 skjöl)</p>
+<p>Fjöldi virkra mála: <strong>64</strong> (87 skjöl)</p>
 
 <div class="severity-section" data-severity="critical">
 <h2>Aðkallandi mál <span class="group-count">7</span></h2>
@@ -69,7 +69,6 @@ Virkjunin er rétt undir 10 MW mörkunum. Vatnsaflsvirkjun í á felur þó jafn
 <h3><a href="https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/skipulagsnefnd/137">Ný náma og aukin efnistaka vegna Norðausturvegar um Skjálfandafljót í Kinn</a></h3>
 <p class="source-title">56. fundur</p>
 <p class="dek">Skipulagsnefnd Þingeyjarsveitar kynnir lýsingu og vinnslutillögu að aðalskipulagsbreytingu vegna efnistöku við Skjálfandafljót. Deiliskipulag við Aldeyjarfoss fer í auglýsingu.</p>
-<p class="deadline" data-deadline="2026-12-04"><strong>Frestur:</strong> <span class="deadline-date">04.12.2026</span></p>
 <p class="summary">Vegagerðin hefur óskað eftir því að ný náma verði sett inn á <strong>aðalskipulag Þingeyjarsveitar 2024–2044</strong> og að efri mörk efnistöku verði hækkuð í námu sem þegar er í skipulaginu. Efnið á að fara í fyrirhugaðan Norðausturveg um Skjálfandafljót í Kinn. Umhverfismat breytingarinnar byggir á umhverfismatsskýrslu vegaframkvæmdarinnar. Skipulagsnefnd samþykkti á fundi 18. nóvember 2026 að kynna skipulagslýsingu og vinnslutillögu fyrir íbúum og hagsmunaaðilum samkvæmt 1. og 2. mgr. 30. gr. skipulagslaga.
 
 Á sama fundi samþykkti nefndin að auglýsa tillögu að <strong>deiliskipulagi við Aldeyjarfoss</strong> í Skjálfandafljóti samkvæmt 41. gr. skipulagslaga. Tillagan hefur verið endurskoðuð eftir sjö umsagnir sem bárust í Skipulagsgátt. Auk þess var fjallað um breytingu á deiliskipulagi Þeistareykjavirkjunar vegna nýrra iðnaðarlóða, meðal annars fyrir örþörungarækt. Einnig var fjallað um hönnun ferðamannastaða á Þeistareykjum og húsbyggingu á Geiteyjarströnd í Mývatnssveit, en það mál verður sent Náttúruverndarstofnun til álits.</p>
@@ -278,7 +277,7 @@ Einnig var lagt fram minnisblað Vegagerðarinnar um stækkun Sauðárkrókshafn
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">41</span></h2>
+<h2>Til eftirlits <span class="group-count">44</span></h2>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
@@ -292,6 +291,40 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 <li id="horgarsveit_skipulagsnefnd-fundur-nr-128" data-severity="monitor"><span class="related-date">26.12.2026</span> <a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/skipulagsnefnd-1/skipulagsnefnd-fundur-nr-128">Fyrirspurn um færanlega malbikunarstöð á iðnaðarsvæði Skúta í Hörgársveit</a> <span class="related-meta">Hörgársveit · Til eftirlits</span></li>
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="lbl_2026_223_20261202013A" data-region="nordurland" data-source="logbirtingablad" data-date="2026-12-07" data-category="skipulagsmál;ferðaþjónusta;vegagerð" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">07.12.2026</span></p>
+<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf">Deiliskipulag Byggðasafnsins í Glaumbæ og stækkun ferðaþjónustusvæðis AF-5</a></h3>
+<p class="source-title">Lbl. 223/2026: Auglýsing um skipulag - Skagafjörður</p>
+<p class="dek">Ferðaþjónustusvæðið AF-5 í Glaumbæ á að stækka, uppbyggingarheimildir að aukast og ný aðkoma að koma frá Sauðárkróksbraut.</p>
+<p class="deadline" data-deadline="2026-12-30"><strong>Frestur:</strong> <span class="deadline-date">30.12.2026</span></p>
+<p class="summary">Sveitarstjórn Skagafjarðar hefur auglýst tillögu að deiliskipulagi fyrir <strong>Byggðasafn Skagfirðinga í Glaumbæ</strong>. Í tillögunni eru byggingarreitir og byggingarskilmálar, bílastæði, stígakerfi og aðgengi að minjasvæðum, auk bættrar vegtengingar við Sauðárkróksbraut (75). Samkvæmt tillögunni á skipulag umhverfisins að stuðla að verndun og varðveislu minja á svæðinu.
+
+Samhliða hefur verið auglýst skipulagslýsing fyrir breytingu á aðalskipulagi. Með henni stækkar afþreyingar- og ferðamannasvæðið AF-5, uppbyggingarheimild hækkar og ný aðkoma frá Sauðárkróksbraut bætist við. Framkvæmdirnar eru í dreifbýli Skagafjarðar á svæði sem þegar er nýtt sem safnasvæði.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur um skipulagslýsingu aðalskipulagsbreytingarinnar er til og með <strong>30. desember 2026</strong>. Umsögnum er skilað í Skipulagsgátt undir málsnúmeri 1359/2026. Frestur til að gera athugasemdir við deiliskipulagstillöguna er til og með <strong>17. janúar 2027</strong>. Athugasemdum er skilað í Skipulagsgátt undir málsnúmeri 1641/2025. Einnig er hægt að skila skriflegum umsögnum til skipulagsfulltrúa í Ráðhúsinu, Skagfirðingabraut 17–21, 550 Sauðárkróki, eða á netfangið skipulagsfulltrui@skagafjordur.is. Gögnin eru í Skipulagsgátt og á www.skagafjordur.is. Sjá einnig <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf" target="_blank" rel="noopener noreferrer">auglýsinguna í Lögbirtingablaðinu</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta, Vegagerð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Glaumbær, Skagafirði</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="lbl_2026_223_20261202016A" data-region="nordurland" data-source="logbirtingablad" data-date="2026-12-07" data-category="skipulagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">07.12.2026</span></p>
+<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf">Deiliskipulagstillaga fyrir Dýrfinnustaði í Skagafirði auglýst</a></h3>
+<p class="source-title">Lbl. 223/2026: Auglýsing um skipulag - Skagafjörður</p>
+<p class="dek">Fjórum nýjum byggingarreitum bætt við núverandi bæjarhús í dreifbýli. Athugasemdafrestur er til 17. janúar 2027.</p>
+<p class="deadline" data-deadline="2027-01-17"><strong>Frestur:</strong> <span class="deadline-date">17.01.2027</span></p>
+<p class="summary">Sveitarstjórn Skagafjarðar samþykkti 23. nóvember 2026 að auglýsa deiliskipulagstillögu fyrir Dýrfinnustaði í Skagafirði samkvæmt 41. gr. skipulagslaga. Tillagan sýnir uppbyggingu í kringum núverandi íbúðarhús og útihús/skemmu í landi jarðarinnar. Við bætast fjórir nýir byggingarreitir ásamt helstu skilmálum.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Tillagan er auglýst frá 2. desember 2026 til og með 17. janúar 2027. Umsögnum skal skila skriflega í gegnum <a href="https://www.skipulagsgatt.is" target="_blank" rel="noopener noreferrer">Skipulagsgáttina</a>, mál nr. 1360/2026, í síðasta lagi 17. janúar 2027. Einnig má skila þeim til skipulagsfulltrúa í Ráðhúsinu, Skagfirðingabraut 17–21, 550 Sauðárkróki, eða á netfangið skipulagsfulltrui@skagafjordur.is. Tillagan, uppdráttur og greinargerð (verknúmer 26090, dags. 10.11.2026, unnin af Landslagi) eru aðgengileg í Skipulagsgáttinni og á vef Skagafjarðar. Auglýsingin birtist í <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaðinu nr. 223/2026</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Dýrfinnustaðir, Skagafirði</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="lbl_2026_225_20261204008A" data-region="nordurland" data-source="logbirtingablad" data-date="2026-12-07" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">07.12.2026</span></p>
+<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-225-2026.pdf">Deiliskipulag Laxárstöðvar: allt að 10 kúluhús ofan Fnjóskár í Þingeyjarsveit</a></h3>
+<p class="source-title">Lbl. 225/2026: Auglýsing um skipulag - Þingeyjarsveit</p>
+<p class="dek">Gistiaðstaða fyrir ferðamenn á flata við Fnjóská. Athugasemdafrestur er til 15. janúar 2027.</p>
+<p class="deadline" data-deadline="2027-01-15"><strong>Frestur:</strong> <span class="deadline-date">15.01.2027</span></p>
+<p class="summary">Sveitarstjórn Þingeyjarsveitar samþykkti 22. október 2026 að auglýsa tillögu að deiliskipulagi Laxárstöðvar samkvæmt 1. mgr. 41. gr. skipulagslaga nr. 123/2010. Landeigandi hyggst byggja upp ferðaþjónustu og koma fyrir allt að 10 litlum kúluhúsum til gistingar á flatanum ofan Fnjóskár.
+
+Í auglýsingunni segir að framkvæmdirnar verði afturkræfar og krefjist ekki mikillar varanlegrar uppbyggingar. Svæðið liggur að Fnjóská og nær framkvæmdin því að árbakkanum.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Frestur til athugasemda er til 15. janúar 2027. Tillagan er aðgengileg í Skipulagsgátt, mál nr. 522/2026, og þar skal athugasemdum skilað. Auglýsingin birtist í <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-225-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaðinu nr. 225/2026</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Laxárstöð við Fnjóská, Þingeyjarsveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="hunathing_vestra_337" data-region="nordurland" data-source="hunathing_vestra" data-date="2026-12-03" data-category="skógrækt" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">03.12.2026</span></p>

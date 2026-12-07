@@ -5,27 +5,27 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 04.12.2026 kl. 21:07</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 07.12.2026 kl. 08:45</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
 <p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.11.2026</span></p>
 <form class="hero-search search-field" action="reports/" method="get" role="search"><label class="sr-only" for="hero-search-input">Leita í málum</label><input class="search-input" id="hero-search-input" type="search" name="q" placeholder="Leita í málum og skjalasafni" enterkeyhint="search" autocomplete="off"></form>
 </div>
 <div class="status-card">
-<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>04.12.2026</span></p>
-<p class="status-total"><span class="status-total-num">300</span> <span class="status-total-label">virk mál</span></p>
+<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>07.12.2026</span></p>
+<p class="status-total"><span class="status-total-num">308</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
-<li data-severity="critical">Aðkallandi <b>15</b></li>
-<li data-severity="important">Mikilvæg <b>60</b></li>
-<li data-severity="monitor">Til eftirlits <b>225</b></li>
+<li data-severity="critical">Aðkallandi <b>16</b></li>
+<li data-severity="important">Mikilvæg <b>61</b></li>
+<li data-severity="monitor">Til eftirlits <b>231</b></li>
 </ul>
 </div>
 </section>
 
 <section class="facts">
 <div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.11.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">04.12.2026 kl. 21:02</p></div>
-<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">75 af 85 í lagi</a> &middot; 10 með frávik</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">07.12.2026 kl. 08:40</p></div>
+<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">79 af 85 í lagi</a> &middot; 6 með frávik</p></div>
 </section>
 
 <nav class="quick" aria-label="Flýtileiðir">
@@ -118,43 +118,46 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 <p class="action"><strong>Frestir og gögn:</strong> Málin eru til afgreiðslu á fundi skipulags- og umhverfisráðs 7. desember 2026 (mál nr. 2612209 og 26112142 um Vatnsenda, nr. 26113468 um Kópavogsdal). Skipulagslýsing Kópavogsdals verður kynnt opinberlega ef ráðið samþykkir hana, og þá gefst kostur á að gera athugasemdir. <a href="https://www.kopavogur.is/stjornsysla/fundargerdir/fundarbod/OK2oBpwqwU6Tlf1BUEOpog1" target="_blank" rel="noopener noreferrer">Fundarboð</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.kopavogur.is">Kópavogsbær</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Vatnsendi við Elliðavatn og Kópavogsdalur, Kópavogi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Höfuðborgarsvæðið</span></span></div>
 </div>
-<div class="issue-item" id="vegagerdin_umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu" data-region="nordurland" data-source="vegagerdin skagafjordur" data-date="2026-12-04" data-category="umhverfismat;vegagerð;skipulagsmál" data-severity="important">
-<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">04.12.2026</span></p>
-<h3><a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu">Umhverfismatsskýrsla Fljótaganga milli Fljóta og Siglufjarðar í kynningu</a></h3>
-<p class="source-title">Umhverfismatsskýrsla vegna Siglufjarðarvegar og Fljótaganga í kynningu</p>
-<p class="dek">Jarðgöng á Siglufjarðarvegi milli Nautadals og Hólsdals. Umsagnarfrestur er til 15. janúar 2027.</p>
-<p class="deadline" data-deadline="2027-01-15"><strong>Frestur:</strong> <span class="deadline-date">15.01.2027</span></p>
-<p class="summary">Vegagerðin hefur birt umhverfismatsskýrslu í Skipulagsgáttinni vegna jarðganga á Siglufjarðarvegi (76). Göngin eiga að liggja milli Nautadals í Fljótum og Hólsdals í Siglufirði. Þau koma í stað núverandi vegar um Almenninga.
+<div class="issue-item" id="lbl_2026_223_20261202009A" data-region="vestfirdir" data-source="logbirtingablad" data-date="2026-12-07" data-category="skipulagsmál;ferðaþjónusta;náttúruvernd" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">07.12.2026</span></p>
+<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf">Aðalskipulagsbreyting vegna Eyrarkláfs og hótels á toppi Eyrarfjalls við Ísafjörð</a></h3>
+<p class="source-title">Lbl. 223/2026: Auglýsing um skipulag - Ísafjarðarbær</p>
+<p class="dek">Óbyggð og opin svæði á Eyrarfjalli minnka vegna kláfs, veitingahúss og hótels á fjallstoppnum.</p>
+<p class="deadline" data-deadline="2027-01-17"><strong>Frestur:</strong> <span class="deadline-date">17.01.2027</span></p>
+<p class="summary">Bæjarstjórn Ísafjarðarbæjar hefur auglýst tillögu að breytingu á Aðalskipulagi Ísafjarðarbæjar 2008–2020 vegna Eyrarkláfs. Kláfurinn á að liggja frá hlíðarfæti Eyrarfjalls, um millistaur á Gleiðarhjalla og upp á topp fjallsins, sem er um 700 m hátt. Skilgreint verður afþreyingar- og ferðamannasvæði (AF1) eftir allri kláfleiðinni og verslunar- og þjónustusvæði (V8) á fjallstoppnum. Þar er, auk endastöðvar, gert ráð fyrir veitingahúsi og hóteli á síðari stigum.
 
-Framkvæmdin felur í sér jarðgangagerð, nýja vegskála og vegtengingar í báðum dölum. Henni fylgir einnig losun og meðferð mikils magns jarðgangaefnis. Það getur haft áhrif á landslag, gróður, vatnafar og lífríki á framkvæmdasvæðunum.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Umhverfismatsskýrslan er aðgengileg í Skipulagsgáttinni. Þar er hægt að senda inn umsagnir til og með 15. janúar 2027. Nánari upplýsingar eru í <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu" target="_blank" rel="noopener noreferrer">frétt Vegagerðarinnar</a>.</p>
+Óbyggð og opin svæði minnka sem nemur reitunum AF1 og V8, og landnotkunarreitur i37 fyrir aðveitustöð fellur út. Framkvæmdin felur í sér varanleg mannvirki í lítt snortnu fjalllendi sem blasir við frá bænum. Nýtt deiliskipulag Eyrarkláfs og breyting á deiliskipulagi Gleiðarhjalla verða auglýst samhliða.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Tillagan er til kynningar í Skipulagsgátt (mál nr. 2025/170) og á vef Ísafjarðarbæjar frá 1. desember 2026 til og með 17. janúar 2027. Athugasemdum skal skila rafrænt um Skipulagsgátt til og með 17. janúar 2027. Gögnin eru uppdráttur og greinargerð frá EFLU, dags. 10. september 2026. Skipulagsfulltrúi Ísafjarðarbæjar veitir nánari upplýsingar (skipulag@isafjordur.is). Nýtt deiliskipulag Eyrarkláfs og breyting á deiliskipulagi Gleiðarhjalla verða auglýst samhliða. Sjá <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf" target="_blank" rel="noopener noreferrer">auglýsingu í Lögbirtingablaði</a>.</p>
 <details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">2</span></summary><ol class="related-list">
-<li id="vegagerdin_ibuafundur-um-fyrirhugud-fljotagong" data-severity="monitor"><span class="related-date">27.11.2026</span> <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/ibuafundur-um-fyrirhugud-fljotagong">Vegagerðin kynnir fyrirhuguð Fljótagöng á íbúafundi á Siglufirði</a> <span class="related-meta">Vegagerðin · Til eftirlits</span></li>
-<li id="skagafjordur_5872" data-severity="important"><span class="related-date">26.11.2026</span> <a href="https://www.skagafjordur.is/is/fundargerdir/skipulagsnefnd/5872">Aðalskipulagsbreyting vegna náma fyrir Fljótagöng og Siglufjarðarveg í Fljótum</a> <span class="related-meta">Skagafjörður · Mikilvægt</span></li>
+<li id="lbl_2026_224_20261203004A" data-severity="important"><span class="related-date">07.12.2026</span> <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-224-2026.pdf">Deiliskipulag Eyrarkláfs auglýst: kláfur og hótel á toppi Eyrarfjalls við Ísafjörð</a> <span class="related-meta">Lögbirtingablaðið · Mikilvægt</span></li>
+<li id="lbl_2026_224_20261203007A" data-severity="monitor"><span class="related-date">07.12.2026</span> <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-224-2026.pdf">Deiliskipulag neðan Gleiðarhjalla á Ísafirði minnkað vegna Eyrarkláfs</a> <span class="related-meta">Lögbirtingablaðið · Til eftirlits</span></li>
 </ol></details>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Umhverfismat, Vegagerð, Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://vegagerdin.is">Vegagerðin</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 04.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Nautadalur í Fljótum og Hólsdalur í Siglufirði (Skagafjörður og Fjallabyggð)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta, Náttúruvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Eyrarfjall og Gleiðarhjalli, ofan Ísafjarðar, Ísafjarðarbæ</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vestfirðir</span></span></div>
 </div>
-<div class="issue-item" id="skipgatt_5742" data-region="landsvitt" data-source="skipulagsgatt" data-date="2026-12-04" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">04.12.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1387/">Deiliskipulag fyrir heilsulind og baðlón við Bringuhól í landi Heiðarsels</a></h3>
-<p class="source-title">[1387/2026] Deiliskipulag Bringuhóls </p>
-<p class="dek">Gert er ráð fyrir baðlóni, móttöku og veitingaþjónustu á verslunar- og þjónustusvæði VÞ24 í Skaftárhreppi.</p>
-<p class="deadline" data-deadline="2027-01-18"><strong>Frestur:</strong> <span class="deadline-date">18.01.2027</span></p>
-<p class="summary">Sveitarstjórn Skaftárhrepps samþykkti 30. nóvember 2026 að auglýsa tillögu að nýju deiliskipulagi Bringuhóls í landi Heiðarsels. Skipulagið nær til verslunar- og þjónustusvæðis VÞ24 í aðalskipulagi Skaftárhrepps.
+<div class="issue-item" id="lbl_2026_223_20261202013A" data-region="nordurland" data-source="logbirtingablad" data-date="2026-12-07" data-category="skipulagsmál;ferðaþjónusta;vegagerð" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">07.12.2026</span></p>
+<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf">Deiliskipulag Byggðasafnsins í Glaumbæ og stækkun ferðaþjónustusvæðis AF-5</a></h3>
+<p class="source-title">Lbl. 223/2026: Auglýsing um skipulag - Skagafjörður</p>
+<p class="dek">Ferðaþjónustusvæðið AF-5 í Glaumbæ á að stækka, uppbyggingarheimildir að aukast og ný aðkoma að koma frá Sauðárkróksbraut.</p>
+<p class="deadline" data-deadline="2026-12-30"><strong>Frestur:</strong> <span class="deadline-date">30.12.2026</span></p>
+<p class="summary">Sveitarstjórn Skagafjarðar hefur auglýst tillögu að deiliskipulagi fyrir <strong>Byggðasafn Skagfirðinga í Glaumbæ</strong>. Í tillögunni eru byggingarreitir og byggingarskilmálar, bílastæði, stígakerfi og aðgengi að minjasvæðum, auk bættrar vegtengingar við Sauðárkróksbraut (75). Samkvæmt tillögunni á skipulag umhverfisins að stuðla að verndun og varðveislu minja á svæðinu.
 
-Tillagan gerir ráð fyrir heilsulind með baðlóni ásamt móttöku- og veitingaþjónustu. Svæðið er utan þéttbýlis og uppbyggingin felur í sér ferðaþjónustumannvirki í dreifbýli. Ekkert kemur fram í efninu um vatnstöku, frárennsli frá baðlóninu eða hvernig svæðið liggur að náttúrusvæðum.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Tillagan er auglýst samkvæmt 1. mgr. 41. gr. skipulagslaga og er umsagnarfrestur í Skipulagsgátt til 18. janúar 2027 (mál nr. 1387/2026). Gögn málsins eru í <a href="https://www.skipulagsgatt.is/issues/2026/1387/" target="_blank" rel="noopener noreferrer">Skipulagsgátt</a>.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 04.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Bringuhóll í landi Heiðarsels, Skaftárhreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+Samhliða hefur verið auglýst skipulagslýsing fyrir breytingu á aðalskipulagi. Með henni stækkar afþreyingar- og ferðamannasvæðið AF-5, uppbyggingarheimild hækkar og ný aðkoma frá Sauðárkróksbraut bætist við. Framkvæmdirnar eru í dreifbýli Skagafjarðar á svæði sem þegar er nýtt sem safnasvæði.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur um skipulagslýsingu aðalskipulagsbreytingarinnar er til og með <strong>30. desember 2026</strong>. Umsögnum er skilað í Skipulagsgátt undir málsnúmeri 1359/2026. Frestur til að gera athugasemdir við deiliskipulagstillöguna er til og með <strong>17. janúar 2027</strong>. Athugasemdum er skilað í Skipulagsgátt undir málsnúmeri 1641/2025. Einnig er hægt að skila skriflegum umsögnum til skipulagsfulltrúa í Ráðhúsinu, Skagfirðingabraut 17–21, 550 Sauðárkróki, eða á netfangið skipulagsfulltrui@skagafjordur.is. Gögnin eru í Skipulagsgátt og á www.skagafjordur.is. Sjá einnig <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf" target="_blank" rel="noopener noreferrer">auglýsinguna í Lögbirtingablaðinu</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta, Vegagerð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Glaumbær, Skagafirði</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
-<div class="issue-item" id="samradsgatt_4403" data-region="landsvitt" data-source="samradsgatt" data-date="2026-12-04" data-category="orkuframkvæmdir" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">04.12.2026</span></p>
-<h3><a href="https://island.is/samradsgatt/mal/4403">Frumvarp um fasteignaskatt á orkumannvirki og rýmiseignir í endurskoðuðum drögum</a></h3>
-<p class="source-title">[256/2026] Breytingar á lögum um skráningu, merki og mat fasteigna og lögum um tekjustofna sveitarfélaga o.fl. (rýmiseignir og orkumannvirki)</p>
-<p class="dek">Sveitarfélög fengju meiri tekjur af virkjunum þegar undanþága orkumannvirkja frá fasteignamati fellur niður</p>
-<p class="deadline" data-deadline="2027-01-08"><strong>Frestur:</strong> <span class="deadline-date">08.01.2027</span></p>
-<p class="summary">Innviðaráðuneytið hefur birt endurskoðuð drög að frumvarpi sem fellir niður undanþágu orkumannvirkja frá fasteignamati. Fasteignaskattur á orkumannvirki yrði 0,4%. Sveitarfélag héldi óskertum tekjum upp að 700.000 kr. á hvern íbúa og hluta tekna umfram það, en þó ekki meira en 500.000 kr. á íbúa til viðbótar. Frá 1. janúar 2028 á HMS að ákvarða sérstakt fasteignamat á stöðvarhús. Aðeins 50% fasteignaskattstekna af orkumannvirkjum yrðu taldar með í tekjugrunni við útreikning jöfnunarframlaga. Þéttbýlisstaðir á grunnáhrifasvæði virkjana fengju aukið vægi við skiptingu teknanna milli sveitarfélaga.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í <a href="https://island.is/samradsgatt/mal/4403" target="_blank" rel="noopener noreferrer">Samráðsgátt (mál 256/2026)</a> er til 8. janúar 2027. Þar er líka birt áhrifamat frumvarpsins fyrir hvert sveitarfélag. Fyrri drög voru í samráði sem mál S-51/2026, og í kafla 5.3.3 í greinargerð frumvarpsins er farið yfir viðbrögð við umsögnunum sem þá bárust.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Orkuframkvæmdir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/samradsgatt">Samráðsgátt ríkisins</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 04.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Landið allt</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+<div class="issue-item" id="lbl_2026_223_20261202016A" data-region="nordurland landsvitt" data-source="logbirtingablad skipulagsgatt" data-date="2026-12-07" data-category="skipulagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">07.12.2026</span></p>
+<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf">Deiliskipulagstillaga fyrir Dýrfinnustaði í Skagafirði auglýst</a></h3>
+<p class="source-title">Lbl. 223/2026: Auglýsing um skipulag - Skagafjörður</p>
+<p class="dek">Fjórum nýjum byggingarreitum bætt við núverandi bæjarhús í dreifbýli. Athugasemdafrestur er til 17. janúar 2027.</p>
+<p class="deadline" data-deadline="2027-01-17"><strong>Frestur:</strong> <span class="deadline-date">17.01.2027</span></p>
+<p class="summary">Sveitarstjórn Skagafjarðar samþykkti 23. nóvember 2026 að auglýsa deiliskipulagstillögu fyrir Dýrfinnustaði í Skagafirði samkvæmt 41. gr. skipulagslaga. Tillagan sýnir uppbyggingu í kringum núverandi íbúðarhús og útihús/skemmu í landi jarðarinnar. Við bætast fjórir nýir byggingarreitir ásamt helstu skilmálum.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Tillagan er auglýst frá 2. desember 2026 til og með 17. janúar 2027. Umsögnum skal skila skriflega í gegnum <a href="https://www.skipulagsgatt.is" target="_blank" rel="noopener noreferrer">Skipulagsgáttina</a>, mál nr. 1360/2026, í síðasta lagi 17. janúar 2027. Einnig má skila þeim til skipulagsfulltrúa í Ráðhúsinu, Skagfirðingabraut 17–21, 550 Sauðárkróki, eða á netfangið skipulagsfulltrui@skagafjordur.is. Tillagan, uppdráttur og greinargerð (verknúmer 26090, dags. 10.11.2026, unnin af Landslagi) eru aðgengileg í Skipulagsgáttinni og á vef Skagafjarðar. Auglýsingin birtist í <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaðinu nr. 223/2026</a>.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
+<li id="skipgatt_5715" data-severity="monitor"><span class="related-date">27.11.2026</span> <a href="https://www.skipulagsgatt.is/issues/2026/1360/">Nýtt deiliskipulag með fjórum nýjum byggingarreitum á Dýrfinnustöðum í Skagafirði</a> <span class="related-meta">Skipulagsgátt · Til eftirlits</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Dýrfinnustaðir, Skagafirði</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 
 ---
