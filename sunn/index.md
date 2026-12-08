@@ -5,11 +5,11 @@ title: SUNN
 
 <h1>SUNN — Samtök um náttúruvernd á Norðurlandi</h1>
 
-<p><em>Síðast uppfært: 08.12.2026 kl. 02:28</em></p>
+<p><em>Síðast uppfært: 08.12.2026 kl. 23:44</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong>.</p>
 
-<p>Fjöldi virkra mála: <strong>68</strong> (91 skjal)</p>
+<p>Fjöldi virkra mála: <strong>69</strong> (93 skjöl)</p>
 
 <div class="severity-section" data-severity="critical">
 <h2>Aðkallandi mál <span class="group-count">7</span></h2>
@@ -277,7 +277,7 @@ Einnig var lagt fram minnisblað Vegagerðarinnar um stækkun Sauðárkrókshafn
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">48</span></h2>
+<h2>Til eftirlits <span class="group-count">49</span></h2>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
@@ -291,6 +291,18 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 <li id="horgarsveit_skipulagsnefnd-fundur-nr-128" data-severity="monitor"><span class="related-date">26.12.2026</span> <a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/skipulagsnefnd-1/skipulagsnefnd-fundur-nr-128">Fyrirspurn um færanlega malbikunarstöð á iðnaðarsvæði Skúta í Hörgársveit</a> <span class="related-meta">Hörgársveit · Til eftirlits</span></li>
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="skipgatt_5752" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-12-08" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">08.12.2026</span></p>
+<h3><a href="https://www.skipulagsgatt.is/issues/2026/1397/">Framkvæmdaleyfi fyrir útivistarstígum í Klettaborgum á Akureyri</a></h3>
+<p class="source-title">[1397/2026] Klettaborgir útivistarslóðar - framkvæmdaleyfi</p>
+<p class="dek">Akureyrarbær hyggst leggja göngu- og hjólastíga í Klettaborgum. Umsagnarfrestur er til 5. janúar 2027.</p>
+<p class="deadline" data-deadline="2027-01-05"><strong>Frestur:</strong> <span class="deadline-date">05.01.2027</span></p>
+<p class="summary">Akureyrarbær hefur sett í Skipulagsgátt mál um nýtt framkvæmdaleyfi fyrir útivistarslóðum í Klettaborgum. Málið er merkt göngu- og hjólastígum og bærinn sjálfur er framkvæmdaraðili. Í skráningunni stendur að málið sé á fasanum „Ákvörðun Skipulagsstofnunar“.
+
+Engar nánari upplýsingar koma fram um umfang, legu stíganna eða áhrif á gróður og landslag. Stígagerð á útivistarsvæði utan þéttrar byggðar getur raskað gróðri og jarðvegi og aukið umferð um svæðið.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Skipulagsgátt er til 5. janúar 2027 (mál nr. 1397/2026, málsnúmer sveitarfélagsins 2025030964). Gögn málsins eru á <a href="https://www.skipulagsgatt.is/issues/2026/1397/" target="_blank" rel="noopener noreferrer">síðu málsins í Skipulagsgátt</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 08.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Klettaborgir, Akureyri</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="skipgatt_5744" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-12-07" data-category="skipulagsmál;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">07.12.2026</span></p>
@@ -389,6 +401,20 @@ Aðrir dagskrárliðir fundarins vörðuðu viðhald á húsnæði grunnskóla, 
 <p class="summary">Um 30 íbúar sendu bæjarráði Fjallabyggðar erindi með tillögu um hvernig koma megi í veg fyrir hávaða frá þyrlum í lágflugi yfir Siglufirði. Þyrlurnar tengjast skíðamennsku í atvinnuskyni til fjalla. Bæjarráð segir að síðastliðinn vetur hafi sveitarfélaginu borist þó nokkrar kvartanir vegna ónæðis af slíku flugi. Ráðið ætlar að skoða málið nánar og til greina kemur að stofna vinnuhóp með aðilum máls til að finna sameiginlega lausn. Bæjarstjóra var falið að taka málið áfram (málsnr. 2611075).</p>
 <p class="action"><strong>Frestir og gögn:</strong> Bæjarstjóri vinnur málið áfram og til greina kemur að stofna vinnuhóp hagsmunaaðila. Enginn frestur er nefndur. Fundargerðin er á <a href="https://www.fjallabyggd.is/is/stjornsysla/stjornskipulag/fundargerdir/baejarrad-fjallabyggdar/2040" target="_blank" rel="noopener noreferrer">vef Fjallabyggðar</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Ferðaþjónusta, Náttúruvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.fjallabyggd.is">Fjallabyggð</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 03.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Siglufjörður, Fjallabyggð (Tröllaskagi)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="fjallabyggd_2041" data-region="nordurland" data-source="fjallabyggd logbirtingablad" data-date="2026-12-03" data-category="skipulagsmál;fuglalíf;ferðaþjónusta" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">03.12.2026</span></p>
+<h3><a href="https://www.fjallabyggd.is/is/stjornsysla/stjornskipulag/fundargerdir/baejarstjorn-fjallabyggdar/2041">Bæjarstjórn Fjallabyggðar samþykkir breytingar á aðal- og deiliskipulagi Leirutanga á Siglufirði</a></h3>
+<p class="source-title">03.12.2026 - Bæjarstjórn Fjallabyggðar</p>
+<p class="dek">Bæjarstjórn hefur samþykkt báðar skipulagsbreytingarnar á Leirutanga, ásamt svörum við athugasemdum.</p>
+<p class="summary">Bæjarstjórn Fjallabyggðar samþykkti 3. desember 2026 samhljóða breytingu á aðalskipulagi (mál 2604033) og breytingu á deiliskipulagi (mál 2107019) á Leirutanga á Siglufirði. Skipulags- og umhverfisnefnd hafði áður samþykkt drög að svörum við athugasemdum sem bárust á auglýsingartíma. Leirutangi er strandsvæði með leirum sem er þekkt fuglasvæði. Í fundargerðinni kemur ekki fram hvað felst í breytingunum.
+
+Aðrir liðir fundarins snúa að fjárhagsáætlun, gjaldskrám, kaupum á golfskála í Grafargerði og óverulegri breytingu á aðalskipulagi vegna Aðalgötu 15 í þéttbýli. Þeir varða ekki náttúru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingin á aðalskipulagi var samþykkt skv. 31. og 32. gr. skipulagslaga nr. 123/2010 og er næst send Skipulagsstofnun til staðfestingar. Breytingin á deiliskipulagi var samþykkt skv. 41. og 42. gr. sömu laga og tekur gildi þegar hún hefur verið auglýst í B-deild Stjórnartíðinda. <a href="https://www.fjallabyggd.is/is/stjornsysla/stjornskipulag/fundargerdir/baejarstjorn-fjallabyggdar/2041" target="_blank" rel="noopener noreferrer">Fundargerð bæjarstjórnar, 278. fundur</a>.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
+<li id="lbl_2026_149_20260820018A" data-severity="monitor"><span class="related-date">17.11.2026</span> <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-149-2026.pdf">Breyting á aðalskipulagi og endurskoðun deiliskipulags Leirutanga á Siglufirði</a> <span class="related-meta">Lögbirtingablaðið · Til eftirlits</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Fuglalíf, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.fjallabyggd.is">Fjallabyggð</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 03.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Leirutangi, Siglufirði, Fjallabyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="tjorneshreppur_1588" data-region="nordurland" data-source="tjorneshreppur" data-date="2026-12-02" data-category="skipulagsmál" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">02.12.2026</span></p>
@@ -642,15 +668,6 @@ Samkvæmt auglýsingunni samræmist tillagan rammahluta aðalskipulags um þróu
 Í deiliskipulaginu eru meðal annars skilgreind lóðamörk, byggingarreitir, aðkomuleiðir, bílastæði og stígakerfi. Gert er ráð fyrir nýrri reiðhöll og hesthúsbyggingum í framtíðaruppbyggingu svæðisins. Í auglýsingunni kemur ekki fram hvaða áhrif þetta hefur á náttúru.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Tillagan var til kynningar frá 23. júlí til 6. september 2026 í Ráðhúsi Dalvíkur, á <a href="https://www.dalvikurbyggd.is" target="_blank" rel="noopener noreferrer">vef Dalvíkurbyggðar</a> og í Skipulagsgátt (mál nr. 1575/2025). Athugasemdafrestur rann út 6. september 2026. Næsta skref er afgreiðsla sveitarstjórnar á tillögunni. Auglýsingin birtist í <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-130-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaði 130/2026</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hringsholt, Dalvíkurbyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
-</div>
-<div class="issue-item" id="lbl_2026_149_20260820018A" data-region="nordurland" data-source="logbirtingablad" data-date="2026-11-17" data-category="skipulagsmál;ferðaþjónusta;fuglalíf" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">17.11.2026</span></p>
-<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-149-2026.pdf">Breyting á aðalskipulagi og endurskoðun deiliskipulags Leirutanga á Siglufirði</a></h3>
-<p class="source-title">Lbl. 149/2026: Auglýsing um skipulag - Fjallabyggð</p>
-<p class="dek">Áform eru um létta athafna- og hafnarstarfsemi á norðausturhluta tangans ásamt ferðaþjónustu og útivist.</p>
-<p class="summary">Bæjarstjórn Fjallabyggðar samþykkti 21. maí 2026 að auglýsa tillögu að breytingu á Aðalskipulagi Fjallabyggðar 2020–2032 og heildarendurskoðun deiliskipulags Leirutanga á Siglufirði. Endurskoðunin á að búa betur um þá starfsemi sem fyrir er á tanganum og kanna möguleika á uppbyggingu léttrar athafna- og hafnarstarfsemi á norðausturhluta hans.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Athugasemdafrestur var frá 20. ágúst til og með 1. október 2026 og er liðinn. Aðeins var tekið við athugasemdum rafrænt í gegnum Skipulagsgátt. Tillögurnar eru í Skipulagsgátt: <a href="https://skipulagsgatt.is/issues/2026/266" target="_blank" rel="noopener noreferrer">aðalskipulagsbreyting (266/2026)</a> og <a href="https://skipulagsgatt.is/issues/2026/267" target="_blank" rel="noopener noreferrer">deiliskipulagsbreyting (267/2026)</a>. Auglýsingin birtist í <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-149-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaði 149/2026</a>. Nánari upplýsingar fást á netfanginu taeknideild@fjallabyggd.is eða hjá skipulagsfulltrúa í síma 464-9100.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta, Fuglalíf</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Leirutangi, Siglufirði, Fjallabyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="lbl_2026_165_20260911004A" data-region="nordurland" data-source="logbirtingablad" data-date="2026-11-17" data-category="skipulagsmál" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">17.11.2026</span></p>

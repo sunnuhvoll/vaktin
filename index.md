@@ -5,7 +5,7 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 08.12.2026 kl. 02:28</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 08.12.2026 kl. 23:44</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
 <p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.11.2026</span></p>
@@ -13,19 +13,19 @@ title: Vaktin — Náttúruverndareftirlit
 </div>
 <div class="status-card">
 <p class="status-card-head eyebrow"><span>Staðan núna</span> <span>08.12.2026</span></p>
-<p class="status-total"><span class="status-total-num">315</span> <span class="status-total-label">virk mál</span></p>
+<p class="status-total"><span class="status-total-num">322</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
 <li data-severity="critical">Aðkallandi <b>16</b></li>
-<li data-severity="important">Mikilvæg <b>62</b></li>
-<li data-severity="monitor">Til eftirlits <b>237</b></li>
+<li data-severity="important">Mikilvæg <b>65</b></li>
+<li data-severity="monitor">Til eftirlits <b>241</b></li>
 </ul>
 </div>
 </section>
 
 <section class="facts">
 <div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.11.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">08.12.2026 kl. 02:23</p></div>
-<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">78 af 85 í lagi</a> &middot; 7 með frávik</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">08.12.2026 kl. 23:39</p></div>
+<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">76 af 85 í lagi</a> &middot; 9 með frávik</p></div>
 </section>
 
 <nav class="quick" aria-label="Flýtileiðir">
@@ -98,6 +98,32 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
+<div class="issue-item" id="skipgatt_5752" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-12-08" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">08.12.2026</span></p>
+<h3><a href="https://www.skipulagsgatt.is/issues/2026/1397/">Framkvæmdaleyfi fyrir útivistarstígum í Klettaborgum á Akureyri</a></h3>
+<p class="source-title">[1397/2026] Klettaborgir útivistarslóðar - framkvæmdaleyfi</p>
+<p class="dek">Akureyrarbær hyggst leggja göngu- og hjólastíga í Klettaborgum. Umsagnarfrestur er til 5. janúar 2027.</p>
+<p class="deadline" data-deadline="2027-01-05"><strong>Frestur:</strong> <span class="deadline-date">05.01.2027</span></p>
+<p class="summary">Akureyrarbær hefur sett í Skipulagsgátt mál um nýtt framkvæmdaleyfi fyrir útivistarslóðum í Klettaborgum. Málið er merkt göngu- og hjólastígum og bærinn sjálfur er framkvæmdaraðili. Í skráningunni stendur að málið sé á fasanum „Ákvörðun Skipulagsstofnunar“.
+
+Engar nánari upplýsingar koma fram um umfang, legu stíganna eða áhrif á gróður og landslag. Stígagerð á útivistarsvæði utan þéttrar byggðar getur raskað gróðri og jarðvegi og aukið umferð um svæðið.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Skipulagsgátt er til 5. janúar 2027 (mál nr. 1397/2026, málsnúmer sveitarfélagsins 2025030964). Gögn málsins eru á <a href="https://www.skipulagsgatt.is/issues/2026/1397/" target="_blank" rel="noopener noreferrer">síðu málsins í Skipulagsgátt</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 08.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Klettaborgir, Akureyri</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="vatnajokulsthjodgardur_timabundnar-framkvaemdir-vid-glithelli" data-region="landsvitt" data-source="vatnajokulsthjodgardur natturuverndastofnun" data-date="2026-12-08" data-category="náttúruvernd;ferðaþjónusta" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">08.12.2026</span></p>
+<h3><a href="https://www.vatnajokulsthjodgardur.is/frettir/timabundnar-framkvaemdir-vid-glithelli">Leyfi fyrir 24 metra stálræsi við íshellinn Glithelli við Breiðamerkurjökul</a></h3>
+<p class="source-title">Tímabundnar framkvæmdir við Glithelli</p>
+<p class="dek">Náttúruverndarstofnun hefur leyft tímabundna framkvæmd innan Vatnajökulsþjóðgarðs til að auðvelda íshellaferðir í dauðís.</p>
+<p class="summary">Náttúruverndarstofnun veitti 3. nóvember 2026 Ferðamálafélagi Austur-Skaftafellssýslu (FASK) leyfi til að koma fyrir 24 metra löngu stálræsi við inngang íshellisins <strong>Glithellis</strong> í Þröng við austanverðan Breiðamerkurjökul. Leyfið er veitt fyrir hönd 25 ferðaþjónustufyrirtækja. Hellirinn er í dauðís um einn kílómetra frá jökulsporðinum, og ræsinu er ætlað að verja gesti fyrir grjót- og skriðuhættu og dreifa álagi frá öðrum svæðum við jökulinn.
+
+Stofnunin segir að framkvæmdin hafi staðbundin áhrif á landslag og ásýnd og geti raskað gróðri. Hún telur hana þó styðja við lögbundin markmið þjóðgarðsins, þar sem hún sé tímabundin og afturkræf. Leyfið er háð skilyrðum, m.a. um mengunarvarnir, frágang og eftirlit. Fjarlægja á ræsið og afmá ummerki ef hellirinn verður ekki talinn nothæfur eftir 30. apríl 2027.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Leyfið var veitt 3. nóvember 2026. Það byggir á jákvæðri umsögn fagráðs íshellaferða og jöklagangna, kynningu á fundi svæðisráðs suðursvæðis 5. október 2026 og burðarþolsmati verkfræðistofunnar EFLU. Í lok íshellatímabilsins, 30. apríl 2027, á að meta stöðu hellisins með Náttúruverndarstofnun. Nánari upplýsingar eru í <a href="https://www.vatnajokulsthjodgardur.is/frettir/timabundnar-framkvaemdir-vid-glithelli" target="_blank" rel="noopener noreferrer">frétt Vatnajökulsþjóðgarðs</a>, þar sem vísað er í útgefið leyfi.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
+<li id="natturuverndastofnun_6b1827d9710d824dac992e95" data-severity="important"><span class="related-date">08.12.2026</span> <a href="https://www.nattura.is/stofnunin/timabundnar-framkvaemdir-vid-glithelli-i-vatnajokulsthjodgardi">Leyfi fyrir stálræsi við íshellinn Glithelli við Breiðamerkurjökul</a> <span class="related-meta">Náttúruverndarstofnun · Mikilvægt</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Náttúruvernd, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.vatnajokulsthjodgardur.is">Vatnajökulsþjóðgarður</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 08.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Glithellir í Þröng við austanverðan Breiðamerkurjökul, Vatnajökulsþjóðgarði</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
 <div class="issue-item" id="kopavogur_Rrp6F2yBdE27LMvyf6sXvA1" data-region="hofudborgarsvaedid" data-source="kopavogur" data-date="2026-12-08" data-category="skipulagsmál" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">08.12.2026</span></p>
 <h3><a href="https://www.kopavogur.is/stjornsysla/fundargerdir/fundarbod/Rrp6F2yBdE27LMvyf6sXvA1">Fundarboð 1350. fundar bæjarstjórnar Kópavogs 8. desember 2026</a></h3>
@@ -107,56 +133,28 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 <p class="action"><strong>Frestir og gögn:</strong> Fundurinn verður haldinn 8. desember 2026 kl. 16:00. Fundarboðið er birt á <a href="https://www.kopavogur.is/stjornsysla/fundargerdir/fundarbod/Rrp6F2yBdE27LMvyf6sXvA1" target="_blank" rel="noopener noreferrer">vef Kópavogsbæjar</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.kopavogur.is">Kópavogsbær</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 08.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Kópavogur</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Höfuðborgarsvæðið</span></span></div>
 </div>
-<div class="issue-item" id="kopavogur_OK2oBpwqwU6Tlf1BUEOpog1" data-region="hofudborgarsvaedid" data-source="kopavogur" data-date="2026-12-07" data-category="skipulagsmál;vatnsvernd" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">07.12.2026</span></p>
-<h3><a href="https://www.kopavogur.is/stjornsysla/fundargerdir/fundarbod/OK2oBpwqwU6Tlf1BUEOpog1">Kópavogur hefur skipulagsvinnu við Elliðavatn á Vatnsenda og í Kópavogsdal</a></h3>
-<p class="source-title">07/12/202615:30FundarboðSkipulags- og umhverfisráð40. fundur</p>
-<p class="dek">Óskað er heimildar til að breyta aðalskipulagi og endurskoða deiliskipulag svæðisins milli vatns og vegar við Elliðavatn</p>
-<p class="summary">Á 40. fundi skipulags- og umhverfisráðs Kópavogs 7. desember 2026 óskar skipulagsfulltrúi heimildar til að hefja breytingu á Aðalskipulagi Kópavogs 2019–2040 og samhliða endurskoðun á deiliskipulaginu <em>Vatnsendi, svæðið milli vatns og vegar</em> frá 2001. Svæðið liggur að Elliðavatni og breytingar á landnotkun þar geta snert strandsvæði vatnsins og vatnsvernd. Efni fyrirhugaðra breytinga kemur ekki fram í fundarboðinu.
-
-Á fundinum er einnig lögð fram skipulagslýsing, unnin af Alta, fyrir endurskoðun deiliskipulags Kópavogsdals, sem er grænt útivistarsvæði meðfram Kópavogslæk, auk minnisblaðs um mat á þörf á endurskoðun aðalskipulagsins. Aðrir liðir varða þéttbýlismál, hljóðvarnir, hundagerði og stjórnsýslu.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Málin eru til afgreiðslu á fundi skipulags- og umhverfisráðs 7. desember 2026 (mál nr. 2612209 og 26112142 um Vatnsenda, nr. 26113468 um Kópavogsdal). Skipulagslýsing Kópavogsdals verður kynnt opinberlega ef ráðið samþykkir hana, og þá gefst kostur á að gera athugasemdir. <a href="https://www.kopavogur.is/stjornsysla/fundargerdir/fundarbod/OK2oBpwqwU6Tlf1BUEOpog1" target="_blank" rel="noopener noreferrer">Fundarboð</a>.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.kopavogur.is">Kópavogsbær</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Vatnsendi við Elliðavatn og Kópavogsdalur, Kópavogi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Höfuðborgarsvæðið</span></span></div>
-</div>
-<div class="issue-item" id="skipgatt_5745" data-region="sudurland" data-source="skipulagsgatt" data-date="2026-12-07" data-category="skipulagsmál;náttúruvernd" data-severity="important">
-<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">07.12.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1390/">Hafnaraðstaða og landfyllingar norðan Eiðis og ný efnistaka norðan Eldfells í Eyjum</a></h3>
-<p class="source-title">[1390/2026] Hafnaraðstaða norðan við Eiði og efnisnám á Haugasvæðinu</p>
-<p class="dek">Fyllingarefni í landfyllingar og sjóvarnargarða á að taka af Haugasvæði, nálægt svæðum á náttúruminjaskrá</p>
-<p class="deadline" data-deadline="2027-01-11"><strong>Frestur:</strong> <span class="deadline-date">11.01.2027</span></p>
-<p class="summary">Vestmannaeyjabær hefur kynnt lýsingu á breytingu á <strong>Aðalskipulagi Vestmannaeyja 2015–2035</strong>. Með henni breytist afmörkun hafnarsvæðis H-3 norðan við Eiðið og nálægra svæða, svo að koma megi fyrir nýrri hafnaraðstöðu með landfyllingum og sjóvarnargörðum á svæðinu milli Heimakletts og fyrirhugaðs sjóvarnargarðs.
-
-Í breytingunni felst einnig nýtt efnistökusvæði á svokölluðu <strong>Haugasvæði norðan Eldfells</strong>, þaðan sem taka á fyllingarefni í landfyllingar og garða. Í lýsingunni kemur fram að svæðið er nálægt svæðum sem eru á náttúruminjaskrá og njóta hverfisverndar. Breytingin er fyrsta skrefið í skipulagsvinnu vegna hafnarinnar.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur um skipulagslýsinguna er til 11. janúar 2027. Umsögnum er skilað í <a href="https://www.skipulagsgatt.is/issues/2026/1390/" target="_blank" rel="noopener noreferrer">Skipulagsgátt, mál 1390/2026</a>. Á eftir lýsingunni kemur tillaga að aðalskipulagsbreytingu, sem verður auglýst sérstaklega.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Náttúruvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Vestmannaeyjar – norðan við Eiðið og Haugasvæði norðan Eldfells</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
-</div>
-<div class="issue-item" id="skipgatt_5744" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-12-07" data-category="skipulagsmál;vatnsvernd" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">07.12.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1389/">Lóðir við Reynihlíð stækka inn á óbyggt land við læk og göngubrú kemur í Lónsbakka</a></h3>
-<p class="source-title">[1389/2026] Reynihlíð 2–12 – breyting á deiliskipulagi Lónsbakka</p>
-<p class="dek">Lóðir við Reynihlíð 2–12 dýpka um 3 m inn á óbyggða ræmu meðfram lækjarfarvegi. Athugasemdafrestur er til 6. janúar 2027.</p>
+<div class="issue-item" id="skipgatt_5751" data-region="austurland" data-source="skipulagsgatt" data-date="2026-12-08" data-category="vegagerð;umhverfismat;náttúruvernd;jökulár" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">08.12.2026</span></p>
+<h3><a href="https://www.skipulagsgatt.is/issues/2026/1396/">Ný brú og færsla Hringvegar við Jökulsá á Breiðamerkursandi</a></h3>
+<p class="source-title">[1396/2026] Hringvegur um Jökulsá á Breiðamerkursandi</p>
+<p class="dek">Vegagerðin tilkynnir 130 m brú og 3,4 km vegkafla við Jökulsárlón til ákvörðunar um matsskyldu.</p>
 <p class="deadline" data-deadline="2027-01-06"><strong>Frestur:</strong> <span class="deadline-date">06.01.2027</span></p>
-<p class="summary">Hörgársveit grenndarkynnir óverulega breytingu á deiliskipulagi Lónsbakka. Samkvæmt henni dýpka lóðir við Reynihlíð 2–12 um 3 m til norðurs inn á óbyggt land meðfram lækjarfarveginum og lóð nr. 12 breikkar um 3 m til vesturs. Auk þess verður heimilt að reisa göngubrú yfir lækinn milli Reynihlíðar og Skógarhlíðar sem tengir saman göngustíga beggja vegna hans.
+<p class="summary">Vegagerðin áformar að byggja nýja 130 m langa brú yfir Jökulsá á Breiðamerkursandi og ný- og endurbyggja Hringveginn á 3,4 km löngum kafla, þar af 2,4 km austan árinnar og tæplega 0,9 km vestan hennar. Í fyrsta áfanga verður vegurinn austan Jökulsár færður fjær sjónum og lagður bráðabirgðavegur að núverandi brú. Síðar verður ný brú byggð og tengd Hringvegi beggja vegna árinnar.
 
-Breytingin er innan íbúðarsvæðis en minnkar óbyggða græna ræmu við lækinn og felur í sér mannvirki yfir lækjarfarveginn. Að öðru leyti gildir áfram deiliskipulag Lónsbakka frá 12. desember 2017 með síðari breytingum.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Kynningartími er frá 10. desember 2026 til og með 6. janúar 2027. Athugasemdum má skila í gegnum <a href="https://www.skipulagsgatt.is/issues/2026/1389/" target="_blank" rel="noopener noreferrer">Skipulagsgátt, mál 1389/2026</a> eða skriflega til skipulags- og byggingarfulltrúa á netfangið sbe@sbe.is eigi síðar en 6. janúar 2027. Sveitarstjórn samþykkti grenndarkynninguna 30. nóvember 2026 skv. 2. mgr. 43. gr. skipulagslaga nr. 123/2010.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Lónsbakki, Hörgársveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+Efnisþörf er áætluð um 117.000 m³ og verður efni tekið úr skeringum nýs vegsvæðis, úr núverandi vegi og úr námum. Framkvæmdasvæðið er við Jökulsárlón og innan eða við Vatnajökulsþjóðgarð. Þar er viðkvæmt jökulárkerfi og strönd og mikill fjöldi ferðamanna.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Málið er tilkynning til ákvörðunar um matsskyldu (mál 1396/2026 í Skipulagsgátt). Umsagnarfrestur er til 6. janúar 2027. Umsögnum er skilað í <a href="https://www.skipulagsgatt.is/issues/2026/1396/" target="_blank" rel="noopener noreferrer">Skipulagsgátt</a>. Í framhaldinu ákveður Skipulagsstofnun hvort framkvæmdin skuli sæta mati á umhverfisáhrifum.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vegagerð, Umhverfismat, Náttúruvernd, Jökulár</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 08.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Breiðamerkursandur, Jökulsá og Jökulsárlón, Sveitarfélaginu Hornafirði</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Austurland</span></span></div>
 </div>
-<div class="issue-item" id="lbl_2026_223_20261202009A" data-region="vestfirdir" data-source="logbirtingablad" data-date="2026-12-07" data-category="skipulagsmál;ferðaþjónusta;náttúruvernd" data-severity="important">
-<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">07.12.2026</span></p>
-<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf">Aðalskipulagsbreyting vegna Eyrarkláfs og hótels á toppi Eyrarfjalls við Ísafjörð</a></h3>
-<p class="source-title">Lbl. 223/2026: Auglýsing um skipulag - Ísafjarðarbær</p>
-<p class="dek">Óbyggð og opin svæði á Eyrarfjalli minnka vegna kláfs, veitingahúss og hótels á fjallstoppnum.</p>
-<p class="deadline" data-deadline="2027-01-17"><strong>Frestur:</strong> <span class="deadline-date">17.01.2027</span></p>
-<p class="summary">Bæjarstjórn Ísafjarðarbæjar hefur auglýst tillögu að breytingu á Aðalskipulagi Ísafjarðarbæjar 2008–2020 vegna Eyrarkláfs. Kláfurinn á að liggja frá hlíðarfæti Eyrarfjalls, um millistaur á Gleiðarhjalla og upp á topp fjallsins, sem er um 700 m hátt. Skilgreint verður afþreyingar- og ferðamannasvæði (AF1) eftir allri kláfleiðinni og verslunar- og þjónustusvæði (V8) á fjallstoppnum. Þar er, auk endastöðvar, gert ráð fyrir veitingahúsi og hóteli á síðari stigum.
+<div class="issue-item" id="borgarbyggd_20105" data-region="vesturland" data-source="borgarbyggd" data-date="2026-12-08" data-category="skipulagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">08.12.2026</span></p>
+<h3><a href="https://borgarbyggd.is/fundargerdir/20105">Frístundahús og gestahús við Sobbasel í Borgarbyggð án deiliskipulags</a></h3>
+<p class="source-title">Afgreiðslufundur byggingarfulltrúa - 267 - fundur 267</p>
+<p class="dek">Byggingaráform samþykkt með fyrirvara um grenndarkynningu, enda er ekkert deiliskipulag til fyrir svæðið</p>
+<p class="summary">Á 267. afgreiðslufundi byggingarfulltrúa Borgarbyggðar var sótt um leyfi fyrir 68 m² frístundahúsi og 24,6 m² gestahúsi úr timbri á steyptum undirstöðum við Sobbasel. Ekkert samþykkt deiliskipulag er til fyrir svæðið og því þarf að grenndarkynna erindið. Byggingaráform voru samþykkt með fyrirvara um jákvæða niðurstöðu grenndarkynningar.
 
-Óbyggð og opin svæði minnka sem nemur reitunum AF1 og V8, og landnotkunarreitur i37 fyrir aðveitustöð fellur út. Framkvæmdin felur í sér varanleg mannvirki í lítt snortnu fjalllendi sem blasir við frá bænum. Nýtt deiliskipulag Eyrarkláfs og breyting á deiliskipulagi Gleiðarhjalla verða auglýst samhliða.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Tillagan er til kynningar í Skipulagsgátt (mál nr. 2025/170) og á vef Ísafjarðarbæjar frá 1. desember 2026 til og með 17. janúar 2027. Athugasemdum skal skila rafrænt um Skipulagsgátt til og með 17. janúar 2027. Gögnin eru uppdráttur og greinargerð frá EFLU, dags. 10. september 2026. Skipulagsfulltrúi Ísafjarðarbæjar veitir nánari upplýsingar (skipulag@isafjordur.is). Nýtt deiliskipulag Eyrarkláfs og breyting á deiliskipulagi Gleiðarhjalla verða auglýst samhliða. Sjá <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf" target="_blank" rel="noopener noreferrer">auglýsingu í Lögbirtingablaði</a>.</p>
-<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">2</span></summary><ol class="related-list">
-<li id="lbl_2026_224_20261203004A" data-severity="important"><span class="related-date">07.12.2026</span> <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-224-2026.pdf">Deiliskipulag Eyrarkláfs auglýst: kláfur og hótel á toppi Eyrarfjalls við Ísafjörð</a> <span class="related-meta">Lögbirtingablaðið · Mikilvægt</span></li>
-<li id="lbl_2026_224_20261203007A" data-severity="monitor"><span class="related-date">07.12.2026</span> <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-224-2026.pdf">Deiliskipulag neðan Gleiðarhjalla á Ísafirði minnkað vegna Eyrarkláfs</a> <span class="related-meta">Lögbirtingablaðið · Til eftirlits</span></li>
-</ol></details>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta, Náttúruvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Eyrarfjall og Gleiðarhjalli, ofan Ísafjarðar, Ísafjarðarbæ</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vestfirðir</span></span></div>
+Önnur mál á fundinum voru íbúðarhús við Fjóluklett og Kvíslhöfða, baðhús við Hvítárbrekkur og niðurrif íbúðarhúss frá 1924 og hesthúss í landi Stóru-Drageyrar. Samþykki Minjastofnunar lá fyrir vegna niðurrifsins. Þessi mál hafa lítil sjáanleg áhrif á náttúru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Erindið um Sobbasel verður grenndarkynnt og byggingarheimild veitt eftir að niðurstaða hennar liggur fyrir. Fundargerðin er á <a href="https://borgarbyggd.is/fundargerdir/20105" target="_blank" rel="noopener noreferrer">vef Borgarbyggðar</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://borgarbyggd.is">Borgarbyggð</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 08.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Sobbasel, Borgarbyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
 </div>
 
 ---

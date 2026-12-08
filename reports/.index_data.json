@@ -64293,5 +64293,285 @@
       "landvernd",
       "sunn"
     ]
+  },
+  "skipgatt_5751": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Vegagerð",
+      "Umhverfismat",
+      "Náttúruvernd",
+      "Jökulár"
+    ],
+    "headline_is": "Ný brú og færsla Hringvegar við Jökulsá á Breiðamerkursandi",
+    "dek_is": "Vegagerðin tilkynnir 130 m brú og 3,4 km vegkafla við Jökulsárlón til ákvörðunar um matsskyldu.",
+    "summary_is": "Vegagerðin áformar að byggja nýja 130 m langa brú yfir Jökulsá á Breiðamerkursandi og ný- og endurbyggja Hringveginn á 3,4 km löngum kafla, þar af 2,4 km austan árinnar og tæplega 0,9 km vestan hennar. Í fyrsta áfanga verður vegurinn austan Jökulsár færður fjær sjónum og lagður bráðabirgðavegur að núverandi brú. Síðar verður ný brú byggð og tengd Hringvegi beggja vegna árinnar.\n\nEfnisþörf er áætluð um 117.000 m³ og verður efni tekið úr skeringum nýs vegsvæðis, úr núverandi vegi og úr námum. Framkvæmdasvæðið er við Jökulsárlón og innan eða við Vatnajökulsþjóðgarð. Þar er viðkvæmt jökulárkerfi og strönd og mikill fjöldi ferðamanna.",
+    "action_needed": "Málið er tilkynning til ákvörðunar um matsskyldu (mál 1396/2026 í Skipulagsgátt). Umsagnarfrestur er til 6. janúar 2027. Umsögnum er skilað í <a href='https://www.skipulagsgatt.is/issues/2026/1396/'>Skipulagsgátt</a>. Í framhaldinu ákveður Skipulagsstofnun hvort framkvæmdin skuli sæta mati á umhverfisáhrifum.",
+    "deadline": "2027-01-06",
+    "location": "Breiðamerkursandur, Jökulsá og Jökulsárlón, Sveitarfélaginu Hornafirði",
+    "project_is": "Hringvegur um Jökulsá á Breiðamerkursandi",
+    "case_refs": [
+      "skipulagsgatt:1396/2026"
+    ],
+    "item_id": "skipgatt_5751",
+    "source_id": "skipulagsgatt",
+    "title": "[1396/2026] Hringvegur um Jökulsá á Breiðamerkursandi",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1396/",
+    "date": "2026-12-08T15:25:32.934Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "austurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5752": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Framkvæmdaleyfi fyrir útivistarstígum í Klettaborgum á Akureyri",
+    "dek_is": "Akureyrarbær hyggst leggja göngu- og hjólastíga í Klettaborgum. Umsagnarfrestur er til 5. janúar 2027.",
+    "summary_is": "Akureyrarbær hefur sett í Skipulagsgátt mál um nýtt framkvæmdaleyfi fyrir útivistarslóðum í Klettaborgum. Málið er merkt göngu- og hjólastígum og bærinn sjálfur er framkvæmdaraðili. Í skráningunni stendur að málið sé á fasanum „Ákvörðun Skipulagsstofnunar“.\n\nEngar nánari upplýsingar koma fram um umfang, legu stíganna eða áhrif á gróður og landslag. Stígagerð á útivistarsvæði utan þéttrar byggðar getur raskað gróðri og jarðvegi og aukið umferð um svæðið.",
+    "action_needed": "Umsagnarfrestur í Skipulagsgátt er til 5. janúar 2027 (mál nr. 1397/2026, málsnúmer sveitarfélagsins 2025030964). Gögn málsins eru á <a href='https://www.skipulagsgatt.is/issues/2026/1397/'>síðu málsins í Skipulagsgátt</a>.",
+    "deadline": "2027-01-05",
+    "location": "Klettaborgir, Akureyri",
+    "project_is": "Útivistarslóðar í Klettaborgum",
+    "case_refs": [
+      "skipulagsgatt:1397/2026"
+    ],
+    "item_id": "skipgatt_5752",
+    "source_id": "skipulagsgatt",
+    "title": "[1397/2026] Klettaborgir útivistarslóðar - framkvæmdaleyfi",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1397/",
+    "date": "2026-12-08T21:00:01.070Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "umhverfisraduneytid_2026-12-08-12-5-milljona-evra-life-styrkur-til-ad-efla-vidnamsthrott-islands-gag": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Loftslagsmál"
+    ],
+    "headline_is": "LIFE-IceNAP fær 12,5 milljóna evra styrk til innleiðingar aðlögunaráætlunar Íslands",
+    "dek_is": "ESB styrkir innleiðingu aðlögunaráætlunar Íslands vegna loftslagsbreytinga. Verkefnið nær til samfélags, náttúru og innviða.",
+    "summary_is": "Verkefnið <strong>LIFE-IceNAP</strong> hefur fengið tæplega 12,5 milljóna evra styrk úr LIFE-umhverfis- og loftslagsáætlun Evrópusambandsins. Því er ætlað að innleiða aðlögunaráætlun Íslands vegna áhrifa loftslagsbreytinga.\n\nAð verkefninu koma ríki, sveitarfélög, vísindasamfélagið og aðrir fagaðilar. Markmiðið er að draga úr loftslagsáhættu fyrir samfélag, náttúru og innviði. Fréttin segir ekki frá einstökum aðgerðum eða framkvæmdum.",
+    "action_needed": "Fréttin er birt á vef Stjórnarráðsins: <a href='https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-08-12-5-milljona-evra-life-styrkur-til-ad-efla-vidnamsthrott-islands-gagnvart-loftslagsbreytingum'>12,5 milljóna evra LIFE-styrkur til að efla viðnámsþrótt Íslands</a>. Þar kemur hvorki fram umsagnarfrestur né næsta skref í málinu.",
+    "deadline": null,
+    "location": "Ísland",
+    "project_is": "LIFE-IceNAP",
+    "case_refs": [],
+    "item_id": "umhverfisraduneytid_2026-12-08-12-5-milljona-evra-life-styrkur-til-ad-efla-vidnamsthrott-islands-gag",
+    "source_id": "umhverfisraduneytid",
+    "title": "12,5 milljóna evra LIFE-styrkur til að efla viðnámsþrótt Íslands gagnvart loftslagsbreytingum",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-08-12-5-milljona-evra-life-styrkur-til-ad-efla-vidnamsthrott-islands-gagnvart-loftslagsbreytingum",
+    "date": "Tue, 08 Dec 2026 09:29:00 GMT",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "natturuverndastofnun_6b1827d9710d824dac992e95": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Náttúruvernd",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Leyfi fyrir stálræsi við íshellinn Glithelli við Breiðamerkurjökul",
+    "dek_is": "Leyfið gildir tímabundið og fylgja því skilyrði. Komið verður fyrir 24 metra stálræsi við inngang íshellis í dauðís innan Vatnajökulsþjóðgarðs.",
+    "summary_is": "Náttúruverndarstofnun veitti 3. nóvember 2026 Ferðamálafélagi Austur-Skaftafellssýslu (FASK), fyrir hönd 25 ferðaþjónustufyrirtækja, leyfi til tímabundinna framkvæmda við íshellinn Glithelli í Þröng við austanverðan Breiðamerkurjökul. Við inngang hellisins verður komið fyrir 24 metra löngu stálræsi og ná fjórir metrar af því inn fyrir hellisopið. Ræsið á að verja gesti gegn grjót- og skriðuhættu. Hellirinn er í dauðís um einum kílómetra frá jökulsporði. Bílastæði og göngustígur eru þegar á staðnum.\n\nStofnunin segir að framkvæmdin hafi staðbundin áhrif á landslag og ásýnd svæðisins og geti valdið staðbundnu raski á gróðri. Hún telur framkvæmdina þó samrýmast lögbundnum markmiðum þjóðgarðsins vegna þess að hún sé tímabundin og afturkræf og dreifi gestum betur um svæðið. Fagráð íshellaferða og jöklagangna veitti jákvæða umsögn og svæðisráð suðursvæðis lýsti almennt jákvæðri afstöðu. Verkfræðistofan EFLA mat útfærslu ræsisins fullnægjandi með tilliti til burðarþols. Leyfinu fylgja skilyrði um framkvæmdir, umgengni, mengunarvarnir, öryggi gesta, viðhald, frágang og reglubundið eftirlit.",
+    "action_needed": "Leyfið var veitt 3. nóvember 2026. Í lok íshellatímabilsins 30. apríl 2027 verður staða Glithellis metin með Náttúruverndarstofnun. Ef hellirinn er ekki talinn nothæfur næsta tímabil skal fjarlægja stálræsið og afmá ummerki eins og unnt er. Náttúruverndarstofnun getur breytt skilyrðum leyfisins eða afturkallað það. Nánar er fjallað um málið í <a href='https://www.nattura.is/stofnunin/timabundnar-framkvaemdir-vid-glithelli-i-vatnajokulsthjodgardi'>frétt Náttúruverndarstofnunar</a>.",
+    "deadline": null,
+    "location": "Glithellir í Þröng við austanverðan Breiðamerkurjökul, Vatnajökulsþjóðgarði",
+    "project_is": "Íshellirinn Glithellir við Breiðamerkurjökul",
+    "case_refs": [],
+    "item_id": "natturuverndastofnun_6b1827d9710d824dac992e95",
+    "source_id": "natturuverndastofnun",
+    "title": "Tímabundnar framkvæmdir við Glithelli í Vatnajökulsþjóðgarði",
+    "url": "https://www.nattura.is/stofnunin/timabundnar-framkvaemdir-vid-glithelli-i-vatnajokulsthjodgardi",
+    "date": "2026-12-08T15:52:57.086Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "vatnajokulsthjodgardur_timabundnar-framkvaemdir-vid-glithelli": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Náttúruvernd",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Leyfi fyrir 24 metra stálræsi við íshellinn Glithelli við Breiðamerkurjökul",
+    "dek_is": "Náttúruverndarstofnun hefur leyft tímabundna framkvæmd innan Vatnajökulsþjóðgarðs til að auðvelda íshellaferðir í dauðís.",
+    "summary_is": "Náttúruverndarstofnun veitti 3. nóvember 2026 Ferðamálafélagi Austur-Skaftafellssýslu (FASK) leyfi til að koma fyrir 24 metra löngu stálræsi við inngang íshellisins <strong>Glithellis</strong> í Þröng við austanverðan Breiðamerkurjökul. Leyfið er veitt fyrir hönd 25 ferðaþjónustufyrirtækja. Hellirinn er í dauðís um einn kílómetra frá jökulsporðinum, og ræsinu er ætlað að verja gesti fyrir grjót- og skriðuhættu og dreifa álagi frá öðrum svæðum við jökulinn.\n\nStofnunin segir að framkvæmdin hafi staðbundin áhrif á landslag og ásýnd og geti raskað gróðri. Hún telur hana þó styðja við lögbundin markmið þjóðgarðsins, þar sem hún sé tímabundin og afturkræf. Leyfið er háð skilyrðum, m.a. um mengunarvarnir, frágang og eftirlit. Fjarlægja á ræsið og afmá ummerki ef hellirinn verður ekki talinn nothæfur eftir 30. apríl 2027.",
+    "action_needed": "Leyfið var veitt 3. nóvember 2026. Það byggir á jákvæðri umsögn fagráðs íshellaferða og jöklagangna, kynningu á fundi svæðisráðs suðursvæðis 5. október 2026 og burðarþolsmati verkfræðistofunnar EFLU. Í lok íshellatímabilsins, 30. apríl 2027, á að meta stöðu hellisins með Náttúruverndarstofnun. Nánari upplýsingar eru í <a href='https://www.vatnajokulsthjodgardur.is/frettir/timabundnar-framkvaemdir-vid-glithelli'>frétt Vatnajökulsþjóðgarðs</a>, þar sem vísað er í útgefið leyfi.",
+    "deadline": null,
+    "location": "Glithellir í Þröng við austanverðan Breiðamerkurjökul, Vatnajökulsþjóðgarði",
+    "project_is": "Íshellirinn Glithellir við Breiðamerkurjökul",
+    "case_refs": [],
+    "item_id": "vatnajokulsthjodgardur_timabundnar-framkvaemdir-vid-glithelli",
+    "source_id": "vatnajokulsthjodgardur",
+    "title": "Tímabundnar framkvæmdir við Glithelli",
+    "url": "https://www.vatnajokulsthjodgardur.is/frettir/timabundnar-framkvaemdir-vid-glithelli",
+    "date": "2026-12-08T17:10:49+0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "grindavik_XMWSMOao80ywR9SwTrdEcA1": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Umhverfismat",
+      "Skipulagsmál",
+      "Náttúruvernd"
+    ],
+    "headline_is": "Grindavík undirbýr kynningu umhverfisskýrslu um jarðhitanýtingu í Eldvörpum",
+    "dek_is": "Bæjarráð samþykkti hvernig umhverfisskýrsla fyrir Eldvörp verður kynnt almenningi.",
+    "summary_is": "Á 1730. fundi bæjarráðs Grindavíkur 8. desember 2026 voru lagðar fram hugmyndir að kynningu umhverfisskýrslu fyrir Eldvörp (mál nr. 2612011) og bæjarráð samþykkti fyrirkomulagið. Eldvörp eru gígaröð á Reykjanesskaga þar sem áformuð er jarðhitanýting. Umhverfisskýrslan tengist því skipulagsvinnu vegna orkuvinnslu á svæðinu.\n\nÍ fundargerðinni kemur hvorki fram efni skýrslunnar né tímasetning kynningarinnar. Aðrir dagskrárliðir fundarins, t.d. flóttaleiðaskilti, styrkbeiðnir, fasteignagjöld og umsögn um frumvarp um almannavarnir, snerta ekki náttúruvernd.",
+    "action_needed": "Umhverfisskýrsla fyrir Eldvörp verður kynnt samkvæmt fyrirkomulagi sem bæjarráð samþykkti. Tímasetning og frestir til athugasemda koma ekki fram í fundargerðinni. Fundargerðin: <a href='https://www.grindavik.is/fundargerdir/baejarrad-grindavikur/XMWSMOao80ywR9SwTrdEcA1'>Bæjarráð Grindavíkur – 1730. fundur</a>.",
+    "deadline": null,
+    "location": "Eldvörp, Reykjanesskaga (Grindavík)",
+    "project_is": "Jarðhitanýting í Eldvörpum",
+    "case_refs": [],
+    "item_id": "grindavik_XMWSMOao80ywR9SwTrdEcA1",
+    "source_id": "grindavik",
+    "title": "08.12.2026Bæjarráð Grindavíkur - 1730. fundur",
+    "url": "https://www.grindavik.is/fundargerdir/baejarrad-grindavikur/XMWSMOao80ywR9SwTrdEcA1",
+    "date": "08.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurnes",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "borgarbyggd_20105": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Frístundahús og gestahús við Sobbasel í Borgarbyggð án deiliskipulags",
+    "dek_is": "Byggingaráform samþykkt með fyrirvara um grenndarkynningu, enda er ekkert deiliskipulag til fyrir svæðið",
+    "summary_is": "Á 267. afgreiðslufundi byggingarfulltrúa Borgarbyggðar var sótt um leyfi fyrir 68 m² frístundahúsi og 24,6 m² gestahúsi úr timbri á steyptum undirstöðum við Sobbasel. Ekkert samþykkt deiliskipulag er til fyrir svæðið og því þarf að grenndarkynna erindið. Byggingaráform voru samþykkt með fyrirvara um jákvæða niðurstöðu grenndarkynningar.\n\nÖnnur mál á fundinum voru íbúðarhús við Fjóluklett og Kvíslhöfða, baðhús við Hvítárbrekkur og niðurrif íbúðarhúss frá 1924 og hesthúss í landi Stóru-Drageyrar. Samþykki Minjastofnunar lá fyrir vegna niðurrifsins. Þessi mál hafa lítil sjáanleg áhrif á náttúru.",
+    "action_needed": "Erindið um Sobbasel verður grenndarkynnt og byggingarheimild veitt eftir að niðurstaða hennar liggur fyrir. Fundargerðin er á <a href='https://borgarbyggd.is/fundargerdir/20105'>vef Borgarbyggðar</a>.",
+    "deadline": null,
+    "location": "Sobbasel, Borgarbyggð",
+    "project_is": "Frístundahús við Sobbasel",
+    "case_refs": [],
+    "item_id": "borgarbyggd_20105",
+    "source_id": "borgarbyggd",
+    "title": "Afgreiðslufundur byggingarfulltrúa - 267 - fundur 267",
+    "url": "https://borgarbyggd.is/fundargerdir/20105",
+    "date": "2026-12-08T13:00:00+00:00",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "borgarbyggd_20102": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Umhverfismat",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Skipulags- og matslýsing nýs aðalskipulags Borgarbyggðar 2027–2039 fer í kynningu",
+    "dek_is": "Endurskoðun aðalskipulags eftir sameiningu sveitarfélaga hefst. Á sama fundi voru afgreidd ferðaþjónustuáform á Hvítárbakka 7 og Efra-Nesi.",
+    "summary_is": "Skipulags- og byggingarnefnd Borgarbyggðar leggur til að sveitarstjórn samþykki að kynna skipulags- og matslýsingu, dags. 25.11.2026, fyrir <strong>Aðalskipulag Borgarbyggðar 2027–2039</strong> skv. 30. gr. skipulagslaga. Í lýsingunni eru helstu viðfangsefni, forsendur og áherslur sveitarstjórnar raktar, einkum þær sem varða ráðstöfun lands fyrir byggð og atvinnustarfsemi. Endurskoðunin nær til alls sveitarfélagsins, þar á meðal óbyggðra svæða.\n\nÁ fundinum lagði nefndin einnig til að auglýst yrði breyting á aðalskipulagi og nýtt deiliskipulag fyrir <strong>Hvítárbakka 7</strong>. Þar fjölgar heimiluðum gistirúmum úr 10 í 112 og við bætast tjaldsvæði, sex starfsmannahús og útisvæði með pottum og sánum. Nefndin frestaði afgreiðslu deiliskipulags fyrir 50 hvelfd gistitjöld á um 8,6 ha spildu í landi <strong>Efra-Ness</strong> þar til mat Vegagerðarinnar á umferðaraukningu á Kaðalstaðavegi liggur fyrir. Þá var mælt með samþykkt breytingar á deiliskipulagi Hálsabyggðar–Lambalækjarflatar og gefið út framkvæmdaleyfi fyrir jarðtæknirannsóknum vegna sjóvarnargarðs við íþróttasvæðið í Borgarnesi. Leyfið felur í sér tvo vegslóða, 27 og 23 m, út í fyrirhugaðan garð.",
+    "action_needed": "Skipulags- og matslýsing Aðalskipulags Borgarbyggðar 2027–2039 verður kynnt skv. 30. gr. skipulagslaga eftir afgreiðslu sveitarstjórnar. Þá gefst kostur á athugasemdum. Tillögur um Hvítárbakka 7 verða auglýstar skv. 31. og 41. gr. skipulagslaga að lokinni athugun Skipulagsstofnunar. Næsti fundur nefndarinnar er 8. janúar 2027. Fundargerðin er á <a href='https://borgarbyggd.is/fundargerdir/20102'>vef Borgarbyggðar</a>.",
+    "deadline": null,
+    "location": "Borgarbyggð",
+    "project_is": "Aðalskipulag Borgarbyggðar 2027–2039",
+    "case_refs": [],
+    "item_id": "borgarbyggd_20102",
+    "source_id": "borgarbyggd",
+    "title": "Skipulags- og byggingarnefnd Borgarbyggðar - 5 - fundur 5",
+    "url": "https://borgarbyggd.is/fundargerdir/20102",
+    "date": "2026-12-04T08:30:00+00:00",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "borgarbyggd_20103": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Vindorka",
+      "Orkuframkvæmdir",
+      "Umhverfismat"
+    ],
+    "headline_is": "Borgarbyggð sendir umsögn um vindorkukostinn Alviðru í 6. áfanga rammaáætlunar",
+    "dek_is": "Sveitarstjórn tók undir bókun byggðarráðs og fól sveitarstjóra að skila umsögninni í Samráðsgátt.",
+    "summary_is": "Á 6. fundi sveitarstjórnar Borgarbyggðar 12. nóvember 2026 var fjallað um tillögu verkefnisstjórnar rammaáætlunar um sjö vindorkuhugmyndir. Fyrir fundinum lá umsögn sveitarfélagsins um vindorkukostinn Alviðru. Samþykkt var samhljóða að taka undir bókun byggðarráðs og fela sveitarstjóra að leggja umsögnina fram í Samráðsgátt í nafni sveitarstjórnar. Efni umsagnarinnar er ekki rakið í fundargerðinni.\n\nÖnnur mál á fundinum, t.d. fjárhagsáætlun 2027, gjaldskrár og velferðarmál, snerta ekki náttúru.",
+    "action_needed": "Umsögnin verður lögð fram í Samráðsgátt í tengslum við 6. áfanga rammaáætlunar. Gögn málsins: <a href='https://borgarbyggd.oneportal.is/meetingsearch/displaydocument.aspx?itemid=NZsbNIJsbkiVoJvCDgzPAA&meetingid=YDQfe1dkH0mCTRHN_1Ni2g1&filename=Umsögn Alviðra - samráðsgátt.docx&cc=Document'>Umsögn Borgarbyggðar um Alviðru</a>, <a href='https://borgarbyggd.oneportal.is/meetingsearch/displaydocument.aspx?itemid=KzK73_5mUOhuZTp3fDL2g&meetingid=YDQfe1dkH0mCTRHN_1Ni2g1&filename=Skýrsla - Tillaga verkefnisstjórnar.pdf&cc=Document'>Tillaga verkefnisstjórnar</a> og <a href='https://borgarbyggd.oneportal.is/meetingsearch/displaydocument.aspx?itemid=3F0JoGe2U67n4G5KKsoOw&meetingid=YDQfe1dkH0mCTRHN_1Ni2g1&filename=Fylgiskjal 8. Umhverfismatsskýrsla RÁ6 7 vindorkuhugmyndir.pdf&cc=Document'>Umhverfismatsskýrsla RÁ6 um 7 vindorkuhugmyndir</a>.",
+    "deadline": null,
+    "location": "Borgarbyggð",
+    "project_is": "Alviðra",
+    "case_refs": [],
+    "item_id": "borgarbyggd_20103",
+    "source_id": "borgarbyggd",
+    "title": "Sveitarstjórn Borgarbyggðar - 6 - fundur 6",
+    "url": "https://borgarbyggd.is/fundargerdir/20103",
+    "date": "2026-11-12T16:00:00+00:00",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "fjallabyggd_2041": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Fuglalíf"
+    ],
+    "headline_is": "Bæjarstjórn Fjallabyggðar samþykkir breytingar á aðal- og deiliskipulagi Leirutanga á Siglufirði",
+    "dek_is": "Bæjarstjórn hefur samþykkt báðar skipulagsbreytingarnar á Leirutanga, ásamt svörum við athugasemdum.",
+    "summary_is": "Bæjarstjórn Fjallabyggðar samþykkti 3. desember 2026 samhljóða breytingu á aðalskipulagi (mál 2604033) og breytingu á deiliskipulagi (mál 2107019) á Leirutanga á Siglufirði. Skipulags- og umhverfisnefnd hafði áður samþykkt drög að svörum við athugasemdum sem bárust á auglýsingartíma. Leirutangi er strandsvæði með leirum sem er þekkt fuglasvæði. Í fundargerðinni kemur ekki fram hvað felst í breytingunum.\n\nAðrir liðir fundarins snúa að fjárhagsáætlun, gjaldskrám, kaupum á golfskála í Grafargerði og óverulegri breytingu á aðalskipulagi vegna Aðalgötu 15 í þéttbýli. Þeir varða ekki náttúru.",
+    "action_needed": "Breytingin á aðalskipulagi var samþykkt skv. 31. og 32. gr. skipulagslaga nr. 123/2010 og er næst send Skipulagsstofnun til staðfestingar. Breytingin á deiliskipulagi var samþykkt skv. 41. og 42. gr. sömu laga og tekur gildi þegar hún hefur verið auglýst í B-deild Stjórnartíðinda. <a href='https://www.fjallabyggd.is/is/stjornsysla/stjornskipulag/fundargerdir/baejarstjorn-fjallabyggdar/2041'>Fundargerð bæjarstjórnar, 278. fundur</a>.",
+    "deadline": null,
+    "location": "Leirutangi, Siglufirði, Fjallabyggð",
+    "project_is": "Skipulag Leirutanga á Siglufirði",
+    "case_refs": [],
+    "item_id": "fjallabyggd_2041",
+    "source_id": "fjallabyggd",
+    "title": "03.12.2026 - Bæjarstjórn Fjallabyggðar",
+    "url": "https://www.fjallabyggd.is/is/stjornsysla/stjornskipulag/fundargerdir/baejarstjorn-fjallabyggdar/2041",
+    "date": "03.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
   }
 }

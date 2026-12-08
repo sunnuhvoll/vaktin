@@ -3,12 +3,12 @@
   "source_name": "Vaktin",
   "source_url": "https://vaktin.logverndarsjodur.org/sunn/",
   "feed_url": "https://vaktin.logverndarsjodur.org/sunn/mal.json",
-  "updated_at": "2026-12-08T02:28",
-  "updated_text": "08.12.2026 kl. 02:28",
-  "fetched_at": "2026-12-08T02:28:15+00:00",
+  "updated_at": "2026-12-08T23:44",
+  "updated_text": "08.12.2026 kl. 23:44",
+  "fetched_at": "2026-12-08T23:44:22+00:00",
   "active_since": "2026-11-01",
-  "case_count": 68,
-  "document_count": 91,
+  "case_count": 69,
+  "document_count": 93,
   "issues": [
     {
       "id": "skipgatt_5739",
@@ -1021,6 +1021,40 @@
       ]
     },
     {
+      "id": "skipgatt_5752",
+      "title": "Framkvæmdaleyfi fyrir útivistarstígum í Klettaborgum á Akureyri",
+      "url": "https://www.skipulagsgatt.is/issues/2026/1397/",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skipgatt_5752",
+      "date": "2026-12-08",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Skipulagsgátt",
+      "latest_date": "2026-12-08",
+      "dek": "Akureyrarbær hyggst leggja göngu- og hjólastíga í Klettaborgum. Umsagnarfrestur er til 5. janúar 2027.",
+      "summary": "Akureyrarbær hefur sett í Skipulagsgátt mál um nýtt framkvæmdaleyfi fyrir útivistarslóðum í Klettaborgum. Málið er merkt göngu- og hjólastígum og bærinn sjálfur er framkvæmdaraðili. Í skráningunni stendur að málið sé á fasanum „Ákvörðun Skipulagsstofnunar“. Engar nánari upplýsingar koma fram um umfang, legu stíganna eða áhrif á gróður og landslag. Stígagerð á útivistarsvæði utan þéttrar byggðar getur raskað gróðri og jarðvegi og aukið umferð um svæðið.",
+      "action": "Umsagnarfrestur í Skipulagsgátt er til 5. janúar 2027 (mál nr. 1397/2026, málsnúmer sveitarfélagsins 2025030964). Gögn málsins eru á síðu málsins í Skipulagsgátt.",
+      "categories": [
+        "skipulagsmál",
+        "ferðaþjónusta"
+      ],
+      "category_labels": [
+        "Skipulagsmál",
+        "Ferðaþjónusta"
+      ],
+      "place": "Klettaborgir, Akureyri",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "skipulagsgatt"
+      ],
+      "source_url": "https://www.skipulagsgatt.is",
+      "source_title": "[1397/2026] Klettaborgir útivistarslóðar - framkvæmdaleyfi",
+      "deadline": "2027-01-05",
+      "deadline_text": "05.01.2027",
+      "related": []
+    },
+    {
       "id": "skipgatt_5744",
       "title": "Lóðir við Reynihlíð stækka inn á óbyggt land við læk og göngubrú kemur í Lónsbakka",
       "url": "https://www.skipulagsgatt.is/issues/2026/1389/",
@@ -1325,6 +1359,54 @@
       "deadline": null,
       "deadline_text": "",
       "related": []
+    },
+    {
+      "id": "fjallabyggd_2041",
+      "title": "Bæjarstjórn Fjallabyggðar samþykkir breytingar á aðal- og deiliskipulagi Leirutanga á Siglufirði",
+      "url": "https://www.fjallabyggd.is/is/stjornsysla/stjornskipulag/fundargerdir/baejarstjorn-fjallabyggdar/2041",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#fjallabyggd_2041",
+      "date": "2026-12-03",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Fjallabyggð",
+      "latest_date": "2026-12-03",
+      "dek": "Bæjarstjórn hefur samþykkt báðar skipulagsbreytingarnar á Leirutanga, ásamt svörum við athugasemdum.",
+      "summary": "Bæjarstjórn Fjallabyggðar samþykkti 3. desember 2026 samhljóða breytingu á aðalskipulagi (mál 2604033) og breytingu á deiliskipulagi (mál 2107019) á Leirutanga á Siglufirði. Skipulags- og umhverfisnefnd hafði áður samþykkt drög að svörum við athugasemdum sem bárust á auglýsingartíma. Leirutangi er strandsvæði með leirum sem er þekkt fuglasvæði. Í fundargerðinni kemur ekki fram hvað felst í breytingunum. Aðrir liðir fundarins snúa að fjárhagsáætlun, gjaldskrám, kaupum á golfskála í Grafargerði og óverulegri breytingu á aðalskipulagi vegna Aðalgötu 15 í þéttbýli. Þeir varða ekki náttúru.",
+      "action": "Breytingin á aðalskipulagi var samþykkt skv. 31. og 32. gr. skipulagslaga nr. 123/2010 og er næst send Skipulagsstofnun til staðfestingar. Breytingin á deiliskipulagi var samþykkt skv. 41. og 42. gr. sömu laga og tekur gildi þegar hún hefur verið auglýst í B-deild Stjórnartíðinda. Fundargerð bæjarstjórnar, 278. fundur.",
+      "categories": [
+        "skipulagsmál",
+        "fuglalíf",
+        "ferðaþjónusta"
+      ],
+      "category_labels": [
+        "Skipulagsmál",
+        "Fuglalíf",
+        "Ferðaþjónusta"
+      ],
+      "place": "Leirutangi, Siglufirði, Fjallabyggð",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "fjallabyggd",
+        "logbirtingablad"
+      ],
+      "source_url": "https://www.fjallabyggd.is",
+      "source_title": "03.12.2026 - Bæjarstjórn Fjallabyggðar",
+      "deadline": null,
+      "deadline_text": "",
+      "related": [
+        {
+          "id": "lbl_2026_149_20260820018A",
+          "title": "Breyting á aðalskipulagi og endurskoðun deiliskipulags Leirutanga á Siglufirði",
+          "url": "https://files.logbirtingablad.is/adverts/issues/2026/lbl-149-2026.pdf",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#lbl_2026_149_20260820018A",
+          "date": "2026-11-17",
+          "severity": "monitor",
+          "severity_label": "Til eftirlits",
+          "source_name": "Lögbirtingablaðið"
+        }
+      ]
     },
     {
       "id": "tjorneshreppur_1588",
@@ -2112,42 +2194,6 @@
       ],
       "source_url": "https://logbirtingablad.is",
       "source_title": "Lbl. 130/2026: Auglýsing um skipulag - Dalvíkurbyggð",
-      "deadline": null,
-      "deadline_text": "",
-      "related": []
-    },
-    {
-      "id": "lbl_2026_149_20260820018A",
-      "title": "Breyting á aðalskipulagi og endurskoðun deiliskipulags Leirutanga á Siglufirði",
-      "url": "https://files.logbirtingablad.is/adverts/issues/2026/lbl-149-2026.pdf",
-      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#lbl_2026_149_20260820018A",
-      "date": "2026-11-17",
-      "severity": "monitor",
-      "severity_label": "Til eftirlits",
-      "source_name": "Lögbirtingablaðið",
-      "latest_date": "2026-11-17",
-      "dek": "Áform eru um létta athafna- og hafnarstarfsemi á norðausturhluta tangans ásamt ferðaþjónustu og útivist.",
-      "summary": "Bæjarstjórn Fjallabyggðar samþykkti 21. maí 2026 að auglýsa tillögu að breytingu á Aðalskipulagi Fjallabyggðar 2020–2032 og heildarendurskoðun deiliskipulags Leirutanga á Siglufirði. Endurskoðunin á að búa betur um þá starfsemi sem fyrir er á tanganum og kanna möguleika á uppbyggingu léttrar athafna- og hafnarstarfsemi á norðausturhluta hans.",
-      "action": "Athugasemdafrestur var frá 20. ágúst til og með 1. október 2026 og er liðinn. Aðeins var tekið við athugasemdum rafrænt í gegnum Skipulagsgátt. Tillögurnar eru í Skipulagsgátt: aðalskipulagsbreyting (266/2026) og deiliskipulagsbreyting (267/2026). Auglýsingin birtist í Lögbirtingablaði 149/2026. Nánari upplýsingar fást á netfanginu taeknideild@fjallabyggd.is eða hjá skipulagsfulltrúa í síma 464-9100.",
-      "categories": [
-        "skipulagsmál",
-        "ferðaþjónusta",
-        "fuglalíf"
-      ],
-      "category_labels": [
-        "Skipulagsmál",
-        "Ferðaþjónusta",
-        "Fuglalíf"
-      ],
-      "place": "Leirutangi, Siglufirði, Fjallabyggð",
-      "region": [
-        "nordurland"
-      ],
-      "source_ids": [
-        "logbirtingablad"
-      ],
-      "source_url": "https://logbirtingablad.is",
-      "source_title": "Lbl. 149/2026: Auglýsing um skipulag - Fjallabyggð",
       "deadline": null,
       "deadline_text": "",
       "related": []
