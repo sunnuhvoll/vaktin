@@ -3,12 +3,12 @@
   "source_name": "Vaktin",
   "source_url": "https://vaktin.logverndarsjodur.org/sunn/",
   "feed_url": "https://vaktin.logverndarsjodur.org/sunn/mal.json",
-  "updated_at": "2026-12-07T08:45",
-  "updated_text": "07.12.2026 kl. 08:45",
-  "fetched_at": "2026-12-07T08:45:06+00:00",
+  "updated_at": "2026-12-08T02:28",
+  "updated_text": "08.12.2026 kl. 02:28",
+  "fetched_at": "2026-12-08T02:28:15+00:00",
   "active_since": "2026-11-01",
-  "case_count": 64,
-  "document_count": 87,
+  "case_count": 68,
+  "document_count": 91,
   "issues": [
     {
       "id": "skipgatt_5739",
@@ -1021,6 +1021,40 @@
       ]
     },
     {
+      "id": "skipgatt_5744",
+      "title": "Lóðir við Reynihlíð stækka inn á óbyggt land við læk og göngubrú kemur í Lónsbakka",
+      "url": "https://www.skipulagsgatt.is/issues/2026/1389/",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skipgatt_5744",
+      "date": "2026-12-07",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Skipulagsgátt",
+      "latest_date": "2026-12-07",
+      "dek": "Lóðir við Reynihlíð 2–12 dýpka um 3 m inn á óbyggða ræmu meðfram lækjarfarvegi. Athugasemdafrestur er til 6. janúar 2027.",
+      "summary": "Hörgársveit grenndarkynnir óverulega breytingu á deiliskipulagi Lónsbakka. Samkvæmt henni dýpka lóðir við Reynihlíð 2–12 um 3 m til norðurs inn á óbyggt land meðfram lækjarfarveginum og lóð nr. 12 breikkar um 3 m til vesturs. Auk þess verður heimilt að reisa göngubrú yfir lækinn milli Reynihlíðar og Skógarhlíðar sem tengir saman göngustíga beggja vegna hans. Breytingin er innan íbúðarsvæðis en minnkar óbyggða græna ræmu við lækinn og felur í sér mannvirki yfir lækjarfarveginn. Að öðru leyti gildir áfram deiliskipulag Lónsbakka frá 12. desember 2017 með síðari breytingum.",
+      "action": "Kynningartími er frá 10. desember 2026 til og með 6. janúar 2027. Athugasemdum má skila í gegnum Skipulagsgátt, mál 1389/2026 eða skriflega til skipulags- og byggingarfulltrúa á netfangið sbe@sbe.is eigi síðar en 6. janúar 2027. Sveitarstjórn samþykkti grenndarkynninguna 30. nóvember 2026 skv. 2. mgr. 43. gr. skipulagslaga nr. 123/2010.",
+      "categories": [
+        "skipulagsmál",
+        "vatnsvernd"
+      ],
+      "category_labels": [
+        "Skipulagsmál",
+        "Vatnsvernd"
+      ],
+      "place": "Lónsbakki, Hörgársveit",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "skipulagsgatt"
+      ],
+      "source_url": "https://www.skipulagsgatt.is",
+      "source_title": "[1389/2026] Reynihlíð 2–12 – breyting á deiliskipulagi Lónsbakka",
+      "deadline": "2027-01-06",
+      "deadline_text": "06.01.2027",
+      "related": []
+    },
+    {
       "id": "lbl_2026_223_20261202013A",
       "title": "Deiliskipulag Byggðasafnsins í Glaumbæ og stækkun ferðaþjónustusvæðis AF-5",
       "url": "https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf",
@@ -1120,6 +1154,110 @@
       "source_title": "Lbl. 225/2026: Auglýsing um skipulag - Þingeyjarsveit",
       "deadline": "2027-01-15",
       "deadline_text": "15.01.2027",
+      "related": []
+    },
+    {
+      "id": "husavik_2188",
+      "title": "Hafnasjóður Norðurþings heimilar Kaldvík aukna sjótöku við Kópasker",
+      "url": "https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/stjorn-hafnasjods-nordurthings/2188",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#husavik_2188",
+      "date": "2026-12-07",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Norðurþing (Húsavík)",
+      "latest_date": "2026-12-07",
+      "dek": "Kaldvík fær að auka sjótöku fyrir eldisstöð sína á Kópaskeri á sama stað og áður hefur verið heimilt.",
+      "summary": "Kaldvík sendi stjórn Hafnasjóðs Norðurþings erindi um aukna sjótöku við Kópasker. Stjórnin heimilaði á fundi sínum 7. desember 2026 að fyrirtækið ynni að aukinni sjótöku á sama stað og hún hefur verið heimil, í samráði við skipulags- og byggingarfulltrúa. Aukin sjótaka bendir til aukinnar starfsemi í landeldi fyrirtækisins á Kópaskeri, en í fundargerðinni kemur ekki fram hversu mikil aukningin er. Aðrir dagskrárliðir fundarins, gjaldskrá, fjárhagsáætlun, komur skemmtiferðaskipa og mál Hafnasambandsins, snerta ekki náttúru.",
+      "action": "Stjórn Hafnasjóðs Norðurþings heimilaði aukna sjótöku (mál nr. 202612018) og á framkvæmdin að fara fram í samráði við skipulags- og byggingarfulltrúa Norðurþings. Fundargerðin er á vef Norðurþings. Þar koma hvorki fram frestir né frekari gögn um umfang sjótökunnar.",
+      "categories": [
+        "fiskeldi og sjávarútvegur"
+      ],
+      "category_labels": [
+        "Fiskeldi og sjávarútvegur"
+      ],
+      "place": "Kópasker, Norðurþing",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "husavik"
+      ],
+      "source_url": "https://www.nordurthing.is",
+      "source_title": "Stjórn Hafnasjóðs Norðurþings48. fundur - 07.12.2026",
+      "deadline": null,
+      "deadline_text": "",
+      "related": []
+    },
+    {
+      "id": "eyjafjardarsveit_3123",
+      "title": "Efnistaka við árbakka framlengd og brú yfir Djúpadalsá til umfjöllunar í Eyjafjarðarsveit",
+      "url": "https://www.esveit.is/eyjafjardarsveit/stjornsysla/skjol-og-utgefid-efni/fundargerdir/skipulagsnefnd/3123",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#eyjafjardarsveit_3123",
+      "date": "2026-12-07",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Eyjafjarðarsveit",
+      "latest_date": "2026-12-07",
+      "dek": "Leyfi til efnistöku við árbakka verði framlengd út 2027. Afgreiðslu leyfis fyrir brú neðan stíflu Djúpadalsvirkjunar 2 er frestað.",
+      "summary": "Skipulagsnefnd Eyjafjarðarsveitar leggur til við sveitarstjórn að útgefin framkvæmdaleyfi fyrir efnistöku við árbakka í sveitarfélaginu verði framlengd út árið 2027 vegna vinnu við skipulag. Í fundargerðinni kemur ekki fram hvaða ár eða námur þetta á við né hversu mikið efni er tekið. Nefndin fjallaði einnig um umsókn um framkvæmdaleyfi fyrir 6,5 m brú yfir Djúpadalsá neðan stíflu Djúpadalsvirkjunar 2 og lagfæringu aðkomuvegar. Nefndin leggur til að afgreiðslu verði frestað þar sem breyta þarf deiliskipulagi virkjunarinnar. Áður en málið verður tekið fyrir að nýju þurfa meðal annars að liggja fyrir samþykki landeigenda og Fallorku, burðarþolshönnun og mat á flóðarennsli. Leitað verður umsagnar Minjastofnunar og eftir atvikum Fiskistofu. Aðrir liðir fundarins varða íbúðarlóðir í Vaðlaheiði (ÍB36) og verslunar- og þjónustuhús í Hrafnagilshverfi.",
+      "action": "Tillögur skipulagsnefndar fara til afgreiðslu í sveitarstjórn. Afgreiðslu umsóknar um brú yfir Djúpadalsá (mál E2609043) er frestað þar til breyting á deiliskipulagi Djúpadalsvirkjunar 2 og tilskilin gögn liggja fyrir. Tillaga um framlengingu efnistökuleyfa er mál E2612001. Fundargerðin: 461. fundur skipulagsnefndar.",
+      "categories": [
+        "skipulagsmál",
+        "vatnsvernd",
+        "vegagerð"
+      ],
+      "category_labels": [
+        "Skipulagsmál",
+        "Vatnsvernd",
+        "Vegagerð"
+      ],
+      "place": "Eyjafjarðarsveit",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "eyjafjardarsveit"
+      ],
+      "source_url": "https://www.esveit.is",
+      "source_title": "Skipulagsnefnd - 461. fundur - 07.12.2026",
+      "deadline": null,
+      "deadline_text": "",
+      "related": []
+    },
+    {
+      "id": "thingeyjarsveit_141",
+      "title": "Samningur um landgræðslusvæði í Bárðardal til endurnýjunar hjá Þingeyjarsveit",
+      "url": "https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/atvinnu-og-nyskopunarnefnd-thingeyjarsveit/141",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#thingeyjarsveit_141",
+      "date": "2026-12-07",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Þingeyjarsveit",
+      "latest_date": "2026-12-07",
+      "dek": "Land og skógur óskar eftir að endurnýja samning um landgræðslu á þremur jörðum í Bárðardal. Málinu var frestað til næsta fundar.",
+      "summary": "Atvinnu- og nýsköpunarnefnd Þingeyjarsveitar tók fyrir erindi frá Landi og skógi um endurnýjun samnings um landgræðslusvæði í landi Jarlsstaða, Hrappsstaða og Arnarstaða í Bárðardal. Nefndin fól sveitarstjóra að afla frekari upplýsinga um stöðu samningsins. Á sama fundi var samþykkt að auglýsa jörðina Hrappsstaði, sem er í eigu sveitarfélagsins, til sölu. Hrappsstaðir eru ein þeirra jarða sem landgræðslusamningurinn tekur til. Einnig var umsagnarbeiðni Alþingis um Náttúru- og innviðagjald lögð fram til kynningar, en stjórn SSNE hafði þegar sent inn umsögn. Þá kynnti GeoSilica áform um að vinna kísil úr jarðhitavökva í fjölnýtingarhúsi Landsvirkjunar á Þeistareykjum og stefnir fyrirtækið að því að hefja framleiðslu árið 2027. Nefndin samþykkti einnig Atvinnustefnu Þingeyjarsveitar 2027–2035 og vísaði henni til sveitarstjórnar.",
+      "action": "Erindi Lands og skógar um landgræðslusamninginn verður tekið aftur fyrir á næsta fundi atvinnu- og nýsköpunarnefndar (málsnr. 2612002). Hrappsstaðir verða auglýstir til sölu hjá Fasteignasölunni Byggð á Akureyri (málsnr. 2612004). Umsagnarfrestur um 328. mál á Alþingi (Náttúru- og innviðagjald) rann út 3. desember. Atvinnustefna Þingeyjarsveitar 2027–2035 fer til afgreiðslu í sveitarstjórn. Fundargerð 32. fundar.",
+      "categories": [
+        "skógrækt",
+        "ferðaþjónusta",
+        "orkuframkvæmdir"
+      ],
+      "category_labels": [
+        "Skógrækt",
+        "Ferðaþjónusta",
+        "Orkuframkvæmdir"
+      ],
+      "place": "Bárðardalur, Þingeyjarsveit",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "thingeyjarsveit"
+      ],
+      "source_url": "https://www.thingeyjarsveit.is",
+      "source_title": "32. fundur",
+      "deadline": null,
+      "deadline_text": "",
       "related": []
     },
     {

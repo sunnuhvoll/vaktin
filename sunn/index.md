@@ -5,11 +5,11 @@ title: SUNN
 
 <h1>SUNN — Samtök um náttúruvernd á Norðurlandi</h1>
 
-<p><em>Síðast uppfært: 07.12.2026 kl. 08:45</em></p>
+<p><em>Síðast uppfært: 08.12.2026 kl. 02:28</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong>.</p>
 
-<p>Fjöldi virkra mála: <strong>64</strong> (87 skjöl)</p>
+<p>Fjöldi virkra mála: <strong>68</strong> (91 skjal)</p>
 
 <div class="severity-section" data-severity="critical">
 <h2>Aðkallandi mál <span class="group-count">7</span></h2>
@@ -277,7 +277,7 @@ Einnig var lagt fram minnisblað Vegagerðarinnar um stækkun Sauðárkrókshafn
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">44</span></h2>
+<h2>Til eftirlits <span class="group-count">48</span></h2>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
@@ -291,6 +291,18 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 <li id="horgarsveit_skipulagsnefnd-fundur-nr-128" data-severity="monitor"><span class="related-date">26.12.2026</span> <a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/skipulagsnefnd-1/skipulagsnefnd-fundur-nr-128">Fyrirspurn um færanlega malbikunarstöð á iðnaðarsvæði Skúta í Hörgársveit</a> <span class="related-meta">Hörgársveit · Til eftirlits</span></li>
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="skipgatt_5744" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-12-07" data-category="skipulagsmál;vatnsvernd" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">07.12.2026</span></p>
+<h3><a href="https://www.skipulagsgatt.is/issues/2026/1389/">Lóðir við Reynihlíð stækka inn á óbyggt land við læk og göngubrú kemur í Lónsbakka</a></h3>
+<p class="source-title">[1389/2026] Reynihlíð 2–12 – breyting á deiliskipulagi Lónsbakka</p>
+<p class="dek">Lóðir við Reynihlíð 2–12 dýpka um 3 m inn á óbyggða ræmu meðfram lækjarfarvegi. Athugasemdafrestur er til 6. janúar 2027.</p>
+<p class="deadline" data-deadline="2027-01-06"><strong>Frestur:</strong> <span class="deadline-date">06.01.2027</span></p>
+<p class="summary">Hörgársveit grenndarkynnir óverulega breytingu á deiliskipulagi Lónsbakka. Samkvæmt henni dýpka lóðir við Reynihlíð 2–12 um 3 m til norðurs inn á óbyggt land meðfram lækjarfarveginum og lóð nr. 12 breikkar um 3 m til vesturs. Auk þess verður heimilt að reisa göngubrú yfir lækinn milli Reynihlíðar og Skógarhlíðar sem tengir saman göngustíga beggja vegna hans.
+
+Breytingin er innan íbúðarsvæðis en minnkar óbyggða græna ræmu við lækinn og felur í sér mannvirki yfir lækjarfarveginn. Að öðru leyti gildir áfram deiliskipulag Lónsbakka frá 12. desember 2017 með síðari breytingum.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Kynningartími er frá 10. desember 2026 til og með 6. janúar 2027. Athugasemdum má skila í gegnum <a href="https://www.skipulagsgatt.is/issues/2026/1389/" target="_blank" rel="noopener noreferrer">Skipulagsgátt, mál 1389/2026</a> eða skriflega til skipulags- og byggingarfulltrúa á netfangið sbe@sbe.is eigi síðar en 6. janúar 2027. Sveitarstjórn samþykkti grenndarkynninguna 30. nóvember 2026 skv. 2. mgr. 43. gr. skipulagslaga nr. 123/2010.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Lónsbakki, Hörgársveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="lbl_2026_223_20261202013A" data-region="nordurland" data-source="logbirtingablad" data-date="2026-12-07" data-category="skipulagsmál;ferðaþjónusta;vegagerð" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">07.12.2026</span></p>
@@ -325,6 +337,38 @@ Samhliða hefur verið auglýst skipulagslýsing fyrir breytingu á aðalskipula
 Í auglýsingunni segir að framkvæmdirnar verði afturkræfar og krefjist ekki mikillar varanlegrar uppbyggingar. Svæðið liggur að Fnjóská og nær framkvæmdin því að árbakkanum.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Frestur til athugasemda er til 15. janúar 2027. Tillagan er aðgengileg í Skipulagsgátt, mál nr. 522/2026, og þar skal athugasemdum skilað. Auglýsingin birtist í <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-225-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaðinu nr. 225/2026</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Laxárstöð við Fnjóská, Þingeyjarsveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="husavik_2188" data-region="nordurland" data-source="husavik" data-date="2026-12-07" data-category="fiskeldi og sjávarútvegur" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">07.12.2026</span></p>
+<h3><a href="https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/stjorn-hafnasjods-nordurthings/2188">Hafnasjóður Norðurþings heimilar Kaldvík aukna sjótöku við Kópasker</a></h3>
+<p class="source-title">Stjórn Hafnasjóðs Norðurþings48. fundur - 07.12.2026</p>
+<p class="dek">Kaldvík fær að auka sjótöku fyrir eldisstöð sína á Kópaskeri á sama stað og áður hefur verið heimilt.</p>
+<p class="summary">Kaldvík sendi stjórn Hafnasjóðs Norðurþings erindi um aukna sjótöku við Kópasker. Stjórnin heimilaði á fundi sínum 7. desember 2026 að fyrirtækið ynni að aukinni sjótöku á sama stað og hún hefur verið heimil, í samráði við skipulags- og byggingarfulltrúa. Aukin sjótaka bendir til aukinnar starfsemi í landeldi fyrirtækisins á Kópaskeri, en í fundargerðinni kemur ekki fram hversu mikil aukningin er.
+Aðrir dagskrárliðir fundarins, gjaldskrá, fjárhagsáætlun, komur skemmtiferðaskipa og mál Hafnasambandsins, snerta ekki náttúru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Stjórn Hafnasjóðs Norðurþings heimilaði aukna sjótöku (mál nr. 202612018) og á framkvæmdin að fara fram í samráði við skipulags- og byggingarfulltrúa Norðurþings. Fundargerðin er á <a href="https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/stjorn-hafnasjods-nordurthings/2188" target="_blank" rel="noopener noreferrer">vef Norðurþings</a>. Þar koma hvorki fram frestir né frekari gögn um umfang sjótökunnar.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Fiskeldi og sjávarútvegur</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.nordurthing.is">Norðurþing (Húsavík)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Kópasker, Norðurþing</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="eyjafjardarsveit_3123" data-region="nordurland" data-source="eyjafjardarsveit" data-date="2026-12-07" data-category="skipulagsmál;vatnsvernd;vegagerð" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">07.12.2026</span></p>
+<h3><a href="https://www.esveit.is/eyjafjardarsveit/stjornsysla/skjol-og-utgefid-efni/fundargerdir/skipulagsnefnd/3123">Efnistaka við árbakka framlengd og brú yfir Djúpadalsá til umfjöllunar í Eyjafjarðarsveit</a></h3>
+<p class="source-title">Skipulagsnefnd - 461. fundur - 07.12.2026</p>
+<p class="dek">Leyfi til efnistöku við árbakka verði framlengd út 2027. Afgreiðslu leyfis fyrir brú neðan stíflu Djúpadalsvirkjunar 2 er frestað.</p>
+<p class="summary">Skipulagsnefnd Eyjafjarðarsveitar leggur til við sveitarstjórn að útgefin framkvæmdaleyfi fyrir efnistöku við árbakka í sveitarfélaginu verði framlengd út árið 2027 vegna vinnu við skipulag. Í fundargerðinni kemur ekki fram hvaða ár eða námur þetta á við né hversu mikið efni er tekið.
+
+Nefndin fjallaði einnig um umsókn um framkvæmdaleyfi fyrir 6,5 m brú yfir Djúpadalsá neðan stíflu Djúpadalsvirkjunar 2 og lagfæringu aðkomuvegar. Nefndin leggur til að afgreiðslu verði frestað þar sem breyta þarf deiliskipulagi virkjunarinnar. Áður en málið verður tekið fyrir að nýju þurfa meðal annars að liggja fyrir samþykki landeigenda og Fallorku, burðarþolshönnun og mat á flóðarennsli. Leitað verður umsagnar Minjastofnunar og eftir atvikum Fiskistofu. Aðrir liðir fundarins varða íbúðarlóðir í Vaðlaheiði (ÍB36) og verslunar- og þjónustuhús í Hrafnagilshverfi.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Tillögur skipulagsnefndar fara til afgreiðslu í sveitarstjórn. Afgreiðslu umsóknar um brú yfir Djúpadalsá (mál E2609043) er frestað þar til breyting á deiliskipulagi Djúpadalsvirkjunar 2 og tilskilin gögn liggja fyrir. Tillaga um framlengingu efnistökuleyfa er mál E2612001. Fundargerðin: <a href="https://www.esveit.is/eyjafjardarsveit/stjornsysla/skjol-og-utgefid-efni/fundargerdir/skipulagsnefnd/3123" target="_blank" rel="noopener noreferrer">461. fundur skipulagsnefndar</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Vatnsvernd, Vegagerð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.esveit.is">Eyjafjarðarsveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Eyjafjarðarsveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="thingeyjarsveit_141" data-region="nordurland" data-source="thingeyjarsveit" data-date="2026-12-07" data-category="skógrækt;ferðaþjónusta;orkuframkvæmdir" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">07.12.2026</span></p>
+<h3><a href="https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/atvinnu-og-nyskopunarnefnd-thingeyjarsveit/141">Samningur um landgræðslusvæði í Bárðardal til endurnýjunar hjá Þingeyjarsveit</a></h3>
+<p class="source-title">32. fundur</p>
+<p class="dek">Land og skógur óskar eftir að endurnýja samning um landgræðslu á þremur jörðum í Bárðardal. Málinu var frestað til næsta fundar.</p>
+<p class="summary">Atvinnu- og nýsköpunarnefnd Þingeyjarsveitar tók fyrir erindi frá Landi og skógi um endurnýjun samnings um landgræðslusvæði í landi Jarlsstaða, Hrappsstaða og Arnarstaða í Bárðardal. Nefndin fól sveitarstjóra að afla frekari upplýsinga um stöðu samningsins. Á sama fundi var samþykkt að auglýsa jörðina Hrappsstaði, sem er í eigu sveitarfélagsins, til sölu. Hrappsstaðir eru ein þeirra jarða sem landgræðslusamningurinn tekur til.
+
+Einnig var umsagnarbeiðni Alþingis um <em>Náttúru- og innviðagjald</em> lögð fram til kynningar, en stjórn SSNE hafði þegar sent inn umsögn. Þá kynnti GeoSilica áform um að vinna kísil úr jarðhitavökva í fjölnýtingarhúsi Landsvirkjunar á Þeistareykjum og stefnir fyrirtækið að því að hefja framleiðslu árið 2027. Nefndin samþykkti einnig Atvinnustefnu Þingeyjarsveitar 2027–2035 og vísaði henni til sveitarstjórnar.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Erindi Lands og skógar um landgræðslusamninginn verður tekið aftur fyrir á næsta fundi atvinnu- og nýsköpunarnefndar (málsnr. 2612002). Hrappsstaðir verða auglýstir til sölu hjá Fasteignasölunni Byggð á Akureyri (málsnr. 2612004). Umsagnarfrestur um 328. mál á Alþingi (Náttúru- og innviðagjald) rann út 3. desember. Atvinnustefna Þingeyjarsveitar 2027–2035 fer til afgreiðslu í sveitarstjórn. <a href="https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/atvinnu-og-nyskopunarnefnd-thingeyjarsveit/141" target="_blank" rel="noopener noreferrer">Fundargerð 32. fundar</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skógrækt, Ferðaþjónusta, Orkuframkvæmdir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.thingeyjarsveit.is">Þingeyjarsveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 07.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Bárðardalur, Þingeyjarsveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="hunathing_vestra_337" data-region="nordurland" data-source="hunathing_vestra" data-date="2026-12-03" data-category="skógrækt" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">03.12.2026</span></p>
