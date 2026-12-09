@@ -64573,5 +64573,122 @@
       "landvernd",
       "sunn"
     ]
+  },
+  "skipgatt_5753": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Ferðaþjónusta",
+      "Umhverfismat",
+      "Skipulagsmál"
+    ],
+    "headline_is": "Stækkun Hótels Laka í Efri-Vík í Landbroti – tilkynning um matsskyldu",
+    "dek_is": "Gistirýmum á að fjölga úr 170 í 295. Skipulagsgátt tekur við umsögnum til 7. janúar 2027.",
+    "summary_is": "Framkvæmdaraðili hefur tilkynnt Skaftárhreppi um fyrirhugaða stækkun Hótels Laka í Efri-Vík í Landbroti. Gistirýmum á að fjölga úr 170 í 295, sem er fjölgun um 125 rými eða rúm 70%. Tilkynningin er til ákvörðunar um hvort framkvæmdin skuli sæta mati á umhverfisáhrifum.",
+    "action_needed": "Umsagnarfrestur í <a href='https://www.skipulagsgatt.is/issues/2026/1398/'>Skipulagsgátt (mál 1398/2026)</a> er til 7. janúar 2027. Að honum loknum tekur Skaftárhreppur ákvörðun um hvort framkvæmdin sé matsskyld. Tilkynningin um framkvæmdina er birt í málinu í Skipulagsgátt.",
+    "deadline": "2027-01-07",
+    "location": "Efri-Vík, Landbrot, Skaftárhreppi",
+    "project_is": "Verslunar- og þjónustusvæði VÞ12 í Efri-Vík",
+    "case_refs": [
+      "skipulagsgatt:1398/2026"
+    ],
+    "item_id": "skipgatt_5753",
+    "source_id": "skipulagsgatt",
+    "title": "[1398/2026] Hótel Laki, Efri Vík, Landbroti",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1398/",
+    "date": "2026-12-09T08:47:07.307Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "borgarbyggd_20106": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Umhverfismat",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Skipulagslýsing nýs aðalskipulags Borgarbyggðar 2027–2039 og ferðaþjónusta í dreifbýli",
+    "dek_is": "Endurskoðun aðalskipulags eftir sameiningu sveitarfélaga er að fara af stað. Gistirýmum á Hvítárbakka 7 á að fjölga úr 10 í 112.",
+    "summary_is": "Skipulags- og byggingarnefnd Borgarbyggðar leggur til að sveitarstjórn samþykki að kynna skipulags- og matslýsingu fyrir <strong>Aðalskipulag Borgarbyggðar 2027–2039</strong> skv. 30. gr. skipulagslaga. Endurskoðunin er gerð vegna sameiningar sveitarfélaga og fylgiskjalið vísar til Skorradals. Í lýsingunni er gerð grein fyrir helstu viðfangsefnum og áherslum, einkum um ráðstöfun lands fyrir byggð og atvinnustarfsemi.\n\nNefndin leggur einnig til að auglýst verði aðalskipulagsbreyting og nýtt deiliskipulag fyrir <strong>Hvítárbakka 7</strong>. Þar á gistirýmum að fjölga úr 10 í 112 og gert er ráð fyrir nýrri gistiálmu, sex starfsmannahúsum, tjaldsvæði, pottum og sánum. Afgreiðslu deiliskipulags fyrir 50 hvelfd gistitjöld á 8,6 ha spildu í landi <strong>Efra-Ness</strong> var frestað þar til mat Vegagerðarinnar á umferð um Kaðalstaðaveg liggur fyrir. Nefndin gerði ekki athugasemd við breytingu á aðalskipulagi Hvalfjarðarsveitar vegna upplifunarmiðstöðvar á 16 ha svæði í landi Fellsenda. Skipulagsfulltrúi veitti framkvæmdaleyfi fyrir jarðtæknirannsóknum vegna sjóvarnargarðs við íþróttasvæðið í Borgarnesi, en þá eru lagðir tveir vegslóðar út í fyrirhugaðan garð.",
+    "action_needed": "Sveitarstjórn á eftir að afgreiða tillögur nefndarinnar. Að því loknu verður skipulags- og matslýsing aðalskipulagsins kynnt og þá gefst kostur á ábendingum: <a href='https://borgarbyggd.oneportal.is/meetingsearch/displaydocument.aspx?itemid=FUb9t5iN2E2Uig8mEK4Vw&meetingid=5NTp5CHLQEWYZfYUXJrQOg1&filename=115509-01-LYS-001-V04-Aðalskipulag Skorradals.pdf&cc=Document'>Skipulags- og matslýsing (115509-01-LYS-001-V04)</a>. Tillaga að aðalskipulagsbreytingu fyrir Hvítárbakka 7 verður auglýst skv. 31. gr. skipulagslaga eftir athugun Skipulagsstofnunar: <a href='https://borgarbyggd.oneportal.is/meetingsearch/displaydocument.aspx?itemid=yAJ_upcDfkq0GBlmsvIOw&meetingid=5NTp5CHLQEWYZfYUXJrQOg1&filename=113979-ASK-001-V04-Hvítárbakki tillaga í auglýsingu.pdf&cc=Document'>Aðalskipulagsbreyting – Hvítárbakki</a>. Deiliskipulagið verður auglýst samhliða skv. 41. gr.: <a href='https://borgarbyggd.oneportal.is/meetingsearch/displaydocument.aspx?itemid=nvNgzbZ2e0qidZZu8TqjdQ&meetingid=5NTp5CHLQEWYZfYUXJrQOg1&filename=Hvítárbakki 7 - Tillaga að deiliskipulagi D-002 27.11.2026.pdf&cc=Document'>Tillaga að deiliskipulagi Hvítárbakka 7</a>. Fundargerðin vísar einnig í gögn um <a href='https://borgarbyggd.oneportal.is/meetingsearch/displaydocument.aspx?itemid=VRxTB_luO0ee81o90Mr6GQ&meetingid=5NTp5CHLQEWYZfYUXJrQOg1&filename=Aðalskipulagsbreyting Greinargerð - Fellsendi.pdf&cc=Document'>aðalskipulagsbreytingu vegna Fellsenda</a>.",
+    "deadline": null,
+    "location": "Borgarbyggð (Hvítárbakki 7, Efra-Nes, Borgarnes)",
+    "project_is": "Aðalskipulag Borgarbyggðar 2027–2039",
+    "case_refs": [],
+    "item_id": "borgarbyggd_20106",
+    "source_id": "borgarbyggd",
+    "title": "Skipulags- og byggingarnefnd Borgarbyggðar - 5 - fundur 5",
+    "url": "https://borgarbyggd.is/fundargerdir/20106",
+    "date": "2026-12-04T08:30:00+00:00",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "rangarthing_ytra_1930": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Umhverfismat",
+      "Fuglalíf",
+      "Vatnsvernd",
+      "Náttúruvernd",
+      "Vegagerð",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Endurauglýsing skipulags í Gaddstaðaeyju við Hellu og vegur um Þjórsárhraun",
+    "dek_is": "Breytt skipulag fyrir ferðaþjónustu í Gaddstaðaeyju verður auglýst á ný. Vegur yfir verndað Þjórsárhraun fer í valkostagreiningu.",
+    "summary_is": "Sveitarstjórn Rangárþings ytra staðfesti að tillögur að breytingu á aðalskipulagi og að deiliskipulagi fyrir <strong>Gaddstaðaeyju</strong> við Hellu verði auglýstar á ný. Verslunar- og þjónustusvæðið VÞ43 hefur verið minnkað svo að stærri hluti eyjarinnar verði áfram óbyggður. Umfjöllun um fuglalíf hefur verið uppfærð miðað við válista frá 2025 og skilmálar um vernd bakkagróðurs, vatnsgæða og lífríkis skerptir. Endurauglýsingin var líka nauðsynleg af því að í auglýstu deiliskipulagstillögunni voru rangar forsendur um fráveitu og hreinsikerfi sveitarfélagsins.\n\nEinnig var samþykkt að hefja gerð tillögu að verulegri breytingu á aðalskipulagi vegna nýs aðkomuvegar frá Landvegi (nr. 26) að Stóru-Völlum um land Minni-Valla. Nefndin vísar til 3. mgr. 61. gr. náttúruverndarlaga og krefst rökstuddrar valkostagreiningar sem sýni hvort brýn nauðsyn sé til rasks á <strong>vernduðu Þjórsárhrauni</strong>. Krafist er líka vettvangsrannsókna á gróðri og vistgerðum. Aðrir liðir fundarins, svo sem fjárhagsáætlanir, gjaldskrár, landskipti og rekstrarleyfi, snerta náttúru lítið eða ekki.",
+    "action_needed": "Tillögur að breytingu á Aðalskipulagi Rangárþings ytra 2016–2028 og að deiliskipulagi Gaddstaðaeyjar, báðar dags. 25. nóvember 2026, ásamt umhverfisskýrslu, verða auglýstar á ný samkvæmt 31. og 41. gr. skipulagslaga. Þá gefst nýr frestur til athugasemda, en hann kemur ekki fram í fundargerðinni. Sveitarstjórn tekur afstöðu til allra athugasemda, eldri og nýrra, við lokaafgreiðslu. Tillaga um aðkomuveg að Stóru-Völlum, ásamt valkostagreiningu og umhverfismati, verður lögð fyrir skipulagsnefnd áður en hún verður kynnt. <a href='https://www.ry.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn-rangarthings-ytra/1930'>Fundargerð sveitarstjórnar</a>.",
+    "deadline": null,
+    "location": "Gaddstaðaeyja við Hellu og Minni-Vellir við Landveg, Rangárþingi ytra",
+    "project_is": "Gaddstaðaeyja",
+    "case_refs": [],
+    "item_id": "rangarthing_ytra_1930",
+    "source_id": "rangarthing_ytra",
+    "title": "09.12.2026 - Sveitarstjórn Rangárþings ytra",
+    "url": "https://www.ry.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn-rangarthings-ytra/1930",
+    "date": "09.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "rangarthing_ytra_1929": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Umhverfismat",
+      "Mengun"
+    ],
+    "headline_is": "Stækkun hænsnabús að Læk 2 í Holtum umfram ákvörðun um matsskyldu",
+    "dek_is": "Varphænum á að fjölga í 36.000, en ákvörðun um matsskyldu frá 2023 nær aðeins til 25.000. Afgreiðslu er frestað.",
+    "summary_is": "Byggingarfulltrúi Rangárþings ytra frestaði afgreiðslu umsóknar Lækjar Holtum ehf. um byggingarheimild fyrir 1.004,1 m² varphúsi (mhl. 24) að Læk 2 (L165126). Samkvæmt aðaluppdráttum á varphænum að fjölga um 12.000 og verða þær þá alls 36.000 á jörðinni. Ákvörðun Skipulagsstofnunar um matsskyldu frá 30.5.2023 miðast hins vegar við allt að 25.000 varphænur. Framkvæmdaraðili er því beðinn að leggja fram uppfærða tilkynningu til ákvörðunar um matsskyldu, þar sem umhverfisáhrifum aukinnar starfsemi er lýst, t.d. vegna úrgangs og losunar frá búinu. Aðrir liðir fundarins eru hefðbundin byggingarmál (vélageymslur, hesthús og íbúðarhús) og varða ekki náttúru.",
+    "action_needed": "Málið verður tekið fyrir að nýju þegar niðurstaða um matsskyldu liggur fyrir og skýrsla brunahönnuðar hefur borist. Uppfærð tilkynning um matsskyldu á að berast frá framkvæmdaraðila. Málsnúmer sveitarfélagsins er 2612029. <a href='https://www.ry.is/is/stjornsysla/stjornsysla/fundargerdir/afgreidslufundur-byggingarfulltrua/1929'>Fundargerð afgreiðslufundar byggingarfulltrúa 9. desember 2026</a>.",
+    "deadline": null,
+    "location": "Lækur 2 (L165126), Holtum, Rangárþingi ytra",
+    "project_is": "Hænsnabú að Læk 2 í Holtum",
+    "case_refs": [],
+    "item_id": "rangarthing_ytra_1929",
+    "source_id": "rangarthing_ytra",
+    "title": "09.12.2026 - Afgreiðslufundur byggingarfulltrúa",
+    "url": "https://www.ry.is/is/stjornsysla/stjornsysla/fundargerdir/afgreidslufundur-byggingarfulltrua/1929",
+    "date": "09.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
   }
 }

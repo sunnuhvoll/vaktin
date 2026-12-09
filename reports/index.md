@@ -5,11 +5,11 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 08.12.2026 kl. 23:44</em></p>
+<p><em>Síðast uppfært: 09.12.2026 kl. 11:49</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
-<p>Fjöldi virkra mála: <strong><span id="total-count">322</span></strong> (453 skjöl)</p>
+<p>Fjöldi virkra mála: <strong><span id="total-count">325</span></strong> (457 skjöl)</p>
 
 <p><a href="archive/">Sjá eldri mánuði í skjalasafni</a></p>
 
@@ -34,7 +34,7 @@ Rennsli Eyjafjarðarár skerðist á um 4,6 km kafla milli stíflu og stöðvarh
 <h3><a href="https://island.is/samradsgatt/mal/4379">Frumvarp hækkar stærðarmörk rammaáætlunar í 25 MW og breytir umhverfismati</a></h3>
 <p class="source-title">[232/2026] Frumvarp til laga um breytingu á ýmsum lögum vegna flýtingar uppbyggingar raforkuinnviða, einföldunar leyfisferla og annarra úrbóta</p>
 <p class="dek">Virkjanir að 25 MW færu fram hjá rammaáætlun. Leyfisvinnsla gæti hafist meðan umhverfismat stendur yfir.</p>
-<p class="deadline" data-deadline="2026-12-08"><strong>Frestur:</strong> <span class="deadline-date">08.12.2026</span></p>
+<p class="deadline" data-deadline="2026-11-26"><strong>Frestur:</strong> <span class="deadline-date">26.11.2026</span></p>
 <p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur lagt fram til samráðs drög að frumvarpi sem breytir ýmsum lögum til að flýta uppbyggingu raforkuinnviða. Lagt er til að stærðarmörk virkjunarkosta sem falla undir rammaáætlun hækki úr <strong>10 MW í 25 MW</strong> fyrir rafafl og úr <strong>50 MW í 125 MW</strong> fyrir varmaafl. Sérreglur um vindorku haldast óbreyttar. Ef þetta nær fram að ganga færu vatnsafls- og jarðvarmavirkjanir á bilinu 10–25 MW ekki lengur í gegnum mat rammaáætlunar.
 
 Jafnframt er lagt til að <strong>samþætt leyfisumsókn og umhverfismat</strong> verði meginregla við virkjunarleyfi, nýtingarleyfi, starfsleyfi og heimildir til breytinga á vatnshloti. Leyfisumsóknir yrðu þá unnar meðan umhverfismat stendur yfir. Einnig yrði einfaldara að uppfæra umhverfismat þegar forsendur breytast eða leyfi hefur verið fellt úr gildi vegna annmarka á mati, og viðbótarvinna og kynning yrðu bundin við þau atriði sem breytingarnar varða. Frumvarpið kveður auk þess á um skýrari reglur um eignarnám og samninga við landeigendur, um að raforkulagnir verði að jafnaði lagðar innan veghelgunarsvæða, um tengigjöld og innmötunargjald Landsnets og um vernd raflína.</p>
@@ -1084,7 +1084,7 @@ Sólbrekka ehf. óskar eftir þróunarsamningi til 24 mánaða um landsvæði vi
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">241</span></h2>
+<h2>Til eftirlits <span class="group-count">244</span></h2>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
@@ -1098,6 +1098,36 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 <li id="horgarsveit_skipulagsnefnd-fundur-nr-128" data-severity="monitor"><span class="related-date">26.12.2026</span> <a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/skipulagsnefnd-1/skipulagsnefnd-fundur-nr-128">Fyrirspurn um færanlega malbikunarstöð á iðnaðarsvæði Skúta í Hörgársveit</a> <span class="related-meta">Hörgársveit · Til eftirlits</span></li>
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="skipgatt_5753" data-region="sudurland" data-source="skipulagsgatt" data-date="2026-12-09" data-category="ferðaþjónusta;umhverfismat;skipulagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">09.12.2026</span></p>
+<h3><a href="https://www.skipulagsgatt.is/issues/2026/1398/">Stækkun Hótels Laka í Efri-Vík í Landbroti – tilkynning um matsskyldu</a></h3>
+<p class="source-title">[1398/2026] Hótel Laki, Efri Vík, Landbroti</p>
+<p class="dek">Gistirýmum á að fjölga úr 170 í 295. Skipulagsgátt tekur við umsögnum til 7. janúar 2027.</p>
+<p class="deadline" data-deadline="2027-01-07"><strong>Frestur:</strong> <span class="deadline-date">07.01.2027</span></p>
+<p class="summary">Framkvæmdaraðili hefur tilkynnt Skaftárhreppi um fyrirhugaða stækkun Hótels Laka í Efri-Vík í Landbroti. Gistirýmum á að fjölga úr 170 í 295, sem er fjölgun um 125 rými eða rúm 70%. Tilkynningin er til ákvörðunar um hvort framkvæmdin skuli sæta mati á umhverfisáhrifum.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í <a href="https://www.skipulagsgatt.is/issues/2026/1398/" target="_blank" rel="noopener noreferrer">Skipulagsgátt (mál 1398/2026)</a> er til 7. janúar 2027. Að honum loknum tekur Skaftárhreppur ákvörðun um hvort framkvæmdin sé matsskyld. Tilkynningin um framkvæmdina er birt í málinu í Skipulagsgátt.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Ferðaþjónusta, Umhverfismat, Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 09.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Efri-Vík, Landbrot, Skaftárhreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+</div>
+<div class="issue-item" id="rangarthing_ytra_1930" data-region="sudurland" data-source="rangarthing_ytra" data-date="2026-12-09" data-category="skipulagsmál;umhverfismat;fuglalíf;vatnsvernd;náttúruvernd;vegagerð;ferðaþjónusta" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">09.12.2026</span></p>
+<h3><a href="https://www.ry.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn-rangarthings-ytra/1930">Endurauglýsing skipulags í Gaddstaðaeyju við Hellu og vegur um Þjórsárhraun</a></h3>
+<p class="source-title">09.12.2026 - Sveitarstjórn Rangárþings ytra</p>
+<p class="dek">Breytt skipulag fyrir ferðaþjónustu í Gaddstaðaeyju verður auglýst á ný. Vegur yfir verndað Þjórsárhraun fer í valkostagreiningu.</p>
+<p class="summary">Sveitarstjórn Rangárþings ytra staðfesti að tillögur að breytingu á aðalskipulagi og að deiliskipulagi fyrir <strong>Gaddstaðaeyju</strong> við Hellu verði auglýstar á ný. Verslunar- og þjónustusvæðið VÞ43 hefur verið minnkað svo að stærri hluti eyjarinnar verði áfram óbyggður. Umfjöllun um fuglalíf hefur verið uppfærð miðað við válista frá 2025 og skilmálar um vernd bakkagróðurs, vatnsgæða og lífríkis skerptir. Endurauglýsingin var líka nauðsynleg af því að í auglýstu deiliskipulagstillögunni voru rangar forsendur um fráveitu og hreinsikerfi sveitarfélagsins.
+
+Einnig var samþykkt að hefja gerð tillögu að verulegri breytingu á aðalskipulagi vegna nýs aðkomuvegar frá Landvegi (nr. 26) að Stóru-Völlum um land Minni-Valla. Nefndin vísar til 3. mgr. 61. gr. náttúruverndarlaga og krefst rökstuddrar valkostagreiningar sem sýni hvort brýn nauðsyn sé til rasks á <strong>vernduðu Þjórsárhrauni</strong>. Krafist er líka vettvangsrannsókna á gróðri og vistgerðum. Aðrir liðir fundarins, svo sem fjárhagsáætlanir, gjaldskrár, landskipti og rekstrarleyfi, snerta náttúru lítið eða ekki.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Tillögur að breytingu á Aðalskipulagi Rangárþings ytra 2016–2028 og að deiliskipulagi Gaddstaðaeyjar, báðar dags. 25. nóvember 2026, ásamt umhverfisskýrslu, verða auglýstar á ný samkvæmt 31. og 41. gr. skipulagslaga. Þá gefst nýr frestur til athugasemda, en hann kemur ekki fram í fundargerðinni. Sveitarstjórn tekur afstöðu til allra athugasemda, eldri og nýrra, við lokaafgreiðslu. Tillaga um aðkomuveg að Stóru-Völlum, ásamt valkostagreiningu og umhverfismati, verður lögð fyrir skipulagsnefnd áður en hún verður kynnt. <a href="https://www.ry.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn-rangarthings-ytra/1930" target="_blank" rel="noopener noreferrer">Fundargerð sveitarstjórnar</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Umhverfismat, Fuglalíf, Vatnsvernd, Náttúruvernd, Vegagerð, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.ry.is">Rangárþing ytra</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 09.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Gaddstaðaeyja við Hellu og Minni-Vellir við Landveg, Rangárþingi ytra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+</div>
+<div class="issue-item" id="rangarthing_ytra_1929" data-region="sudurland" data-source="rangarthing_ytra" data-date="2026-12-09" data-category="umhverfismat;mengun" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">09.12.2026</span></p>
+<h3><a href="https://www.ry.is/is/stjornsysla/stjornsysla/fundargerdir/afgreidslufundur-byggingarfulltrua/1929">Stækkun hænsnabús að Læk 2 í Holtum umfram ákvörðun um matsskyldu</a></h3>
+<p class="source-title">09.12.2026 - Afgreiðslufundur byggingarfulltrúa</p>
+<p class="dek">Varphænum á að fjölga í 36.000, en ákvörðun um matsskyldu frá 2023 nær aðeins til 25.000. Afgreiðslu er frestað.</p>
+<p class="summary">Byggingarfulltrúi Rangárþings ytra frestaði afgreiðslu umsóknar Lækjar Holtum ehf. um byggingarheimild fyrir 1.004,1 m² varphúsi (mhl. 24) að Læk 2 (L165126). Samkvæmt aðaluppdráttum á varphænum að fjölga um 12.000 og verða þær þá alls 36.000 á jörðinni. Ákvörðun Skipulagsstofnunar um matsskyldu frá 30.5.2023 miðast hins vegar við allt að 25.000 varphænur. Framkvæmdaraðili er því beðinn að leggja fram uppfærða tilkynningu til ákvörðunar um matsskyldu, þar sem umhverfisáhrifum aukinnar starfsemi er lýst, t.d. vegna úrgangs og losunar frá búinu. Aðrir liðir fundarins eru hefðbundin byggingarmál (vélageymslur, hesthús og íbúðarhús) og varða ekki náttúru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Málið verður tekið fyrir að nýju þegar niðurstaða um matsskyldu liggur fyrir og skýrsla brunahönnuðar hefur borist. Uppfærð tilkynning um matsskyldu á að berast frá framkvæmdaraðila. Málsnúmer sveitarfélagsins er 2612029. <a href="https://www.ry.is/is/stjornsysla/stjornsysla/fundargerdir/afgreidslufundur-byggingarfulltrua/1929" target="_blank" rel="noopener noreferrer">Fundargerð afgreiðslufundar byggingarfulltrúa 9. desember 2026</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Umhverfismat, Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.ry.is">Rangárþing ytra</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 09.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Lækur 2 (L165126), Holtum, Rangárþingi ytra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
 </div>
 <div class="issue-item" id="skipgatt_5752" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-12-08" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">08.12.2026</span></p>
@@ -1342,6 +1372,9 @@ Tillagan gerir ráð fyrir heilsulind með baðlóni ásamt móttöku- og veitin
 
 Á fundinum lagði nefndin einnig til að auglýst yrði breyting á aðalskipulagi og nýtt deiliskipulag fyrir <strong>Hvítárbakka 7</strong>. Þar fjölgar heimiluðum gistirúmum úr 10 í 112 og við bætast tjaldsvæði, sex starfsmannahús og útisvæði með pottum og sánum. Nefndin frestaði afgreiðslu deiliskipulags fyrir 50 hvelfd gistitjöld á um 8,6 ha spildu í landi <strong>Efra-Ness</strong> þar til mat Vegagerðarinnar á umferðaraukningu á Kaðalstaðavegi liggur fyrir. Þá var mælt með samþykkt breytingar á deiliskipulagi Hálsabyggðar–Lambalækjarflatar og gefið út framkvæmdaleyfi fyrir jarðtæknirannsóknum vegna sjóvarnargarðs við íþróttasvæðið í Borgarnesi. Leyfið felur í sér tvo vegslóða, 27 og 23 m, út í fyrirhugaðan garð.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Skipulags- og matslýsing Aðalskipulags Borgarbyggðar 2027–2039 verður kynnt skv. 30. gr. skipulagslaga eftir afgreiðslu sveitarstjórnar. Þá gefst kostur á athugasemdum. Tillögur um Hvítárbakka 7 verða auglýstar skv. 31. og 41. gr. skipulagslaga að lokinni athugun Skipulagsstofnunar. Næsti fundur nefndarinnar er 8. janúar 2027. Fundargerðin er á <a href="https://borgarbyggd.is/fundargerdir/20102" target="_blank" rel="noopener noreferrer">vef Borgarbyggðar</a>.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
+<li id="borgarbyggd_20106" data-severity="monitor"><span class="related-date">04.12.2026</span> <a href="https://borgarbyggd.is/fundargerdir/20106">Skipulagslýsing nýs aðalskipulags Borgarbyggðar 2027–2039 og ferðaþjónusta í dreifbýli</a> <span class="related-meta">Borgarbyggð · Til eftirlits</span></li>
+</ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Umhverfismat, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://borgarbyggd.is">Borgarbyggð</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 04.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Borgarbyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
 </div>
 <div class="issue-item" id="orkustofnun_circle-of-life-faer-19-milljarda-styrk" data-region="landsvitt" data-source="orkustofnun" data-date="2026-12-04" data-category="mengun;loftslagsmál" data-severity="monitor">
@@ -2365,7 +2398,7 @@ Fyrir náttúruvernd skiptir mestu að <strong>undanþága sem heimilar drekking
 <h3><a href="https://www.skipulagsgatt.is/issues/2026/1335/">Landbúnaðarland að Steinum og Hvassafelli undir Eyjafjöllum verður þjónustu- og íbúðarsvæði</a></h3>
 <p class="source-title">[1335/2026] Steinar og Hvassafell undir Eyjafjöllum</p>
 <p class="dek">Tillaga að breytingu á aðalskipulagi Rangárþings eystra nær til 15 ha verslunar- og þjónustusvæðis og 4 ha íbúðarsvæðis.</p>
-<p class="deadline" data-deadline="2026-12-08"><strong>Frestur:</strong> <span class="deadline-date">08.12.2026</span></p>
+<p class="deadline" data-deadline="2026-12-28"><strong>Frestur:</strong> <span class="deadline-date">28.12.2026</span></p>
 <p class="summary">Rangárþing eystra kynnir tillögu að breytingu á aðalskipulagi að Steinum og Hvassafelli undir Eyjafjöllum. Þar yrði 15 ha landbúnaðarlandi breytt í verslunar- og þjónustusvæði og auk þess skilgreint 4 ha íbúðarsvæði. Í Skipulagsgátt er málið merkt landbúnaði, vegum, verslun og þjónustu og vötnum.
 
 Þetta er uppbygging utan þéttbýlis í dreifbýli undir Eyjafjöllum og snertir landnotkun og hugsanlega vatnafar á svæðinu. Í kynningunni kemur ekki fram hvers konar starfsemi á að vera á þjónustusvæðinu.</p>
