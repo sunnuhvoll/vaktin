@@ -5,11 +5,11 @@ title: SUNN
 
 <h1>SUNN — Samtök um náttúruvernd á Norðurlandi</h1>
 
-<p><em>Síðast uppfært: 09.12.2026 kl. 11:49</em></p>
+<p><em>Síðast uppfært: 10.12.2026 kl. 03:34</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong>.</p>
 
-<p>Fjöldi virkra mála: <strong>69</strong> (93 skjöl)</p>
+<p>Fjöldi virkra mála: <strong>71</strong> (95 skjöl)</p>
 
 <div class="severity-section" data-severity="critical">
 <h2>Aðkallandi mál <span class="group-count">7</span></h2>
@@ -277,7 +277,7 @@ Einnig var lagt fram minnisblað Vegagerðarinnar um stækkun Sauðárkrókshafn
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">49</span></h2>
+<h2>Til eftirlits <span class="group-count">51</span></h2>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
@@ -292,6 +292,17 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
+<div class="issue-item" id="thingeyjarsveit_142" data-region="nordurland" data-source="thingeyjarsveit" data-date="2026-12-09" data-category="skipulagsmál;orkuframkvæmdir;ferðaþjónusta;mengun;vatnsvernd" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">09.12.2026</span></p>
+<h3><a href="https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/skipulagsnefnd/142">Iðnaðarlóðir á Þeistareykjum og þjónustusvæði við Mývatn hjá skipulagsnefnd Þingeyjarsveitar</a></h3>
+<p class="source-title">58. fundur</p>
+<p class="dek">Tillaga um nýjar iðnaðarlóðir við Þeistareykjastöð fer í auglýsingu. Hafin er breyting á aðalskipulagi vegna verslunar og þjónustu við Grímsstaði.</p>
+<p class="summary">Skipulagsnefnd Þingeyjarsveitar samþykkti 9. desember 2026 að auglýsa breytingu á deiliskipulagi fyrir <strong>nýjar iðnaðarlóðir á Þeistareykjum</strong>. Þar eiga fyrirtæki að geta nýtt varma, raforku, vatn og aðra auðlindastrauma frá Þeistareykjastöð, m.a. til örþörungaræktunar í samstarfi Landsvirkjunar og MýSköpunar. Nefndin lagði jafnframt til við sveitarstjórn að samþykkja óverulega breytingu á deiliskipulagi Þeistareykjavirkjunar án grenndarkynningar. Breytingin felur í sér tilfærslu á mannvirkjabelti fyrir gufulagnir.
+
+Auk þess heimilaði nefndin að hafin verði breyting á aðalskipulagi vegna reits fyrir verslun og þjónustu við gatnamót þjóðvegar 1 og Kísilvegar í landi Grímsstaða við Mývatn. Hún heimilaði einnig tímabundna eldsneytisafgreiðslu að Múlavegi 2 í Reykjahlíð í allt að tvö ár. Sú lóð er utan verndarsvæðis Mývatns og Laxár, en nefndin lagði áherslu á mengunarvarnir og viðbragðsáætlanir vegna nálægðar við verndarsvæðið. Þá samþykkti nefndin að auglýsa deiliskipulag fyrir fjögur gistihús Sólkistunnar í landi Skóga í Fnjóskadal. Loks var tekin fyrir tilkynning Vegagerðarinnar um að fella Langavatnsveg (nr. 8856-01) af vegaskrá.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Tillögur um iðnaðarlóðir á Þeistareykjum og gistihús Sólkistunnar í Skógum verða auglýstar skv. 1. mgr. 41. gr. skipulagslaga nr. 123/2010; þá gefst kostur á athugasemdum. Óveruleg breyting á deiliskipulagi Þeistareykjavirkjunar fer til afgreiðslu sveitarstjórnar. Ferli aðalskipulagsbreytingar við Grímsstaði hefst með fyrirvara um samþykki landeigenda. <a href="https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/skipulagsnefnd/142" target="_blank" rel="noopener noreferrer">Fundargerð 58. fundar skipulagsnefndar</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Orkuframkvæmdir, Ferðaþjónusta, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.thingeyjarsveit.is">Þingeyjarsveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 09.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Þingeyjarsveit – Þeistareykir, Mývatnssveit (Grímsstaðir, Reykjahlíð), Skógar í Fnjóskadal</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
 <div class="issue-item" id="skipgatt_5752" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-12-08" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">08.12.2026</span></p>
 <h3><a href="https://www.skipulagsgatt.is/issues/2026/1397/">Framkvæmdaleyfi fyrir útivistarstígum í Klettaborgum á Akureyri</a></h3>
@@ -303,6 +314,16 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 Engar nánari upplýsingar koma fram um umfang, legu stíganna eða áhrif á gróður og landslag. Stígagerð á útivistarsvæði utan þéttrar byggðar getur raskað gróðri og jarðvegi og aukið umferð um svæðið.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Skipulagsgátt er til 5. janúar 2027 (mál nr. 1397/2026, málsnúmer sveitarfélagsins 2025030964). Gögn málsins eru á <a href="https://www.skipulagsgatt.is/issues/2026/1397/" target="_blank" rel="noopener noreferrer">síðu málsins í Skipulagsgátt</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 08.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Klettaborgir, Akureyri</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_7e52aaeb-165a-4811-870a-34529bfdfdfd" data-region="nordurland" data-source="stjornartidindi_b" data-date="2026-12-08" data-category="náttúruvernd;vatnsvernd" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">08.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/7e52aaeb-165a-4811-870a-34529bfdfdfd">Breyting á reglugerð um verndun Mývatns og Laxár: ný stofnanaheiti</a></h3>
+<p class="source-title">B deild 1373/2026</p>
+<p class="dek">Náttúruverndarstofnun tekur við hlutverki Umhverfisstofnunar í reglugerðinni frá 1. janúar 2027. Efnisreglum um verndina er ekki breytt.</p>
+<p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur sett <a href="https://www.island.is/stjornartidindi/nr/7e52aaeb-165a-4811-870a-34529bfdfdfd" target="_blank" rel="noopener noreferrer">reglugerð nr. 1373/2026</a> um breytingu á reglugerð nr. 665/2012 um verndun Mývatns og Laxár í Suður-Þingeyjarsýslu. Í stað Umhverfisstofnunar kemur <strong>Náttúruverndarstofnun</strong> í fjölmörgum greinum, m.a. þeim sem varða leyfisveitingar og eftirlit á verndarsvæðinu.
+Í 22. gr. kemur <strong>Umhverfis- og orkustofnun</strong> í stað viðkomandi heilbrigðisnefndar. Breytingarnar eru stjórnsýslulegar og fylgja endurskipulagningu stofnana, en þær breyta því hvaða stofnanir fara með vald og eftirlit á svæðinu. Reglugerðin er sett með stoð í lögum nr. 97/2004 og öðlast gildi 1. janúar 2027.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Reglugerðin var birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Textann má nálgast á <a href="https://www.island.is/stjornartidindi/nr/7e52aaeb-165a-4811-870a-34529bfdfdfd" target="_blank" rel="noopener noreferrer">vef Stjórnartíðinda</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Náttúruvernd, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 08.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Mývatn og Laxá, Þingeyjarsveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="skipgatt_5744" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-12-07" data-category="skipulagsmál;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">07.12.2026</span></p>

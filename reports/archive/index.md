@@ -5,7 +5,7 @@ title: Skjalasafn
 
 <h1>Skjalasafn</h1>
 
-<p><em>Síðast uppfært: 09.12.2026 kl. 11:49</em></p>
+<p><em>Síðast uppfært: 10.12.2026 kl. 03:34</em></p>
 
 <p>Hér eru eldri mál sem eru eldri en virka tímabilið frá <strong>01.11.2026</strong>.</p>
 

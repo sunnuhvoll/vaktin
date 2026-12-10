@@ -3,12 +3,12 @@
   "source_name": "Vaktin",
   "source_url": "https://vaktin.logverndarsjodur.org/sunn/",
   "feed_url": "https://vaktin.logverndarsjodur.org/sunn/mal.json",
-  "updated_at": "2026-12-09T11:49",
-  "updated_text": "09.12.2026 kl. 11:49",
-  "fetched_at": "2026-12-09T11:49:15+00:00",
+  "updated_at": "2026-12-10T03:34",
+  "updated_text": "10.12.2026 kl. 03:34",
+  "fetched_at": "2026-12-10T03:34:25+00:00",
   "active_since": "2026-11-01",
-  "case_count": 69,
-  "document_count": 93,
+  "case_count": 71,
+  "document_count": 95,
   "issues": [
     {
       "id": "skipgatt_5739",
@@ -1021,6 +1021,46 @@
       ]
     },
     {
+      "id": "thingeyjarsveit_142",
+      "title": "Iðnaðarlóðir á Þeistareykjum og þjónustusvæði við Mývatn hjá skipulagsnefnd Þingeyjarsveitar",
+      "url": "https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/skipulagsnefnd/142",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#thingeyjarsveit_142",
+      "date": "2026-12-09",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Þingeyjarsveit",
+      "latest_date": "2026-12-09",
+      "dek": "Tillaga um nýjar iðnaðarlóðir við Þeistareykjastöð fer í auglýsingu. Hafin er breyting á aðalskipulagi vegna verslunar og þjónustu við Grímsstaði.",
+      "summary": "Skipulagsnefnd Þingeyjarsveitar samþykkti 9. desember 2026 að auglýsa breytingu á deiliskipulagi fyrir nýjar iðnaðarlóðir á Þeistareykjum. Þar eiga fyrirtæki að geta nýtt varma, raforku, vatn og aðra auðlindastrauma frá Þeistareykjastöð, m.a. til örþörungaræktunar í samstarfi Landsvirkjunar og MýSköpunar. Nefndin lagði jafnframt til við sveitarstjórn að samþykkja óverulega breytingu á deiliskipulagi Þeistareykjavirkjunar án grenndarkynningar. Breytingin felur í sér tilfærslu á mannvirkjabelti fyrir gufulagnir. Auk þess heimilaði nefndin að hafin verði breyting á aðalskipulagi vegna reits fyrir verslun og þjónustu við gatnamót þjóðvegar 1 og Kísilvegar í landi Grímsstaða við Mývatn. Hún heimilaði einnig tímabundna eldsneytisafgreiðslu að Múlavegi 2 í Reykjahlíð í allt að tvö ár. Sú lóð er utan verndarsvæðis Mývatns og Laxár, en nefndin lagði áherslu á mengunarvarnir og viðbragðsáætlanir vegna nálægðar við verndarsvæðið. Þá samþykkti nefndin að auglýsa deiliskipulag fyrir fjögur gistihús Sólkistunnar í landi Skóga í Fnjóskadal. Loks var tekin fyrir tilkynning Vegagerðarinnar um að fella Langavatnsveg (nr. 8856-01) af vegaskrá.",
+      "action": "Tillögur um iðnaðarlóðir á Þeistareykjum og gistihús Sólkistunnar í Skógum verða auglýstar skv. 1. mgr. 41. gr. skipulagslaga nr. 123/2010; þá gefst kostur á athugasemdum. Óveruleg breyting á deiliskipulagi Þeistareykjavirkjunar fer til afgreiðslu sveitarstjórnar. Ferli aðalskipulagsbreytingar við Grímsstaði hefst með fyrirvara um samþykki landeigenda. Fundargerð 58. fundar skipulagsnefndar.",
+      "categories": [
+        "skipulagsmál",
+        "orkuframkvæmdir",
+        "ferðaþjónusta",
+        "mengun",
+        "vatnsvernd"
+      ],
+      "category_labels": [
+        "Skipulagsmál",
+        "Orkuframkvæmdir",
+        "Ferðaþjónusta",
+        "Mengun",
+        "Vatnsvernd"
+      ],
+      "place": "Þingeyjarsveit – Þeistareykir, Mývatnssveit (Grímsstaðir, Reykjahlíð), Skógar í Fnjóskadal",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "thingeyjarsveit"
+      ],
+      "source_url": "https://www.thingeyjarsveit.is",
+      "source_title": "58. fundur",
+      "deadline": null,
+      "deadline_text": "",
+      "related": []
+    },
+    {
       "id": "skipgatt_5752",
       "title": "Framkvæmdaleyfi fyrir útivistarstígum í Klettaborgum á Akureyri",
       "url": "https://www.skipulagsgatt.is/issues/2026/1397/",
@@ -1052,6 +1092,40 @@
       "source_title": "[1397/2026] Klettaborgir útivistarslóðar - framkvæmdaleyfi",
       "deadline": "2027-01-05",
       "deadline_text": "05.01.2027",
+      "related": []
+    },
+    {
+      "id": "stjornartidindi_b_7e52aaeb-165a-4811-870a-34529bfdfdfd",
+      "title": "Breyting á reglugerð um verndun Mývatns og Laxár: ný stofnanaheiti",
+      "url": "https://www.island.is/stjornartidindi/nr/7e52aaeb-165a-4811-870a-34529bfdfdfd",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#stjornartidindi_b_7e52aaeb-165a-4811-870a-34529bfdfdfd",
+      "date": "2026-12-08",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Stjórnartíðindi B-deild",
+      "latest_date": "2026-12-08",
+      "dek": "Náttúruverndarstofnun tekur við hlutverki Umhverfisstofnunar í reglugerðinni frá 1. janúar 2027. Efnisreglum um verndina er ekki breytt.",
+      "summary": "Umhverfis-, orku- og loftslagsráðuneytið hefur sett reglugerð nr. 1373/2026 um breytingu á reglugerð nr. 665/2012 um verndun Mývatns og Laxár í Suður-Þingeyjarsýslu. Í stað Umhverfisstofnunar kemur Náttúruverndarstofnun í fjölmörgum greinum, m.a. þeim sem varða leyfisveitingar og eftirlit á verndarsvæðinu. Í 22. gr. kemur Umhverfis- og orkustofnun í stað viðkomandi heilbrigðisnefndar. Breytingarnar eru stjórnsýslulegar og fylgja endurskipulagningu stofnana, en þær breyta því hvaða stofnanir fara með vald og eftirlit á svæðinu. Reglugerðin er sett með stoð í lögum nr. 97/2004 og öðlast gildi 1. janúar 2027.",
+      "action": "Reglugerðin var birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Textann má nálgast á vef Stjórnartíðinda.",
+      "categories": [
+        "náttúruvernd",
+        "vatnsvernd"
+      ],
+      "category_labels": [
+        "Náttúruvernd",
+        "Vatnsvernd"
+      ],
+      "place": "Mývatn og Laxá, Þingeyjarsveit",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "stjornartidindi_b"
+      ],
+      "source_url": "https://island.is/stjornartidindi",
+      "source_title": "B deild 1373/2026",
+      "deadline": null,
+      "deadline_text": "",
       "related": []
     },
     {

@@ -64690,5 +64690,1006 @@
     "orgs": [
       "landvernd"
     ]
+  },
+  "samradsgatt_4407": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Fiskeldi og sjávarútvegur"
+    ],
+    "headline_is": "Drög að frumvarpi um breytingar á strandveiðum í lögum um stjórn fiskveiða",
+    "dek_is": "Strandveiðileyfi bundin við einstaklinga, ufsi gerður að valkosti við þorsk og hert viðurlög við umframafla",
+    "summary_is": "Innviðaráðuneytið hefur lagt fram til samráðs drög að frumvarpi um breytingu á 6. gr. a laga nr. 116/2006, um stjórn fiskveiða. Samkvæmt þeim verður strandveiðileyfi bundið við einstakling sem á meira en 50% í fiskiskipinu og er um borð í hverri veiðiferð. Ráðherra fær heimild til að setja reglur sem gera <strong>ufsa</strong> að raunverulegum valkosti við þorsk, gjald vegna afla umfram hámark í veiðiferð hækkar í 1,5-falt meðalverð og veiðidögum fækkar ef menn fara ítrekað yfir hámarkið.\n\nRáðherra á einnig að ákveða strandveiðitímabilið árlega í reglugerð, innan tímabilsins 1. apríl til 30. september. Áfram verða leyfðir allt að 48 veiðidagar á hvert skip og aflamagn sem ekki veiðist flyst yfir á næsta tímabil. Fjöldi landsvæða verður ákveðinn í reglugerð. Breytingarnar varða fyrst og fremst stjórn og nýtingu nytjastofna á grunnslóð og hafa því aðeins óbein áhrif á lífríki hafsins.",
+    "action_needed": "Umsagnarfrestur í <a href='https://island.is/samradsgatt/mal/4407'>Samráðsgátt (mál 260/2026)</a> er til 5. janúar 2027. Stofnun atvinnuveganna tekur við verkefnum Fiskistofu 1. janúar 2027.",
+    "deadline": "2027-01-05",
+    "location": "Strandsvæði Íslands",
+    "project_is": "Breytingar á lögum um stjórn fiskveiða",
+    "case_refs": [
+      "samradsgatt:S-260/2026"
+    ],
+    "item_id": "samradsgatt_4407",
+    "source_id": "samradsgatt",
+    "title": "[260/2026] Frumvarp til laga  um breytingu á lögum um stjórn fiskveiða, nr. 116/2006 (strandveiðar)",
+    "url": "https://island.is/samradsgatt/mal/4407",
+    "date": "2026-12-09T14:55:47.107Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5756": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Deiliskipulag ferðaþjónustu að Horni í Hornafirði auglýst að nýju",
+    "dek_is": "Óbreytt tillaga sem heimilar frekari uppbyggingu ferðaþjónustu við Horn er auglýst aftur vegna tímamarka.",
+    "summary_is": "Sveitarfélagið Hornafjörður auglýsir að nýju tillögu að nýju deiliskipulagi að Horni. Fyrri auglýsing rann út á tíma en tillagan er óbreytt frá lokaafgreiðslu fyrri meðferðar (mál nr. 279/2025). Deiliskipulagið setur ramma utan um núverandi byggð og starfsemi og heimilar uppbyggingu í samræmi við skilmála aðalskipulags til að efla ferðaþjónustu á svæðinu, sem flokkast sem afþreyingar- og ferðamannasvæði og verslun og þjónusta.\n\nHorn er á ströndinni austan Hafnar, undir Vestrahorni og við Stokksnes, í landslagi sem dregur að sér marga ferðamenn. Bæjarstjórn ákvað að falla frá gerð lýsingar og forkynningar, þar sem allar meginforsendur deiliskipulagsins liggja fyrir í aðalskipulagi. Tillagan var samþykkt til auglýsingar með sjö atkvæðum.",
+    "action_needed": "Umsagnarfrestur í Skipulagsgátt er til 20. janúar 2027 (mál nr. 1401/2026). Gögn tillögunnar eru á <a href='https://www.skipulagsgatt.is/issues/2026/1401/'>síðu málsins í Skipulagsgátt</a>. Fyrri málsmeðferð er mál nr. 279/2025 í Skipulagsgátt.",
+    "deadline": "2027-01-20",
+    "location": "Horn, við Vestrahorn og Stokksnes, Sveitarfélaginu Hornafirði",
+    "project_is": "Deiliskipulag ferðaþjónustu að Horni",
+    "case_refs": [
+      "skipulagsgatt:1401/2026",
+      "skipulagsgatt:279/2025"
+    ],
+    "item_id": "skipgatt_5756",
+    "source_id": "skipulagsgatt",
+    "title": "[1401/2026] Horn - Deiliskipulag",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1401/",
+    "date": "2026-12-09T13:34:28.367Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "austurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "orkustofnun_auglysing-styrkir-til-loftslagsvaenna-taeknilausna-i-landbunadi": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Loftslagsmál",
+      "Mengun"
+    ],
+    "headline_is": "Loftslags- og orkusjóður auglýsir 100 m.kr. styrki til betri nýtingar áburðar í landbúnaði",
+    "dek_is": "Styrkt eru kaup á búnaði og úrbætur á áburðargeymslum til að draga úr næringarefnatapi og losun gróðurhúsalofttegunda.",
+    "summary_is": "Umhverfis- og orkustofnun hefur fyrir hönd <strong>Loftslags- og orkusjóðs</strong> auglýst eftir umsóknum um styrki, alls allt að 100 m.kr., til kaupa á búnaði sem bætir nýtingu búfjáráburðar og annarra áburðarefna. Dæmi um styrkhæfan búnað eru nákvæmnisbúnaður á áburðardreifara, búnaður til niðurfellingar búfjáráburðar, yfirbreiðslur á geymslur búfjáráburðar, naflastrengskerfi og kalkdreifarar. Markmiðið er að draga úr tapi næringarefna og losun gróðurhúsalofttegunda og minnka notkun tilbúins áburðar án þess að uppskera minnki.\nStyrkurinn nemur allt að 40% af styrkhæfum kostnaði en þó að hámarki 10 m.kr. á hvern styrkþega. Aðeins má bæta geymslur sem þegar eru í notkun, en nýbyggingar og stækkanir eru ekki styrkhæfar. Umsóknum sem ná lágmarkseinkunn fyrir gæði er raðað eftir því hve mikið losun dregst saman á hverja krónu sem fjárfest er. Minna næringarefnatap getur einnig dregið úr álagi á vatn og jarðveg.",
+    "action_needed": "Umsóknarfrestur rennur út 24. febrúar 2027 kl. 15:00. Beiðni um gjaldfrjálst mat á ávinningi frá RML þarf að senda á rml@rml.is í síðasta lagi 17. febrúar 2027. Fyrirspurnir má senda á orkusjodur@uos.is. Auglýsingin er á <a href='https://uos.is/frettir/auglysing-styrkir-til-loftslagsvaenna-taeknilausna-i-landbunadi'>vef Umhverfis- og orkustofnunar</a>.",
+    "deadline": null,
+    "location": "Ísland",
+    "project_is": "Loftslags- og orkusjóður",
+    "case_refs": [],
+    "item_id": "orkustofnun_auglysing-styrkir-til-loftslagsvaenna-taeknilausna-i-landbunadi",
+    "source_id": "orkustofnun",
+    "title": "Auglýsing: Styrkir til loftslagsvænna tæknilausna í landbúnaði",
+    "url": "https://uos.is/frettir/auglysing-styrkir-til-loftslagsvaenna-taeknilausna-i-landbunadi",
+    "date": "2026-12-09T13:00:29+0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "land_og_skogur_2bZ5LDLK5D8iyT4sisxnxp": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skógrækt",
+      "Loftslagsmál",
+      "Líffræðilegur fjölbreytileiki"
+    ],
+    "headline_is": "Land og skógur fær LIFE-styrk til skógræktar og viðnáms gegn loftslagsbreytingum",
+    "dek_is": "Um 20 milljónir króna á ári í sex ár til náttúrumiðaðra lausna, kynbóta á skógræktarefniviði og varna gegn skaðvöldum.",
+    "summary_is": "Land og skógur fær um 20 milljónir króna árlega næstu sex árin til verkefna um viðnám landsins við loftslagsbreytingum. Verkefnin snúa að eflingu náttúrumiðaðra lausna, kynbótum á efniviði sem notaður er í skógrækt á Íslandi og auknum viðnámsþrótti íslenskra skóga gegn skaðvöldum.\n\nFjármagnið er hluti af 12,5 milljóna evra styrk sem Ísland fékk nýverið úr umhverfis- og loftslagsáætlun Evrópusambandsins, <em>LIFE</em>. Í fréttinni kemur ekki fram hvaða trjátegundir kynbæturnar ná til né hvar verkefnin verða unnin.",
+    "action_needed": "Málið byggir á <a href='https://island.is/s/land-og-skogur/frett/styrkur-til-aukins-vidnams-vid-loftslagsbreytingum'>frétt Lands og skógar</a> frá 9. desember 2026. Engir frestir koma fram.",
+    "deadline": null,
+    "location": "Ísland",
+    "project_is": null,
+    "case_refs": [],
+    "item_id": "land_og_skogur_2bZ5LDLK5D8iyT4sisxnxp",
+    "source_id": "land_og_skogur",
+    "title": "Styrkur til aukins viðnáms við loftslagsbreytingum",
+    "url": "https://island.is/s/land-og-skogur/frett/styrkur-til-aukins-vidnams-vid-loftslagsbreytingum",
+    "date": "2026-12-09",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "lbl_2026_226_20261207038A": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Þrjár deiliskipulagstillögur fyrir ferðaþjónustu í Skaftárhreppi auglýstar",
+    "dek_is": "Stækkun gistihúss í Hrífunesi, hótel á Sjónarhóli og baðlón á Bringuhóli. Frestur til athugasemda er til 18. janúar 2027.",
+    "summary_is": "Sveitarstjórn Skaftárhrepps samþykkti 30. nóvember 2026 að auglýsa þrjár deiliskipulagstillögur sem allar varða uppbyggingu ferðaþjónustu í dreifbýli. Í Hrífunesi á lóð C er heimilað að stækka gistihús og fjölga gestarúmum úr 160 í allt að 220. Tillaga að deiliskipulagi Sjónarhóls gerir ráð fyrir hóteli á verslunar- og þjónustusvæði VÞ31.\n\nTillaga að deiliskipulagi Bringuhóls í landi Heiðarsels gerir ráð fyrir heilsulind með baðlóni og veitingaþjónustu á svæði VÞ24. Öll svæðin eru skilgreind í <em>Aðalskipulagi Skaftárhrepps 2023–2043</em>. Uppbyggingin eykur mannvirkjagerð og umferð ferðamanna utan þéttbýlis, og baðlónið kallar á vatnstöku og frárennsli.",
+    "action_needed": "Tillögurnar eru til kynningar frá 4. desember 2026 og frestur til skriflegra athugasemda í Skipulagsgátt er til 18. janúar 2027. Málsnúmer í Skipulagsgátt eru 1385/2026 (Hrífunes, lóð C), 1386/2026 (Sjónarhóll) og 1387/2026 (Bringuhóll). Auglýsingin birtist í <a href='https://files.logbirtingablad.is/adverts/issues/2026/lbl-226-2026.pdf'>Lögbirtingablaðinu 226/2026</a>.",
+    "deadline": "2027-01-18",
+    "location": "Skaftárhreppur (Hrífunes, Sjónarhóll, Bringuhóll í landi Heiðarsels)",
+    "project_is": null,
+    "case_refs": [
+      "skipulagsgatt:1385/2026",
+      "skipulagsgatt:1386/2026",
+      "skipulagsgatt:1387/2026"
+    ],
+    "item_id": "lbl_2026_226_20261207038A",
+    "source_id": "logbirtingablad",
+    "title": "Lbl. 226/2026: Auglýsing um skipulag - Skaftárhreppur",
+    "url": "https://files.logbirtingablad.is/adverts/issues/2026/lbl-226-2026.pdf",
+    "date": "10.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_e765d9e6-4c5f-4ad4-8454-3e3756602ded": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Fiskeldi og sjávarútvegur",
+      "Líffræðilegur fjölbreytileiki"
+    ],
+    "headline_is": "Reglugerð um loðnuveiðar grænlenskra skipa í íslenskri lögsögu 2026/2027",
+    "dek_is": "Grænlenskum skipum er heimilt að veiða 19.962 tonn af loðnu í íslenskri lögsögu fram til 30. apríl 2027.",
+    "summary_is": "Atvinnuvegaráðuneytið hefur gefið út <a href='https://www.island.is/stjornartidindi/nr/e765d9e6-4c5f-4ad4-8454-3e3756602ded'>reglugerð nr. 1389/2026</a> um loðnuveiðar grænlenskra skipa í fiskveiðilandhelgi Íslands. Veiðitímabilið er frá 9. desember 2026 til 30. apríl 2027 og aflaheimildin er 19.962 tonn, sbr. reglugerð nr. 870/2026 um leyfilegan heildarafla. Veiðar eru almennt aðeins leyfðar með nót en flotvarpa er heimil á afmörkuðu svæði norðaustur af landinu. Ráðherra getur auk þess leyft tilraunaveiðar með flotvörpu utan þess svæðis að fengnu áliti Hafrannsóknastofnunar.\n\nVerði heildarafli aukinn mega grænlensk skip aðeins veiða 35.000 tonn sunnan 64°30´N eftir 15. febrúar. Um skipin gilda sömu reglur og um íslensk skip, meðal annars um veiðibann, friðunarsvæði og skyndilokanir. Reglugerðin leysir af hólmi reglugerð nr. 6/2026 frá síðasta fiskveiðiári. Loðna er lykilfæða í vistkerfi hafsins, meðal annars fyrir þorsk, sjófugla og hvali.",
+    "action_needed": "Reglugerðin öðlaðist gildi við birtingu 9. desember 2026 og ekki var auglýstur frestur til athugasemda. Texti hennar er birtur í <a href='https://www.island.is/stjornartidindi/nr/e765d9e6-4c5f-4ad4-8454-3e3756602ded'>Stjórnartíðindum, B-deild nr. 1389/2026</a>.",
+    "deadline": null,
+    "location": "Fiskveiðilandhelgi Íslands, einkum hafsvæðið norðaustur af landinu",
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1389/2026"
+    ],
+    "item_id": "stjornartidindi_b_e765d9e6-4c5f-4ad4-8454-3e3756602ded",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1389/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/e765d9e6-4c5f-4ad4-8454-3e3756602ded",
+    "date": "Wed, 09 Dec 2026 16:14:20 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_4507e425-fd83-4cf7-ac65-a6cb3a003824": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Fiskeldi og sjávarútvegur",
+      "Fuglalíf",
+      "Líffræðilegur fjölbreytileiki"
+    ],
+    "headline_is": "Fuglafælulínur skylda um borð í fiskiskipum – breyting á reglugerð um heildarafla",
+    "dek_is": "Ný ákvæði eiga að koma í veg fyrir að sjófuglar og spendýr festist í veiðarfærum. Loðnuheimildum erlendra ríkja er einnig breytt.",
+    "summary_is": "Atvinnuvegaráðuneytið hefur sett <a href='https://www.island.is/stjornartidindi/nr/4507e425-fd83-4cf7-ac65-a6cb3a003824'>reglugerð nr. 1388/2026</a> sem breytir reglugerð nr. 870/2026 um leyfilegan heildarafla og veiðar í atvinnuskyni fiskveiðiárið 2026/2027. Samkvæmt nýrri 5. mgr. 18. gr. skal vera <strong>fuglafælulína</strong> um borð í fiskiskipum. Hún á að ná nógu langt aftur fyrir skipið til að sjófuglar komist ekki í beitu og til að koma í veg fyrir að fuglar og spendýr festist í veiðarfærum þegar þau eru sett í sjó. Skip undir 24 metrum skulu hafa að lágmarki eina línu og stærri skip tvær.\nEinnig er heimildum til loðnuveiða samkvæmt samningum breytt: Grænland fær 19.962 tonn en Færeyjar og Noregur 0. Reglugerðin öðlaðist þegar gildi.",
+    "action_needed": "Reglugerðin öðlaðist gildi við birtingu 8. desember 2026. Hún er sett með heimild í lögum um stjórn fiskveiða nr. 116/2006 og fleiri lögum. Texti hennar er birtur í <a href='https://www.island.is/stjornartidindi/nr/4507e425-fd83-4cf7-ac65-a6cb3a003824'>Stjórnartíðindum, B-deild nr. 1388/2026</a>.",
+    "deadline": null,
+    "location": "Íslensk fiskveiðilandhelgi",
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1388/2026"
+    ],
+    "item_id": "stjornartidindi_b_4507e425-fd83-4cf7-ac65-a6cb3a003824",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1388/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/4507e425-fd83-4cf7-ac65-a6cb3a003824",
+    "date": "Tue, 08 Dec 2026 14:30:51 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_d74bf03d-4b1a-4148-9beb-1064f66936ca": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Eftirlit með loftgæðum fært frá heilbrigðisnefndum til Umhverfis- og orkustofnunar",
+    "dek_is": "Breyting á reglugerð um loftmengunarefni tekur gildi 1. janúar 2027. Breytingin er stjórnsýsluleg og mörk eða viðmið breytast ekki.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt <a href='https://www.island.is/stjornartidindi/nr/d74bf03d-4b1a-4148-9beb-1064f66936ca'>reglugerð nr. 1383/2026</a> um breytingu á reglugerð nr. 920/2016 um brennisteinsdíoxíð, köfnunarefnisoxíð, bensen, kolsýring, svifryk, blý og óson í andrúmslofti. Umhverfis- og orkustofnun tekur við hlutverki Umhverfisstofnunar og verkefnum sem heilbrigðisnefndir hafa haft samkvæmt 13. gr. reglugerðarinnar.",
+    "action_needed": "Reglugerðin öðlast gildi 1. janúar 2027. Hún er sett með stoð í lögum nr. 7/1998 um hollustuhætti og mengunarvarnir og að höfðu samráði við Samband íslenskra sveitarfélaga. Texti hennar er birtur í <a href='https://www.island.is/stjornartidindi/nr/d74bf03d-4b1a-4148-9beb-1064f66936ca'>Stjórnartíðindum</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1383/2026"
+    ],
+    "item_id": "stjornartidindi_b_d74bf03d-4b1a-4148-9beb-1064f66936ca",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1383/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/d74bf03d-4b1a-4148-9beb-1064f66936ca",
+    "date": "Tue, 08 Dec 2026 13:26:06 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_c4dda55c-637e-4667-a5d2-3db613165575": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun",
+      "Orkuframkvæmdir"
+    ],
+    "headline_is": "Eftirlit með brennisteinsvetni í andrúmslofti flutt til Umhverfis- og orkustofnunar",
+    "dek_is": "Heilbrigðisnefndir sveitarfélaga missa hlutverk sitt samkvæmt reglugerð um brennisteinsvetni frá 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt <a href='https://www.island.is/stjornartidindi/nr/c4dda55c-637e-4667-a5d2-3db613165575'>reglugerð nr. 1380/2026</a>, sem er þriðja breyting á reglugerð nr. 514/2010 um styrk brennisteinsvetnis í andrúmslofti. Hlutverk heilbrigðisnefnda er fellt brott. Umhverfis- og orkustofnun tekur við verkefnum þeirra samkvæmt 8. gr., og 9. gr. reglugerðarinnar fellur brott.\n\nBreytingin snýr að stjórnsýslu en ekki að viðmiðunarmörkum. Hún varðar eftirlit með losun brennisteinsvetnis, sem kemur einkum frá jarðvarmavirkjunum, og upplýsingagjöf um styrk þess. Reglugerðin er sett með stoð í lögum nr. 7/1998 um hollustuhætti og mengunarvarnir og öðlast gildi 1. janúar 2027.",
+    "action_needed": "Reglugerðin var birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Ekki er gert ráð fyrir umsagnarferli. Texti hennar er á <a href='https://www.island.is/stjornartidindi/nr/c4dda55c-637e-4667-a5d2-3db613165575'>vef Stjórnartíðinda</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1380/2026"
+    ],
+    "item_id": "stjornartidindi_b_c4dda55c-637e-4667-a5d2-3db613165575",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1380/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/c4dda55c-637e-4667-a5d2-3db613165575",
+    "date": "Tue, 08 Dec 2026 13:22:28 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_3b985de3-c0b1-4805-8043-e2aa2fbef2f7": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Eftirlit með nítratmengun vatns frá landbúnaði flutt til Umhverfis- og orkustofnunar",
+    "dek_is": "Heilbrigðisnefndir sveitarfélaga hætta að framfylgja reglum um varnir gegn mengun vatns af völdum köfnunarefnis frá og með 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur gefið út <a href='https://www.island.is/stjornartidindi/nr/3b985de3-c0b1-4805-8043-e2aa2fbef2f7'>reglugerð nr. 1379/2026</a> um breytingu á reglugerð nr. 804/1999 um varnir gegn mengun vatns af völdum köfnunarefnissambanda frá landbúnaði og öðrum atvinnurekstri. Samkvæmt henni tekur <strong>Umhverfis- og orkustofnun</strong> við hlutverki heilbrigðisnefnda og Hollustuverndar ríkisins við framfylgd reglugerðarinnar, eftirlit og mat á viðkvæmum vatnasvæðum. Faggiltir skoðunaraðilar verða einnig eftirlitsaðilar.\n\nUmhverfis- og orkustofnun á að meta árangur aðgerðaáætlana fyrir viðkvæm vatnasvæði og semja rannsóknaráætlun ef þörf er á, m.a. um mælingar á styrk næringarefna í yfirborðsvatni og nítrats í grunnvatni. Ákvæði um aðgang að upplýsingum (18. gr.) og 16. gr. falla brott. Breytingin varðar stjórnsýslu en ekki efnisleg mörk eða kröfur um losun.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Texti hennar er á <a href='https://www.island.is/stjornartidindi/nr/3b985de3-c0b1-4805-8043-e2aa2fbef2f7'>vef Stjórnartíðinda</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1379/2026"
+    ],
+    "item_id": "stjornartidindi_b_3b985de3-c0b1-4805-8043-e2aa2fbef2f7",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1379/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/3b985de3-c0b1-4805-8043-e2aa2fbef2f7",
+    "date": "Tue, 08 Dec 2026 13:22:25 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_456099a4-8270-48af-80d2-653039c38e45": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Eftirlit með menguðum jarðvegi flyst frá heilbrigðisnefndum til Umhverfis- og orkustofnunar",
+    "dek_is": "Breyting á reglugerð nr. 1400/2020 tekur gildi 1. janúar 2027 og færir frummat og eftirlit til einnar ríkisstofnunar.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt <a href='https://www.island.is/stjornartidindi/nr/456099a4-8270-48af-80d2-653039c38e45'>reglugerð nr. 1376/2026</a> um (2.) breytingu á reglugerð nr. 1400/2020 um mengaðan jarðveg. Samkvæmt breytingunni tekur <strong>Umhverfis- og orkustofnun</strong> við hlutverki Umhverfisstofnunar og heilbrigðisnefnda sveitarfélaga. Stofnunin hefur nú umsjón og eftirlit með viðbrögðum við mengun jarðvegs eða yfirvofandi hættu á henni og gerir frummat þegar tilkynning berst um mögulega mengaðan jarðveg.\n\nÁkvæði um aðkomu heilbrigðisnefnda falla brott, og þar sem heilbrigðisnefndir voru áður nefndar í 12. gr. eru nú nefnd sveitarfélög. Reglugerðin er sett með stoð í lögum nr. 7/1998 um hollustuhætti og mengunarvarnir, að höfðu samráði við Samband íslenskra sveitarfélaga.",
+    "action_needed": "Reglugerðin var birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Textinn er aðgengilegur í <a href='https://www.island.is/stjornartidindi/nr/456099a4-8270-48af-80d2-653039c38e45'>Stjórnartíðindum</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1376/2026"
+    ],
+    "item_id": "stjornartidindi_b_456099a4-8270-48af-80d2-653039c38e45",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1376/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/456099a4-8270-48af-80d2-653039c38e45",
+    "date": "Tue, 08 Dec 2026 13:22:15 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_df6ddd4a-97f2-4795-b05c-c68fb5cd6763": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Breytt verkaskipting við bráðamengun hafs og stranda færist til Umhverfis- og orkustofnunar",
+    "dek_is": "Heilbrigðisnefndir sveitarfélaga hverfa úr viðbragðskerfinu. Umhverfis- og orkustofnun fær eftirlit með bráðaaðgerðum frá 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur gefið út reglugerð nr. 1375/2026 sem breytir reglugerð nr. 1010/2012 um viðbrögð við bráðamengun hafs og stranda. Hlutverk heilbrigðisnefnda sveitarfélaga í viðbrögðum við mengunaróhöppum fellur brott og heitið Umhverfisstofnun víkur fyrir Umhverfis- og orkustofnun í allri reglugerðinni.\n\nUmhverfis- og orkustofnun fær eftirlit með bráðaaðgerðum og ákveður hvenær hreinsun hefur borið nægilegan árangur. Óski hafnarstjóri þess skal stofnunin einnig sjá til þess að frekari hreinsun umhverfis fari fram eftir að bráðaaðgerðum lýkur. Þá fellur 15. gr. reglugerðarinnar brott og ekki er lengur gerð krafa um að tiltekinn aðili í 31. gr. sé starfandi heilbrigðisfulltrúi. Breytingarnar eru einkum stjórnsýslulegar en ráða því hver ber ábyrgð á hreinsun eftir olíu- og efnaleka við strendur.",
+    "action_needed": "Reglugerðin öðlast gildi 1. janúar 2027. Hún er sett með stoð í t-lið 6. gr. laga nr. 33/2004 um varnir gegn mengun hafs og stranda. <a href='https://www.island.is/stjornartidindi/nr/df6ddd4a-97f2-4795-b05c-c68fb5cd6763'>Reglugerð nr. 1375/2026 í Stjórnartíðindum</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1375/2026"
+    ],
+    "item_id": "stjornartidindi_b_df6ddd4a-97f2-4795-b05c-c68fb5cd6763",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1375/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/df6ddd4a-97f2-4795-b05c-c68fb5cd6763",
+    "date": "Tue, 08 Dec 2026 13:22:11 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_7e52aaeb-165a-4811-870a-34529bfdfdfd": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Náttúruvernd",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Breyting á reglugerð um verndun Mývatns og Laxár: ný stofnanaheiti",
+    "dek_is": "Náttúruverndarstofnun tekur við hlutverki Umhverfisstofnunar í reglugerðinni frá 1. janúar 2027. Efnisreglum um verndina er ekki breytt.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur sett <a href='https://www.island.is/stjornartidindi/nr/7e52aaeb-165a-4811-870a-34529bfdfdfd'>reglugerð nr. 1373/2026</a> um breytingu á reglugerð nr. 665/2012 um verndun Mývatns og Laxár í Suður-Þingeyjarsýslu. Í stað Umhverfisstofnunar kemur <strong>Náttúruverndarstofnun</strong> í fjölmörgum greinum, m.a. þeim sem varða leyfisveitingar og eftirlit á verndarsvæðinu.\nÍ 22. gr. kemur <strong>Umhverfis- og orkustofnun</strong> í stað viðkomandi heilbrigðisnefndar. Breytingarnar eru stjórnsýslulegar og fylgja endurskipulagningu stofnana, en þær breyta því hvaða stofnanir fara með vald og eftirlit á svæðinu. Reglugerðin er sett með stoð í lögum nr. 97/2004 og öðlast gildi 1. janúar 2027.",
+    "action_needed": "Reglugerðin var birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Textann má nálgast á <a href='https://www.island.is/stjornartidindi/nr/7e52aaeb-165a-4811-870a-34529bfdfdfd'>vef Stjórnartíðinda</a>.",
+    "deadline": null,
+    "location": "Mývatn og Laxá, Þingeyjarsveit",
+    "project_is": "Verndun Mývatns og Laxár",
+    "case_refs": [
+      "stjornartidindi:B-1373/2026"
+    ],
+    "item_id": "stjornartidindi_b_7e52aaeb-165a-4811-870a-34529bfdfdfd",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1373/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/7e52aaeb-165a-4811-870a-34529bfdfdfd",
+    "date": "Tue, 08 Dec 2026 13:22:05 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "stjornartidindi_b_45c60a90-b0f1-4912-93f6-a21863a6a3a0": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Breyting á reglugerð um asbestúrgang: skráningarskylda og förgunarleyfi",
+    "dek_is": "Starfsemi sem getur losað asbest, þar með talið niðurrif, verður skráningarskyld. Förgun asbests þarf leyfi Umhverfis- og orkustofnunar.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt reglugerð nr. 1372/2026 um breytingu á reglugerð nr. 705/2009 um asbestúrgang. Samkvæmt henni má ekki hefja atvinnurekstur sem gæti losað asbest út í umhverfið, þar með talið niðurrif bygginga, byggingarhluta eða búnaðar, nema starfsemin hafi verið skráð samkvæmt reglugerð um skráningarskyldan atvinnurekstur.\n\nJafnframt má ekki farga asbesti nema með leyfi Umhverfis- og orkustofnunar. Reglugerðin er sett með stoð í lögum nr. 7/1998 um hollustuhætti og mengunarvarnir og öðlast gildi 1. janúar 2027.",
+    "action_needed": "Reglugerðin var birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Textinn er aðgengilegur í <a href='https://www.island.is/stjornartidindi/nr/45c60a90-b0f1-4912-93f6-a21863a6a3a0'>reglugerð nr. 1372/2026 á vef Stjórnartíðinda</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1372/2026"
+    ],
+    "item_id": "stjornartidindi_b_45c60a90-b0f1-4912-93f6-a21863a6a3a0",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1372/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/45c60a90-b0f1-4912-93f6-a21863a6a3a0",
+    "date": "Tue, 08 Dec 2026 13:22:01 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_5d5dbcb8-3397-4094-be44-841743308cae": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Breyting á reglugerð um takmörkun hættulegra efna í vélknúnum ökutækjum",
+    "dek_is": "Ákvæði 2. mgr. 6. gr. reglugerðar nr. 506/2007 fellur brott 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur gefið út reglugerð nr. 1370/2026, sem er 8. breytingin á reglugerð nr. 506/2007 um takmörkun efna í vélknúnum ökutækjum. Með henni fellur 2. mgr. 6. gr. reglugerðarinnar brott. Í auglýsingunni kemur ekki fram hvað ákvæðið kvað á um.\n\nReglugerðin er sett með stoð í efnalögum nr. 61/2013 og fellur undir málaflokkana eiturefni og spilliefni. Hún öðlast gildi 1. janúar 2027. Bein áhrif á náttúru verða ekki ráðin af auglýsingunni einni.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Textinn er birtur í <a href='https://www.island.is/stjornartidindi/nr/5d5dbcb8-3397-4094-be44-841743308cae'>auglýsingu nr. 1370/2026 í Stjórnartíðindum</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1370/2026"
+    ],
+    "item_id": "stjornartidindi_b_5d5dbcb8-3397-4094-be44-841743308cae",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1370/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/5d5dbcb8-3397-4094-be44-841743308cae",
+    "date": "Tue, 08 Dec 2026 13:14:34 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_3b125712-dc54-46cc-b4be-027f5a2fea1d": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Breyting á reglugerð um meðferð plöntuverndarvara og útrýmingarefna",
+    "dek_is": "Ábyrgð og eftirlit færast til Umhverfis- og orkustofnunar og nokkur ákvæði falla brott. Breytingin tekur gildi 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt reglugerð nr. 1369/2026 um breytingu á reglugerð nr. 677/2021 um meðferð plöntuverndarvara og útrýmingarefna. Hún sett með stoð í efnalögum nr. 61/2013. Umhverfis- og orkustofnun kemur í stað Umhverfisstofnunar og orðið „Heilbrigðiseftirlit“ í viðaukum víkur fyrir „Eftirlit“. Auk þess falla brott ákvæði í 16., 18. og 29. gr. reglugerðarinnar.\n\nSamkvæmt breytingunni vinnur Umhverfis- og orkustofnun tillögu að aðgerðaáætlun um plöntuverndarvörur og leggur hana fyrir ráðherra. Það gerir hún í samráði við Stofnun atvinnuveganna, Land og skóg, Bændasamtök Íslands, Samband íslenskra sveitarfélaga og fleiri aðila. Breytingarnar eru að mestu stjórnsýslulegar en varða eftirlit með notkun eiturefna sem geta borist út í umhverfið.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Textinn er aðgengilegur hér: <a href='https://www.island.is/stjornartidindi/nr/3b125712-dc54-46cc-b4be-027f5a2fea1d'>Reglugerð nr. 1369/2026</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1369/2026"
+    ],
+    "item_id": "stjornartidindi_b_3b125712-dc54-46cc-b4be-027f5a2fea1d",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1369/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/3b125712-dc54-46cc-b4be-027f5a2fea1d",
+    "date": "Tue, 08 Dec 2026 13:14:30 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_211f2efa-382f-4510-aa39-4e83882662ab": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Breyting á reglugerð um urðun úrgangs: eftirlit fært frá heilbrigðisnefndum",
+    "dek_is": "Heilbrigðisnefndir hætta að koma að eftirliti með urðunarstöðum. Umhverfis- og orkustofnun tekur við hlutverki Umhverfisstofnunar.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur gefið út 4. breytingu á reglugerð nr. 738/2003 um urðun úrgangs. Með henni falla brott ákvæði um aðkomu heilbrigðisnefnda sveitarfélaga að leyfum og eftirliti með urðunarstöðum. Í 12. gr. kemur sveitarfélag í stað heilbrigðisnefndar og alls staðar í reglugerðinni kemur Umhverfis- og orkustofnun í stað Umhverfisstofnunar.\n\nBreytingin er fyrst og fremst stjórnsýsluleg en hún hefur áhrif á það hver fer með eftirlit með urðun úrgangs og þar með með mengunarvörnum á urðunarstöðum. Reglugerðin er sett samkvæmt lögum nr. 55/2003 um meðhöndlun úrgangs og öðlast gildi 1. janúar 2027.",
+    "action_needed": "Reglugerðin var birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Textinn er aðgengilegur á vef Stjórnartíðinda: <a href='https://www.island.is/stjornartidindi/nr/211f2efa-382f-4510-aa39-4e83882662ab'>Reglugerð nr. 1365/2026</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Reglugerð um urðun úrgangs nr. 738/2003",
+    "case_refs": [
+      "stjornartidindi:B-1365/2026"
+    ],
+    "item_id": "stjornartidindi_b_211f2efa-382f-4510-aa39-4e83882662ab",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1365/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/211f2efa-382f-4510-aa39-4e83882662ab",
+    "date": "Tue, 08 Dec 2026 13:14:14 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_e28c56d3-1e2d-4293-b3f7-ee6e461b0410": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun",
+      "Umhverfismat"
+    ],
+    "headline_is": "Breyting á reglugerð um losun frá atvinnurekstri og mengunarvarnaeftirlit",
+    "dek_is": "Umhverfis- og orkustofnun tekur alfarið við útgáfu starfsleyfa samkvæmt reglugerðinni. Umhverfisverndarsamtök teljast áfram hafa hagsmuna að gæta.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt <a href='https://www.island.is/stjornartidindi/nr/e28c56d3-1e2d-4293-b3f7-ee6e461b0410'>reglugerð nr. 1364/2026</a> um 5. breytingu á reglugerð nr. 550/2018 um losun frá atvinnurekstri og mengunarvarnaeftirlit. Heilbrigðisnefndir sveitarfélaga eru felldar út úr ákvæðunum og Umhverfis- og orkustofnun gefur nú ein út starfsleyfi samkvæmt reglugerðinni. Ákvæði um umsóknir um starfsleyfi eru endurskrifuð. Þar er m.a. gerð krafa um niðurstöðu umhverfismats, gögn um skipulag og skýrslu um grunnástand.",
+    "action_needed": "Í skilgreiningu á „þeim hluta almennings sem málið varðar“ eru frjáls félagasamtök sem stuðla að umhverfisvernd talin hafa hagsmuna að gæta við veitingu eða breytingu starfsleyfis. Skilyrði um mótvægisaðgerðir og vöktun úr umhverfismati skulu koma fram í starfsleyfi. Umhverfis- og orkustofnun skal birta á vefsvæði sínu upplýsingar um umsóknir, útgefin starfsleyfi, kæruheimildir og niðurstöður vöktunar á losun. Reglugerðin var undirrituð 23. nóvember 2026 og birt 8. desember 2026: <a href='https://www.island.is/stjornartidindi/nr/e28c56d3-1e2d-4293-b3f7-ee6e461b0410'>B-deild 1364/2026</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1364/2026"
+    ],
+    "item_id": "stjornartidindi_b_e28c56d3-1e2d-4293-b3f7-ee6e461b0410",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1364/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/e28c56d3-1e2d-4293-b3f7-ee6e461b0410",
+    "date": "Tue, 08 Dec 2026 13:14:10 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_0768af8e-f76b-4206-ac88-9dece78368b7": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Vatnsvernd"
+    ],
+    "headline_is": "Breyting á reglugerð um stjórn vatnamála: heilbrigðisnefndir hverfa úr ferlinu",
+    "dek_is": "Umhverfis- og orkustofnun tekur við hlutverki Umhverfisstofnunar og heilbrigðisnefndir sveitarfélaga falla út úr stjórn vatnamála frá 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt <a href='https://www.island.is/stjornartidindi/nr/0768af8e-f76b-4206-ac88-9dece78368b7'>reglugerð nr. 1362/2026</a> um breytingu á reglugerð nr. 935/2011 um stjórn vatnamála. Í stað Umhverfisstofnunar kemur Umhverfis- og orkustofnun, og heilbrigðisnefndir sveitarfélaga eru felldar út úr verkefnum, samráði og vatnasvæðanefndum samkvæmt reglugerðinni.\n\nJafnframt er skipan ráðgjafarnefndar fagstofnana og eftirlitsaðila uppfærð. Í henni sitja m.a. Veðurstofan, Hafrannsóknastofnun, Stofnun atvinnuveganna, Land og skógur, Náttúrufræðistofnun, Vegagerðin, Ísor og náttúrustofur. Breytingarnar eru fyrst og fremst stjórnsýslulegar en hafa áhrif á það hverjir koma að vatnaáætlun og vöktun vatns á vatnasvæðum.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Hún er sett með stoð í lögum nr. 36/2011 um stjórn vatnamála og lögum nr. 7/1998 um hollustuhætti og mengunarvarnir. Texti: <a href='https://www.island.is/stjornartidindi/nr/0768af8e-f76b-4206-ac88-9dece78368b7'>reglugerð nr. 1362/2026 í Stjórnartíðindum</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Reglugerð um stjórn vatnamála nr. 935/2011",
+    "case_refs": [
+      "stjornartidindi:B-1362/2026"
+    ],
+    "item_id": "stjornartidindi_b_0768af8e-f76b-4206-ac88-9dece78368b7",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1362/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/0768af8e-f76b-4206-ac88-9dece78368b7",
+    "date": "Tue, 08 Dec 2026 13:14:03 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_a3bf3bab-5039-4c5f-8e5f-7fff318df75f": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Eftirlit með olíumengun frá starfsemi á landi flutt til Umhverfis- og orkustofnunar",
+    "dek_is": "Heilbrigðisnefndir sveitarfélaga missa eftirlit og leyfisveitingar samkvæmt reglugerð um varnir gegn olíumengun. Breytingin tekur gildi 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt <a href='https://www.island.is/stjornartidindi/nr/a3bf3bab-5039-4c5f-8e5f-7fff318df75f'>reglugerð nr. 1361/2026</a> um breytingu á reglugerð nr. 884/2017 um varnir gegn olíumengun frá starfsemi á landi. Með henni færast eftirlit, heimildir og ákvarðanir sem heilbrigðisnefndir sveitarfélaga fóru áður með til <strong>Umhverfis- og orkustofnunar</strong>. Á einum stað á Náttúruverndarstofnun að koma í stað heilbrigðisnefndar.\n\nBreytingin er að mestu stjórnsýsluleg og felur ekki í sér breyttar efnisreglur um mengunarvarnir. Hún breytir þó því hver annast eftirlit með olíubirgðastöðvum, olíugeymum og annarri starfsemi á landi sem getur valdið olíumengun.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og tekur gildi 1. janúar 2027. Hún er sett með heimild í lögum nr. 33/2004 um varnir gegn mengun hafs og stranda og lögum nr. 7/1998 um hollustuhætti og mengunarvarnir. Texti: <a href='https://www.island.is/stjornartidindi/nr/a3bf3bab-5039-4c5f-8e5f-7fff318df75f'>Reglugerð nr. 1361/2026 í Stjórnartíðindum</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1361/2026"
+    ],
+    "item_id": "stjornartidindi_b_a3bf3bab-5039-4c5f-8e5f-7fff318df75f",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1361/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/a3bf3bab-5039-4c5f-8e5f-7fff318df75f",
+    "date": "Tue, 08 Dec 2026 13:09:07 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_4cb090bf-c6d4-41b8-ade6-0a28dc7d56fb": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Breyting á reglugerð um fráveitur: hlutverk flutt frá heilbrigðiseftirliti til UOS",
+    "dek_is": "Umhverfis- og orkustofnun tekur við verkefni heilbrigðiseftirlits og samþykki heilbrigðisnefnda fellur brott. Breytingin tekur gildi 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt <a href='https://www.island.is/stjornartidindi/nr/4cb090bf-c6d4-41b8-ade6-0a28dc7d56fb'>reglugerð nr. 1358/2026</a> um fyrstu breytingu á reglugerð nr. 982/2010 um fráveitur sveitarfélaga. Í 3. mgr. 10. gr. kemur Umhverfis- og orkustofnun í stað viðkomandi heilbrigðiseftirlits, og í 1. mgr. 12. gr. falla brott ákvæði um að heilbrigðisnefnd samþykki tiltekin atriði.\n\nBreytingin varðar eftirlit og stjórnsýslu með fráveitum og losun skólps, sem hefur áhrif á vatn og strandsvæði. Hún byggir á 21. gr. laga nr. 9/2009 um uppbyggingu og rekstur fráveitna og öðlast gildi 1. janúar 2027.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Texti hennar er á <a href='https://www.island.is/stjornartidindi/nr/4cb090bf-c6d4-41b8-ade6-0a28dc7d56fb'>vef Stjórnartíðinda</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1358/2026"
+    ],
+    "item_id": "stjornartidindi_b_4cb090bf-c6d4-41b8-ade6-0a28dc7d56fb",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1358/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/4cb090bf-c6d4-41b8-ade6-0a28dc7d56fb",
+    "date": "Tue, 08 Dec 2026 13:08:57 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_db3a914c-1408-4bc0-bbf1-1876f5cd9752": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Eftirlit með olíuúrgangi fært til Umhverfis- og orkustofnunar",
+    "dek_is": "Heilbrigðisnefndir hætta að koma að eftirliti með olíuúrgangi. Breytingin tekur gildi 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt <a href='https://www.island.is/stjornartidindi/nr/db3a914c-1408-4bc0-bbf1-1876f5cd9752'>reglugerð nr. 1356/2026</a> um 2. breytingu á reglugerð nr. 809/1999 um olíuúrgang. Samkvæmt henni fer Umhverfis- og orkustofnun ein með eftirlit með framkvæmd reglugerðarinnar. Hlutverk heilbrigðisnefnda í 3. gr. fellur brott og heitið Hollustuvernd ríkisins víkur alls staðar fyrir Umhverfis- og orkustofnun.\n\nBreytingin er fyrst og fremst stjórnsýsluleg og varðar hver annast eftirlit með meðhöndlun olíuúrgangs. Efnislegar kröfur um meðhöndlun úrgangsins breytast ekki að öðru leyti en því að 2. málsliður 5. mgr. 5. gr. fellur brott. Reglugerðin er sett með stoð í lögum nr. 7/1998 um hollustuhætti og mengunarvarnir.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Textinn er á <a href='https://www.island.is/stjornartidindi/nr/db3a914c-1408-4bc0-bbf1-1876f5cd9752'>vef Stjórnartíðinda</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Reglugerð um olíuúrgang nr. 809/1999",
+    "case_refs": [
+      "stjornartidindi:B-1356/2026"
+    ],
+    "item_id": "stjornartidindi_b_db3a914c-1408-4bc0-bbf1-1876f5cd9752",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1356/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/db3a914c-1408-4bc0-bbf1-1876f5cd9752",
+    "date": "Tue, 08 Dec 2026 13:08:50 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_caa1f034-77ab-4c53-bd38-665ca4465ccf": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Breyting á reglugerð um fráveitur og skólphreinsun: eftirlit fært til Umhverfis- og orkustofnunar",
+    "dek_is": "Umhverfis- og orkustofnun tekur við eftirliti og starfsleyfum af heilbrigðisnefndum. Breytingin tekur gildi 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt reglugerð nr. 1354/2026 um breytingu á reglugerð nr. 1450/2025 um fráveitur og skólphreinsun. Helsta breytingin er að eftirlit með framkvæmd reglugerðarinnar, útgáfa starfsleyfa fyrir fráveitu- og hreinsibúnað og eftirlit með móttökustöðvum færast frá heilbrigðisnefndum til <strong>Umhverfis- og orkustofnunar</strong>.\nJafnframt er ákvæðinu um bann við losun spilliefna og mengandi eða hættulegra efna (t.d. fitu, olíu, bensíns og leysiefna) breytt. Nú er tekið fram að slík losun, bein eða óbein, sé óheimil nema hún sé í samræmi við starfsleyfi, reglugerðir eða lög. Auk þess er bætt við valkvæðri viðmiðun um köfnunarefni í hreinsuðu skólpi, þ.e. að sólarhringsmeðaltal fari ekki yfir 20 mg/l N við 12°C vatnshita eða hærri, og nokkrar tilvísanir og orðalag leiðrétt.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Hún er sett með stoð í 5. gr. laga nr. 7/1998 um hollustuhætti og mengunarvarnir. Texta hennar má nálgast í <a href='https://www.island.is/stjornartidindi/nr/caa1f034-77ab-4c53-bd38-665ca4465ccf'>Stjórnartíðindum (B 1354/2026)</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Reglugerð um fráveitur og skólphreinsun nr. 1450/2025",
+    "case_refs": [
+      "stjornartidindi:B-1354/2026"
+    ],
+    "item_id": "stjornartidindi_b_caa1f034-77ab-4c53-bd38-665ca4465ccf",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1354/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/caa1f034-77ab-4c53-bd38-665ca4465ccf",
+    "date": "Tue, 08 Dec 2026 13:08:43 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_38ae8a97-d8d5-4efe-a6da-e609301800ea": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Vatnsvernd",
+      "Náttúruvernd",
+      "Mengun"
+    ],
+    "headline_is": "Eftirlit með verndun Þingvallavatns flyst frá heilbrigðisnefnd til Umhverfis- og orkustofnunar",
+    "dek_is": "Breytt reglugerð um vernd vatnasviðs Þingvallavatns tekur gildi 1. janúar 2027. Eftirlit og gerð aðgerðaáætlunar færast til Umhverfis- og orkustofnunar.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur gefið út 3. breytingu á <a href='https://www.island.is/stjornartidindi/nr/38ae8a97-d8d5-4efe-a6da-e609301800ea'>reglugerð nr. 650/2006 um framkvæmd verndunar vatnasviðs og lífríkis Þingvallavatns</a>. Verkefni sem heilbrigðisnefnd Suðurlands og Umhverfisstofnun fóru áður með færast að mestu til Umhverfis- og orkustofnunar, sem fær almennt eftirlit með framkvæmd reglugerðarinnar, gerir grein fyrir ástandsmati vatns og gerir aðgerðaáætlun um verndun vatns í samráði við sveitarstjórnir.\n\nÍ 16. gr. kemur Náttúruverndarstofnun í stað heilbrigðisnefndar Suðurlands og í 19. gr. tekur viðkomandi sveitarfélag við hlutverki nefndarinnar í samráði við Umhverfis- og orkustofnun. Breytingarnar eru fyrst og fremst stjórnsýslulegar og snerta ekki efnislegar verndarkröfur, en þær breyta því hver fer með eftirlit með vatnsvernd á þessu viðkvæma svæði.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Hún er sett með stoð í lögum nr. 85/2005 um verndun Þingvallavatns og vatnasviðs þess og lögum nr. 7/1998 um hollustuhætti og mengunarvarnir. Texti: <a href='https://www.island.is/stjornartidindi/nr/38ae8a97-d8d5-4efe-a6da-e609301800ea'>Reglugerð nr. 1348/2026</a>.",
+    "deadline": null,
+    "location": "Þingvallavatn og vatnasvið þess",
+    "project_is": "Verndun vatnasviðs Þingvallavatns",
+    "case_refs": [
+      "stjornartidindi:B-1348/2026"
+    ],
+    "item_id": "stjornartidindi_b_38ae8a97-d8d5-4efe-a6da-e609301800ea",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1348/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/38ae8a97-d8d5-4efe-a6da-e609301800ea",
+    "date": "Tue, 08 Dec 2026 13:05:00 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_53eeb452-3542-4e76-bb65-86f0e30c0a44": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Eftirlit með losun VOC frá bensíngeymslu og -dreifingu flutt til Umhverfis- og orkustofnunar",
+    "dek_is": "Heilbrigðisnefndir hætta eftirliti með VOC-losun við bensíndreifingu. Breytingin tekur gildi 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur breytt reglugerð nr. 252/1999 um varnir við losun rokgjarnra lífrænna efnasambanda (VOC) við geymslu á bensíni og dreifingu þess frá birgðastöðvum til bensínstöðva. Umhverfis- og orkustofnun kemur í stað Hollustuverndar ríkisins og tekur yfir hlutverk heilbrigðisnefnda samkvæmt reglugerðinni. Hlutverk heilbrigðisnefnda og heilbrigðiseftirlits falla því brott.\n\nEfnislegar kröfur um mengunarvarnir breytast ekki. Breytingin varðar aðeins hvaða stjórnvald fer með eftirlit og ákvarðanir. Reglugerðin er sett samkvæmt lögum nr. 7/1998 um hollustuhætti og mengunarvarnir.",
+    "action_needed": "Reglugerð nr. 1346/2026 var birt í B-deild Stjórnartíðinda 8. desember 2026 og tekur gildi 1. janúar 2027. Textinn er á <a href='https://www.island.is/stjornartidindi/nr/53eeb452-3542-4e76-bb65-86f0e30c0a44'>vef Stjórnartíðinda</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1346/2026"
+    ],
+    "item_id": "stjornartidindi_b_53eeb452-3542-4e76-bb65-86f0e30c0a44",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1346/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/53eeb452-3542-4e76-bb65-86f0e30c0a44",
+    "date": "Tue, 08 Dec 2026 13:04:52 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_4e70be0d-df5e-4c48-8826-bb32c0052416": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Eftirlit með meðhöndlun seyru flyst frá heilbrigðisnefndum til Umhverfis- og orkustofnunar",
+    "dek_is": "Breyting á reglugerð nr. 799/1999 um meðhöndlun seyru tekur gildi 1. janúar 2027",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt reglugerð nr. 1345/2026, sem er 2. breytingin á <a href='https://www.island.is/stjornartidindi/nr/4e70be0d-df5e-4c48-8826-bb32c0052416'>reglugerð nr. 799/1999 um meðhöndlun seyru</a>. Með henni flyst eftirlit með framkvæmd reglugerðarinnar frá heilbrigðisnefndum sveitarfélaga til <strong>Umhverfis- og orkustofnunar</strong>. Stofnunin tekur einnig við verkefnum heilbrigðisnefnda samkvæmt 5., 7., 8. og 10. gr. og annast samantekt upplýsinga samkvæmt 15. gr.\n\nEfnisreglur um meðhöndlun seyru breytast ekki. Breytingin varðar aðeins hvaða stjórnvald fer með eftirlit og upplýsingasöfnun um losun og nýtingu seyru. Reglugerðin er sett með stoð í lögum nr. 7/1998 um hollustuhætti og mengunarvarnir og öðlast gildi 1. janúar 2027.",
+    "action_needed": "Reglugerðin var birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Textinn er aðgengilegur á <a href='https://www.island.is/stjornartidindi/nr/4e70be0d-df5e-4c48-8826-bb32c0052416'>vef Stjórnartíðinda</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1345/2026"
+    ],
+    "item_id": "stjornartidindi_b_4e70be0d-df5e-4c48-8826-bb32c0052416",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1345/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/4e70be0d-df5e-4c48-8826-bb32c0052416",
+    "date": "Tue, 08 Dec 2026 13:04:49 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_c4995ec8-624d-48d8-97da-004060a048f2": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Náttúruvernd",
+      "Líffræðilegur fjölbreytileiki",
+      "Mengun"
+    ],
+    "headline_is": "Náttúruverndarstofnun tekur við leyfum vegna meðferðar elds og gróðurelda af heilbrigðisnefndum",
+    "dek_is": "Breyting á reglugerð nr. 325/2016 um varnir gegn gróðureldum tekur gildi 1. janúar 2027",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt reglugerð nr. 1343/2026 um breytingu á <a href='https://www.island.is/stjornartidindi/nr/c4995ec8-624d-48d8-97da-004060a048f2'>reglugerð nr. 325/2016 um meðferð elds og varnir gegn gróðureldum</a>. Hlutverk sem heilbrigðisnefndir og Umhverfisstofnun höfðu samkvæmt reglugerðinni færast til <strong>Náttúruverndarstofnunar</strong> og <strong>Umhverfis- og orkustofnunar</strong>.\n\nBreytingin er stjórnsýsluleg og felur ekki í sér efnisbreytingar á reglum um meðferð elds. Hún varðar þó hvaða stofnun fjallar um leyfi og eftirlit með meðferð elds á víðavangi, t.d. sinubruna, sem getur haft áhrif á gróður og fuglalíf. Reglugerðin öðlast gildi 1. janúar 2027.",
+    "action_needed": "Reglugerðin var birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Hún er sett með stoð í lögum nr. 40/2015 um meðferð elds og varnir gegn gróðureldum. Texti hennar er á <a href='https://www.island.is/stjornartidindi/nr/c4995ec8-624d-48d8-97da-004060a048f2'>vef Stjórnartíðinda</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1343/2026"
+    ],
+    "item_id": "stjornartidindi_b_c4995ec8-624d-48d8-97da-004060a048f2",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1343/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/c4995ec8-624d-48d8-97da-004060a048f2",
+    "date": "Tue, 08 Dec 2026 13:04:41 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_af32557a-238e-4d58-aa78-c09a5fe3626f": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Eftirlit með skráningarskyldum atvinnurekstri flutt frá heilbrigðisnefndum til UOS",
+    "dek_is": "Heilbrigðisnefndir hætta að taka við skráningum og hafa eftirlit með skráningarskyldum rekstri. Breytingin tekur gildi 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur gefið út <a href='https://www.island.is/stjornartidindi/nr/af32557a-238e-4d58-aa78-c09a5fe3626f'>reglugerð nr. 1338/2026</a>, sem er 5. breyting á reglugerð nr. 830/2022 um skráningarskyldan atvinnurekstur samkvæmt lögum um hollustuhætti og mengunarvarnir. Heilbrigðisnefndir sveitarfélaga eru felldar út úr ákvæðunum. Eftir breytinguna fer <strong>Umhverfis- og orkustofnun ein</strong> með móttöku skráninga og eftirlit með skráningarskyldum atvinnurekstri.\nAuk þess falla dýragæsla, dýralæknastofur, dýrasnyrtistofur, dýraspítalar, gæludýraverslanir, hestahald og hundahótel brott úr viðauka reglugerðarinnar. Nýtt bráðabirgðaákvæði kveður á um að rekstraraðilar sem hafa gilt starfsleyfi þurfi ekki að skrá starfsemina fyrr en starfsleyfið fellur úr gildi. Breytingin varðar fyrst og fremst stjórnsýslu mengunarvarnaeftirlits og hefur ekki bein áhrif á tiltekin náttúrusvæði.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Hún er sett með stoð í 8. gr. laga nr. 7/1998 um hollustuhætti og mengunarvarnir. Texti hennar er á <a href='https://www.island.is/stjornartidindi/nr/af32557a-238e-4d58-aa78-c09a5fe3626f'>vef Stjórnartíðinda</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1338/2026"
+    ],
+    "item_id": "stjornartidindi_b_af32557a-238e-4d58-aa78-c09a5fe3626f",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1338/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/af32557a-238e-4d58-aa78-c09a5fe3626f",
+    "date": "Tue, 08 Dec 2026 12:56:28 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_3009328a-3017-4ac8-b273-4fd3f860b6e3": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Eftirlit með spilliefnum flutt frá heilbrigðisnefndum til Umhverfis- og orkustofnunar",
+    "dek_is": "Breyting á reglugerð um spilliefni tekur gildi 1. janúar 2027 og færir eftirlitið til einnar stofnunar.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt reglugerð nr. 1337/2026 um (2.) breytingu á <a href='https://www.island.is/stjornartidindi/nr/3009328a-3017-4ac8-b273-4fd3f860b6e3'>reglugerð nr. 806/1999 um spilliefni</a>. Með henni fær Umhverfis- og orkustofnun eftirlit með framkvæmd reglugerðarinnar, en heilbrigðisnefndir sveitarfélaga eru felldar út úr 3., 5., 6. og 7. gr. Jafnframt kemur heiti Umhverfis- og orkustofnunar í stað Hollustuverndar ríkisins hvarvetna í reglugerðinni.\n\nBreytingin er fyrst og fremst stjórnsýsluleg og breytir ekki efnislegum kröfum um meðhöndlun spilliefna. Hún hefur þó áhrif á hvaða stofnun annast eftirlit með hættulegum úrgangi. Reglugerðin er sett með stoð í 5. gr. laga nr. 7/1998 um hollustuhætti og mengunarvarnir.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Textinn er á <a href='https://www.island.is/stjornartidindi/nr/3009328a-3017-4ac8-b273-4fd3f860b6e3'>vef Stjórnartíðinda</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Reglugerð um spilliefni nr. 806/1999",
+    "case_refs": [
+      "stjornartidindi:B-1337/2026"
+    ],
+    "item_id": "stjornartidindi_b_3009328a-3017-4ac8-b273-4fd3f860b6e3",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1337/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/3009328a-3017-4ac8-b273-4fd3f860b6e3",
+    "date": "Tue, 08 Dec 2026 12:56:25 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_49b6b35b-8285-418f-859b-1bfc918986ba": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Vatnsvernd"
+    ],
+    "headline_is": "Breyting á reglugerð um flokkun vatnshlota, álagsgreiningu og vöktun vatna",
+    "dek_is": "Umhverfis- og orkustofnun ber ein ábyrgð á álagsgreiningu og vöktun vatna frá 1. janúar 2027. Heilbrigðisnefndir sveitarfélaga eru ekki lengur nefndar til þessara verka.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur gefið út 4. breytingu á <a href='https://www.island.is/stjornartidindi/nr/49b6b35b-8285-418f-859b-1bfc918986ba'>reglugerð nr. 535/2011</a> um flokkun vatnshlota, eiginleika þeirra, álagsgreiningu og vöktun. Umhverfis- og orkustofnun kemur í stað Umhverfisstofnunar og á að framfylgja reglugerðinni. Ákvæði um samvinnu við heilbrigðisnefndir sveitarfélaga við álagsgreiningu og vöktun falla brott, sem og 2. mgr. 7. gr.\n\nSamkvæmt nýju orðalagi á stofnunin að afla upplýsinga um álag á vötn sem gert er ráð fyrir í skipulagsáætlunum og líklegt er að valdi breytingum á ástandi vatna. Breytingin snýr fyrst og fremst að verkaskiptingu stofnana en hefur áhrif á hverjir afla gagna um álag á vötn og vakta það. Hún öðlast gildi 1. janúar 2027.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026 og birt í B-deild Stjórnartíðinda 8. desember 2026 (nr. 1335/2026). Hún öðlast gildi 1. janúar 2027 og er sett með stoð í lögum nr. 36/2011 um stjórn vatnamála og lögum nr. 7/1998 um hollustuhætti og mengunarvarnir. Texti: <a href='https://www.island.is/stjornartidindi/nr/49b6b35b-8285-418f-859b-1bfc918986ba'>Reglugerð nr. 1335/2026</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Reglugerð um flokkun vatnshlota nr. 535/2011",
+    "case_refs": [
+      "stjornartidindi:B-1335/2026"
+    ],
+    "item_id": "stjornartidindi_b_49b6b35b-8285-418f-859b-1bfc918986ba",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1335/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/49b6b35b-8285-418f-859b-1bfc918986ba",
+    "date": "Tue, 08 Dec 2026 12:56:17 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_242f6afb-dfd7-4431-90e5-fa9f68b4bc8b": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Breyting á reglugerð um þungmálma og PAH-efni í andrúmslofti flytur eftirlit til UOS",
+    "dek_is": "Umhverfis- og orkustofnun tekur við eftirliti og ábyrgð. Hlutverk heilbrigðisnefnda er fellt út. Breytingin tekur gildi 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt reglugerð nr. 1333/2026. Hún breytir <a href='https://www.island.is/stjornartidindi/nr/242f6afb-dfd7-4431-90e5-fa9f68b4bc8b'>reglugerð nr. 410/2008</a> um arsen, kadmíum, kvikasilfur, nikkel og fjölhringa arómatísk vetniskolefni í andrúmslofti. Umhverfis- og orkustofnun kemur í stað Umhverfisstofnunar. Eftirlitsaðilar verða stofnunin og faggiltir skoðunaraðilar. Orðalag um hlutaðeigandi heilbrigðisnefnd er fellt út úr 8. gr.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og tekur gildi 1. janúar 2027. Hún er sett með stoð í 5. gr. laga nr. 7/1998 um hollustuhætti og mengunarvarnir. Texti hennar er á <a href='https://www.island.is/stjornartidindi/nr/242f6afb-dfd7-4431-90e5-fa9f68b4bc8b'>vef Stjórnartíðinda</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1333/2026"
+    ],
+    "item_id": "stjornartidindi_b_242f6afb-dfd7-4431-90e5-fa9f68b4bc8b",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1333/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/242f6afb-dfd7-4431-90e5-fa9f68b4bc8b",
+    "date": "Tue, 08 Dec 2026 12:56:09 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_260b4f45-83e4-4474-a263-eb68734b3c59": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Vatnsvernd",
+      "Mengun"
+    ],
+    "headline_is": "Umhverfis- og orkustofnun tekur við eftirliti með vörnum gegn mengun grunnvatns",
+    "dek_is": "Eftirlitið færist frá heilbrigðisnefndum sveitarfélaga til ríkisstofnunar 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur gefið út <a href='https://www.island.is/stjornartidindi/nr/260b4f45-83e4-4474-a263-eb68734b3c59'>reglugerð nr. 1332/2026</a>. Hún breytir reglugerð nr. 797/1999 um varnir gegn mengun grunnvatns. Samkvæmt breytingunni hefur <strong>Umhverfis- og orkustofnun</strong> eftirlit með framkvæmd reglugerðarinnar. Vísanir til heilbrigðisnefnda og „viðkomandi eftirlitsaðila“ í 3., 4. og 7. gr. falla brott eða breytast til samræmis.\n\nBreytingin snýr að stjórnsýslu og verkaskiptingu en breytir ekki efnisreglum um vernd grunnvatns. Hún ræður því þó hver fer með eftirlit með mengunarvörnum grunnvatns um allt land. Reglugerðin er sett með stoð í 5. gr. laga nr. 7/1998 um hollustuhætti og mengunarvarnir.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Textinn er á <a href='https://www.island.is/stjornartidindi/nr/260b4f45-83e4-4474-a263-eb68734b3c59'>vef Stjórnartíðinda</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Reglugerð um varnir gegn mengun grunnvatns nr. 797/1999",
+    "case_refs": [
+      "stjornartidindi:B-1332/2026"
+    ],
+    "item_id": "stjornartidindi_b_260b4f45-83e4-4474-a263-eb68734b3c59",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1332/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/260b4f45-83e4-4474-a263-eb68734b3c59",
+    "date": "Tue, 08 Dec 2026 12:56:05 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "umhverfisraduneytid_2026-12-09-baendur-styrktir-til-kaupa-a-bunadi-sem-baetir-aburdarnytingu": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Loftslagsmál",
+      "Mengun"
+    ],
+    "headline_is": "Loftslags- og orkusjóður styrkir bændur til kaupa á búnaði sem bætir áburðarnýtingu",
+    "dek_is": "Allt að 100 milljónir króna eru til úthlutunar til að draga úr losun og tapi næringarefna vegna áburðarnotkunar.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðherra og atvinnuvegaráðherra hafa ákveðið að <strong>Loftslags- og orkusjóður</strong> veiti bændum fjárfestingarstyrki. Styrkirnir eru ætlaðir til kaupa á búnaði sem bætir áburðarnýtingu og til úrbóta á geymslum búfjáráburðar. Markmiðið er að draga úr tapi næringarefna og losun gróðurhúsalofttegunda og minnka þörf fyrir tilbúinn áburð án þess að uppskera minnki.\n\nStyrkhæfur er meðal annars nákvæmnisbúnaður á áburðardreifara, búnaður til niðurfellingar búfjáráburðar, stýribúnaður fyrir áburðargjöf og vökvun í garðrækt og yfirbreiðslur á áburðargeymslur. Hver styrkur nemur að hámarki 40% af kostnaði eða 10 m.kr. á styrkþega. Minna tap næringarefna getur dregið úr álagi á vatn og vistkerfi.",
+    "action_needed": "Umsóknarfrestur um styrki er til kl. 15 þann 24. febrúar 2027. Umsóknum er skilað á vef Loftslags- og orkusjóðs. Nánar segir frá málinu í <a href='https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-09-baendur-styrktir-til-kaupa-a-bunadi-sem-baetir-aburdarnytingu'>frétt Stjórnarráðsins</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Loftslags- og orkusjóður",
+    "case_refs": [],
+    "item_id": "umhverfisraduneytid_2026-12-09-baendur-styrktir-til-kaupa-a-bunadi-sem-baetir-aburdarnytingu",
+    "source_id": "umhverfisraduneytid",
+    "title": "Bændur styrktir til kaupa á búnaði sem bætir áburðarnýtingu",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-09-baendur-styrktir-til-kaupa-a-bunadi-sem-baetir-aburdarnytingu",
+    "date": "Wed, 09 Dec 2026 13:02:00 GMT",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "seltjarnarnes_12687": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Fuglalíf",
+      "Skipulagsmál",
+      "Líffræðilegur fjölbreytileiki"
+    ],
+    "headline_is": "Stækkun bílastæðis við golfvöll á Seltjarnarnesi bíður umsagnar fuglafræðings",
+    "dek_is": "Nefndin frestaði afgreiðslu og óskar eftir umsögn fuglafræðings. Golfklúbburinn fær einnig að nýta svokallað Diddó-svæði.",
+    "summary_is": "Skipulags- og umhverfisnefnd Seltjarnarness fjallaði 8. desember 2026 um ósk Golfvallar Seltjarnarness um að stækka bílastæði við golfskálann (mál 2024030006). Fram kemur að tilraunir með mótvægisaðgerðir fyrir fuglalíf hafi gefið góða raun. Nefndin frestaði málinu og ætlar að fá umsögn fuglafræðings áður en endanleg ákvörðun verður tekin. Golfvöllurinn á vestanverðu Seltjarnarnesi liggur nálægt fuglasvæðum við Bakkatjörn og Gróttu.<br>Á fundinum samþykkti nefndin einnig að golfklúbburinn megi breyta og stækka lítillega svokallað Diddó-svæði gegn því að skila hluta þess (mál 2026120056). Gera á tímabundinn nýtingarsamning um svæðið. Afgreiðslu umsóknar um stöðuleyfi fyrir sánavagn í bæjarlandi milli Sandvíkur og björgunarsveitarhússins við Suðurströnd var frestað. Aðrir dagskrárliðir vörðuðu byggingarleyfi í þéttbýli og innri mál nefndarinnar.",
+    "action_needed": "Málinu um stækkun bílastæðisins var frestað þar til umsögn fuglafræðings liggur fyrir. Næsti fundur nefndarinnar verður 21. janúar 2027 kl. 8:15. Fundargerðina má finna á <a href='https://www.seltjarnarnes.is/is/stjornsysla/stjornsyslan/fundargerdir/skipulags-og-umhverfisnefnd/12687'>vef Seltjarnarnesbæjar</a>.",
+    "deadline": null,
+    "location": "Golfvöllur Seltjarnarness, Seltjarnarnesi",
+    "project_is": "Stækkun bílastæðis við golfvöll á Seltjarnarnesi",
+    "case_refs": [],
+    "item_id": "seltjarnarnes_12687",
+    "source_id": "seltjarnarnes",
+    "title": "08.12.2026 - Skipulags- og umhverfisnefnd - 2. fundur",
+    "url": "https://www.seltjarnarnes.is/is/stjornsysla/stjornsyslan/fundargerdir/skipulags-og-umhverfisnefnd/12687",
+    "date": "08.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "hofudborgarsvaedid",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "thingeyjarsveit_142": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Orkuframkvæmdir",
+      "Ferðaþjónusta",
+      "Mengun",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Iðnaðarlóðir á Þeistareykjum og þjónustusvæði við Mývatn hjá skipulagsnefnd Þingeyjarsveitar",
+    "dek_is": "Tillaga um nýjar iðnaðarlóðir við Þeistareykjastöð fer í auglýsingu. Hafin er breyting á aðalskipulagi vegna verslunar og þjónustu við Grímsstaði.",
+    "summary_is": "Skipulagsnefnd Þingeyjarsveitar samþykkti 9. desember 2026 að auglýsa breytingu á deiliskipulagi fyrir <strong>nýjar iðnaðarlóðir á Þeistareykjum</strong>. Þar eiga fyrirtæki að geta nýtt varma, raforku, vatn og aðra auðlindastrauma frá Þeistareykjastöð, m.a. til örþörungaræktunar í samstarfi Landsvirkjunar og MýSköpunar. Nefndin lagði jafnframt til við sveitarstjórn að samþykkja óverulega breytingu á deiliskipulagi Þeistareykjavirkjunar án grenndarkynningar. Breytingin felur í sér tilfærslu á mannvirkjabelti fyrir gufulagnir.\n\nAuk þess heimilaði nefndin að hafin verði breyting á aðalskipulagi vegna reits fyrir verslun og þjónustu við gatnamót þjóðvegar 1 og Kísilvegar í landi Grímsstaða við Mývatn. Hún heimilaði einnig tímabundna eldsneytisafgreiðslu að Múlavegi 2 í Reykjahlíð í allt að tvö ár. Sú lóð er utan verndarsvæðis Mývatns og Laxár, en nefndin lagði áherslu á mengunarvarnir og viðbragðsáætlanir vegna nálægðar við verndarsvæðið. Þá samþykkti nefndin að auglýsa deiliskipulag fyrir fjögur gistihús Sólkistunnar í landi Skóga í Fnjóskadal. Loks var tekin fyrir tilkynning Vegagerðarinnar um að fella Langavatnsveg (nr. 8856-01) af vegaskrá.",
+    "action_needed": "Tillögur um iðnaðarlóðir á Þeistareykjum og gistihús Sólkistunnar í Skógum verða auglýstar skv. 1. mgr. 41. gr. skipulagslaga nr. 123/2010; þá gefst kostur á athugasemdum. Óveruleg breyting á deiliskipulagi Þeistareykjavirkjunar fer til afgreiðslu sveitarstjórnar. Ferli aðalskipulagsbreytingar við Grímsstaði hefst með fyrirvara um samþykki landeigenda. <a href='https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/skipulagsnefnd/142'>Fundargerð 58. fundar skipulagsnefndar</a>.",
+    "deadline": null,
+    "location": "Þingeyjarsveit – Þeistareykir, Mývatnssveit (Grímsstaðir, Reykjahlíð), Skógar í Fnjóskadal",
+    "project_is": null,
+    "case_refs": [],
+    "item_id": "thingeyjarsveit_142",
+    "source_id": "thingeyjarsveit",
+    "title": "58. fundur",
+    "url": "https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/skipulagsnefnd/142",
+    "date": "09.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
   }
 }
