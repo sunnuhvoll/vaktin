@@ -9,7 +9,7 @@ Yfirlit yfir allar gagnalindir sem Vaktin fylgist með. **23 ríkisstofnanir** o
 
 Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 
-*Síðast uppfært: 10.12.2026*
+*Síðast uppfært: 11.12.2026*
 
 ---
 
@@ -37,8 +37,8 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 | [Náttúruverndarstofnun](https://www.nattura.is) — Nýja stofnunin frá 2025 — friðlýst svæði, þjóðgarðar, tegundavernd. Arftaki hluta UST. | payload_api | Virkt |
 | [Vatnajökulsþjóðgarður](https://www.vatnajokulsthjodgardur.is) — Fréttir frá Vatnajökulsþjóðgarði — stærsti þjóðgarður Evrópu | Prismic API | Virkt |
 | [Hæstiréttur Íslands](https://island.is/domar?court=Hæstiréttur) — Hæstaréttardómar — lítið magn (~100-200/ár) en mikilvægir fordæmisdómar | domstolar | Virkt |
-| [Landsréttur](https://island.is/domar?court=landsrettur) — Landsréttardómar — miðlungs magn (~300-500/ár), áfrýjunarmál | domstolar | Villa |
-| [Héraðsdómstólar](https://island.is/domar) — Allir 8 héraðsdómstólar — mikið magn (~3000-5000/ár), grunndómar | domstolar | Villa |
+| [Landsréttur](https://island.is/domar?court=landsrettur) — Landsréttardómar — miðlungs magn (~300-500/ár), áfrýjunarmál | domstolar | Virkt |
+| [Héraðsdómstólar](https://island.is/domar) — Allir 8 héraðsdómstólar — mikið magn (~3000-5000/ár), grunndómar | domstolar | Virkt |
 | [Ferðamálastofa](https://www.ferdamalastofa.is) — Ferðaþjónusta á viðkvæmum svæðum og álagsþol náttúru | HTML scrape | Virkt |
 
 ---
@@ -155,8 +155,8 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 |---|---|
 | Ríkisstofnanir | 23 |
 | Sveitarfélög | 62 |
-| Virk | 77 |
-| Vandamál | 8 |
+| Virk | 79 |
+| Vandamál | 6 |
 | **Samtals** | **85** |
 
 ---

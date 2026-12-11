@@ -5,11 +5,11 @@ title: SUNN
 
 <h1>SUNN — Samtök um náttúruvernd á Norðurlandi</h1>
 
-<p><em>Síðast uppfært: 10.12.2026 kl. 03:34</em></p>
+<p><em>Síðast uppfært: 11.12.2026 kl. 06:07</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong>.</p>
 
-<p>Fjöldi virkra mála: <strong>71</strong> (95 skjöl)</p>
+<p>Fjöldi virkra mála: <strong>71</strong> (97 skjöl)</p>
 
 <div class="severity-section" data-severity="critical">
 <h2>Aðkallandi mál <span class="group-count">7</span></h2>
@@ -107,7 +107,7 @@ Einar E. Einarsson (Framsókn) lét bóka að Skatastaðavirkjun væri „besti 
 </div>
 <div class="severity-section" data-severity="important">
 <h2>Mikilvæg mál <span class="group-count">13</span></h2>
-<div class="issue-item" id="vegagerdin_umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu" data-region="nordurland" data-source="vegagerdin skagafjordur" data-date="2026-12-04" data-category="umhverfismat;vegagerð;skipulagsmál" data-severity="important">
+<div class="issue-item" id="vegagerdin_umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu" data-region="nordurland" data-source="vegagerdin skagafjordur" data-date="2026-12-10" data-category="umhverfismat;vegagerð;skipulagsmál" data-severity="important">
 <p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">04.12.2026</span></p>
 <h3><a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu">Umhverfismatsskýrsla Fljótaganga milli Fljóta og Siglufjarðar í kynningu</a></h3>
 <p class="source-title">Umhverfismatsskýrsla vegna Siglufjarðarvegar og Fljótaganga í kynningu</p>
@@ -117,7 +117,9 @@ Einar E. Einarsson (Framsókn) lét bóka að Skatastaðavirkjun væri „besti 
 
 Framkvæmdin felur í sér jarðgangagerð, nýja vegskála og vegtengingar í báðum dölum. Henni fylgir einnig losun og meðferð mikils magns jarðgangaefnis. Það getur haft áhrif á landslag, gróður, vatnafar og lífríki á framkvæmdasvæðunum.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Umhverfismatsskýrslan er aðgengileg í Skipulagsgáttinni. Þar er hægt að senda inn umsagnir til og með 15. janúar 2027. Nánari upplýsingar eru í <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu" target="_blank" rel="noopener noreferrer">frétt Vegagerðarinnar</a>.</p>
-<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">2</span></summary><ol class="related-list">
+<details class="related"><summary>Fleiri skjöl um málið <span class="related-count">4</span></summary><ol class="related-list">
+<li id="vegagerdin_vel-sottur-ibuafundur-um-fljotagong" data-severity="monitor"><span class="related-date">10.12.2026</span> <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/vel-sottur-ibuafundur-um-fljotagong">Fljótagöng kynnt á íbúafundi á Siglufirði – framkvæmdir hefjist síðsumars 2027</a> <span class="related-meta">Vegagerðin · Til eftirlits</span></li>
+<li id="vegagerdin_siglufjordur-road-and-fljot-tunnel-eia-report-open-for-consultation" data-severity="important"><span class="related-date">04.12.2026</span> <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/siglufjordur-road-and-fljot-tunnel-eia-report-open-for-consultation">Umhverfismatsskýrsla Fljótaganga milli Nautadals og Hólsdals í kynningu</a> <span class="related-meta">Vegagerðin · Mikilvægt</span></li>
 <li id="vegagerdin_ibuafundur-um-fyrirhugud-fljotagong" data-severity="monitor"><span class="related-date">27.11.2026</span> <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/ibuafundur-um-fyrirhugud-fljotagong">Vegagerðin kynnir fyrirhuguð Fljótagöng á íbúafundi á Siglufirði</a> <span class="related-meta">Vegagerðin · Til eftirlits</span></li>
 <li id="skagafjordur_5872" data-severity="important"><span class="related-date">26.11.2026</span> <a href="https://www.skagafjordur.is/is/fundargerdir/skipulagsnefnd/5872">Aðalskipulagsbreyting vegna náma fyrir Fljótagöng og Siglufjarðarveg í Fljótum</a> <span class="related-meta">Skagafjörður · Mikilvægt</span></li>
 </ol></details>

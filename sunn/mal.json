@@ -3,12 +3,12 @@
   "source_name": "Vaktin",
   "source_url": "https://vaktin.logverndarsjodur.org/sunn/",
   "feed_url": "https://vaktin.logverndarsjodur.org/sunn/mal.json",
-  "updated_at": "2026-12-10T03:34",
-  "updated_text": "10.12.2026 kl. 03:34",
-  "fetched_at": "2026-12-10T03:34:25+00:00",
+  "updated_at": "2026-12-11T06:07",
+  "updated_text": "11.12.2026 kl. 06:07",
+  "fetched_at": "2026-12-11T06:07:32+00:00",
   "active_since": "2026-11-01",
   "case_count": 71,
-  "document_count": 95,
+  "document_count": 97,
   "issues": [
     {
       "id": "skipgatt_5739",
@@ -372,7 +372,7 @@
       "severity": "important",
       "severity_label": "Mikilvægt",
       "source_name": "Vegagerðin",
-      "latest_date": "2026-12-04",
+      "latest_date": "2026-12-10",
       "dek": "Jarðgöng á Siglufjarðarvegi milli Nautadals og Hólsdals. Umsagnarfrestur er til 15. janúar 2027.",
       "summary": "Vegagerðin hefur birt umhverfismatsskýrslu í Skipulagsgáttinni vegna jarðganga á Siglufjarðarvegi (76). Göngin eiga að liggja milli Nautadals í Fljótum og Hólsdals í Siglufirði. Þau koma í stað núverandi vegar um Almenninga. Framkvæmdin felur í sér jarðgangagerð, nýja vegskála og vegtengingar í báðum dölum. Henni fylgir einnig losun og meðferð mikils magns jarðgangaefnis. Það getur haft áhrif á landslag, gróður, vatnafar og lífríki á framkvæmdasvæðunum.",
       "action": "Umhverfismatsskýrslan er aðgengileg í Skipulagsgáttinni. Þar er hægt að senda inn umsagnir til og með 15. janúar 2027. Nánari upplýsingar eru í frétt Vegagerðarinnar.",
@@ -399,6 +399,26 @@
       "deadline": "2027-01-15",
       "deadline_text": "15.01.2027",
       "related": [
+        {
+          "id": "vegagerdin_vel-sottur-ibuafundur-um-fljotagong",
+          "title": "Fljótagöng kynnt á íbúafundi á Siglufirði – framkvæmdir hefjist síðsumars 2027",
+          "url": "https://vegagerdin.is/vegagerdin/starfsemi/frettir/vel-sottur-ibuafundur-um-fljotagong",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#vegagerdin_vel-sottur-ibuafundur-um-fljotagong",
+          "date": "2026-12-10",
+          "severity": "monitor",
+          "severity_label": "Til eftirlits",
+          "source_name": "Vegagerðin"
+        },
+        {
+          "id": "vegagerdin_siglufjordur-road-and-fljot-tunnel-eia-report-open-for-consultation",
+          "title": "Umhverfismatsskýrsla Fljótaganga milli Nautadals og Hólsdals í kynningu",
+          "url": "https://vegagerdin.is/vegagerdin/starfsemi/frettir/siglufjordur-road-and-fljot-tunnel-eia-report-open-for-consultation",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#vegagerdin_siglufjordur-road-and-fljot-tunnel-eia-report-open-for-consultation",
+          "date": "2026-12-04",
+          "severity": "important",
+          "severity_label": "Mikilvægt",
+          "source_name": "Vegagerðin"
+        },
         {
           "id": "vegagerdin_ibuafundur-um-fyrirhugud-fljotagong",
           "title": "Vegagerðin kynnir fyrirhuguð Fljótagöng á íbúafundi á Siglufirði",
