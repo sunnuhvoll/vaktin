@@ -3,12 +3,12 @@
   "source_name": "Vaktin",
   "source_url": "https://vaktin.logverndarsjodur.org/sunn/",
   "feed_url": "https://vaktin.logverndarsjodur.org/sunn/mal.json",
-  "updated_at": "2026-12-11T06:07",
-  "updated_text": "11.12.2026 kl. 06:07",
-  "fetched_at": "2026-12-11T06:07:32+00:00",
+  "updated_at": "2026-12-12T06:03",
+  "updated_text": "12.12.2026 kl. 06:03",
+  "fetched_at": "2026-12-12T06:03:54+00:00",
   "active_since": "2026-11-01",
-  "case_count": 71,
-  "document_count": 97,
+  "case_count": 72,
+  "document_count": 101,
   "issues": [
     {
       "id": "skipgatt_5739",
@@ -442,6 +442,119 @@
       ]
     },
     {
+      "id": "skipgatt_5735",
+      "title": "Nýjar iðnaðarlóðir við Þeistareykjastöð – breyting á deiliskipulagi",
+      "url": "https://www.skipulagsgatt.is/issues/2026/1380/",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skipgatt_5735",
+      "date": "2026-12-03",
+      "severity": "important",
+      "severity_label": "Mikilvægt",
+      "source_name": "Skipulagsgátt",
+      "latest_date": "2026-12-10",
+      "dek": "Iðnaðarlóðir eiga að nýta varma, raforku og vatn frá jarðvarmavirkjuninni á Þeistareykjum",
+      "summary": "Þingeyjarsveit kynnir tillögu á vinnslustigi að breytingu á deiliskipulagi Þeistareykjavirkjunar. Í henni eru afmarkaðar nýjar iðnaðarlóðir þar sem fyrirtæki geta nýtt innviði og auðlindastrauma svæðisins, svo sem varma, raforku og vatn. Markmiðið er að auka verðmætasköpun og fjölga störfum með nýtingu auðlindastrauma frá Þeistareykjastöð. Þeistareykir eru jarðhitasvæði utan þéttbýlis, umlukið hraunum og heiðalandi. Ný iðnaðaruppbygging þar getur aukið umfang mannvirkja, vatnstöku og umferð á svæðinu. Í kynningunni kemur ekki fram hvers konar starfsemi er fyrirhuguð eða hversu stórar lóðirnar eru.",
+      "action": "Umsagnarfrestur í Skipulagsgátt (mál nr. 1380/2026) er til 7. desember 2026. Þetta er kynning tillögu á vinnslustigi. Síðar verður deiliskipulagstillagan auglýst og þá gefst aftur kostur á athugasemdum. Gögn málsins eru á síðu málsins í Skipulagsgátt.",
+      "categories": [
+        "skipulagsmál",
+        "orkuframkvæmdir",
+        "náttúruvernd"
+      ],
+      "category_labels": [
+        "Skipulagsmál",
+        "Orkuframkvæmdir",
+        "Náttúruvernd"
+      ],
+      "place": "Þeistareykir, Þingeyjarsveit",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "skipulagsgatt",
+        "thingeyjarsveit"
+      ],
+      "source_url": "https://www.skipulagsgatt.is",
+      "source_title": "[1380/2026] Deiliskipulag Þeistareykjavirkjunar - breyting",
+      "deadline": "2026-12-07",
+      "deadline_text": "07.12.2026",
+      "related": [
+        {
+          "id": "thingeyjarsveit_144",
+          "title": "Óveruleg breyting á deiliskipulagi Þeistareykjavirkjunar samþykkt",
+          "url": "https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/sveitarstjorn-thingeyjarsveitar/144",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#thingeyjarsveit_144",
+          "date": "2026-12-10",
+          "severity": "monitor",
+          "severity_label": "Til eftirlits",
+          "source_name": "Þingeyjarsveit"
+        }
+      ]
+    },
+    {
+      "id": "husavik_2185",
+      "title": "Norðurþing telur 120 MW gagnaver EyrieDC á Bakka ekki þurfa umhverfismat",
+      "url": "https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/skipulags-og-framkvaemdarad/2185",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#husavik_2185",
+      "date": "2026-12-01",
+      "severity": "important",
+      "severity_label": "Mikilvægt",
+      "source_name": "Norðurþing (Húsavík)",
+      "latest_date": "2026-12-10",
+      "dek": "Gagnaverið á að rísa á grónu mólendi norðan Húsavíkur og þarf allt að 120 MW af raforku.",
+      "summary": "Skipulags- og framkvæmdaráð Norðurþings gaf Húsnæðis-, mannvirkja- og skipulagsstofnun umsögn vegna fyrirspurnar um matsskyldu nýs gagnavers EyrieDC á iðnaðarsvæðinu á Bakka. Gagnaverið verður hannað fyrir allt að 100 MW uppsett afl fyrir tölvubúnað og heildaraflþörf starfseminnar verður allt að 120 MW. Lóðin er í opnu landi, að mestu gróið mólendi með melum, og liggur meðfram þjóðvegi nr. 85. Ráðið telur að nálægðin við veginn dragi úr verndargildi lóðarinnar og að framkvæmdin þurfi ekki að fara í umhverfismat. Svæðið hefur lengi verið skilgreint sem iðnaðarsvæði í aðalskipulagi og sveitarfélagið kynnir nú deiliskipulagstillögu fyrir 3. áfanga iðnaðarsvæðisins á Bakka, sem tekur mið af framkvæmdinni. Framkvæmdin er háð framkvæmda- og byggingarleyfum frá Norðurþingi. Á fundinum var einnig rætt um refa- og minkaveiði 2027 en þeirri umræðu var frestað.",
+      "action": "Húsnæðis-, mannvirkja- og skipulagsstofnun tekur ákvörðun um matsskyldu framkvæmdarinnar. Hana má kæra til ÚUA eftir birtingu. Deiliskipulagstillaga fyrir 3. áfanga iðnaðarsvæðisins á Bakka er í kynningu hjá Norðurþingi. Málsnúmer Norðurþings er 202611103 (fundargerð 249. fundar).",
+      "categories": [
+        "umhverfismat",
+        "skipulagsmál",
+        "orkuframkvæmdir",
+        "líffræðilegur fjölbreytileiki",
+        "mengun",
+        "loftslagsmál"
+      ],
+      "category_labels": [
+        "Umhverfismat",
+        "Skipulagsmál",
+        "Orkuframkvæmdir",
+        "Líffræðilegur fjölbreytileiki",
+        "Mengun",
+        "Loftslagsmál"
+      ],
+      "place": "Bakki norðan Húsavíkur, Norðurþing",
+      "region": [
+        "nordurland",
+        "landsvitt"
+      ],
+      "source_ids": [
+        "husavik",
+        "skipulagsgatt"
+      ],
+      "source_url": "https://www.nordurthing.is",
+      "source_title": "Skipulags- og framkvæmdaráð249. fundur - 01.12.2026",
+      "deadline": "2026-12-23",
+      "deadline_text": "23.12.2026",
+      "related": [
+        {
+          "id": "husavik_2189",
+          "title": "Gagnaver EyrieDC á Bakka rætt í sveitarstjórn Norðurþings",
+          "url": "https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/sveitarstjorn-nordurthings/2189",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#husavik_2189",
+          "date": "2026-12-10",
+          "severity": "monitor",
+          "severity_label": "Til eftirlits",
+          "source_name": "Norðurþing (Húsavík)"
+        },
+        {
+          "id": "skipgatt_5704",
+          "title": "Matsskyldutilkynning: 120 MW gagnaver EyrieDC á iðnaðarsvæðinu á Bakka við Húsavík",
+          "url": "https://www.skipulagsgatt.is/issues/2026/1349/",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skipgatt_5704",
+          "date": "2026-11-25",
+          "severity": "important",
+          "severity_label": "Mikilvægt",
+          "source_name": "Skipulagsgátt"
+        }
+      ]
+    },
+    {
       "id": "skagafjordur_5875",
       "title": "Skagafjörður gefur umsögn um frumvarp um flýtingu raforkuinnviða og neysluvatnsreglugerð",
       "url": "https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5875",
@@ -489,42 +602,6 @@
           "source_name": "Skagafjörður"
         }
       ]
-    },
-    {
-      "id": "skipgatt_5735",
-      "title": "Nýjar iðnaðarlóðir við Þeistareykjastöð – breyting á deiliskipulagi",
-      "url": "https://www.skipulagsgatt.is/issues/2026/1380/",
-      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skipgatt_5735",
-      "date": "2026-12-03",
-      "severity": "important",
-      "severity_label": "Mikilvægt",
-      "source_name": "Skipulagsgátt",
-      "latest_date": "2026-12-03",
-      "dek": "Iðnaðarlóðir eiga að nýta varma, raforku og vatn frá jarðvarmavirkjuninni á Þeistareykjum",
-      "summary": "Þingeyjarsveit kynnir tillögu á vinnslustigi að breytingu á deiliskipulagi Þeistareykjavirkjunar. Í henni eru afmarkaðar nýjar iðnaðarlóðir þar sem fyrirtæki geta nýtt innviði og auðlindastrauma svæðisins, svo sem varma, raforku og vatn. Markmiðið er að auka verðmætasköpun og fjölga störfum með nýtingu auðlindastrauma frá Þeistareykjastöð. Þeistareykir eru jarðhitasvæði utan þéttbýlis, umlukið hraunum og heiðalandi. Ný iðnaðaruppbygging þar getur aukið umfang mannvirkja, vatnstöku og umferð á svæðinu. Í kynningunni kemur ekki fram hvers konar starfsemi er fyrirhuguð eða hversu stórar lóðirnar eru.",
-      "action": "Umsagnarfrestur í Skipulagsgátt (mál nr. 1380/2026) er til 7. desember 2026. Þetta er kynning tillögu á vinnslustigi. Síðar verður deiliskipulagstillagan auglýst og þá gefst aftur kostur á athugasemdum. Gögn málsins eru á síðu málsins í Skipulagsgátt.",
-      "categories": [
-        "skipulagsmál",
-        "orkuframkvæmdir",
-        "náttúruvernd"
-      ],
-      "category_labels": [
-        "Skipulagsmál",
-        "Orkuframkvæmdir",
-        "Náttúruvernd"
-      ],
-      "place": "Þeistareykir, Þingeyjarsveit",
-      "region": [
-        "nordurland"
-      ],
-      "source_ids": [
-        "skipulagsgatt"
-      ],
-      "source_url": "https://www.skipulagsgatt.is",
-      "source_title": "[1380/2026] Deiliskipulag Þeistareykjavirkjunar - breyting",
-      "deadline": "2026-12-07",
-      "deadline_text": "07.12.2026",
-      "related": []
     },
     {
       "id": "husavik_2187",
@@ -679,61 +756,6 @@
           "severity": "important",
           "severity_label": "Mikilvægt",
           "source_name": "Úrskurðarnefnd umhverfis- og auðlindamála"
-        }
-      ]
-    },
-    {
-      "id": "husavik_2185",
-      "title": "Norðurþing telur 120 MW gagnaver EyrieDC á Bakka ekki þurfa umhverfismat",
-      "url": "https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/skipulags-og-framkvaemdarad/2185",
-      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#husavik_2185",
-      "date": "2026-12-01",
-      "severity": "important",
-      "severity_label": "Mikilvægt",
-      "source_name": "Norðurþing (Húsavík)",
-      "latest_date": "2026-12-01",
-      "dek": "Gagnaverið á að rísa á grónu mólendi norðan Húsavíkur og þarf allt að 120 MW af raforku.",
-      "summary": "Skipulags- og framkvæmdaráð Norðurþings gaf Húsnæðis-, mannvirkja- og skipulagsstofnun umsögn vegna fyrirspurnar um matsskyldu nýs gagnavers EyrieDC á iðnaðarsvæðinu á Bakka. Gagnaverið verður hannað fyrir allt að 100 MW uppsett afl fyrir tölvubúnað og heildaraflþörf starfseminnar verður allt að 120 MW. Lóðin er í opnu landi, að mestu gróið mólendi með melum, og liggur meðfram þjóðvegi nr. 85. Ráðið telur að nálægðin við veginn dragi úr verndargildi lóðarinnar og að framkvæmdin þurfi ekki að fara í umhverfismat. Svæðið hefur lengi verið skilgreint sem iðnaðarsvæði í aðalskipulagi og sveitarfélagið kynnir nú deiliskipulagstillögu fyrir 3. áfanga iðnaðarsvæðisins á Bakka, sem tekur mið af framkvæmdinni. Framkvæmdin er háð framkvæmda- og byggingarleyfum frá Norðurþingi. Á fundinum var einnig rætt um refa- og minkaveiði 2027 en þeirri umræðu var frestað.",
-      "action": "Húsnæðis-, mannvirkja- og skipulagsstofnun tekur ákvörðun um matsskyldu framkvæmdarinnar. Hana má kæra til ÚUA eftir birtingu. Deiliskipulagstillaga fyrir 3. áfanga iðnaðarsvæðisins á Bakka er í kynningu hjá Norðurþingi. Málsnúmer Norðurþings er 202611103 (fundargerð 249. fundar).",
-      "categories": [
-        "umhverfismat",
-        "skipulagsmál",
-        "orkuframkvæmdir",
-        "líffræðilegur fjölbreytileiki",
-        "mengun",
-        "loftslagsmál"
-      ],
-      "category_labels": [
-        "Umhverfismat",
-        "Skipulagsmál",
-        "Orkuframkvæmdir",
-        "Líffræðilegur fjölbreytileiki",
-        "Mengun",
-        "Loftslagsmál"
-      ],
-      "place": "Bakki norðan Húsavíkur, Norðurþing",
-      "region": [
-        "nordurland",
-        "landsvitt"
-      ],
-      "source_ids": [
-        "husavik",
-        "skipulagsgatt"
-      ],
-      "source_url": "https://www.nordurthing.is",
-      "source_title": "Skipulags- og framkvæmdaráð249. fundur - 01.12.2026",
-      "deadline": "2026-12-23",
-      "deadline_text": "23.12.2026",
-      "related": [
-        {
-          "id": "skipgatt_5704",
-          "title": "Matsskyldutilkynning: 120 MW gagnaver EyrieDC á iðnaðarsvæðinu á Bakka við Húsavík",
-          "url": "https://www.skipulagsgatt.is/issues/2026/1349/",
-          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skipgatt_5704",
-          "date": "2026-11-25",
-          "severity": "important",
-          "severity_label": "Mikilvægt",
-          "source_name": "Skipulagsgátt"
         }
       ]
     },
@@ -1037,6 +1059,89 @@
           "severity": "monitor",
           "severity_label": "Til eftirlits",
           "source_name": "Hörgársveit"
+        }
+      ]
+    },
+    {
+      "id": "eyjafjardarsveit_3126",
+      "title": "Efnistökuleyfi við árbakka í Eyjafjarðarsveit framlengd út árið 2027",
+      "url": "https://www.esveit.is/eyjafjardarsveit/stjornsysla/skjol-og-utgefid-efni/fundargerdir/sveitarstjorn/3126",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#eyjafjardarsveit_3126",
+      "date": "2026-12-10",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Eyjafjarðarsveit",
+      "latest_date": "2026-12-10",
+      "dek": "Efnistaka á árbökkum má halda áfram í ár til viðbótar. Brú yfir Djúpadalsá neðan stíflu bíður breytingar á deiliskipulagi.",
+      "summary": "Sveitarstjórn Eyjafjarðarsveitar samþykkti samhljóða að framlengja öll útgefin framkvæmdaleyfi vegna efnistöku við árbakka í sveitarfélaginu til 31. desember 2027 vegna yfirstandandi skipulagsvinnu. Skilmálar leyfanna eru óbreyttir. Efnistaka á árbökkum getur haft áhrif á farvegi, vatnafar og lífríki ánna. Sveitarstjórn frestaði einnig umsókn um framkvæmdaleyfi fyrir 6,5 m brú yfir Djúpadalsá neðan stíflu Djúpadalsvirkjunar 2 og lagfæringu aðkomuvegar. Framkvæmdin samræmist ekki deiliskipulagi virkjunarinnar og því þarf að breyta því. Auk þess var afgreiðslu deiliskipulags fyrir tvær íbúðarlóðir á svæði ÍB36 (Svartaskógi) í Vaðlaheiði frestað. Í þeirri tillögu er gert ráð fyrir um 4.000 m³ fyllingu í bröttu landi og nú verður leitað afstöðu ráðherra til undanþágu frá fjarlægðarkröfu frá vegi. Aðrir liðir fundarins varða fjármál og stjórnsýslu.",
+      "action": "Ákvörðunin um framlengingu efnistökuleyfa kemur fram í fundargerð 688. fundar sveitarstjórnar. Áður en brúin yfir Djúpadalsá verður tekin fyrir að nýju í skipulagsnefnd þurfa að liggja fyrir samþykki landeigenda og Fallorku, burðarþolshönnun og mat á flóðarennsli. Leitað verður umsagnar Minjastofnunar Íslands og eftir atvikum Fiskistofu.",
+      "categories": [
+        "skipulagsmál",
+        "vatnsvernd",
+        "vegagerð"
+      ],
+      "category_labels": [
+        "Skipulagsmál",
+        "Vatnsvernd",
+        "Vegagerð"
+      ],
+      "place": "Eyjafjarðarsveit",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "eyjafjardarsveit"
+      ],
+      "source_url": "https://www.esveit.is",
+      "source_title": "Sveitarstjórn - 688. fundur - 10.12.2026",
+      "deadline": null,
+      "deadline_text": "",
+      "related": []
+    },
+    {
+      "id": "thingeyjarsveit_143",
+      "title": "Vöktunaráætlun Laugafisks á Laugum til endurskoðunar í Þingeyjarsveit",
+      "url": "https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/umhverfisnefnd/143",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#thingeyjarsveit_143",
+      "date": "2026-12-10",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Þingeyjarsveit",
+      "latest_date": "2026-12-10",
+      "dek": "Umhverfisnefnd vísar vöktunaráætlun fiskþurrkunarinnar aftur til sveitarstjórnar",
+      "summary": "Umhverfisnefnd Þingeyjarsveitar fjallaði 10. desember 2026 um endurskoðun vöktunaráætlunar fyrir Laugafisk, sem rekur heitloftsþurrkun á fiskafurðum á Laugum. Nefndin hefur afgreitt málið og vísaði því aftur til sveitarstjórnar. Efni vöktunaráætlunarinnar kemur ekki fram í fundargerðinni. Á sama fundi var árleg endurskoðun loftslagsstefnu sveitarfélagsins, sem nær til skrifstofu og þjónustumiðstöðva í Mývatnssveit og á Laugum, frestað til næsta fundar. Einnig var lagt fram greiðsluyfirlit Úrvinnslusjóðs vegna söfnunar umbúða.",
+      "action": "Vöktunaráætlun Laugafisks (málsnr. 2601034) fer næst til afgreiðslu í sveitarstjórn Þingeyjarsveitar. Endurskoðun loftslagsstefnunnar (málsnr. 2503026) verður tekin fyrir á vinnufundi og næsta fundi umhverfisnefndar. Fundargerðin er á vef Þingeyjarsveitar.",
+      "categories": [
+        "mengun",
+        "loftslagsmál",
+        "vatnsvernd"
+      ],
+      "category_labels": [
+        "Mengun",
+        "Loftslagsmál",
+        "Vatnsvernd"
+      ],
+      "place": "Laugar, Þingeyjarsveit",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "thingeyjarsveit"
+      ],
+      "source_url": "https://www.thingeyjarsveit.is",
+      "source_title": "39. fundur",
+      "deadline": null,
+      "deadline_text": "",
+      "related": [
+        {
+          "id": "thingeyjarsveit_136",
+          "title": "Mengunarmál á Laugum og vöktun Laugafisks til umræðu í umhverfisnefnd Þingeyjarsveitar",
+          "url": "https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/umhverfisnefnd/136",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#thingeyjarsveit_136",
+          "date": "2026-11-19",
+          "severity": "monitor",
+          "severity_label": "Til eftirlits",
+          "source_name": "Þingeyjarsveit"
         }
       ]
     },
@@ -1901,40 +2006,6 @@
           "source_name": "Skagafjörður"
         }
       ]
-    },
-    {
-      "id": "thingeyjarsveit_136",
-      "title": "Mengunarmál á Laugum og vöktun Laugafisks til umræðu í umhverfisnefnd Þingeyjarsveitar",
-      "url": "https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/umhverfisnefnd/136",
-      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#thingeyjarsveit_136",
-      "date": "2026-11-19",
-      "severity": "monitor",
-      "severity_label": "Til eftirlits",
-      "source_name": "Þingeyjarsveit",
-      "latest_date": "2026-11-19",
-      "dek": "Nefndin vill tíðari sýnatöku en sjötta hvert ár og sýni ofan við Laugahverfið",
-      "summary": "Umhverfisnefnd Þingeyjarsveitar fjallaði um erindi landeigenda vegna mengunar á Laugum og um vöktunaráætlun vegna Laugafisks, sem byggir á minnisblaði frá Náttúrustofu Norðausturlands. Nefndin telur að taka þurfi fleiri sýni og oftar en sjötta hvert ár, þar á meðal ofan við Laugahverfið, t.d. við Hjalla, til að greina efnainnihald. Hún óskar eftir ítarlegri og uppfærðri vöktunaráætlun og ætlar að halda vinnufund með landeigendum og öðrum hagsmunaaðilum.",
-      "action": "Umhverfisnefnd heldur vinnufund með landeigendum og öðrum hagsmunaaðilum um mengunarmál á Laugum (mál 2610015). Uppfærð vöktunaráætlun vegna Laugafisks með tíðari sýnatöku hefur verið óskað (mál 2601034). Fram kemur einnig að Torfdalstjörn kunni að verða hluti af LIFE ICEWATER-verkefninu og hefur nefndin óskað eftir minnisblaði um verkefnið og kostnað við það (mál 2611042). Fundargerð 38. fundar.",
-      "categories": [
-        "mengun",
-        "vatnsvernd"
-      ],
-      "category_labels": [
-        "Mengun",
-        "Vatnsvernd"
-      ],
-      "place": "Laugar í Reykjadal, Þingeyjarsveit",
-      "region": [
-        "nordurland"
-      ],
-      "source_ids": [
-        "thingeyjarsveit"
-      ],
-      "source_url": "https://www.thingeyjarsveit.is",
-      "source_title": "38. fundur",
-      "deadline": null,
-      "deadline_text": "",
-      "related": []
     },
     {
       "id": "skipgatt_5681",

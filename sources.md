@@ -9,7 +9,7 @@ Yfirlit yfir allar gagnalindir sem Vaktin fylgist með. **23 ríkisstofnanir** o
 
 Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 
-*Síðast uppfært: 11.12.2026*
+*Síðast uppfært: 12.12.2026*
 
 ---
 
@@ -30,9 +30,9 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 | [Fiskistofa](https://island.is/s/fiskistofa) — Aflaheimildir, veiðieftirlit og fiskeldisleyfi | GraphQL API | Virkt |
 | [Land og skógur](https://island.is/s/land-og-skogur) — Landgræðsla, skógrækt, endurheimt votlendis og uppgræðsla | GraphQL API | Virkt |
 | [Úrskurðarnefnd umhverfis- og auðlindamála](https://uua.is) — Úrskurðir um ágreining í umhverfis- og auðlindamálum — kærumál á stjórnvaldsákvörðunum | RSS | Virkt |
-| [Lögbirtingablaðið](https://logbirtingablad.is) — Lögformlegar auglýsingar — frestir byrja að renna frá birtingardegi. Skipulag, leyfi, friðlýsingar, nauðungarsölur lands. | logbirtingablad | Virkt |
-| [Stjórnartíðindi B-deild](https://island.is/stjornartidindi) — Reglugerðir, skipulagsauglýsingar, friðlýsingar og leyfi — opinber birtingarskyld löggjöf | RSS | Virkt |
-| [Stjórnartíðindi C-deild](https://island.is/stjornartidindi) — Ýmsar opinberar auglýsingar, þ.m.t. um umhverfismál og landnotkun | RSS | Virkt |
+| [Lögbirtingablaðið](https://logbirtingablad.is) — Lögformlegar auglýsingar — frestir byrja að renna frá birtingardegi. Skipulag, leyfi, friðlýsingar, nauðungarsölur lands. | logbirtingablad | Villa |
+| [Stjórnartíðindi B-deild](https://island.is/stjornartidindi) — Reglugerðir, skipulagsauglýsingar, friðlýsingar og leyfi — opinber birtingarskyld löggjöf | RSS | Villa |
+| [Stjórnartíðindi C-deild](https://island.is/stjornartidindi) — Ýmsar opinberar auglýsingar, þ.m.t. um umhverfismál og landnotkun | RSS | Villa |
 | [Umhverfis-, orku- og loftslagsráðuneytið](https://www.stjornarradid.is/raduneyti/umhverfis-orku-og-loftslagsraduneytid/) — Stefnumótun, reglugerðir og fréttir frá ráðuneytinu | RSS | Virkt |
 | [Náttúruverndarstofnun](https://www.nattura.is) — Nýja stofnunin frá 2025 — friðlýst svæði, þjóðgarðar, tegundavernd. Arftaki hluta UST. | payload_api | Virkt |
 | [Vatnajökulsþjóðgarður](https://www.vatnajokulsthjodgardur.is) — Fréttir frá Vatnajökulsþjóðgarði — stærsti þjóðgarður Evrópu | Prismic API | Virkt |
@@ -62,7 +62,7 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 | Sveitarfélag | Staða | Athugasemd |
 |---|---|---|
 | [Suðurnesjabær](https://www.sudurnesjabaer.is) | Virkt | Jarðhitasvæði og UNESCO-geopark á Reykjanesi |
-| [Grindavíkurbær](https://www.grindavik.is) | Virkt | Virkt eldsvæði — eldgos frá 2023, Svartsengi jarðhitasvæði |
+| [Grindavíkurbær](https://www.grindavik.is) | Villa | Virkt eldsvæði — eldgos frá 2023, Svartsengi jarðhitasvæði |
 | [Reykjanesbær](https://www.reykjanesbaer.is) | Virkt | Stærsta sveitarfélag Suðurnesja — Keflavíkurflugvöllur |
 | [Sveitarfélagið Vogar](https://www.vogar.is) | Virkt |  |
 
@@ -155,8 +155,8 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 |---|---|
 | Ríkisstofnanir | 23 |
 | Sveitarfélög | 62 |
-| Virk | 79 |
-| Vandamál | 6 |
+| Virk | 75 |
+| Vandamál | 10 |
 | **Samtals** | **85** |
 
 ---

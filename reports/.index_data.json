@@ -66416,5 +66416,322 @@
     "orgs": [
       "landvernd"
     ]
+  },
+  "orkustofnun_breytingar-1-januar-2027": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Umhverfis- og orkustofnun tekur við mengunarvarnaeftirliti sveitarfélaga 1. janúar 2027",
+    "dek_is": "Heilbrigðiseftirlit sveitarfélaga verður lagt niður um áramót og eftirlit með mengunarvörnum verður áhættumiðað.",
+    "summary_is": "Samkvæmt lögum nr. 82/2026 um einföldun eftirlits með hollustuháttum og mengunarvörnum verða heilbrigðisnefndir og heilbrigðiseftirlit sveitarfélaga lögð niður 31. desember 2026. Eftirlit með hollustuháttum og mengunarvörnum færist þá til Umhverfis- og orkustofnunar og matvælaeftirlit til Stofnunar atvinnuveganna. Útgefin starfsleyfi og skráningar halda gildi sínu.\n\nEftirlit með mengandi starfsemi verður <strong>áhættumiðað</strong>: rekstraraðilar sem fara að lögum og reglugerðum fá færri eftirlitsheimsóknir en þeir sem standa sig verr fá tíðara eftirlit. Gjaldskrá stofnunarinnar er í endurskoðun. Sveitarfélög halda tilteknum verkefnum, svo sem eftirliti með umgengni á opnum svæðum og einkalóðum.",
+    "action_needed": "Breytingarnar taka gildi 1. janúar 2027. Gjaldskrá Umhverfis- og orkustofnunar er í endurskoðun. Nánar í <a href='https://uos.is/frettir/breytingar-1-januar-2027'>frétt Umhverfis- og orkustofnunar</a>, þar sem einnig er vísað á upplýsingasíðu um breytingarnar.",
+    "deadline": null,
+    "location": "Ísland",
+    "project_is": "Einföldun eftirlits með hollustuháttum og mengunarvörnum",
+    "case_refs": [],
+    "item_id": "orkustofnun_breytingar-1-januar-2027",
+    "source_id": "orkustofnun",
+    "title": "Breytingar á eftirliti með hollustuháttum, mengunarvörnum og matvælum",
+    "url": "https://uos.is/frettir/breytingar-1-januar-2027",
+    "date": "2026-12-11T13:56:07+0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "land_og_skogur_40rSgBab0JVuWChHGz3JZo": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Skógrækt",
+      "Votlendi"
+    ],
+    "headline_is": "Land og skógur vinnur heildstæða landnýtingaráætlun og skipulag fyrir Gunnarsholt",
+    "dek_is": "Starfshópur skilar í mars drögum að landnýtingaráætlun og deiliskipulagi fyrir landgræðslu, skógrækt og endurheimt votlendis.",
+    "summary_is": "Land og skógur hefur stofnað starfshóp sem á að móta framtíðarsýn fyrir land stofnunarinnar í <strong>Gunnarsholti á Rangárvöllum</strong> og á aðliggjandi jörðum. Leigulönd í umsjón annarra eru þar með talin. Hópurinn á að skila áfangaskýrslu í mars með heildstæðum tillögum, drögum að landnýtingaráætlun og deiliskipulagsgögnum.\n\nMarkmiðið er heildaráætlun fyrir svæðið um verkefni stofnunarinnar í landgræðslu, skógrækt og endurheimt votlendis. Áætlunin getur haft áhrif á landnotkun, gróðurfar og vistkerfi á svæðinu, t.d. á hlutföllin milli skógræktar og annarrar endurheimtar.",
+    "action_needed": "Starfshópurinn á að skila áfangaskýrslu með drögum að landnýtingaráætlun og deiliskipulagsgögnum í mars 2027. Deiliskipulagstillaga fer í lögbundið kynningar- og auglýsingarferli. Frétt Lands og skógar: <a href='https://island.is/s/land-og-skogur/frett/gunnarsholt-heildstaed-landnytningaraaetlun-og-skipulag'>Gunnarsholt – heildstæð landnýtingaráætlun og skipulag</a>.",
+    "deadline": null,
+    "location": "Gunnarsholt, Rangárvellir, Rangárþing ytra",
+    "project_is": "Landnýtingaráætlun Gunnarsholts",
+    "case_refs": [],
+    "item_id": "land_og_skogur_40rSgBab0JVuWChHGz3JZo",
+    "source_id": "land_og_skogur",
+    "title": "Gunnarsholt – heildstæð landnýtningaráætlun og skipulag",
+    "url": "https://island.is/s/land-og-skogur/frett/gunnarsholt-heildstaed-landnytningaraaetlun-og-skipulag",
+    "date": "2026-12-11",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "rangarthing_eystra_746": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Votlendi",
+      "Fuglalíf",
+      "Ferðaþjónusta",
+      "Líffræðilegur fjölbreytileiki"
+    ],
+    "headline_is": "Rangárþing eystra heimilar íbúðarbyggð á hverfisverndaðu votlendi í Djúpadal og fleiri gistisvæði",
+    "dek_is": "Aðalskipulagsbreyting leyfð á svæði í hverfisvernd vegna votlendis og fuglalífs. Gestahúsabyggð í Syðstu-Mörk og á Kirkjulæk er einnig á dagskrá.",
+    "summary_is": "Sveitarstjórn Rangárþings eystra samþykkti 10. desember 2026 að heimila breytingu á aðalskipulagi og gerð deiliskipulags fyrir íbúðarbyggð í landi <strong>Djúpadals</strong> (L164161). Þar á að skipta jörðinni í 3–4 ha spildur. Svæðið er í hverfisvernd vegna votlendis og fuglalífs og samkvæmt gildandi aðalskipulagi á að forðast framkvæmdir og rask þar nema í nánu samráði við Náttúruverndarstofnun.\n\nSveitarstjórn heimilaði líka aðalskipulagsbreytingar og deiliskipulagsgerð vegna 30–40 gestahúsa á 7,6 ha spildu úr <strong>Syðstu-Mörk</strong> og þriggja íbúðarhúsa og tuttugu gestahúsa á <strong>Kirkjulæk 1F</strong>. Deiliskipulag <strong>Hólmalækjar</strong> var sent HMS til yfirferðar. Í umsögn sinni um það benti Náttúruverndarstofnun á mikilvægi fuglalífs og á Tjarnir og Tjarnarnes, sem eru á náttúruminjaskrá. Þá var samþykkt óveruleg breyting á aðalskipulagi sem fellir niður takmarkanir á gestafjölda á landbúnaðarlandi. Rarik fékk framkvæmdaleyfi fyrir jarðstreng í stað loftlínu milli Ytri- og Eystri-Skóga. Aðrir liðir fundarins voru fjárhagsáætlun, gjaldskrár og önnur stjórnsýslumál.",
+    "action_needed": "Aðalskipulagsbreytingar vegna Djúpadals, Syðstu-Merkur og Kirkjulækjar 1F verða unnar og síðar auglýstar samkvæmt skipulagslögum nr. 123/2010. Þá gefst kostur á athugasemdum. Deiliskipulag Hólmalækjar (<a href='https://skipulagsgatt.is/issues/2026/1159'>skipulagsgátt</a> fyrir Kirkjulækjarkot Bakka 1), Skíðbakka 1 (<a href='https://skipulagsgatt.is/issues/2026/1160'>1160/2026</a>) og Garðatúns (<a href='https://skipulagsgatt.is/issues/2026/305'>305/2026</a>) fer til HMS og verður afgreitt skv. 42. gr. skipulagslaga. Óveruleg breyting á aðalskipulagi um gestafjölda á landbúnaðarlandi fer til HMS til staðfestingar. <a href='https://www.hvolsvollur.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/746'>Fundargerð sveitarstjórnar</a>.",
+    "deadline": null,
+    "location": "Rangárþing eystra (Djúpidalur, Syðsta-Mörk, Kirkjulækur, Hólmalækur)",
+    "project_is": null,
+    "case_refs": [
+      "skipulagsgatt:1159/2026",
+      "skipulagsgatt:1160/2026",
+      "skipulagsgatt:305/2026",
+      "skipulagsgatt:1154/2026"
+    ],
+    "item_id": "rangarthing_eystra_746",
+    "source_id": "rangarthing_eystra",
+    "title": "10.12.2026 - Sveitarstjórn",
+    "url": "https://www.hvolsvollur.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/746",
+    "date": "10.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "husavik_2189": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Umhverfismat",
+      "Skipulagsmál"
+    ],
+    "headline_is": "Gagnaver EyrieDC á Bakka rætt í sveitarstjórn Norðurþings",
+    "dek_is": "Umsögn um tilkynningarskylda framkvæmd gagnavers á iðnaðarsvæðinu á Bakka kom til umræðu. Viljayfirlýsing um lóð á Bakka var staðfest.",
+    "summary_is": "Sveitarstjórn Norðurþings lagði fram til kynningar fundargerð 249. fundar skipulags- og framkvæmdaráðs. Undir lið 4 í henni var fjallað um ósk um umsögn vegna <strong>tilkynningarskyldrar framkvæmdar gagnavers EyrieDC á Bakka</strong>, en það mál er til meðferðar hjá Skipulagsstofnun. Fram kemur að fulltrúar hafi tekið til máls um liðinn, en efni umsagnarinnar er ekki rakið í fundargerðinni. Sveitarstjórn staðfesti einnig viljayfirlýsingu vegna lóðar á Bakka. Ekki kemur fram hvort hún tengist gagnaverinu.\n\nFramkvæmdin er á skilgreindu iðnaðarsvæði og því eru bein áhrif á náttúru líklega takmörkuð. Aðrir liðir fundarins, svo sem fjárhagsáætlun, gjaldskrár og ýmis velferðarmál, snerta ekki náttúruvernd.",
+    "action_needed": "Umsögn sveitarfélagsins kemur fram í fundargerð 249. fundar skipulags- og framkvæmdaráðs Norðurþings. Skipulagsstofnun ákveður hvort framkvæmdin sé matsskyld. Fundargerð sveitarstjórnar: <a href='https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/sveitarstjorn-nordurthings/2189'>169. fundur sveitarstjórnar Norðurþings</a>.",
+    "deadline": null,
+    "location": "Bakki, Húsavík, Norðurþing",
+    "project_is": "Gagnaver EyrieDC á Bakka",
+    "case_refs": [],
+    "item_id": "husavik_2189",
+    "source_id": "husavik",
+    "title": "Sveitarstjórn Norðurþings169. fundur - 10.12.2026",
+    "url": "https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/sveitarstjorn-nordurthings/2189",
+    "date": "10.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "kjosarhreppur_20201": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Umhverfismat",
+      "Skipulagsmál",
+      "Líffræðilegur fjölbreytileiki",
+      "Mengun"
+    ],
+    "headline_is": "Kjósarhreppur lýsir áhyggjum af djúpsjávarhöfn Galtarhafnar í Hvalfirði",
+    "dek_is": "Sveitarstjórn sendir umsögn um matsáætlun hafnar sem myndi raska um 75 ha lands við Grundartanga.",
+    "summary_is": "Galtarhöfn ehf. áformar djúpsjávarhöfn og athafnasvæði á um 101 ha svæði í landi Galtarlækjar suðvestan við Grundartanga í Hvalfjarðarsveit. Þar yrði 1 km langur viðlegukantur með allt að 18 m djúpristu og gert ráð fyrir um 250 skipakomum á ári, þar af 40 komum skemmtiferðaskipa. Framkvæmdin felur í sér um 2 milljóna m³ efnistilfærslu og verulegt rask á um 75 ha lands. Áætluð aflþörf vegna landtengingar skipa er um 30 MW.\n\nÁ 324. fundi sínum 10. desember 2026 lýsti sveitarstjórn Kjósarhrepps yfir áhyggjum af mögulegum áhrifum framkvæmdarinnar á íbúa, umhverfi, náttúru og innviði sveitarfélagsins. Hún krafðist þess að áhrif á nærliggjandi sveitarfélög yrðu metin með fullnægjandi hætti og fól sveitarstjóra að senda umsögn í Skipulagsgátt. Aðrir dagskrárliðir fundarins vörðuðu fjármál, lóðamál og fundargerðir og snerta ekki náttúru.",
+    "action_needed": "Matsáætlun Galtarhafnar (<em>114914-MAT-001-V01 – Galtarhöfn – Matsáætlun</em>) er til umsagnar í Skipulagsgátt. Umsagnarfrestur kemur ekki fram í fundargerðinni. Umsögn Kjósarhrepps verður send inn í Skipulagsgátt. Fundargerðina má finna á <a href='https://www.kjos.is/is/stjornsysla/stjornkerfi-1/fundargerdir/sveitarstjorn/20201'>vef Kjósarhrepps</a>.",
+    "deadline": null,
+    "location": "Galtarlækur við Grundartanga, Hvalfirði (Hvalfjarðarsveit)",
+    "project_is": "Hafnar- og athafnasvæði á Galtarlæk",
+    "case_refs": [],
+    "item_id": "kjosarhreppur_20201",
+    "source_id": "kjosarhreppur",
+    "title": "10.12.2026 - Sveitarstjórn",
+    "url": "https://www.kjos.is/is/stjornsysla/stjornkerfi-1/fundargerdir/sveitarstjorn/20201",
+    "date": "10.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "hofudborgarsvaedid",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "borgarbyggd_20109": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Skipulagsmál",
+      "Umhverfismat"
+    ],
+    "headline_is": "Skipulags- og matslýsing fyrir endurskoðun aðalskipulags Borgarbyggðar 2027–2039 samþykkt",
+    "dek_is": "Endurskoða á aðalskipulagið vegna sameiningar við Skorradal. Lýsingin fer nú í kynningu og umsögn.",
+    "summary_is": "Sveitarstjórn Borgarbyggðar samþykkti 10. desember 2026 að kynna skipulags- og matslýsingu fyrir endurskoðun <strong>Aðalskipulags Borgarbyggðar 2027–2039</strong> og leita umsagna um hana skv. 30. gr. skipulagslaga. Endurskoðunin er gerð vegna sameiningar sveitarfélaga, þ.e. Borgarbyggðar og Skorradalshrepps. Hún nær til landnotkunar í öllu sveitarfélaginu, sem er víðfeðmt og nær m.a. til heiða og óbyggðra svæða. Í lýsingunni eru línur lagðar um umfang umhverfismats áætlunarinnar.\n\nÁ sama fundi var samþykkt að auglýsa tillögu að breytingu á Aðalskipulagi Borgarbyggðar 2025–2037 og nýtt deiliskipulag fyrir <strong>Hvítárbakka 7</strong> (L179429). Breytingin á aðalskipulaginu verður auglýst þegar Skipulagsstofnun hefur athugað hana. Sveitarstjórn gerði ekki athugasemd við breytingu á aðalskipulagi Hvalfjarðarsveitar 2020–2032. Aðrir dagskrárliðir, svo sem fjárhagsáætlun, gjaldskrár, nefndaskipan og samningur við UMSB, varða ekki náttúru.",
+    "action_needed": "Skipulags- og matslýsingin verður kynnt og send til umsagnar skv. 30. gr. skipulagslaga nr. 123/2010. Frestur til umsagnar kemur ekki fram í fundargerðinni. Gögn: <a href='https://borgarbyggd.oneportal.is/meetingsearch/displaydocument.aspx?itemid=FUb9t5iN2E2Uig8mEK4Vw&meetingid=3hhie8IQEEaWWQleIJtEZw1&filename=115509-01-LYS-001-V04-Aðalskipulag Skorradals.pdf&cc=Document'>Skipulags- og matslýsing (115509-01-LYS-001-V04)</a>. Tillögur vegna Hvítárbakka 7 verða auglýstar þegar Skipulagsstofnun hefur athugað aðalskipulagsbreytinguna: <a href='https://borgarbyggd.oneportal.is/meetingsearch/displaydocument.aspx?itemid=yAJ_upcDfkq0GBlmsvIOw&meetingid=3hhie8IQEEaWWQleIJtEZw1&filename=113979-ASK-001-V04-Hvítárbakki tillaga í auglýsingu.pdf&cc=Document'>Tillaga að aðalskipulagsbreytingu vegna Hvítárbakka 7</a>.",
+    "deadline": null,
+    "location": "Borgarbyggð (þ.m.t. Skorradalur)",
+    "project_is": "Aðalskipulag Borgarbyggðar 2027–2039",
+    "case_refs": [],
+    "item_id": "borgarbyggd_20109",
+    "source_id": "borgarbyggd",
+    "title": "Sveitarstjórn Borgarbyggðar - 7 - fundur 7",
+    "url": "https://borgarbyggd.is/fundargerdir/20109",
+    "date": "2026-12-10T16:00:00+00:00",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "strandabyggd_sveitarstjorn-strandabyggdar-1398": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Víðerni",
+      "Ferðaþjónusta",
+      "Náttúruvernd",
+      "Skipulagsmál",
+      "Orkuframkvæmdir"
+    ],
+    "headline_is": "Strandabyggð tekur jákvætt í þyrlulendingar á Drangajökli vegna skemmtiferðaskips",
+    "dek_is": "Sveitarstjórn samþykkti erindi um þyrlulendingu á þjóðlendu á Drangajökli næsta sumar. Á sama fundi var mælt með undanþágu frá skipulagsreglugerð fyrir Orkubú Vestfjarða á Nauteyri.",
+    "summary_is": "Á fundi sveitarstjórnar Strandabyggðar 11. desember 2026 var samþykkt samhljóða erindi Gáru ehf. um <strong>þyrlulendingu á Drangajökli</strong>, sem er þjóðlenda, sumarið 2027 í tengslum við komu skemmtiferðaskips. Í umræðum kom fram að gæta þyrfti þess að ekki yrðu óafturkræf spjöll á landi. Drangajökull og nágrenni hans eru eitt stærsta samfellda víðernissvæði Vestfjarða. Þyrluflug og lendingar þar geta haft áhrif á upplifun af víðerni og truflað dýralíf.\n\nSveitarstjórnin samþykkti einnig umsögn til félags- og húsnæðismálaráðuneytisins um beiðni <strong>Orkubús Vestfjarða um undanþágu frá skipulagsreglugerð á Nauteyri</strong>. Hún tók jafnframt jákvætt í kláf upp á Eyrarfjall á Ísafirði (Eyrarkláf) í umsögn sinni. Aðrir dagskrárliðir voru að mestu rekstrar- og stjórnsýslumál, en í bókun var lögð áhersla á leit að heitu vatni á Gálmaströnd.",
+    "action_needed": "Í fundargerðinni kemur ekki fram hvort leyfi landeiganda eða forsætisráðuneytis vegna þjóðlendunnar liggi fyrir eða hvaða skilyrði gilda um lendingarnar. Umsögn um undanþágu fyrir Nauteyri fer til félags- og húsnæðismálaráðuneytisins. Umsagnarfrestur um drög að frumvarpi um afnám undanþágu orkumannvirkja frá fasteignamati er til 8. janúar 2027 í Samráðsgátt. <a href='https://www.strandabyggd.is/stjornsysla/fundargerdir/sveitarstjorn-strandabyggdar/sveitarstjorn-strandabyggdar-1398'>Fundargerð 1398. fundar</a>.",
+    "deadline": "2027-01-08",
+    "location": "Strandabyggð; Drangajökull; Nauteyri í Ísafjarðardjúpi",
+    "project_is": null,
+    "case_refs": [
+      "skipulagsgatt:170/2025"
+    ],
+    "item_id": "strandabyggd_sveitarstjorn-strandabyggdar-1398",
+    "source_id": "strandabyggd",
+    "title": "Sveitarstjórn Strandabyggðar - 1398",
+    "url": "https://www.strandabyggd.is/stjornsysla/fundargerdir/sveitarstjorn-strandabyggdar/sveitarstjorn-strandabyggdar-1398",
+    "date": "2026-12-12T06:01:08.417203",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vestfirdir",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "strandabyggd_atvinnu-dreifbylis-og-hafnarnefnd-31226": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Líffræðilegur fjölbreytileiki",
+      "Náttúruvernd"
+    ],
+    "headline_is": "Endurskoðaðar reglur um refa- og minkaveiði í Strandabyggð",
+    "dek_is": "Nefndin leggur til að ákvæði um útburð verði fellt brott, þar sem leyfi til hans eru á hendi Matvælastofnunar",
+    "summary_is": "Atvinnu-, dreifbýlis- og hafnarnefnd Strandabyggðar fór yfir reglur sveitarfélagsins um refa- og minkaveiði á fundi 3. desember 2026. Nefndin leggur til að grein 2.1 verði felld úr reglunum því leyfi til útburðar eru á hendi Matvælastofnunar en ekki sveitarfélagsins. Í fundargerðinni kemur fram að greiðslur til veiðimanna séu ákveðnar í reglugerð. Reglurnar varða veiðar á ref, sem er eina upprunalega landspendýrið á Íslandi, og á mink, sem er ágeng tegund.\n\nÁ fundinum var einnig lagt til við sveitarstjórn að samþykkja fjallskilasamþykkt Strandasýslu og reglur um gámasvæði í Réttarvík og geymslusvæði við Hnitbjörg. Aðrir dagskrárliðir voru stjórnsýslumál sem snerta ekki náttúru.",
+    "action_needed": "Breytingartillögur nefndarinnar á reglum um refa- og minkaveiði (mál nr. 2611005) fara til afgreiðslu í sveitarstjórn Strandabyggðar. <a href='https://www.strandabyggd.is/stjornsysla/fundargerdir/atvinnu-dreifbylis-og-hafnarnefnd/atvinnu-dreifbylis-og-hafnarnefnd-31226'>Fundargerð nefndarinnar</a> er á vef Strandabyggðar.",
+    "deadline": null,
+    "location": "Strandabyggð",
+    "project_is": null,
+    "case_refs": [],
+    "item_id": "strandabyggd_atvinnu-dreifbylis-og-hafnarnefnd-31226",
+    "source_id": "strandabyggd",
+    "title": "Atvinnu- dreifbýlis- og hafnarnefnd - 3.12.26",
+    "url": "https://www.strandabyggd.is/stjornsysla/fundargerdir/atvinnu-dreifbylis-og-hafnarnefnd/atvinnu-dreifbylis-og-hafnarnefnd-31226",
+    "date": "2026-12-12T06:01:08.577034",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vestfirdir",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "eyjafjardarsveit_3126": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Vatnsvernd",
+      "Vegagerð"
+    ],
+    "headline_is": "Efnistökuleyfi við árbakka í Eyjafjarðarsveit framlengd út árið 2027",
+    "dek_is": "Efnistaka á árbökkum má halda áfram í ár til viðbótar. Brú yfir Djúpadalsá neðan stíflu bíður breytingar á deiliskipulagi.",
+    "summary_is": "Sveitarstjórn Eyjafjarðarsveitar samþykkti samhljóða að <strong>framlengja öll útgefin framkvæmdaleyfi vegna efnistöku við árbakka</strong> í sveitarfélaginu til 31. desember 2027 vegna yfirstandandi skipulagsvinnu. Skilmálar leyfanna eru óbreyttir. Efnistaka á árbökkum getur haft áhrif á farvegi, vatnafar og lífríki ánna.\n\nSveitarstjórn frestaði einnig umsókn um framkvæmdaleyfi fyrir 6,5 m brú yfir <strong>Djúpadalsá</strong> neðan stíflu Djúpadalsvirkjunar 2 og lagfæringu aðkomuvegar. Framkvæmdin samræmist ekki deiliskipulagi virkjunarinnar og því þarf að breyta því. Auk þess var afgreiðslu deiliskipulags fyrir tvær íbúðarlóðir á svæði ÍB36 (Svartaskógi) í Vaðlaheiði frestað. Í þeirri tillögu er gert ráð fyrir um 4.000 m³ fyllingu í bröttu landi og nú verður leitað afstöðu ráðherra til undanþágu frá fjarlægðarkröfu frá vegi. Aðrir liðir fundarins varða fjármál og stjórnsýslu.",
+    "action_needed": "Ákvörðunin um framlengingu efnistökuleyfa kemur fram í <a href='https://www.esveit.is/eyjafjardarsveit/stjornsysla/skjol-og-utgefid-efni/fundargerdir/sveitarstjorn/3126'>fundargerð 688. fundar sveitarstjórnar</a>. Áður en brúin yfir Djúpadalsá verður tekin fyrir að nýju í skipulagsnefnd þurfa að liggja fyrir samþykki landeigenda og Fallorku, burðarþolshönnun og mat á flóðarennsli. Leitað verður umsagnar Minjastofnunar Íslands og eftir atvikum Fiskistofu.",
+    "deadline": null,
+    "location": "Eyjafjarðarsveit",
+    "project_is": null,
+    "case_refs": [],
+    "item_id": "eyjafjardarsveit_3126",
+    "source_id": "eyjafjardarsveit",
+    "title": "Sveitarstjórn - 688. fundur - 10.12.2026",
+    "url": "https://www.esveit.is/eyjafjardarsveit/stjornsysla/skjol-og-utgefid-efni/fundargerdir/sveitarstjorn/3126",
+    "date": "10.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "thingeyjarsveit_143": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun",
+      "Loftslagsmál"
+    ],
+    "headline_is": "Vöktunaráætlun Laugafisks á Laugum til endurskoðunar í Þingeyjarsveit",
+    "dek_is": "Umhverfisnefnd vísar vöktunaráætlun fiskþurrkunarinnar aftur til sveitarstjórnar",
+    "summary_is": "Umhverfisnefnd Þingeyjarsveitar fjallaði 10. desember 2026 um endurskoðun vöktunaráætlunar fyrir Laugafisk, sem rekur heitloftsþurrkun á fiskafurðum á Laugum. Nefndin hefur afgreitt málið og vísaði því aftur til sveitarstjórnar. Efni vöktunaráætlunarinnar kemur ekki fram í fundargerðinni.\n\nÁ sama fundi var árleg endurskoðun loftslagsstefnu sveitarfélagsins, sem nær til skrifstofu og þjónustumiðstöðva í Mývatnssveit og á Laugum, frestað til næsta fundar. Einnig var lagt fram greiðsluyfirlit Úrvinnslusjóðs vegna söfnunar umbúða.",
+    "action_needed": "Vöktunaráætlun Laugafisks (málsnr. 2601034) fer næst til afgreiðslu í sveitarstjórn Þingeyjarsveitar. Endurskoðun loftslagsstefnunnar (málsnr. 2503026) verður tekin fyrir á vinnufundi og næsta fundi umhverfisnefndar. Fundargerðin er á <a href='https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/umhverfisnefnd/143'>vef Þingeyjarsveitar</a>.",
+    "deadline": null,
+    "location": "Laugar, Þingeyjarsveit",
+    "project_is": "Heitloftsþurrkun að Laugum",
+    "case_refs": [],
+    "item_id": "thingeyjarsveit_143",
+    "source_id": "thingeyjarsveit",
+    "title": "39. fundur",
+    "url": "https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/umhverfisnefnd/143",
+    "date": "10.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "thingeyjarsveit_144": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Orkuframkvæmdir"
+    ],
+    "headline_is": "Óveruleg breyting á deiliskipulagi Þeistareykjavirkjunar samþykkt",
+    "dek_is": "Sveitarstjórn Þingeyjarsveitar afgreiddi breytinguna sem óverulega, án grenndarkynningar.",
+    "summary_is": "Sveitarstjórn Þingeyjarsveitar samþykkti 10. desember 2026 breytingu á deiliskipulagi Þeistareykjavirkjunar samkvæmt 2. og 3. mgr. 43. gr. skipulagslaga. Skipulagsnefnd taldi breytinguna víkja óverulega frá notkun, nýtingarhlutfalli, útliti og formi svæðisins. Samkvæmt umhverfisskýrslu hefur hún ekki neikvæð áhrif á umhverfið umfram gildandi skipulag. Ekki var talin þörf á grenndarkynningu. Í fundargerðinni kemur ekki fram í hverju breytingin felst.\n\nÁ sama fundi fól sveitarstjórn sveitarstjóra og oddvita að skrifa umsögn um drög að frumvarpi um fasteignamat og fasteignaskatt orkumannvirkja (S-256/2026 í Samráðsgátt). Aðrir dagskrárliðir vörðuðu fjárhag, gjaldskrár og rekstur sveitarfélagsins.",
+    "action_needed": "Breytingin tekur gildi þegar hún hefur verið auglýst í B-deild Stjórnartíðinda. Kærufrestur til ÚUA er einn mánuður frá birtingu auglýsingarinnar. Málsnúmer sveitarfélagsins er 2604109. Umsagnarfrestur um frumvarpsdrög S-256/2026 (rýmiseignir og orkumannvirki) í Samráðsgátt er til 8. janúar 2027. <a href='https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/sveitarstjorn-thingeyjarsveitar/144'>Fundargerð 91. fundar sveitarstjórnar</a>.",
+    "deadline": null,
+    "location": "Þeistareykir, Þingeyjarsveit",
+    "project_is": "Þeistareykjavirkjun",
+    "case_refs": [],
+    "item_id": "thingeyjarsveit_144",
+    "source_id": "thingeyjarsveit",
+    "title": "91. fundur",
+    "url": "https://www.thingeyjarsveit.is/is/stjornsysla/utgefid-efni/fundargerdir/sveitarstjorn-thingeyjarsveitar/144",
+    "date": "10.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
   }
 }

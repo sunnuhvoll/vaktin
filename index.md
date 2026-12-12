@@ -5,27 +5,27 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 11.12.2026 kl. 06:07</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 12.12.2026 kl. 06:03</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
 <p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.11.2026</span></p>
 <form class="hero-search search-field" action="reports/" method="get" role="search"><label class="sr-only" for="hero-search-input">Leita í málum</label><input class="search-input" id="hero-search-input" type="search" name="q" placeholder="Leita í málum og skjalasafni" enterkeyhint="search" autocomplete="off"></form>
 </div>
 <div class="status-card">
-<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>11.12.2026</span></p>
-<p class="status-total"><span class="status-total-num">368</span> <span class="status-total-label">virk mál</span></p>
+<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>12.12.2026</span></p>
+<p class="status-total"><span class="status-total-num">371</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
 <li data-severity="critical">Aðkallandi <b>15</b></li>
-<li data-severity="important">Mikilvæg <b>64</b></li>
-<li data-severity="monitor">Til eftirlits <b>289</b></li>
+<li data-severity="important">Mikilvæg <b>65</b></li>
+<li data-severity="monitor">Til eftirlits <b>291</b></li>
 </ul>
 </div>
 </section>
 
 <section class="facts">
 <div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.11.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">11.12.2026 kl. 06:00</p></div>
-<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">79 af 85 í lagi</a> &middot; 6 með frávik</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">12.12.2026 kl. 05:59</p></div>
+<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">75 af 85 í lagi</a> &middot; 10 með frávik</p></div>
 </section>
 
 <nav class="quick" aria-label="Flýtileiðir">
@@ -106,6 +106,56 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
+<div class="issue-item" id="strandabyggd_atvinnu-dreifbylis-og-hafnarnefnd-31226" data-region="vestfirdir" data-source="strandabyggd" data-date="2026-12-12" data-category="líffræðilegur fjölbreytileiki;náttúruvernd" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">12.12.2026</span></p>
+<h3><a href="https://www.strandabyggd.is/stjornsysla/fundargerdir/atvinnu-dreifbylis-og-hafnarnefnd/atvinnu-dreifbylis-og-hafnarnefnd-31226">Endurskoðaðar reglur um refa- og minkaveiði í Strandabyggð</a></h3>
+<p class="source-title">Atvinnu- dreifbýlis- og hafnarnefnd - 3.12.26</p>
+<p class="dek">Nefndin leggur til að ákvæði um útburð verði fellt brott, þar sem leyfi til hans eru á hendi Matvælastofnunar</p>
+<p class="summary">Atvinnu-, dreifbýlis- og hafnarnefnd Strandabyggðar fór yfir reglur sveitarfélagsins um refa- og minkaveiði á fundi 3. desember 2026. Nefndin leggur til að grein 2.1 verði felld úr reglunum því leyfi til útburðar eru á hendi Matvælastofnunar en ekki sveitarfélagsins. Í fundargerðinni kemur fram að greiðslur til veiðimanna séu ákveðnar í reglugerð. Reglurnar varða veiðar á ref, sem er eina upprunalega landspendýrið á Íslandi, og á mink, sem er ágeng tegund.
+
+Á fundinum var einnig lagt til við sveitarstjórn að samþykkja fjallskilasamþykkt Strandasýslu og reglur um gámasvæði í Réttarvík og geymslusvæði við Hnitbjörg. Aðrir dagskrárliðir voru stjórnsýslumál sem snerta ekki náttúru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingartillögur nefndarinnar á reglum um refa- og minkaveiði (mál nr. 2611005) fara til afgreiðslu í sveitarstjórn Strandabyggðar. <a href="https://www.strandabyggd.is/stjornsysla/fundargerdir/atvinnu-dreifbylis-og-hafnarnefnd/atvinnu-dreifbylis-og-hafnarnefnd-31226" target="_blank" rel="noopener noreferrer">Fundargerð nefndarinnar</a> er á vef Strandabyggðar.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Líffræðilegur fjölbreytileiki, Náttúruvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.strandabyggd.is">Strandabyggð</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 12.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Strandabyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vestfirðir</span></span></div>
+</div>
+<div class="issue-item" id="strandabyggd_sveitarstjorn-strandabyggdar-1398" data-region="vestfirdir" data-source="strandabyggd logbirtingablad" data-date="2026-12-12" data-category="víðerni;ferðaþjónusta;náttúruvernd;skipulagsmál;orkuframkvæmdir" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">12.12.2026</span></p>
+<h3><a href="https://www.strandabyggd.is/stjornsysla/fundargerdir/sveitarstjorn-strandabyggdar/sveitarstjorn-strandabyggdar-1398">Strandabyggð tekur jákvætt í þyrlulendingar á Drangajökli vegna skemmtiferðaskips</a></h3>
+<p class="source-title">Sveitarstjórn Strandabyggðar - 1398</p>
+<p class="dek">Sveitarstjórn samþykkti erindi um þyrlulendingu á þjóðlendu á Drangajökli næsta sumar. Á sama fundi var mælt með undanþágu frá skipulagsreglugerð fyrir Orkubú Vestfjarða á Nauteyri.</p>
+<p class="deadline" data-deadline="2027-01-08"><strong>Frestur:</strong> <span class="deadline-date">08.01.2027</span></p>
+<p class="summary">Á fundi sveitarstjórnar Strandabyggðar 11. desember 2026 var samþykkt samhljóða erindi Gáru ehf. um <strong>þyrlulendingu á Drangajökli</strong>, sem er þjóðlenda, sumarið 2027 í tengslum við komu skemmtiferðaskips. Í umræðum kom fram að gæta þyrfti þess að ekki yrðu óafturkræf spjöll á landi. Drangajökull og nágrenni hans eru eitt stærsta samfellda víðernissvæði Vestfjarða. Þyrluflug og lendingar þar geta haft áhrif á upplifun af víðerni og truflað dýralíf.
+
+Sveitarstjórnin samþykkti einnig umsögn til félags- og húsnæðismálaráðuneytisins um beiðni <strong>Orkubús Vestfjarða um undanþágu frá skipulagsreglugerð á Nauteyri</strong>. Hún tók jafnframt jákvætt í kláf upp á Eyrarfjall á Ísafirði (Eyrarkláf) í umsögn sinni. Aðrir dagskrárliðir voru að mestu rekstrar- og stjórnsýslumál, en í bókun var lögð áhersla á leit að heitu vatni á Gálmaströnd.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Í fundargerðinni kemur ekki fram hvort leyfi landeiganda eða forsætisráðuneytis vegna þjóðlendunnar liggi fyrir eða hvaða skilyrði gilda um lendingarnar. Umsögn um undanþágu fyrir Nauteyri fer til félags- og húsnæðismálaráðuneytisins. Umsagnarfrestur um drög að frumvarpi um afnám undanþágu orkumannvirkja frá fasteignamati er til 8. janúar 2027 í Samráðsgátt. <a href="https://www.strandabyggd.is/stjornsysla/fundargerdir/sveitarstjorn-strandabyggdar/sveitarstjorn-strandabyggdar-1398" target="_blank" rel="noopener noreferrer">Fundargerð 1398. fundar</a>.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">3</span></summary><ol class="related-list">
+<li id="lbl_2026_223_20261202009A" data-severity="important"><span class="related-date">07.12.2026</span> <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-223-2026.pdf">Aðalskipulagsbreyting vegna Eyrarkláfs og hótels á toppi Eyrarfjalls við Ísafjörð</a> <span class="related-meta">Lögbirtingablaðið · Mikilvægt</span></li>
+<li id="lbl_2026_224_20261203004A" data-severity="important"><span class="related-date">07.12.2026</span> <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-224-2026.pdf">Deiliskipulag Eyrarkláfs auglýst: kláfur og hótel á toppi Eyrarfjalls við Ísafjörð</a> <span class="related-meta">Lögbirtingablaðið · Mikilvægt</span></li>
+<li id="lbl_2026_224_20261203007A" data-severity="monitor"><span class="related-date">07.12.2026</span> <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-224-2026.pdf">Deiliskipulag neðan Gleiðarhjalla á Ísafirði minnkað vegna Eyrarkláfs</a> <span class="related-meta">Lögbirtingablaðið · Til eftirlits</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Víðerni, Ferðaþjónusta, Náttúruvernd, Skipulagsmál, Orkuframkvæmdir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.strandabyggd.is">Strandabyggð</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 12.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Strandabyggð; Drangajökull; Nauteyri í Ísafjarðardjúpi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vestfirðir</span></span></div>
+</div>
+<div class="issue-item" id="orkustofnun_breytingar-1-januar-2027" data-region="landsvitt" data-source="orkustofnun" data-date="2026-12-11" data-category="mengun" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">11.12.2026</span></p>
+<h3><a href="https://uos.is/frettir/breytingar-1-januar-2027">Umhverfis- og orkustofnun tekur við mengunarvarnaeftirliti sveitarfélaga 1. janúar 2027</a></h3>
+<p class="source-title">Breytingar á eftirliti með hollustuháttum, mengunarvörnum og matvælum</p>
+<p class="dek">Heilbrigðiseftirlit sveitarfélaga verður lagt niður um áramót og eftirlit með mengunarvörnum verður áhættumiðað.</p>
+<p class="summary">Samkvæmt lögum nr. 82/2026 um einföldun eftirlits með hollustuháttum og mengunarvörnum verða heilbrigðisnefndir og heilbrigðiseftirlit sveitarfélaga lögð niður 31. desember 2026. Eftirlit með hollustuháttum og mengunarvörnum færist þá til Umhverfis- og orkustofnunar og matvælaeftirlit til Stofnunar atvinnuveganna. Útgefin starfsleyfi og skráningar halda gildi sínu.
+
+Eftirlit með mengandi starfsemi verður <strong>áhættumiðað</strong>: rekstraraðilar sem fara að lögum og reglugerðum fá færri eftirlitsheimsóknir en þeir sem standa sig verr fá tíðara eftirlit. Gjaldskrá stofnunarinnar er í endurskoðun. Sveitarfélög halda tilteknum verkefnum, svo sem eftirliti með umgengni á opnum svæðum og einkalóðum.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingarnar taka gildi 1. janúar 2027. Gjaldskrá Umhverfis- og orkustofnunar er í endurskoðun. Nánar í <a href="https://uos.is/frettir/breytingar-1-januar-2027" target="_blank" rel="noopener noreferrer">frétt Umhverfis- og orkustofnunar</a>, þar sem einnig er vísað á upplýsingasíðu um breytingarnar.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uos.is">Umhverfis- og orkustofnun (UOS)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 11.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Ísland</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="land_og_skogur_40rSgBab0JVuWChHGz3JZo" data-region="sudurland" data-source="land_og_skogur" data-date="2026-12-11" data-category="skipulagsmál;skógrækt;votlendi" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">11.12.2026</span></p>
+<h3><a href="https://island.is/s/land-og-skogur/frett/gunnarsholt-heildstaed-landnytningaraaetlun-og-skipulag">Land og skógur vinnur heildstæða landnýtingaráætlun og skipulag fyrir Gunnarsholt</a></h3>
+<p class="source-title">Gunnarsholt – heildstæð landnýtningaráætlun og skipulag</p>
+<p class="dek">Starfshópur skilar í mars drögum að landnýtingaráætlun og deiliskipulagi fyrir landgræðslu, skógrækt og endurheimt votlendis.</p>
+<p class="summary">Land og skógur hefur stofnað starfshóp sem á að móta framtíðarsýn fyrir land stofnunarinnar í <strong>Gunnarsholti á Rangárvöllum</strong> og á aðliggjandi jörðum. Leigulönd í umsjón annarra eru þar með talin. Hópurinn á að skila áfangaskýrslu í mars með heildstæðum tillögum, drögum að landnýtingaráætlun og deiliskipulagsgögnum.
+
+Markmiðið er heildaráætlun fyrir svæðið um verkefni stofnunarinnar í landgræðslu, skógrækt og endurheimt votlendis. Áætlunin getur haft áhrif á landnotkun, gróðurfar og vistkerfi á svæðinu, t.d. á hlutföllin milli skógræktar og annarrar endurheimtar.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Starfshópurinn á að skila áfangaskýrslu með drögum að landnýtingaráætlun og deiliskipulagsgögnum í mars 2027. Deiliskipulagstillaga fer í lögbundið kynningar- og auglýsingarferli. Frétt Lands og skógar: <a href="https://island.is/s/land-og-skogur/frett/gunnarsholt-heildstaed-landnytningaraaetlun-og-skipulag" target="_blank" rel="noopener noreferrer">Gunnarsholt – heildstæð landnýtingaráætlun og skipulag</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Skógrækt, Votlendi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/s/land-og-skogur">Land og skógur</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 11.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Gunnarsholt, Rangárvellir, Rangárþing ytra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+</div>
 <div class="issue-item" id="skipgatt_5774" data-region="sudurland" data-source="skipulagsgatt" data-date="2026-12-10" data-category="orkuframkvæmdir;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">10.12.2026</span></p>
 <h3><a href="https://www.skipulagsgatt.is/issues/2026/1419/">Uppfært framkvæmdaleyfi fyrir dæluskúr og lögnum frá borholu á Laugarvatni</a></h3>
@@ -117,55 +167,6 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 Framkvæmdin er lítil og að mestu innan þéttbýlisins á Laugarvatni, en hún tengist nýtingu borholu skammt frá vatninu. Í gögnunum kemur ekki fram hvort borholan er heitavatns- eða kaldavatnshola né hvaða leið lagnirnar fara.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Í Skipulagsgátt er tilgreindur frestur til 7. janúar 2027 í <a href="https://www.skipulagsgatt.is/issues/2026/1419/" target="_blank" rel="noopener noreferrer">máli nr. 1419/2026</a>. Uppfærða leyfið kemur í stað leyfis í máli nr. 1211/2026. Mál sveitarfélagsins er nr. 2609051.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Orkuframkvæmdir, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 10.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Laugarvatn, Bláskógabyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
-</div>
-<div class="issue-item" id="umhverfisraduneytid_2026-12-10-sterkari-lagaumgjord-ofanflodavarna-samthykkt-a-thingi" data-region="landsvitt" data-source="umhverfisraduneytid" data-date="2026-12-10" data-category="skipulagsmál" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">10.12.2026</span></p>
-<h3><a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-10-sterkari-lagaumgjord-ofanflodavarna-samthykkt-a-thingi">Alþingi samþykkir umfangsmiklar breytingar á lögum um varnir gegn ofanflóðum</a></h3>
-<p class="source-title">Umfangsmiklar breytingar á lögum um ofanflóðavarnir samþykktar á þingi</p>
-<p class="dek">Ríkið greiðir allt að 99% viðhalds varnarvirkja og skýrari reglur gilda um ný byggingarsvæði á hættusvæðum.</p>
-<p class="summary">Alþingi samþykkti 10. desember 2026 frumvarp umhverfis-, orku- og loftslagsráðherra um breytingar á lögum um varnir gegn snjóflóðum og skriðuföllum. Þetta eru umfangsmestu breytingar á lögunum frá því um aldamót. Hlutur ríkisins í viðhaldskostnaði varnarmannvirkja hækkar úr 60% í allt að 99%. Þá ber að endurskoða hættumat þegar forsendur breytast og Vegagerðin fær heimild til að taka að sér verkefni við uppbyggingu ofanflóðavarna.
-
-Settar eru skýrari reglur um skipulag nýrra byggingarsvæða. Ekki má byggja á svæðum þar sem ofanflóðahætta telst óásættanleg nema hægt sé að gera það án þess að reiða sig á sérstök varnarvirki. Lögin hafa áhrif á það hvar byggð og varnarmannvirki rísa í hlíðum og við fjallsrætur. Einnig er óheimilt að dvelja yfir vetrarmánuðina í húsum á hættusvæðum sem keypt hafa verið upp með fé úr Ofanflóðasjóði.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Lögin hafa verið samþykkt á Alþingi og ekki er lengur kostur á umsögnum. Nánar má lesa um þau í <a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-10-sterkari-lagaumgjord-ofanflodavarna-samthykkt-a-thingi" target="_blank" rel="noopener noreferrer">frétt ráðuneytisins</a>.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.stjornarradid.is/raduneyti/umhverfis-orku-og-loftslagsraduneytid/">Umhverfis-, orku- og loftslagsráðuneytið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 10.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Ísland</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
-</div>
-<div class="issue-item" id="vegagerdin_umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu" data-region="nordurland" data-source="vegagerdin skagafjordur" data-date="2026-12-10" data-category="umhverfismat;vegagerð;skipulagsmál" data-severity="important">
-<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">04.12.2026</span></p>
-<h3><a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu">Umhverfismatsskýrsla Fljótaganga milli Fljóta og Siglufjarðar í kynningu</a></h3>
-<p class="source-title">Umhverfismatsskýrsla vegna Siglufjarðarvegar og Fljótaganga í kynningu</p>
-<p class="dek">Jarðgöng á Siglufjarðarvegi milli Nautadals og Hólsdals. Umsagnarfrestur er til 15. janúar 2027.</p>
-<p class="deadline" data-deadline="2027-01-15"><strong>Frestur:</strong> <span class="deadline-date">15.01.2027</span></p>
-<p class="summary">Vegagerðin hefur birt umhverfismatsskýrslu í Skipulagsgáttinni vegna jarðganga á Siglufjarðarvegi (76). Göngin eiga að liggja milli Nautadals í Fljótum og Hólsdals í Siglufirði. Þau koma í stað núverandi vegar um Almenninga.
-
-Framkvæmdin felur í sér jarðgangagerð, nýja vegskála og vegtengingar í báðum dölum. Henni fylgir einnig losun og meðferð mikils magns jarðgangaefnis. Það getur haft áhrif á landslag, gróður, vatnafar og lífríki á framkvæmdasvæðunum.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Umhverfismatsskýrslan er aðgengileg í Skipulagsgáttinni. Þar er hægt að senda inn umsagnir til og með 15. janúar 2027. Nánari upplýsingar eru í <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu" target="_blank" rel="noopener noreferrer">frétt Vegagerðarinnar</a>.</p>
-<details class="related"><summary>Fleiri skjöl um málið <span class="related-count">4</span></summary><ol class="related-list">
-<li id="vegagerdin_vel-sottur-ibuafundur-um-fljotagong" data-severity="monitor"><span class="related-date">10.12.2026</span> <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/vel-sottur-ibuafundur-um-fljotagong">Fljótagöng kynnt á íbúafundi á Siglufirði – framkvæmdir hefjist síðsumars 2027</a> <span class="related-meta">Vegagerðin · Til eftirlits</span></li>
-<li id="vegagerdin_siglufjordur-road-and-fljot-tunnel-eia-report-open-for-consultation" data-severity="important"><span class="related-date">04.12.2026</span> <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/siglufjordur-road-and-fljot-tunnel-eia-report-open-for-consultation">Umhverfismatsskýrsla Fljótaganga milli Nautadals og Hólsdals í kynningu</a> <span class="related-meta">Vegagerðin · Mikilvægt</span></li>
-<li id="vegagerdin_ibuafundur-um-fyrirhugud-fljotagong" data-severity="monitor"><span class="related-date">27.11.2026</span> <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/ibuafundur-um-fyrirhugud-fljotagong">Vegagerðin kynnir fyrirhuguð Fljótagöng á íbúafundi á Siglufirði</a> <span class="related-meta">Vegagerðin · Til eftirlits</span></li>
-<li id="skagafjordur_5872" data-severity="important"><span class="related-date">26.11.2026</span> <a href="https://www.skagafjordur.is/is/fundargerdir/skipulagsnefnd/5872">Aðalskipulagsbreyting vegna náma fyrir Fljótagöng og Siglufjarðarveg í Fljótum</a> <span class="related-meta">Skagafjörður · Mikilvægt</span></li>
-</ol></details>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Umhverfismat, Vegagerð, Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://vegagerdin.is">Vegagerðin</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 04.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Nautadalur í Fljótum og Hólsdalur í Siglufirði (Skagafjörður og Fjallabyggð)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
-</div>
-<div class="issue-item" id="stjornartidindi_b_6dec49ac-8752-4b68-99cd-3c8937f8bdc7" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-12-10" data-category="fiskeldi og sjávarútvegur;líffræðilegur fjölbreytileiki" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">10.12.2026</span></p>
-<h3><a href="https://www.island.is/stjornartidindi/nr/6dec49ac-8752-4b68-99cd-3c8937f8bdc7">Loðnukvóti fiskveiðiársins 2026/2027 ákveðinn 50.038 tonn</a></h3>
-<p class="source-title">B deild 1398/2026</p>
-<p class="dek">Ráðlagður heildarafli loðnu er 70.000 tonn. Fiskistofa úthlutar 47.386 tonnum á grundvelli aflahlutdeildar.</p>
-<p class="summary">Atvinnuvegaráðuneytið hefur gefið út <a href="https://www.island.is/stjornartidindi/nr/6dec49ac-8752-4b68-99cd-3c8937f8bdc7" target="_blank" rel="noopener noreferrer">reglugerð nr. 1398/2026</a>. Hún er 5. breyting á reglugerð nr. 870/2026 um leyfilegan heildarafla og bætir loðnu í aflatöfluna. Ráðlagður heildarafli er 70.000 tonn. Frá honum dragast 19.962 tonn vegna heimilda erlendra ríkja og annarra ráðstafana, svo leyfilegur heildarafli verður 50.038 tonn. Af þeim eru 2.652 tonn (5,3%) dregin frá skv. 3. mgr. 8. gr. laga nr. 116/2006 og Fiskistofa úthlutar 47.386 tonnum.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Reglugerðin öðlaðist gildi við birtingu 10. desember 2026. Hún er sett með heimild í lögum um stjórn fiskveiða nr. 116/2006 og fleiri lögum. Texti hennar er í <a href="https://www.island.is/stjornartidindi/nr/6dec49ac-8752-4b68-99cd-3c8937f8bdc7" target="_blank" rel="noopener noreferrer">Stjórnartíðindum, B-deild nr. 1398/2026</a>.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Fiskeldi og sjávarútvegur, Líffræðilegur fjölbreytileiki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 10.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Íslensk fiskveiðilandhelgi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
-</div>
-<div class="issue-item" id="stjornartidindi_b_5562e936-c8d9-4784-ba29-9f199bbd7d93" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-12-10" data-category="fiskeldi og sjávarútvegur;líffræðilegur fjölbreytileiki" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">10.12.2026</span></p>
-<h3><a href="https://www.island.is/stjornartidindi/nr/5562e936-c8d9-4784-ba29-9f199bbd7d93">Heimild til tilraunaveiða á loðnu með flotvörpu utan skilgreindra veiðisvæða</a></h3>
-<p class="source-title">B deild 1397/2026</p>
-<p class="dek">Ráðherra fær heimild til að veita tímabundin leyfi til flotvörpuveiða á loðnu utan hefðbundinna svæða, að fengnu áliti Hafró.</p>
-<p class="summary">Atvinnuvegaráðuneytið hefur birt <a href="https://www.island.is/stjornartidindi/nr/5562e936-c8d9-4784-ba29-9f199bbd7d93" target="_blank" rel="noopener noreferrer">reglugerð nr. 1397/2026</a> um breytingu á reglugerð nr. 182/2025 um veiðar íslenskra skipa á loðnu. Við 6. gr. bætist ákvæði sem heimilar ráðherra að veita tímabundin leyfi til tilraunaveiða með flotvörpu utan þeirra veiðisvæða sem skilgreind eru í 1. mgr., að fengnu áliti Hafrannsóknastofnunar og með stoð í 13. gr. laga nr. 79/1997. Ráðherra getur afturkallað leyfi ef skilyrðum þess er ekki fylgt.
-
-Breytingin getur aukið umfang flotvörpuveiða á loðnu, sem er lykiltegund í fæðuvef hafsins, meðal annars fyrir sjófugla, sjávarspendýr og þorsk. Í reglugerðinni kemur hvorki fram hvaða svæði geta orðið fyrir valinu né hvaða skilyrði verða sett fyrir leyfunum.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Reglugerðin öðlaðist gildi við birtingu 10. desember 2026 og ekki var auglýst umsagnarferli. Tímabundin leyfi til tilraunaveiða verða veitt sérstaklega að fengnu áliti Hafrannsóknastofnunar. Texti reglugerðarinnar: <a href="https://www.island.is/stjornartidindi/nr/5562e936-c8d9-4784-ba29-9f199bbd7d93" target="_blank" rel="noopener noreferrer">B-deild Stjórnartíðinda nr. 1397/2026</a>.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Fiskeldi og sjávarútvegur, Líffræðilegur fjölbreytileiki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 10.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Fiskveiðilandhelgi Íslands</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
 </div>
 
 ---
