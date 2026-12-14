@@ -66733,5 +66733,449 @@
       "landvernd",
       "sunn"
     ]
+  },
+  "samradsgatt_4413": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Náttúruvernd",
+      "Líffræðilegur fjölbreytileiki",
+      "Fuglalíf"
+    ],
+    "headline_is": "Frumvarpsdrög um breytingar á lögum um vernd, friðun og veiðar á villtum dýrum",
+    "dek_is": "Stjórnunar- og verndaráætlanir fyrir dýrastofna og heimild til að takmarka eða banna háfaveiðar á lunda og svartfuglum.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt til samráðs drög að frumvarpi til breytinga á lögum nr. 64/1994. Samkvæmt drögunum skal gera <strong>stjórnunar- og verndaráætlanir</strong> fyrir tegundir eða stofna villtra fugla og spendýra þegar þörf er á samræmdri stjórnun vegna verndarþarfar, veiða eða tjóns. Þar á að fjalla um ástand og búsvæði, markmið, aðgerðir og vöktun. Einnig verður heimilt að koma á fót skráningu tjóns af völdum villtra dýra.\n\nHefðbundnar hlunnindaveiðar í háf á <strong>lunda, álku, langvíu og stuttnefju</strong> verða bundnar því skilyrði að nýtingin sé sjálfbær. Ráðherra fær heimild til að takmarka þær eða banna tímabundið ef stofni er hætta búin. Að auki eru í drögunum ákvæði um hlutverk stofnana við tillögur um hreindýrakvóta og leiðsögumenn, endurgreiðslu allt að 70% kostnaðar sveitarfélaga við minkaveiðar og tvöföldun veiðikortagjalds úr 3.500 kr. í 7.000 kr. frá 1. apríl 2027.",
+    "action_needed": "Umsagnarfrestur í <a href='https://island.is/samradsgatt/mal/4413'>Samráðsgátt (mál 266/2026)</a> er til 4. janúar 2027. Gert er ráð fyrir að breytingar á veiðikortagjöldum taki gildi 1. apríl 2027.",
+    "deadline": "2027-01-04",
+    "location": "Ísland",
+    "project_is": "Breytingar á lögum nr. 64/1994 um vernd, friðun og veiðar á villtum fuglum og spendýrum",
+    "case_refs": [
+      "samradsgatt:S-266/2026"
+    ],
+    "item_id": "samradsgatt_4413",
+    "source_id": "samradsgatt",
+    "title": "[266/2026] Frumvarp til laga um breytingu á lögum um vernd, friðun og veiðar á villtum fuglum og villtum spendýrum, nr. 64/1994",
+    "url": "https://island.is/samradsgatt/mal/4413",
+    "date": "2026-12-14T13:49:22.157Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5778": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Skipulagsmál",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Framkvæmdaleyfi fyrir rannsóknarborholu eftir heitu vatni í landi Hallanda í Flóahreppi",
+    "dek_is": "Selfossveitur sækja um leyfi til að bora eftir heitu vatni og gera um 400 m² tímabundið borplan.",
+    "summary_is": "Selfossveitur hafa sótt um framkvæmdaleyfi til Flóahrepps til að bora rannsóknarholu í landi Hallanda (L196163). Með boruninni á að kanna hvort heitt vatn sé á svæðinu. Framkvæmdinni fylgir tímabundið borplan, um 400 m² að stærð, og aðstaða fyrir borbúnað og stoðbúnað.\n\nSamkvæmt umsókninni hafa ábúendur jarðanna samþykkt fyrirhugaða borstaði. Um er að ræða litla rannsóknarframkvæmd á láglendi. Hún gæti haft staðbundin áhrif á yfirborð lands og grunnvatn ef heitt vatn finnst og ráðist verður í nýtingu síðar.",
+    "action_needed": "Umsagnarfrestur í Skipulagsgátt er til 11. janúar 2027 (mál nr. 1423/2026, <a href='https://www.skipulagsgatt.is/issues/2026/1423/'>Hallandi land L196163; Borholur; Framkvæmdarleyfi</a>). Málsnúmer sveitarfélagsins er 2610074. Í framkvæmdaleyfisumsókninni er staðsetning borholanna sýnd.",
+    "deadline": "2027-01-11",
+    "location": "Hallandi (L196163), Flóahreppi",
+    "project_is": "Rannsóknarborhola í landi Hallanda",
+    "case_refs": [
+      "skipulagsgatt:1423/2026"
+    ],
+    "item_id": "skipgatt_5778",
+    "source_id": "skipulagsgatt",
+    "title": "[1423/2026] Hallandi land L196163; Borholur; Framkvæmdarleyfi - 2610074",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1423/",
+    "date": "2026-12-14T09:45:10.253Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5779": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Vatnsvernd",
+      "Skipulagsmál"
+    ],
+    "headline_is": "Framkvæmdaleyfi fyrir tveimur rannsóknarborholum eftir heitu vatni við Stóra-Ármót",
+    "dek_is": "Selfossveitur hyggjast bora tvær 300–500 m djúpar holur í landbúnaðarlandi í Flóahreppi til að kanna heitt vatn og grunnvatn.",
+    "summary_is": "Selfossveitur sóttu 11. september 2026 um framkvæmdaleyfi til að bora tvær rannsóknarborholur í landi Stóra-Ármóts (L166274) í Flóahreppi. Markmiðið er að afla upplýsinga um jarðfræði, grunnvatn og möguleika á að nýta heitt vatn á svæðinu. Holurnar eiga að vera 300–500 m djúpar. Við hvora holu verður gert tímabundið borplan, um 400 m², með aðstöðu fyrir borbúnað.\n\nFramkvæmdin er í landbúnaðarlandi á láglendi og umfang hennar er lítið. Áhrifin á náttúru eru einkum tímabundið rask við borplön og möguleg áhrif á grunnvatn. Samkvæmt umsókninni hafa ábúendur samþykkt borstaðina. Önnur holan er í landi Hallanda (L196163) og er afgreidd sérstaklega í máli 1423/2026.",
+    "action_needed": "Umsagnarfrestur í Skipulagsgátt er til 11. janúar 2027 (<a href='https://www.skipulagsgatt.is/issues/2026/1424/'>mál 1424/2026</a>). Málið byggir á framkvæmdaleyfisumsókn Selfossveitna frá 11. september 2026. Staðsetning borholanna er sýnd í umsókninni. Borholan í landi Hallanda er afgreidd í máli 1423/2026.",
+    "deadline": "2027-01-11",
+    "location": "Stóra-Ármót (L166274), Flóahreppi",
+    "project_is": "Rannsóknarborholur Selfossveitna við Stóra-Ármót",
+    "case_refs": [
+      "skipulagsgatt:1424/2026",
+      "skipulagsgatt:1423/2026"
+    ],
+    "item_id": "skipgatt_5779",
+    "source_id": "skipulagsgatt",
+    "title": "[1424/2026] Stóra-Ármót L166274; Borholur; Framkvæmdaleyfi - 2610058",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1424/",
+    "date": "2026-12-14T09:55:26.810Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5780": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Vatnsvernd",
+      "Skipulagsmál"
+    ],
+    "headline_is": "Framkvæmdaleyfi fyrir nýrri kaldavatnslögn milli Stærri-Bæjar og Sólheima í Grímsnesi",
+    "dek_is": "Um 2,2 km vatnsveitulögn verður lögð í dreifbýli í stað eldri lagnar.",
+    "summary_is": "Grímsnes- og Grafningshreppur sækir um framkvæmdaleyfi til að endurnýja kaldavatnslögnina frá Stærri-Bæ að Sólheimum. Í framkvæmdinni felst að ný vatnsveitulögn verður lögð á um 2,2 km leið milli bæjanna, á landi sem er skráð sem landbúnaðarland og íbúðarbyggð.\n\nUm er að ræða endurnýjun á veituinnviðum sem þegar eru til staðar. Í gögnunum kemur ekki fram að framkvæmdin snerti friðlýst eða sérstaklega viðkvæm svæði, en jarðrask við lagnaleiðina getur haft staðbundin áhrif á gróður og vatnafar.",
+    "action_needed": "Umsagnarfrestur í Skipulagsgátt er til 11. janúar 2027 (mál nr. 1425/2026). Málsgögnin eru á <a href='https://www.skipulagsgatt.is/issues/2026/1425/'>síðu málsins í Skipulagsgátt</a>.",
+    "deadline": "2027-01-11",
+    "location": "Sólheimar og Stærri-Bær, Grímsnes- og Grafningshreppi",
+    "project_is": "Kaldavatnslögn milli Stærri-Bæjar og Sólheima",
+    "case_refs": [
+      "skipulagsgatt:1425/2026"
+    ],
+    "item_id": "skipgatt_5780",
+    "source_id": "skipulagsgatt",
+    "title": "[1425/2026] Sólheimar 168279 L; Kaldavatnslögn á milli Stærri-Bæ og Sólheima; Framkvæmdarleyfi - 2610063",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1425/",
+    "date": "2026-12-14T10:24:03.505Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5782": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Framkvæmdaleyfi fyrir nýjum rafstreng undir Hvítá milli Laugaráss og Auðsholts",
+    "dek_is": "Bilaður stofnstrengur rafveitu undir Hvítá verður leystur af hólmi með nýjum streng. Umsagnarfrestur er til 11. janúar 2027.",
+    "summary_is": "Bláskógabyggð sækir um framkvæmdaleyfi til að leggja nýjan stofnstreng rafveitu undir Hvítá milli Laugaráss í Bláskógabyggð og Auðsholts í Hrunamannahreppi, vegna bilunar í núverandi streng. Nýi strengurinn tengist eldri strengnum Auðsholtsmegin. Laugarásmegin verður grafinn skurður eða plægt frá enda rörsins að tengipunkti.\n\nUm er að ræða viðgerð á núverandi veitu. Rask fylgir framkvæmdinni í árfarvegi Hvítár og á bökkum hennar, en hún er staðbundin og takmörkuð. Framkvæmdir eiga að hefjast um leið og leyfi hefur verið samþykkt.",
+    "action_needed": "Umsagnarfrestur í Skipulagsgátt er til 11. janúar 2027 (mál 1427/2026): <a href='https://www.skipulagsgatt.is/issues/2026/1427/'>Stofnstrengur undir Hvítá, Laugarás–Auðsholt</a>. Málsnúmer sveitarfélagsins er 2610069.",
+    "deadline": "2027-01-11",
+    "location": "Hvítá milli Laugaráss (Bláskógabyggð) og Auðsholts (Hrunamannahreppi)",
+    "project_is": "Stofnstrengur undir Hvítá milli Laugaráss og Auðsholts",
+    "case_refs": [
+      "skipulagsgatt:1427/2026"
+    ],
+    "item_id": "skipgatt_5782",
+    "source_id": "skipulagsgatt",
+    "title": "[1427/2026] Laugarás L167138; Stofnstrengur undir Hvítá, Laugarás-Auðsholt; Framkvæmdarleyfi - 2610069",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1427/",
+    "date": "2026-12-14T10:39:23.858Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "althingi_158_55": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Líffræðilegur fjölbreytileiki",
+      "Fuglalíf",
+      "Náttúruvernd"
+    ],
+    "headline_is": "Þingsályktunartillaga um eyðingu minks í íslenskri náttúru",
+    "dek_is": "Tillaga á Alþingi um að útrýma ágengri framandi tegund sem ógnar fuglalífi og lífríki í ferskvatni.",
+    "summary_is": "Tillaga til þingsályktunar um eyðingu minks í íslenskri náttúru hefur verið lögð fram á 158. löggjafarþingi sem 55. mál. Í skjalinu sem barst kemur aðeins fram titill og tegund málsins en ekki efni tillögunnar sjálfrar.",
+    "action_needed": "Málið er til meðferðar á Alþingi (158. löggjafarþing, mál 55). Upplýsingar um feril þess og þingskjöl eru á <a href='https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=55'>vef Alþingis</a>. Umsagnarfrestur kemur ekki fram í efninu.",
+    "deadline": null,
+    "location": "Ísland",
+    "project_is": "Eyðing minks í íslenskri náttúru",
+    "case_refs": [
+      "althingi:158/55"
+    ],
+    "item_id": "althingi_158_55",
+    "source_id": "althingi",
+    "title": "[55] eyðing minks í íslenskri náttúru",
+    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=55",
+    "date": "2026-12-14T14:36:00.027932",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "althingi_158_93": {
+    "relevant": true,
+    "severity": "critical",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Náttúruvernd",
+      "Víðerni",
+      "Jökulár",
+      "Umhverfismat"
+    ],
+    "headline_is": "Tillaga á Alþingi um breytingu á rammaáætlun (þingsályktun nr. 24/152)",
+    "dek_is": "Breyting á gildandi flokkun virkjunarkosta í vernd, bið og orkunýtingu er komin fyrir Alþingi.",
+    "summary_is": "Tillaga til þingsályktunar um breytingu á þingsályktun nr. 24/152 um áætlun um vernd og orkunýtingu landsvæða (rammaáætlun) hefur verið lögð fram á 158. löggjafarþingi sem mál nr. 93. Í rammaáætlun er ákveðið hvaða virkjunarkostir fara í orkunýtingarflokk, biðflokk eða verndarflokk. Breytingar á henni geta því ráðið því hvort virkjað verður á tilteknum svæðum, þar á meðal í jökulám og á víðernum.",
+    "action_needed": "Tillagan er nr. 93 á 158. löggjafarþingi. Málsferil og þingskjöl má nálgast á <a href='https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=93'>vef Alþingis</a>. Að lokinni fyrri umræðu fer málið venjulega til þingnefndar sem óskar eftir umsögnum, og þá er umsagnarfrestur birtur á vef Alþingis.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Rammaáætlun, 5. áfangi",
+    "case_refs": [
+      "althingi:158/93"
+    ],
+    "item_id": "althingi_158_93",
+    "source_id": "althingi",
+    "title": "[93] breyting á þingsályktun nr. 24/152 um áætlun um vernd og orkunýtingu landsvæða",
+    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=93",
+    "date": "2026-12-14T14:36:00.414351",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skagafjordur_5881": {
+    "relevant": true,
+    "severity": "critical",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Jökulár",
+      "Skipulagsmál",
+      "Umhverfismat",
+      "Vegagerð",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Skipulagsnefnd Skagafjarðar hafnar aðalskipulagsbreytingu vegna virkjana í Héraðsvötnum",
+    "dek_is": "Tillaga um að skoða virkjunarkosti í Héraðsvötnum í aðalskipulagi var felld 2–1. Skatastaðavirkjun er áfram í biðflokki.",
+    "summary_is": "Á 112. fundi skipulagsnefndar Skagafjarðar lagði fulltrúi Miðflokksins til að hafin yrði vinna við breytingu á <strong>Aðalskipulagi Skagafjarðar 2025–2040</strong> til að marka stefnu um aukna raforkuframleiðslu, þar sem sérstaklega yrði horft til virkjunarkosta í <strong>Héraðsvötnum</strong>. Meirihlutinn (Byggðalisti og Sjálfstæðisflokkur) hafnaði tillögunni. Hann vísaði til þess að aðalskipulagið var staðfest 5. mars 2026, að Alþingi hefði 17. febrúar 2026 ákveðið að virkjunarkostir í Héraðsvötnum yrðu áfram í biðflokki rammaáætlunar og að hvorki útfærsla Skatastaðavirkjunar né umfang tengdra innviða lægi fyrir. Meirihlutinn tók þó fram að höfnunin fæli ekki í sér andstöðu við frekari rannsóknir eða nýtingu orkuauðlinda síðar. Fulltrúar Miðflokks og Framsóknarflokks lýstu vonbrigðum í bókun.",
+    "action_needed": "Tillaga um breytingu á aðalskipulagi vegna virkjunarkosta í Héraðsvötnum var felld í skipulagsnefnd. Fundargerðin fer til sveitarstjórnar Skagafjarðar (<a href='https://www.skagafjordur.is/is/fundargerdir/skipulagsnefnd/5881'>fundargerð 112. fundar skipulagsnefndar</a>). Á sama fundi frestaði nefndin umsögn um umhverfismatsskýrslu <a href='https://skipulagsgatt.is/issues/2025/803'>Siglufjarðarvegar og Fljótaganga (mál nr. 803/2025)</a>. Kynningartími hennar í Skipulagsgátt er til og með 15. janúar 2027. Einnig lagði nefndin til að veitt yrði framkvæmdaleyfi fyrir bakkavörn við Svartá í landi Reykjavalla og fól skipulagsfulltrúa að vinna áfram að stöðvun framkvæmda við bakka Svartár í landi Nautabús, Bakkaflatar og Hólagerðis.",
+    "deadline": "2027-01-15",
+    "location": "Skagafjörður, Héraðsvötn",
+    "project_is": "Virkjunarkostir í Héraðsvötnum",
+    "case_refs": [
+      "skipulagsgatt:803/2025"
+    ],
+    "item_id": "skagafjordur_5881",
+    "source_id": "skagafjordur",
+    "title": "14.12.2026 - Skipulagsnefnd",
+    "url": "https://www.skagafjordur.is/is/fundargerdir/skipulagsnefnd/5881",
+    "date": "14.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "skagafjordur_5880": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Umhverfismat"
+    ],
+    "headline_is": "Byggðarráð Skagafjarðar fær umhverfismat stefnu um flutningskerfi raforku til samráðs",
+    "dek_is": "Umsagnarfrestur í Samráðsgátt um umhverfismat stefnu um flutningskerfi raforku rennur út 4. janúar 2027.",
+    "summary_is": "Á 221. fundi byggðarráðs Skagafjarðar 7. desember 2026 var kynnt samráðsmál Umhverfis-, orku- og loftslagsráðuneytisins nr. 241/2026, <em>Umhverfismat á drögum að stefnu stjórnvalda um uppbyggingu flutningskerfis raforku</em>. Stefnan mótar hvar og hvernig flutningskerfið og þar með háspennulínur verða byggðar upp. Það getur haft áhrif á landslag, víðerni og lífríki, meðal annars í Skagafirði. Í fundargerðinni kemur ekki fram að byggðarráð hafi bókað umsögn eða afstöðu.",
+    "action_needed": "Umsagnarfrestur í Samráðsgátt um mál nr. 241/2026 er til og með 4. janúar 2027. Á sama fundi var einnig kynnt samráðsmál Innviðaráðuneytisins nr. 256/2026 um breytingar á lögum um mat fasteigna og tekjustofna sveitarfélaga (rýmiseignir og orkumannvirki). Umsagnarfrestur um það er til og með 8. janúar 2027. <a href='https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5880'>Fundargerð byggðarráðs</a>.",
+    "deadline": "2027-01-04",
+    "location": "Skagafjörður",
+    "project_is": "Stefna stjórnvalda um uppbyggingu flutningskerfis raforku",
+    "case_refs": [
+      "samradsgatt:S-241/2026",
+      "samradsgatt:S-256/2026"
+    ],
+    "item_id": "skagafjordur_5880",
+    "source_id": "skagafjordur",
+    "title": "07.12.2026 - Byggðarráð Skagafjarðar",
+    "url": "https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5880",
+    "date": "07.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "reykjanesbaer_402-fundur-skipulagsrads-reykjanesbaejar": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Fiskeldi og sjávarútvegur",
+      "Vatnsvernd",
+      "Skipulagsmál"
+    ],
+    "headline_is": "Reykjanesbær gerir ekki athugasemd við jarðsjávartöku Benchmark Genetics í Seljavogi",
+    "dek_is": "Sótt er um nýtingarleyfi til 20 ára á borholu sem gefur 20 l/sek. Einnig var heimiluð vinna við aðalskipulagsbreytingu á Fitjum M4.",
+    "summary_is": "Umhverfis- og orkustofnun óskaði eftir umsögn Reykjanesbæjar um endurnýjaða umsókn Benchmark Genetics Iceland (Stofnfisks) um leyfi til nýtingar á jarðsjó að Seljavogi 14 í Höfnum. Sótt er um leyfi til 20 ára fyrir einni borholu sem þegar er í notkun og gefur 20 l/sek. Hún þjónar fiskeldisstarfsemi fyrirtækisins. Skipulagsráð gerði ekki athugasemd við umsóknina, sbr. umsögn skipulagsfulltrúa frá 7. desember 2026.\n\nÁ sama fundi heimilaði ráðið að unnin yrði tillaga að breytingu á aðalskipulagi fyrir reitinn M4 á Fitjum til að auka byggingarheimildir vegna fyrirhugaðrar uppbyggingar Lauga. Aðrir dagskrárliðir vörðuðu lóðir og deiliskipulag innan þéttbýlis.",
+    "action_needed": "Umhverfis- og orkustofnun tekur ákvörðun um nýtingarleyfið. Umsögn Reykjanesbæjar byggir á umsögn skipulagsfulltrúa frá 7. desember 2026. Matskyldufyrirspurn Stofnfisks í Höfnum frá apríl 2020 fylgir málinu. Tillaga að breytingu á aðalskipulagi fyrir Fitjar M4 verður unnin og síðar kynnt. <a href='https://www.reykjanesbaer.is/stjornsysla/stjornsyslan/fundargerdir/402-fundur-skipulagsrads-reykjanesbaejar'>Fundargerð 402. fundar skipulagsráðs</a>.",
+    "deadline": null,
+    "location": "Seljavogur 14, Höfnum, Reykjanesbæ",
+    "project_is": "Jarðsjávartaka Benchmark Genetics í Seljavogi",
+    "case_refs": [],
+    "item_id": "reykjanesbaer_402-fundur-skipulagsrads-reykjanesbaejar",
+    "source_id": "reykjanesbaer",
+    "title": "Skipulagsráð402. fundur skipulagsráðs Reykjanesbæjar11. desember 2026",
+    "url": "https://www.reykjanesbaer.is/stjornsysla/stjornsyslan/fundargerdir/402-fundur-skipulagsrads-reykjanesbaejar",
+    "date": "11. desember 2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurnes",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "reykjanesbaer_314-fundur-atvinnu-og-hafnarrads-reykjanesbaejar": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Mengun"
+    ],
+    "headline_is": "Staða skipulags Njarðvíkurhafnar og eldsneytisbirgðastöðvar í Helguvík",
+    "dek_is": "Atvinnu- og hafnarráð Reykjanesbæjar fór yfir stöðu hafnarverkefna. Engar nýjar ákvarðanir um framkvæmdir voru teknar.",
+    "summary_is": "Á 314. fundi atvinnu- og hafnarráðs Reykjanesbæjar var farið yfir stöðu hönnunar útboðsgagna vegna nýrrar hafnaraðstöðu og <strong>eldsneytisbirgðastöðvar á Suðurbakka Helguvíkurhafnar</strong>. Lögð voru fram drög að breyttu deiliskipulagi Helguvíkur frá 8. október 2026. Einnig var farið yfir vinnslu aðal- og deiliskipulags í og upp af Njarðvíkurhöfn, meðal annars tillögu að deiliskipulagi Norðursvæðis. Fram kom að framkvæmdum við nýjan brimvarnargarð í Njarðvíkurhöfn er lokið.\n\nAðrir dagskrárliðir, svo sem gjaldskrá, starfsáætlun, starfsmannamál, skemmtiferðaskip og samstarf við atvinnulífið, snerta ekki náttúru beint. Í þessum liðum voru aðeins lögð fram gögn og farið yfir stöðu mála. Engin ákvörðun var tekin um skipulag eða framkvæmdir.",
+    "action_needed": "Engir frestir koma fram. Drög að breyttu deiliskipulagi Helguvíkur og tillaga að deiliskipulagi Norðursvæðis við Njarðvíkurhöfn eru fylgiskjöl <a href='https://www.reykjanesbaer.is/stjornsysla/stjornsyslan/fundargerdir/314-fundur-atvinnu-og-hafnarrads-reykjanesbaejar'>fundargerðarinnar</a>. Skipulagstillögurnar eiga eftir að fara í formlega kynningu og auglýsingu.",
+    "deadline": null,
+    "location": "Helguvík og Njarðvíkurhöfn, Reykjanesbæ",
+    "project_is": "Eldsneytisbirgðastöð í Helguvík",
+    "case_refs": [],
+    "item_id": "reykjanesbaer_314-fundur-atvinnu-og-hafnarrads-reykjanesbaejar",
+    "source_id": "reykjanesbaer",
+    "title": "Atvinnu- og hafnarráð314. fundur atvinnu- og hafnarráðs Reykjanesbæjar10. desember 2026",
+    "url": "https://www.reykjanesbaer.is/stjornsysla/stjornsyslan/fundargerdir/314-fundur-atvinnu-og-hafnarrads-reykjanesbaejar",
+    "date": "10. desember 2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurnes",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "borgarbyggd_20110": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Skipulagsmál",
+      "Umhverfismat"
+    ],
+    "headline_is": "Skipulags- og matslýsing nýs aðalskipulags Borgarbyggðar 2027–2039 samþykkt til kynningar",
+    "dek_is": "Endurskoðun aðalskipulags vegna sameiningar við Skorradalshrepp fer í kynningu. Einnig var samþykkt að auglýsa skipulagsbreytingar við Hvítárbakka 7.",
+    "summary_is": "Sveitarstjórn Borgarbyggðar samþykkti á fundi 10. desember 2026 að kynna skipulags- og matslýsingu fyrir endurskoðun <strong>Aðalskipulags Borgarbyggðar 2027–2039</strong> skv. 30. gr. skipulagslaga og leita umsagna um hana. Endurskoðunin er gerð vegna sameiningar sveitarfélaga (Borgarbyggðar og Skorradalshrepps). Hún nær til landnotkunar í öllu sveitarfélaginu, þar á meðal dreifbýlis, vatnasvæða og heiða, og fylgir henni umhverfismat áætlunar. Fylgiskjalið er <a href='https://borgarbyggd.oneportal.is/meetingsearch/displaydocument.aspx?itemid=FUb9t5iN2E2Uig8mEK4Vw&meetingid=3hhie8IQEEaWWQleIJtEZw1&filename=115509-01-LYS-001-V04-Aðalskipulag Skorradals.pdf&cc=Document'>skipulags- og matslýsing</a>.\n\nÁ sama fundi var samþykkt að auglýsa breytingu á Aðalskipulagi Borgarbyggðar 2025–2037 vegna Hvítárbakka 7 (L179429), að undangenginni athugun Skipulagsstofnunar, ásamt nýju deiliskipulagi fyrir landið. Í fundargerðinni kemur ekki fram hvers konar landnotkun breytingin varðar. Aðrir dagskrárliðir, t.d. fjárhagsáætlun 2027, gjaldskrár, nefndaskipan og samningur við UMSB, varða ekki náttúru.",
+    "action_needed": "Skipulags- og matslýsing aðalskipulagsins verður kynnt og send til umsagnar skv. 30. gr. skipulagslaga nr. 123/2010. Umsagnarfrestur kemur ekki fram í fundargerðinni. Tillögur vegna Hvítárbakka 7 (<a href='https://borgarbyggd.oneportal.is/meetingsearch/displaydocument.aspx?itemid=yAJ_upcDfkq0GBlmsvIOw&meetingid=3hhie8IQEEaWWQleIJtEZw1&filename=113979-ASK-001-V04-Hvítárbakki tillaga í auglýsingu.pdf&cc=Document'>aðalskipulagsbreyting</a> og <a href='https://borgarbyggd.oneportal.is/meetingsearch/displaydocument.aspx?itemid=dnnC4ki6Y0aYGHCI_lLr_A&meetingid=3hhie8IQEEaWWQleIJtEZw1&filename=Hvítárbakki 7 - Tillaga að deiliskipulagi D-001 27.11.2026.pdf&cc=Document'>deiliskipulagstillaga</a>) verða auglýstar eftir athugun Skipulagsstofnunar. Þá gefst kostur á athugasemdum. Fundargerðin er á <a href='https://borgarbyggd.is/fundargerdir/20110'>vef Borgarbyggðar</a>.",
+    "deadline": null,
+    "location": "Borgarbyggð (þ.m.t. Skorradalur og Hvítárbakki 7)",
+    "project_is": "Aðalskipulag Borgarbyggðar 2027–2039",
+    "case_refs": [],
+    "item_id": "borgarbyggd_20110",
+    "source_id": "borgarbyggd",
+    "title": "Sveitarstjórn Borgarbyggðar - 7 - fundur 7",
+    "url": "https://borgarbyggd.is/fundargerdir/20110",
+    "date": "2026-12-10T16:00:00+00:00",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "langanesbyggd_67-fundur-sveitarstjornar-langanesbyggdar": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Umhverfismat"
+    ],
+    "headline_is": "Langanesbyggð fjallar um umhverfismat á stefnu um flutningskerfi raforku",
+    "dek_is": "Umhverfismat á drögum að stefnu stjórnvalda um flutningskerfi raforku var lagt fram til kynningar. Umsagnarfrestur er til 5. janúar 2027.",
+    "summary_is": "Á 67. fundi sveitarstjórnar Langanesbyggðar 11. desember 2026 var <strong>umhverfismat á drögum að stefnu stjórnvalda um uppbyggingu flutningskerfis raforku</strong> lagt fram til kynningar. Sveitarstjórnin gerði enga bókun um málið og ákvað ekki að senda umsögn. Stefnan varðar uppbyggingu raflína og flutningsmannvirkja á landsvísu og getur haft áhrif á landslag og víðerni.\n\nAðrir liðir fundarins snerta ekki náttúru beint. Þar má nefna óbreyttar sérreglur um úthlutun byggðakvóta, almannavarnir, útsvar, gjaldskrár og fjárhagsáætlun 2027–2030.",
+    "action_needed": "Frestur til að skila umsögn um umhverfismat á drögum að stefnu stjórnvalda um uppbyggingu flutningskerfis raforku er til 5. janúar 2027. Fundargerðin tilgreinir ekki hvar umsögnum er skilað. <a href='https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/sveitarstjorn/67-fundur-sveitarstjornar-langanesbyggdar'>Fundargerð 67. fundar sveitarstjórnar Langanesbyggðar</a>.",
+    "deadline": "2027-01-05",
+    "location": "Langanesbyggð",
+    "project_is": "Stefna stjórnvalda um uppbyggingu flutningskerfis raforku",
+    "case_refs": [],
+    "item_id": "langanesbyggd_67-fundur-sveitarstjornar-langanesbyggdar",
+    "source_id": "langanesbyggd",
+    "title": "Sveitarstjórn67. fundur sveitarstjórnar Langanesbyggðar11. des. 2026",
+    "url": "https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/sveitarstjorn/67-fundur-sveitarstjornar-langanesbyggdar",
+    "date": "11.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "langanesbyggd_21-fundur-stjornar-jardasjods-langanesbyggdar": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Vindorka",
+      "Skipulagsmál"
+    ],
+    "headline_is": "Erindi StormOrku til Jarðasjóðs Langanesbyggðar og leigusamningur um Sóleyjarvelli",
+    "dek_is": "Vindorkufyrirtækið StormOrka hefur sent sveitarfélaginu erindi. Efni þess kemur ekki fram í fundargerðinni.",
+    "summary_is": "Stjórn Jarðasjóðs Langanesbyggðar tók fyrir erindi frá StormOrku ehf. á 21. fundi sínum 3. desember 2026. Fyrirtækið vinnur að þróun vindorkuverkefna. Erindið var lagt fram til kynningar og skrifstofunni falið að vinna drög að svörum sem lögð verða fyrir sveitarstjórn. Efni erindisins kemur ekki fram í fundargerðinni en Jarðasjóður fer með jarðir í eigu sveitarfélagsins.",
+    "action_needed": "Drög að svörum við erindi StormOrku ehf. verða lögð fyrir sveitarstjórn Langanesbyggðar. Afgreiðslu leigusamnings um Sóleyjarvelli var frestað til næsta fundar stjórnar Jarðasjóðs þar sem niðurstöður íbúakönnunar eiga að liggja fyrir. <a href='https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/stjorn-jardasjods/21-fundur-stjornar-jardasjods-langanesbyggdar'>Fundargerð 21. fundar stjórnar Jarðasjóðs</a>.",
+    "deadline": null,
+    "location": "Langanesbyggð",
+    "project_is": null,
+    "case_refs": [],
+    "item_id": "langanesbyggd_21-fundur-stjornar-jardasjods-langanesbyggdar",
+    "source_id": "langanesbyggd",
+    "title": "Stjórn Jarðasjóðs21. fundur stjórnar Jarðasjóðs Langanesbyggðar03. des. 2026",
+    "url": "https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/stjorn-jardasjods/21-fundur-stjornar-jardasjods-langanesbyggdar",
+    "date": "03.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "langanesbyggd_23-fundur-hafnarnefndar": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Fiskeldi og sjávarútvegur"
+    ],
+    "headline_is": "Hafnarnefnd Langanesbyggðar um byggðatengdar veiðiheimildir og sjóvarnir í Bakkafirði",
+    "dek_is": "Nefndin ítrekar umsögn um byggðakvóta og heimilar Vegagerðinni að geyma grjót í sjóvarnir á hafnarsvæðinu.",
+    "summary_is": "Hafnarnefnd Langaneshafna fjallaði um áform innviðaráðuneytis um frumvörp varðandi byggðatengdar veiðiheimildir (mál S-223/2026 í Samráðsgátt). Nefndin ítrekaði sjónarmið úr umsögn Langanesbyggðar frá 12. júní 2026 um að byggðakvóti eigi að stuðla að byggðafestu og heilsársatvinnu við veiðar og vinnslu. Formanni var falið að ganga frá viðauka við umsögnina og leggja hann fyrir byggðarráð.\n\nÁ fundinum samþykkti nefndin líka að Vegagerðin fengi að geyma grjót á hafnarsvæðinu í Bakkafirði vegna fyrirhugaðra sjóvarna á næsta ári. Auk þess voru lögð fram drög að verksamningi um byggingu harðviðarbryggju í Þórshafnarhöfn og hafnarkort með ytri mörkum hafnarsvæða. Aðrir dagskrárliðir vörðuðu innri stjórnsýslu.",
+    "action_needed": "Umsagnarfrestur um mál S-223/2026 í Samráðsgátt stjórnvalda rann út 12. nóvember 2026. Viðauki við umsögn Langanesbyggðar verður lagður fyrir byggðarráð. Fundargerðin er á <a href='https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/hafnarnefnd/23-fundur-hafnarnefndar'>vef Langanesbyggðar</a>.",
+    "deadline": null,
+    "location": "Langanesbyggð (Þórshöfn og Bakkafjörður)",
+    "project_is": "Endurskoðun byggðatengdra veiðiheimilda",
+    "case_refs": [
+      "samradsgatt:S-223/2026"
+    ],
+    "item_id": "langanesbyggd_23-fundur-hafnarnefndar",
+    "source_id": "langanesbyggd",
+    "title": "Hafnarnefnd23. fundur Hafnarnefndar05. nóv. 2026",
+    "url": "https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/hafnarnefnd/23-fundur-hafnarnefndar",
+    "date": "05.11.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
   }
 }

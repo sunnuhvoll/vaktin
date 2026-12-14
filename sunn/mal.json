@@ -3,13 +3,55 @@
   "source_name": "Vaktin",
   "source_url": "https://vaktin.logverndarsjodur.org/sunn/",
   "feed_url": "https://vaktin.logverndarsjodur.org/sunn/mal.json",
-  "updated_at": "2026-12-12T06:03",
-  "updated_text": "12.12.2026 kl. 06:03",
-  "fetched_at": "2026-12-12T06:03:54+00:00",
+  "updated_at": "2026-12-14T14:40",
+  "updated_text": "14.12.2026 kl. 14:40",
+  "fetched_at": "2026-12-14T14:40:49+00:00",
   "active_since": "2026-11-01",
-  "case_count": 72,
-  "document_count": 101,
+  "case_count": 75,
+  "document_count": 106,
   "issues": [
+    {
+      "id": "skagafjordur_5881",
+      "title": "Skipulagsnefnd Skagafjarðar hafnar aðalskipulagsbreytingu vegna virkjana í Héraðsvötnum",
+      "url": "https://www.skagafjordur.is/is/fundargerdir/skipulagsnefnd/5881",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skagafjordur_5881",
+      "date": "2026-12-14",
+      "severity": "critical",
+      "severity_label": "Aðkallandi",
+      "source_name": "Skagafjörður",
+      "latest_date": "2026-12-14",
+      "dek": "Tillaga um að skoða virkjunarkosti í Héraðsvötnum í aðalskipulagi var felld 2–1. Skatastaðavirkjun er áfram í biðflokki.",
+      "summary": "Á 112. fundi skipulagsnefndar Skagafjarðar lagði fulltrúi Miðflokksins til að hafin yrði vinna við breytingu á Aðalskipulagi Skagafjarðar 2025–2040 til að marka stefnu um aukna raforkuframleiðslu, þar sem sérstaklega yrði horft til virkjunarkosta í Héraðsvötnum. Meirihlutinn (Byggðalisti og Sjálfstæðisflokkur) hafnaði tillögunni. Hann vísaði til þess að aðalskipulagið var staðfest 5. mars 2026, að Alþingi hefði 17. febrúar 2026 ákveðið að virkjunarkostir í Héraðsvötnum yrðu áfram í biðflokki rammaáætlunar og að hvorki útfærsla Skatastaðavirkjunar né umfang tengdra innviða lægi fyrir. Meirihlutinn tók þó fram að höfnunin fæli ekki í sér andstöðu við frekari rannsóknir eða nýtingu orkuauðlinda síðar. Fulltrúar Miðflokks og Framsóknarflokks lýstu vonbrigðum í bókun.",
+      "action": "Tillaga um breytingu á aðalskipulagi vegna virkjunarkosta í Héraðsvötnum var felld í skipulagsnefnd. Fundargerðin fer til sveitarstjórnar Skagafjarðar (fundargerð 112. fundar skipulagsnefndar). Á sama fundi frestaði nefndin umsögn um umhverfismatsskýrslu Siglufjarðarvegar og Fljótaganga (mál nr. 803/2025). Kynningartími hennar í Skipulagsgátt er til og með 15. janúar 2027. Einnig lagði nefndin til að veitt yrði framkvæmdaleyfi fyrir bakkavörn við Svartá í landi Reykjavalla og fól skipulagsfulltrúa að vinna áfram að stöðvun framkvæmda við bakka Svartár í landi Nautabús, Bakkaflatar og Hólagerðis.",
+      "categories": [
+        "orkuframkvæmdir",
+        "jökulár",
+        "skipulagsmál",
+        "umhverfismat",
+        "vegagerð",
+        "vatnsvernd"
+      ],
+      "category_labels": [
+        "Orkuframkvæmdir",
+        "Jökulár",
+        "Skipulagsmál",
+        "Umhverfismat",
+        "Vegagerð",
+        "Vatnsvernd"
+      ],
+      "place": "Skagafjörður, Héraðsvötn",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "skagafjordur"
+      ],
+      "source_url": "https://www.skagafjordur.is",
+      "source_title": "14.12.2026 - Skipulagsnefnd",
+      "deadline": "2027-01-15",
+      "deadline_text": "15.01.2027",
+      "related": []
+    },
     {
       "id": "skipgatt_5739",
       "title": "Matsáætlun fyrir Tjarnavirkjun II í Eyjafjarðará",
@@ -362,6 +404,52 @@
       "deadline": null,
       "deadline_text": "",
       "related": []
+    },
+    {
+      "id": "langanesbyggd_67-fundur-sveitarstjornar-langanesbyggdar",
+      "title": "Langanesbyggð fjallar um umhverfismat á stefnu um flutningskerfi raforku",
+      "url": "https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/sveitarstjorn/67-fundur-sveitarstjornar-langanesbyggdar",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#langanesbyggd_67-fundur-sveitarstjornar-langanesbyggdar",
+      "date": "2026-12-11",
+      "severity": "important",
+      "severity_label": "Mikilvægt",
+      "source_name": "Langanesbyggð",
+      "latest_date": "2026-12-11",
+      "dek": "Umhverfismat á drögum að stefnu stjórnvalda um flutningskerfi raforku var lagt fram til kynningar. Umsagnarfrestur er til 5. janúar 2027.",
+      "summary": "Á 67. fundi sveitarstjórnar Langanesbyggðar 11. desember 2026 var umhverfismat á drögum að stefnu stjórnvalda um uppbyggingu flutningskerfis raforku lagt fram til kynningar. Sveitarstjórnin gerði enga bókun um málið og ákvað ekki að senda umsögn. Stefnan varðar uppbyggingu raflína og flutningsmannvirkja á landsvísu og getur haft áhrif á landslag og víðerni. Aðrir liðir fundarins snerta ekki náttúru beint. Þar má nefna óbreyttar sérreglur um úthlutun byggðakvóta, almannavarnir, útsvar, gjaldskrár og fjárhagsáætlun 2027–2030.",
+      "action": "Frestur til að skila umsögn um umhverfismat á drögum að stefnu stjórnvalda um uppbyggingu flutningskerfis raforku er til 5. janúar 2027. Fundargerðin tilgreinir ekki hvar umsögnum er skilað. Fundargerð 67. fundar sveitarstjórnar Langanesbyggðar.",
+      "categories": [
+        "orkuframkvæmdir",
+        "umhverfismat"
+      ],
+      "category_labels": [
+        "Orkuframkvæmdir",
+        "Umhverfismat"
+      ],
+      "place": "Langanesbyggð",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "langanesbyggd",
+        "skagafjordur"
+      ],
+      "source_url": "https://www.langanesbyggd.is",
+      "source_title": "Sveitarstjórn67. fundur sveitarstjórnar Langanesbyggðar11. des. 2026",
+      "deadline": "2027-01-04",
+      "deadline_text": "04.01.2027",
+      "related": [
+        {
+          "id": "skagafjordur_5880",
+          "title": "Byggðarráð Skagafjarðar fær umhverfismat stefnu um flutningskerfi raforku til samráðs",
+          "url": "https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5880",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skagafjordur_5880",
+          "date": "2026-12-07",
+          "severity": "important",
+          "severity_label": "Mikilvægt",
+          "source_name": "Skagafjörður"
+        }
+      ]
     },
     {
       "id": "vegagerdin_umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu",
@@ -1608,6 +1696,42 @@
       ]
     },
     {
+      "id": "langanesbyggd_21-fundur-stjornar-jardasjods-langanesbyggdar",
+      "title": "Erindi StormOrku til Jarðasjóðs Langanesbyggðar og leigusamningur um Sóleyjarvelli",
+      "url": "https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/stjorn-jardasjods/21-fundur-stjornar-jardasjods-langanesbyggdar",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#langanesbyggd_21-fundur-stjornar-jardasjods-langanesbyggdar",
+      "date": "2026-12-03",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Langanesbyggð",
+      "latest_date": "2026-12-03",
+      "dek": "Vindorkufyrirtækið StormOrka hefur sent sveitarfélaginu erindi. Efni þess kemur ekki fram í fundargerðinni.",
+      "summary": "Stjórn Jarðasjóðs Langanesbyggðar tók fyrir erindi frá StormOrku ehf. á 21. fundi sínum 3. desember 2026. Fyrirtækið vinnur að þróun vindorkuverkefna. Erindið var lagt fram til kynningar og skrifstofunni falið að vinna drög að svörum sem lögð verða fyrir sveitarstjórn. Efni erindisins kemur ekki fram í fundargerðinni en Jarðasjóður fer með jarðir í eigu sveitarfélagsins.",
+      "action": "Drög að svörum við erindi StormOrku ehf. verða lögð fyrir sveitarstjórn Langanesbyggðar. Afgreiðslu leigusamnings um Sóleyjarvelli var frestað til næsta fundar stjórnar Jarðasjóðs þar sem niðurstöður íbúakönnunar eiga að liggja fyrir. Fundargerð 21. fundar stjórnar Jarðasjóðs.",
+      "categories": [
+        "orkuframkvæmdir",
+        "vindorka",
+        "skipulagsmál"
+      ],
+      "category_labels": [
+        "Orkuframkvæmdir",
+        "Vindorka",
+        "Skipulagsmál"
+      ],
+      "place": "Langanesbyggð",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "langanesbyggd"
+      ],
+      "source_url": "https://www.langanesbyggd.is",
+      "source_title": "Stjórn Jarðasjóðs21. fundur stjórnar Jarðasjóðs Langanesbyggðar03. des. 2026",
+      "deadline": null,
+      "deadline_text": "",
+      "related": []
+    },
+    {
       "id": "tjorneshreppur_1588",
       "title": "Staða vinnu við aðalskipulag Tjörneshrepps kynnt í hreppsnefnd",
       "url": "https://tjorneshreppur.is/fundargerdir/fundargerd-hreppsnefndar-13-oktober-2026",
@@ -2701,6 +2825,16 @@
       "deadline": null,
       "deadline_text": "",
       "related": [
+        {
+          "id": "langanesbyggd_23-fundur-hafnarnefndar",
+          "title": "Hafnarnefnd Langanesbyggðar um byggðatengdar veiðiheimildir og sjóvarnir í Bakkafirði",
+          "url": "https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/hafnarnefnd/23-fundur-hafnarnefndar",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#langanesbyggd_23-fundur-hafnarnefndar",
+          "date": "2026-11-05",
+          "severity": "monitor",
+          "severity_label": "Til eftirlits",
+          "source_name": "Langanesbyggð"
+        },
         {
           "id": "hunathing_vestra_322",
           "title": "Húnaþing vestra skilar umsögn um byggðatengdar veiðiheimildir og viðmið um sjálfbærni",

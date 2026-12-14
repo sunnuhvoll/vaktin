@@ -9,7 +9,7 @@ Yfirlit yfir allar gagnalindir sem Vaktin fylgist með. **23 ríkisstofnanir** o
 
 Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 
-*Síðast uppfært: 12.12.2026*
+*Síðast uppfært: 14.12.2026*
 
 ---
 
@@ -62,7 +62,7 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 | Sveitarfélag | Staða | Athugasemd |
 |---|---|---|
 | [Suðurnesjabær](https://www.sudurnesjabaer.is) | Virkt | Jarðhitasvæði og UNESCO-geopark á Reykjanesi |
-| [Grindavíkurbær](https://www.grindavik.is) | Villa | Virkt eldsvæði — eldgos frá 2023, Svartsengi jarðhitasvæði |
+| [Grindavíkurbær](https://www.grindavik.is) | Virkt | Virkt eldsvæði — eldgos frá 2023, Svartsengi jarðhitasvæði |
 | [Reykjanesbær](https://www.reykjanesbaer.is) | Virkt | Stærsta sveitarfélag Suðurnesja — Keflavíkurflugvöllur |
 | [Sveitarfélagið Vogar](https://www.vogar.is) | Virkt |  |
 
@@ -155,8 +155,8 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 |---|---|
 | Ríkisstofnanir | 23 |
 | Sveitarfélög | 62 |
-| Virk | 75 |
-| Vandamál | 10 |
+| Virk | 76 |
+| Vandamál | 9 |
 | **Samtals** | **85** |
 
 ---
