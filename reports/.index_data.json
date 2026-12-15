@@ -65270,10 +65270,10 @@
       "Mengun",
       "Vatnsvernd"
     ],
-    "headline_is": "Breyting á reglugerð um fráveitur: hlutverk flutt frá heilbrigðiseftirliti til UOS",
-    "dek_is": "Umhverfis- og orkustofnun tekur við verkefni heilbrigðiseftirlits og samþykki heilbrigðisnefnda fellur brott. Breytingin tekur gildi 1. janúar 2027.",
-    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt <a href='https://www.island.is/stjornartidindi/nr/4cb090bf-c6d4-41b8-ade6-0a28dc7d56fb'>reglugerð nr. 1358/2026</a> um fyrstu breytingu á reglugerð nr. 982/2010 um fráveitur sveitarfélaga. Í 3. mgr. 10. gr. kemur Umhverfis- og orkustofnun í stað viðkomandi heilbrigðiseftirlits, og í 1. mgr. 12. gr. falla brott ákvæði um að heilbrigðisnefnd samþykki tiltekin atriði.\n\nBreytingin varðar eftirlit og stjórnsýslu með fráveitum og losun skólps, sem hefur áhrif á vatn og strandsvæði. Hún byggir á 21. gr. laga nr. 9/2009 um uppbyggingu og rekstur fráveitna og öðlast gildi 1. janúar 2027.",
-    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Texti hennar er á <a href='https://www.island.is/stjornartidindi/nr/4cb090bf-c6d4-41b8-ade6-0a28dc7d56fb'>vef Stjórnartíðinda</a>.",
+    "headline_is": "Eftirlit með fráveitum sveitarfélaga flyst að hluta til Umhverfis- og orkustofnunar",
+    "dek_is": "Breyting á reglugerð um fráveitur fellir burt samþykki heilbrigðisnefnda og tekur gildi 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt <a href='https://www.island.is/stjornartidindi/nr/4cb090bf-c6d4-41b8-ade6-0a28dc7d56fb'>reglugerð nr. 1358/2026</a> um breytingu á reglugerð nr. 982/2010 um fráveitur sveitarfélaga. Samkvæmt 10. gr. reglugerðarinnar fer Umhverfis- og orkustofnun nú með hlutverk sem áður var hjá heilbrigðiseftirliti viðkomandi svæðis. Í 12. gr. falla brott ákvæði um að heilbrigðisnefnd samþykki tiltekin atriði.\n\nBreytingin er fyrst og fremst stjórnsýsluleg og færir eftirlitshlutverk frá heilbrigðiseftirliti sveitarfélaga til ríkisstofnunar. Hún varðar þó eftirlit með losun skólps í vötn og sjó og getur því haft áhrif á vatnsvernd og mengunarvarnir til lengri tíma. Reglugerðin er sett með stoð í 21. gr. laga nr. 9/2009 um uppbyggingu og rekstur fráveitna.",
+    "action_needed": "Reglugerðin var undirrituð 23. nóvember 2026, birt í B-deild Stjórnartíðinda 8. desember 2026 og öðlast gildi 1. janúar 2027. Textinn er aðgengilegur á <a href='https://www.island.is/stjornartidindi/nr/4cb090bf-c6d4-41b8-ade6-0a28dc7d56fb'>vef Stjórnartíðinda</a>.",
     "deadline": null,
     "location": null,
     "project_is": null,
@@ -67176,6 +67176,554 @@
     "orgs": [
       "landvernd",
       "sunn"
+    ]
+  },
+  "skipgatt_5787": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Skipulagsmál",
+      "Ferðaþjónusta",
+      "Vatnsvernd",
+      "Vegagerð",
+      "Líffræðilegur fjölbreytileiki",
+      "Mengun"
+    ],
+    "headline_is": "Endurauglýst deiliskipulag fyrir hótel og baðlón í Gaddstaðaeyju í Ytri-Rangá",
+    "dek_is": "Fráveitukaflinn í fyrri tillögu var rangur og tillagan er því auglýst aftur, samhliða breyttri aðalskipulagstillögu. Athugasemdafrestur er til 27. janúar 2027.",
+    "summary_is": "Rangárþing ytra auglýsir að nýju tillögu að deiliskipulagi Gaddstaðaeyjar í Ytri-Rangá við Hellu. Tillagan gerir ráð fyrir hóteli, gestahúsum, baðlóni og annarri ferðaþjónustu í eyjunni ásamt nýrri brú yfir eystri kvísl árinnar. Fyrri tillaga var auglýst sumarið 2026, en í ljós kom að forsendur í greinargerð um fráveitu og hreinsikerfi sveitarfélagsins voru ónákvæmar. Því gætu umsagnaraðilar hafa metið áhrif kerfisins á röngum forsendum.\n\nUppfærða tillagan er samræmd breyttri aðalskipulagstillögu. Þar hefur reitur verslunar og þjónustu verið minnkaður, náttúrufars- og flóðagögn uppfærð og skilmálar um vernd bakkagróðurs og lífríkis skerptir. Uppbygging á árbökkum og í eyju í laxveiðiá getur haft áhrif á vatnsgæði, gróður og lífríki árinnar. Svörum við athugasemdum úr fyrra ferli var frestað fram að lokaafgreiðslu.",
+    "action_needed": "Umsagnarfrestur í <a href='https://www.skipulagsgatt.is/issues/2026/1432/'>Skipulagsgátt (mál nr. 1432/2026)</a> er til 27. janúar 2027. Tillagan er auglýst samhliða endurauglýsingu breytingar á Aðalskipulagi Rangárþings ytra 2016–2028 (mál nr. 674/2025). Fylgigögn fyrra ferlis eru undir máli nr. 782/2026, og því máli verður lokað. Tekin verður heildstæð afstaða til allra athugasemda við lokaafgreiðslu skipulagsins.",
+    "deadline": "2027-01-27",
+    "location": "Gaddstaðaeyja í Ytri-Rangá, Rangárþingi ytra",
+    "project_is": "Deiliskipulag Gaddstaðaeyjar",
+    "case_refs": [
+      "skipulagsgatt:1432/2026",
+      "skipulagsgatt:674/2025",
+      "skipulagsgatt:782/2026"
+    ],
+    "item_id": "skipgatt_5787",
+    "source_id": "skipulagsgatt",
+    "title": "[1432/2026] Gaddstaðaeyja Endurauglýsing",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1432/",
+    "date": "2026-12-15T07:37:38.730Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "althingi_158_328": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Ferðaþjónusta",
+      "Náttúruvernd"
+    ],
+    "headline_is": "Frumvarp um náttúru- og innviðagjald lagt fram á Alþingi",
+    "dek_is": "Ný gjaldtaka sem tengist ferðamönnum, náttúru og innviðum er komin á dagskrá Alþingis.",
+    "summary_is": "Frumvarp til laga um náttúru- og innviðagjald hefur verið lagt fram á 158. löggjafarþingi sem 328. mál. Í gögnunum sem fylgja koma hvorki fram efnisatriði frumvarpsins né greinargerð þess. Gjaldtaka af þessu tagi getur haft áhrif á fjármögnun verndar og uppbyggingar innviða á náttúrusvæðum og á álag ferðamanna á þau svæði.",
+    "action_needed": "Frumvarpið og feril málsins má finna á <a href='https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=328'>vef Alþingis (158. þing, mál 328)</a>. Þegar málinu hefur verið vísað til þingnefndar óskar hún eftir umsögnum og birtir umsagnarfrest á vef Alþingis.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Náttúru- og innviðagjald",
+    "case_refs": [
+      "althingi:158/328"
+    ],
+    "item_id": "althingi_158_328",
+    "source_id": "althingi",
+    "title": "[328] náttúru- og innviðagjald",
+    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=328",
+    "date": "2026-12-15T12:53:00.499072",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "althingi_158_369": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Frumvarp um breytingar á skipulagslögum: styttri frestir og breytt forkynning",
+    "dek_is": "Frumvarpið varðar m.a. styttingu fresta, Skipulagsgátt og forkynningar skipulagstillagna",
+    "summary_is": "Frumvarp til laga um breytingar á skipulagslögum nr. 123/2010 hefur verið lagt fram á 158. löggjafarþingi (mál nr. 369). Samkvæmt efnisgreiningu Alþingis snýr það m.a. að styttingu fresta, Skipulagsgátt og forkynningum.\n\nStyttri frestir og breyttar reglur um forkynningu geta haft áhrif á hve langan tíma almenningur og félagasamtök hafa til að kynna sér skipulagstillögur og gera athugasemdir við þær, þar á meðal tillögur sem varða framkvæmdir á náttúrusvæðum. Efni frumvarpsins kemur ekki fram í smáatriðum í skjalinu.",
+    "action_needed": "Frumvarpið er til meðferðar á Alþingi sem 369. mál á 158. löggjafarþingi. Feril málsins, þingskjöl og umsagnarbeiðnir þingnefndar má finna á <a href='https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=369'>vef Alþingis</a>. Umsagnarfrestur hefur ekki verið birtur.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Breytingar á skipulagslögum nr. 123/2010",
+    "case_refs": [
+      "althingi:158/369"
+    ],
+    "item_id": "althingi_158_369",
+    "source_id": "althingi",
+    "title": "[369] skipulagslög",
+    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=369",
+    "date": "2026-12-15T12:53:00.499077",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "althingi_158_387": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Fiskeldi og sjávarútvegur",
+      "Líffræðilegur fjölbreytileiki"
+    ],
+    "headline_is": "Frumvarp til laga um stórþörungarækt í sjó lagt fram á Alþingi",
+    "dek_is": "Lagarammi um ræktun stórþörunga á hafsvæðum við Ísland er til meðferðar á 158. löggjafarþingi.",
+    "summary_is": "Frumvarp til laga um stórþörungarækt í sjó (mál nr. 387) er á dagskrá 158. löggjafarþings. Í skráningunni kemur aðeins fram heiti málsins og að um frumvarp sé að ræða. Efni þess er ekki rakið þar.\n\nLög um ræktun stórþörunga í sjó geta haft áhrif á nýtingu hafsvæða og strandsvæða, á vistkerfi sjávar og á leyfisveitingar til nýrrar starfsemi á hafi.",
+    "action_needed": "Feril málsins og þingskjöl má nálgast á <a href='https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=387'>vef Alþingis (158. þing, mál 387)</a>. Umsagnarfrestur kemur ekki fram í skráningunni. Hann er að jafnaði auglýstur þegar málinu hefur verið vísað til þingnefndar.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Lög um stórþörungarækt í sjó",
+    "case_refs": [
+      "althingi:158/387"
+    ],
+    "item_id": "althingi_158_387",
+    "source_id": "althingi",
+    "title": "[387] stórþörungarækt í sjó",
+    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=387",
+    "date": "2026-12-15T12:53:00.499081",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "althingi_158_203": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun",
+      "Líffræðilegur fjölbreytileiki"
+    ],
+    "headline_is": "Frumvarp um breytingu á lögum um varnir gegn mengun hafs og stranda",
+    "dek_is": "Frumvarpið fjallar um leyfisveitingar vegna vísindarannsókna í hafi.",
+    "summary_is": "Frumvarp til laga um varnir gegn mengun hafs og stranda hefur verið lagt fram á Alþingi, 158. löggjafarþingi, sem mál nr. 203. Samkvæmt efnisgreiningu Alþingis varðar það leyfisveitingar vegna vísindarannsókna í hafi.\n\nBreytingarnar geta haft áhrif á það með hvaða skilyrðum heimilt verður að losa eða setja efni í hafið í rannsóknarskyni og þar með á vernd hafsins og lífríkis þess. Frekari upplýsingar um efni frumvarpsins koma ekki fram í gögnunum.",
+    "action_needed": "Frumvarpið er til meðferðar á Alþingi (mál 203 á 158. löggjafarþingi). Upplýsingar um feril málsins og þingskjöl eru á <a href='https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=203'>vef Alþingis</a>. Umsagnarfrestur hjá þingnefnd kemur ekki fram í gögnunum.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "althingi:158/203"
+    ],
+    "item_id": "althingi_158_203",
+    "source_id": "althingi",
+    "title": "[203] varnir gegn mengun hafs og stranda",
+    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=203",
+    "date": "2026-12-15T12:53:00.499085",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "althingi_158_283": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Orkuframkvæmdir"
+    ],
+    "headline_is": "Frumvarp um breytingar á ýmsum lögum á sviði orkumála vegna EES-reglna",
+    "dek_is": "Ríkisstjórnarfrumvarp sem innleiðir EES-reglur í orkulöggjöfina hefur verið lagt fram á Alþingi.",
+    "summary_is": "Frumvarp til laga um breytingu á ýmsum lögum á sviði orkumála (283. mál á 158. löggjafarþingi) hefur verið lagt fram á Alþingi. Samkvæmt efnisgreiningu Alþingis varðar frumvarpið innleiðingu EES-reglna. Í gögnunum sem liggja fyrir kemur ekki fram hvaða lögum á að breyta eða hvað breytingarnar fela í sér. Breytingar á orkulöggjöf geta haft langtímaáhrif á umgjörð orkuframkvæmda og þar með á náttúru.",
+    "action_needed": "Málið er til meðferðar á Alþingi, 158. löggjafarþingi, mál nr. 283. Frumvarpið og ferill málsins eru á <a href='https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=283'>vef Alþingis</a>. Umsagnarfrestur kemur ekki fram en hann er auglýstur á vef Alþingis þegar málinu hefur verið vísað til nefndar.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "althingi:158/283"
+    ],
+    "item_id": "althingi_158_283",
+    "source_id": "althingi",
+    "title": "[283] breyting á ýmsum lögum á sviði orkumála",
+    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=283",
+    "date": "2026-12-15T12:53:00.889327",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "althingi_158_348": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Orkuframkvæmdir"
+    ],
+    "headline_is": "Frumvarp um frestun gildistöku breytinga á raforkulögum",
+    "dek_is": "Lagt er til að gildistöku ákvæða raforkulaga verði frestað. Efni frestunarinnar kemur ekki fram.",
+    "summary_is": "Frumvarp til laga um breytingu á raforkulögum hefur verið lagt fram á 158. löggjafarþingi (mál nr. 348). Samkvæmt efnisgreiningu Alþingis snýst það um að fresta gildistöku.",
+    "action_needed": "Málið er til meðferðar á Alþingi (158. löggjafarþing, mál 348). Frumvarpið og feril málsins má finna á <a href='https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=348'>vef Alþingis</a>. Umsagnarfrestur kemur ekki fram.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "althingi:158/348"
+    ],
+    "item_id": "althingi_158_348",
+    "source_id": "althingi",
+    "title": "[348] raforkulög",
+    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=348",
+    "date": "2026-12-15T12:53:00.889347",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "althingi_158_233": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Loftslagsmál"
+    ],
+    "headline_is": "Frumvarp um aðlögunarkerfi landamæra vegna kolefnis (CBAM) á Alþingi",
+    "dek_is": "Lagt er til að innleiða kolefnisgjald á innflutning kolefnisfrekra vara, í samræmi við regluverk ESB.",
+    "summary_is": "Frumvarp til laga um aðlögunarkerfi landamæra vegna kolefnis hefur verið lagt fram á 158. löggjafarþingi (mál nr. 233). Slíkt kerfi, þekkt sem CBAM innan Evrópusambandsins, leggur kolefniskostnað á innfluttar vörur á borð við stál, ál, sement og áburð. Því er ætlað að koma í veg fyrir kolefnisleka og tengist viðskiptakerfi ESB með losunarheimildir (ETS).\n\nFrumvarpið varðar loftslagsstefnu og getur haft langtímaáhrif á losun gróðurhúsalofttegunda og stöðu orkufreks iðnaðar á Íslandi. Í gögnunum kemur aðeins fram heiti og tegund málsins en ekki nánara efni þess.",
+    "action_needed": "Málið er til meðferðar á Alþingi. Ferill þess og þingskjöl eru á <a href='https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=233'>vef Alþingis (158. þing, mál 233)</a>. Þar birtist umsagnarfrestur þegar þingnefnd sendir málið til umsagnar.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Aðlögunarkerfi landamæra vegna kolefnis",
+    "case_refs": [
+      "althingi:158/233"
+    ],
+    "item_id": "althingi_158_233",
+    "source_id": "althingi",
+    "title": "[233] aðlögunarkerfi landamæra vegna kolefnis",
+    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=233",
+    "date": "2026-12-15T12:53:01.244087",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "althingi_158_158": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [],
+    "headline_is": "Þingsályktunartillaga um innleiðingu breytinga á umhverfisviðauka EES-samningsins",
+    "dek_is": "Alþingi fjallar um staðfestingu ákvörðunar EES-nefndarinnar nr. 283/2026 sem breytir XX. viðauka, umhverfisviðaukanum.",
+    "summary_is": "Tillaga til þingsályktunar um staðfestingu ákvörðunar sameiginlegu EES-nefndarinnar nr. 283/2026 o.fl. er komin fram á 158. löggjafarþingi. Ákvörðunin breytir XX. viðauka við EES-samninginn, en undir hann fellur umhverfislöggjöf ESB sem tekin er upp í íslenskan rétt. Málið er flokkað undir umhverfismál.\n\nÍ gögnunum sem liggja fyrir kemur ekki fram hvaða ESB-gerðir ákvörðunin tekur til. Því er ekki ljóst hvaða áhrif hún hefur á íslenska löggjöf um náttúru, mengun eða loftslag.",
+    "action_needed": "Málið er til meðferðar á Alþingi (158. löggjafarþing, mál nr. 158). Ferill málsins og þingskjöl eru á <a href='https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=158'>vef Alþingis</a>. Þar kemur einnig fram hvort málinu verði vísað til nefndar og umsagna óskað.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "althingi:158/158"
+    ],
+    "item_id": "althingi_158_158",
+    "source_id": "althingi",
+    "title": "[158] ákvarðanir nr. 283/2026 um breytingu á XX. viðauka við EES-samninginn o.fl.",
+    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=158",
+    "date": "2026-12-15T12:53:01.244105",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "althingi_158_396": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun"
+    ],
+    "headline_is": "Frumvarp um leiðréttingu laga um hollustuhætti og mengunarvarnir vegna Stofnunar atvinnuveganna",
+    "dek_is": "Leiðréttingarfrumvarp sem snertir lög um hollustuhætti og mengunarvarnir og verkefni Stofnunar atvinnuveganna.",
+    "summary_is": "Frumvarp til laga (mál nr. 396 á 158. löggjafarþingi) varðar Stofnun atvinnuveganna og lög um hollustuhætti og mengunarvarnir. Samkvæmt efnisgreiningu Alþingis er um <em>leiðréttingu</em> að ræða og því líklega tæknilegar breytingar, t.d. á tilvísunum eða verkaskiptingu stofnana.\n\nEfni frumvarpsins kemur ekki nánar fram í gögnunum. Breytingar á lögum um mengunarvarnir geta haft áhrif á eftirlit og leyfisveitingar sem tengjast mengun.",
+    "action_needed": "Frumvarpið er til meðferðar á Alþingi; <a href='https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=396'>feril málsins má sjá á vef Alþingis</a>. Umsagnarfrestur kemur ekki fram í gögnunum.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [
+      "althingi:158/396"
+    ],
+    "item_id": "althingi_158_396",
+    "source_id": "althingi",
+    "title": "[396] Stofnun atvinnuveganna og hollustuhættir og mengunarvarnir",
+    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=396",
+    "date": "2026-12-15T12:53:01.244113",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "althingi_158_379": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Loftslagsmál"
+    ],
+    "headline_is": "Frumvarp um viðskiptakerfi ESB með losunarheimildir (ETS2) lagt fram á Alþingi",
+    "dek_is": "Frumvarpið varðar innleiðingu ETS2-kerfisins, sem nær til losunar sem fellur utan núverandi viðskiptakerfis",
+    "summary_is": "Frumvarp til laga um viðskiptakerfi ESB með losunarheimildir er komið fram á 158. löggjafarþingi (mál nr. 379). Samkvæmt efnisgreiningu Alþingis snýst það um ETS2-kerfið. Það er nýtt viðskiptakerfi ESB með losunarheimildir sem nær einkum til eldsneytisbruna í byggingum og vegasamgöngum og í tilteknum öðrum geirum.",
+    "action_needed": "Málið er til meðferðar á Alþingi, 158. löggjafarþingi, mál nr. 379. Frumvarpið og feril málsins má finna á <a href='https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=379'>vef Alþingis</a>. Þar birtist umsagnarfrestur þegar nefnd sendir málið til umsagnar.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Endurskoðun ETS-kerfisins",
+    "case_refs": [
+      "althingi:158/379"
+    ],
+    "item_id": "althingi_158_379",
+    "source_id": "althingi",
+    "title": "[379] viðskiptakerfi ESB með losunarheimildir",
+    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=379",
+    "date": "2026-12-15T12:53:01.244122",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "urskurdarnefnd__post_type_urleit_posts_p_11380": {
+    "relevant": true,
+    "severity": "critical",
+    "categories": [
+      "Skipulagsmál",
+      "Umhverfismat",
+      "Ferðaþjónusta",
+      "Líffræðilegur fjölbreytileiki",
+      "Fuglalíf",
+      "Náttúruvernd",
+      "Mengun"
+    ],
+    "headline_is": "ÚUA fellir aftur úr gildi deiliskipulag ferðaþjónustu á Gauksstöðum í Suðurnesjabæ",
+    "dek_is": "Ekki brugðist við neikvæðum áhrifum á lífríki strandar. Umhverfismat, skilmálar um samgöngur og fráveitu og lýsing sjóvarna voru ófullnægjandi.",
+    "summary_is": "Úrskurðarnefnd umhverfis- og auðlindamála <strong>felldi úr gildi</strong> ákvörðun bæjarstjórnar Suðurnesjabæjar frá 3. júní 2026 um deiliskipulag Gauksstaða (L196408). Skipulagið heimilaði gistingu fyrir allt að 50 gesti í 15 ferðaþjónustuhúsum, auk 300 m² þjónustuhúss, við sjávarkambinn. Svæðið liggur innan eða við fjörur og tjarnir á Rosmhvalsnesi (nr. 108 á C-hluta náttúruminjaskrár). Þetta er í annað sinn sem nefndin fellir skipulagið úr gildi, en fyrra skipulagið féll með úrskurði í máli nr. 158/2025 í febrúar 2026. Deiliskipulagið er því fallið úr gildi og uppbyggingin hefur ekki gilt skipulag að baki sér.\n\nSamkvæmt forsendum nefndarinnar tók sveitarfélagið undir athugasemdir Náttúruverndarstofnunar um að mat á áhrifum á lífríki strandsvæðisins og fuglalíf væri ekki stutt staðbundnum gögnum. Það boðaði einnig aðgerðir til að draga úr áhrifunum en breytti tillögunni ekki, heldur aðeins einkunn umhverfismatsins í „neikvæð áhrif“. Þetta braut gegn 5. mgr. gr. 5.4.1. skipulagsreglugerðar. Nefndin taldi umhverfismatið jafnframt illa rökstutt og að skort hefði skilmála um umferð og úrbætur á Gauksstaðavegi, skýra umfjöllun um fráveitu og hreinsivirki og nánari lýsingu á úrbótum á sjóvarnargarði. Nefndin hafnaði hins vegar málsástæðum um flóðasvæði og um að breyting á aðkomu hefði kallað á nýja auglýsingu.",
+    "action_needed": "Úrskurðurinn er endanlegur á stjórnsýslustigi og deiliskipulagið er fallið úr gildi. Ef áformin eiga að halda áfram þarf Suðurnesjabær að vinna nýja deiliskipulagstillögu og auglýsa hana. Þá gefst færi á athugasemdum. Úrskurðurinn er birtur á vef ÚUA: <a href='https://uua.is/urleits/uua2609005-gauksstadir-2/'>Úrskurður ÚUA í máli UUA2609005 – Gauksstaðir</a>.",
+    "deadline": null,
+    "location": "Gauksstaðir, Garði, Suðurnesjabæ (Rosmhvalsnes)",
+    "project_is": "Deiliskipulag Gauksstaða",
+    "case_refs": [
+      "uua:2609005",
+      "uua:158/2025"
+    ],
+    "item_id": "urskurdarnefnd__post_type_urleit_posts_p_11380",
+    "source_id": "urskurdarnefnd",
+    "title": "UUA2609005  Gauksstaðir",
+    "url": "https://uua.is/urleits/uua2609005-gauksstadir-2/",
+    "date": "Mon, 14 Dec 2026 18:00:53 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurnes",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "lbl_2026_229_20261210009A": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Garðabær auglýsir grunnskóla í Vetrarmýri og nýjan stofnstíg við Molduhraun",
+    "dek_is": "Þrjár deiliskipulagstillögur í Garðabæ, þar á meðal stofnstígur nærri hraunsvæðum vestan Hafnarfjarðarvegar.",
+    "summary_is": "Bæjarstjórn Garðabæjar auglýsir þrjár deiliskipulagstillögur samkvæmt 41. gr. skipulagslaga. Í <strong>Hnoðraholti</strong> er gert ráð fyrir nýjum grunnskóla í Vetrarmýri austan við íþróttahúsið Miðgarð. Í <strong>Hraunsholti eystra</strong> verður stofnstígur um Hraunhóla og Lynghóla gerður að almennum stíg í húsagötu.\n\nBreytingin á deiliskipulagi <strong>Bæjargarðs</strong> gerir ráð fyrir nýjum stofnstíg frá fyrirhuguðu vegstæði Álftanesvegar að núverandi stofnstíg frá Molduhrauni að Ásahverfi, vestan Hafnarfjarðarvegar. Stígurinn liggur nálægt hraunsvæðum en tillögurnar eru að öðru leyti innan þéttbýlis og áhrif á náttúru eru líklega takmörkuð.",
+    "action_needed": "Tillögurnar eru aðgengilegar á <a href='https://www.gardabaer.is'>vef Garðabæjar</a> og í <a href='https://www.skipulagsgatt.is'>Skipulagsgátt</a>. Rafrænum ábendingum má skila í gegnum Skipulagsgátt til og með 21. janúar 2027. Auglýsingin birtist í <a href='https://files.logbirtingablad.is/adverts/issues/2026/lbl-229-2026.pdf'>Lögbirtingablaði 229/2026</a>.",
+    "deadline": "2027-01-21",
+    "location": "Garðabær (Vetrarmýri, Bæjargarður, Hraunsholt eystra)",
+    "project_is": null,
+    "case_refs": [],
+    "item_id": "lbl_2026_229_20261210009A",
+    "source_id": "logbirtingablad",
+    "title": "Lbl. 229/2026: Auglýsing um skipulag - Garðabær",
+    "url": "https://files.logbirtingablad.is/adverts/issues/2026/lbl-229-2026.pdf",
+    "date": "15.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "hofudborgarsvaedid",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "lbl_2026_229_20261210011A": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Skipulagsmál",
+      "Víðerni"
+    ],
+    "headline_is": "Framkvæmdaleyfi fyrir breikkun frárennslisskurðar vegna stækkunar Sigöldustöðvar",
+    "dek_is": "Ásahreppur hefur veitt Landsvirkjun leyfi til jarðvinnu á um 200 m kafla frárennslisskurðar. Kærufrestur til ÚUA er einn mánuður.",
+    "summary_is": "Hreppsnefnd Ásahrepps samþykkti 4. nóvember 2026 að gefa út framkvæmdaleyfi til Landsvirkjunar vegna stækkunar Sigöldustöðvar og aukins afls hennar. Leyfið nær til þess að breikka frárennslisskurð á um 200 m kafla næst stöðvarhúsinu. Því fylgir uppgröftur, flutningur og haugsetning jarðefna, landmótun og frágangur svæðisins.\n\nÞetta er fylgileyfi með stækkun virkjunar á þegar röskuðu svæði á miðhálendinu. Byggingarleyfi fyrir stækkun stöðvarhúss og lagningu fallpípu var gefið út sérstaklega og fellur ekki undir þetta leyfi. Samkvæmt auglýsingunni samræmist framkvæmdin Aðalskipulagi Ásahrepps 2020–2032 og deiliskipulagi Sigöldustöðvar, sem tók gildi 9. apríl 2024.",
+    "action_needed": "Kæra má útgáfu framkvæmdaleyfisins til Úrskurðarnefndar umhverfis- og auðlindamála samkvæmt lögum nr. 130/2011. Kærufrestur er einn mánuður frá birtingu auglýsingarinnar í Lögbirtingablaðinu 15. desember 2026, eða til um 15. janúar 2027. Auglýsingin er í <a href='https://files.logbirtingablad.is/adverts/issues/2026/lbl-229-2026.pdf'>Lögbirtingablaði 229/2026</a>. Hún er undirrituð af skipulagsfulltrúa Umhverfis- og tæknisviðs Uppsveita fyrir hönd Ásahrepps.",
+    "deadline": "2027-01-15",
+    "location": "Sigöldustöð, Ásahreppi (Tungnaá, miðhálendið)",
+    "project_is": "Stækkun Sigölduvirkjunar",
+    "case_refs": [],
+    "item_id": "lbl_2026_229_20261210011A",
+    "source_id": "logbirtingablad",
+    "title": "Lbl. 229/2026: Auglýsing um framkvæmdaleyfi - Ásahreppur",
+    "url": "https://files.logbirtingablad.is/adverts/issues/2026/lbl-229-2026.pdf",
+    "date": "15.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "lbl_2026_229_20261210014A": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Deiliskipulag í Vorhúsum og Silfurtúni í Skeiða- og Gnúpverjahreppi og Hrunamannahreppi",
+    "dek_is": "Íbúðarhús, gestahús og skemma á 2,8 ha lögbýli. Íbúðarbyggð kemur í stað garðyrkjustöðvar í Silfurtúni.",
+    "summary_is": "Skipulagsfulltrúi UTU auglýsir tvær deiliskipulagstillögur. Tillagan um <strong>Vorhús L233199</strong> í Skeiða- og Gnúpverjahreppi er auglýst að nýju vegna þess að meira en ár leið frá lokum athugasemdafrests án þess að samþykktin væri birt í B-deild Stjórnartíðinda. Hún nær til allrar jarðarinnar, sem er um 2,8 ha, og gerir ráð fyrir einum byggingarreit fyrir íbúðarhús með bílskúr, gestahús og skemmu. Hámarksbyggingarmagn er 840 m².",
+    "action_needed": "Athugasemdafrestur er til og með 22. janúar 2027. Athugasemdum skal skila í <a href='https://skipulagsgatt.is/'>Skipulagsgátt</a> undir viðeigandi máli, skriflega á skrifstofu UTU að Hverabraut 6 á Laugarvatni eða með tölvupósti á skipulag@utu.is. Tillögurnar liggja einnig frammi á www.utu.is. Málsnúmer UTU eru 2502050 (Vorhús) og 2607012 (Silfurtún). Auglýsingin er í <a href='https://files.logbirtingablad.is/adverts/issues/2026/lbl-229-2026.pdf'>Lögbirtingablaði 229/2026</a>.",
+    "deadline": "2027-01-22",
+    "location": "Vorhús, Skeiða- og Gnúpverjahreppi; Silfurtún, Hrunamannahreppi",
+    "project_is": null,
+    "case_refs": [],
+    "item_id": "lbl_2026_229_20261210014A",
+    "source_id": "logbirtingablad",
+    "title": "Lbl. 229/2026: Auglýsing um skipulag - Skeiða- og Gnúpverjahreppur og Hrunamannahreppur",
+    "url": "https://files.logbirtingablad.is/adverts/issues/2026/lbl-229-2026.pdf",
+    "date": "15.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "lbl_2026_230_37": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Fiskeldi og sjávarútvegur",
+      "Vegagerð"
+    ],
+    "headline_is": "Stækkun iðnaðarsvæðis við Sævarenda á Stöðvarfirði fyrir þjónustu við fiskeldi",
+    "dek_is": "Breytingar á aðal- og deiliskipulagi eru í auglýsingu. Nýr vegur á að tengja svæðið við höfnina.",
+    "summary_is": "Fjarðabyggð hefur auglýst tillögur að breytingu á <strong>Aðalskipulagi Fjarðabyggðar 2020–2040</strong> og á <strong>deiliskipulagi hafnarsvæðis á Stöðvarfirði</strong>. Með þeim stækkar iðnaðarsvæðið við Sævarenda og þar skapast rými fyrir þjónustu við fiskeldi. Nýr vegur á að tengja iðnaðarsvæðið við hafnarsvæðið.\n\nSamkvæmt tillögunum verður lokað fyrir umferð þungra og stórra ökutækja um Sævarenda vegna nálægðar við íbúðarbyggð og bílastæði steinasafnsins. Framkvæmdin er við ströndina í jaðri þéttbýlisins á Stöðvarfirði og tengist uppbyggingu fiskeldis á Austfjörðum.",
+    "action_needed": "Frestur til að skila skriflegum athugasemdum í <a href='https://skipulagsgatt.is'>Skipulagsgátt</a> er til 29. janúar 2027. Málin eru þar nr. 1497/2025 og 1499/2025. Tillögurnar eru einnig aðgengilegar á vef Fjarðabyggðar og á skrifstofu sveitarfélagsins. Aðalskipulagsbreytingin er auglýst samkvæmt 31. gr. og deiliskipulagsbreytingin samkvæmt 41. gr. skipulagslaga nr. 123/2010. Heimild: <a href='https://files.logbirtingablad.is/adverts/issues/2026/lbl-230-2026.pdf'>Lögbirtingablað 230/2026</a>.",
+    "deadline": "2027-01-29",
+    "location": "Sævarendi, Stöðvarfirði, Fjarðabyggð",
+    "project_is": "Iðnaðarsvæði við Sævarenda á Stöðvarfirði",
+    "case_refs": [
+      "skipulagsgatt:1497/2025",
+      "skipulagsgatt:1499/2025"
+    ],
+    "item_id": "lbl_2026_230_37",
+    "source_id": "logbirtingablad",
+    "title": "Lbl. 230/2026: Auglýsing um skipulag - Fjarðabyggð",
+    "url": "https://files.logbirtingablad.is/adverts/issues/2026/lbl-230-2026.pdf",
+    "date": "15.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "austurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "lbl_2026_231_20261214028A": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Ferðaþjónusta",
+      "Fuglalíf",
+      "Vatnsvernd",
+      "Líffræðilegur fjölbreytileiki"
+    ],
+    "headline_is": "Gaddstaðaeyja í Ytri-Rangá endurauglýst ásamt öðrum skipulagsbreytingum í Rangárþingi ytra",
+    "dek_is": "Verslunar- og þjónustusvæði í Gaddstaðaeyju minnkað eftir athugasemdir um fuglalíf, flóð og fráveitu",
+    "summary_is": "Sveitarstjórn Rangárþings ytra hefur samþykkt að auglýsa á ný breytingu á aðalskipulagi og deiliskipulag fyrir <strong>Gaddstaðaeyju</strong>. Í uppfærðu tillögunni er verslunar- og þjónustusvæðið VÞ43 minnkað svo að stærri hluti eyjarinnar verður áfram óbyggt svæði. Umfjöllun um fuglalíf hefur verið uppfærð miðað við nýjan válista frá 2025 og vísað er til flóðagreiningar frá 2018. Þá hafa skilmálar um vernd bakkagróðurs, vatnsgæða og lífríkis verið skerptir. Tillögurnar eru endurauglýstar meðal annars vegna þess að forsendur um hreinsikerfi og fráveitu sveitarfélagsins voru ónákvæmar í fyrri auglýsingu.\nÍ sömu auglýsingu eru kynntar skipulagslýsingar. Samkvæmt þeim yrði hluti frístundasvæðis F64 í landi Galtalækjar 2 við Landveg gerður að verslunar- og þjónustusvæði með gistingu fyrir allt að 96 gesti. Óbyggt svæði við Helluvað 3 yrði íbúðasvæði og landnotkun á Ökrum (L240792) breytt í ferðaþjónustu fyrir allt að 25 gesti. Einnig er auglýst tillaga að deiliskipulagi fyrir Guttormshaga (L191691) með íbúðarhúsi og gestahúsum til útleigu.",
+    "action_needed": "Frestur til athugasemda við skipulagslýsingar fyrir Galtalæk 2, Helluvað 3 og Akra er til og með 31. desember 2026. Frestur til athugasemda við tillögur fyrir Gaddstaðaeyju (breytingu á aðalskipulagi og deiliskipulag) og deiliskipulag Guttormshaga er til 27. janúar 2027. Gögnin liggja frammi hjá skipulagsfulltrúa að Suðurlandsvegi 3 á Hellu og á <a href='https://www.ry.is'>www.ry.is</a>. Umsögnum má skila í <a href='https://www.skipulagsgatt.is'>Skipulagsgátt</a>. Nánari upplýsingar veitir skipulagsfulltrúi í síma 488-7000 eða á netfanginu birgir@ry.is. Auglýsingin er birt í <a href='https://files.logbirtingablad.is/adverts/issues/2026/lbl-231-2026.pdf'>Lögbirtingablaði 231/2026</a>.",
+    "deadline": "2026-12-31",
+    "location": "Rangárþing ytra – Gaddstaðaeyja við Hellu, Galtalækur 2, Helluvað, Akrar, Guttormshagi",
+    "project_is": "Deiliskipulag Gaddstaðaeyjar",
+    "case_refs": [],
+    "item_id": "lbl_2026_231_20261214028A",
+    "source_id": "logbirtingablad",
+    "title": "Lbl. 231/2026: Auglýsing um skipulag - Rangárþing ytra",
+    "url": "https://files.logbirtingablad.is/adverts/issues/2026/lbl-231-2026.pdf",
+    "date": "15.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "grindavik_7FUC9xokO_G67oyp20xw1": {
+    "relevant": true,
+    "severity": "critical",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Skipulagsmál",
+      "Umhverfismat",
+      "Vatnsvernd",
+      "Náttúruvernd"
+    ],
+    "headline_is": "Skipulag og umhverfismat jarðhitanýtingar HS Orku í Eldvörpum á leið í auglýsingu",
+    "dek_is": "Grindavík telur að brugðist hafi verið við ábendingum HMS. Skipulagstillögur og umhverfismatsskýrsla verða auglýstar samtímis.",
+    "summary_is": "Innviðanefnd Grindavíkurbæjar fjallaði 14. desember 2026 um uppfærða tillögu að breytingu á <strong>Aðalskipulagi Grindavíkur 2018–2032</strong> og nýtt deiliskipulag vegna jarðhitanýtingar HS Orku í Eldvörpum. Nefndin telur að brugðist hafi verið við ábendingum HMS um helgunarsvæði veitna, áhættumat, svæðisskipulag, uppdrátt, vegi í náttúru Íslands og stafræn gögn. Að mati nefndarinnar eru breytingarnar ekki grundvallarbreytingar, svo auglýsa megi tillögurnar. Jafnframt var kynnt umhverfismatsskýrsla VSÓ Ráðgjafar frá desember 2026. HMS mun auglýsa hana á sama tíma og skipulagstillögurnar. Eldvörp eru gígaröð á Reykjanesskaga og framkvæmdin felur í sér nýja jarðvarmavirkjun á lítt röskuðu hraunasvæði.\n\nÁ fundinum kynnti HS Orka einnig vinnu sína við staðarval virkjunar í Krýsuvík. Þá lagði nefndin áherslu á að rannsóknum á varavatnsbóli í Vatnsheiði yrði haldið áfram. Hún lagði til að beðið yrði með ákvarðanir um ráðstöfun lands milli varnargarða, t.d. beit og losun úrgangs frá dýrum, sem haft gætu áhrif á öflun neysluvatns. Hún beindi því einnig til bæjarstjórnar að sveitarfélög á Suðurnesjum gerðu sameiginlega samþykkt um verndarsvæði vatnsbóla.",
+    "action_needed": "HMS mun auglýsa umhverfismatsskýrslu um jarðhitanýtingu í Eldvörpum (VSÓ Ráðgjöf, desember 2026). Tillögur að breytingu á Aðalskipulagi Grindavíkur 2018–2032 og nýju deiliskipulagi verða auglýstar á sama tíma. Breyting á skrá yfir vegi í náttúru Íslands fylgir auglýstum gögnum. Á auglýsingartíma gefst kostur á athugasemdum og Grindavíkurbær mun þá veita formlega umsögn. Frestur hefur ekki verið birtur. Málsnúmer Grindavíkurbæjar eru 2601032 (skipulagsbreytingar) og 2612011 (umhverfismatsskýrsla). <a href='https://www.grindavik.is/fundargerdir/innvidanefnd/7FUC9xokO_G67oyp20xw1'>Fundargerð innviðanefndar, 21. fundur</a>.",
+    "deadline": null,
+    "location": "Eldvörp, Reykjanesskagi, Grindavíkurbær",
+    "project_is": "Jarðhitanýting í Eldvörpum",
+    "case_refs": [],
+    "item_id": "grindavik_7FUC9xokO_G67oyp20xw1",
+    "source_id": "grindavik",
+    "title": "14.12.2026Innviðanefnd - 21. fundur",
+    "url": "https://www.grindavik.is/fundargerdir/innvidanefnd/7FUC9xokO_G67oyp20xw1",
+    "date": "14.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurnes",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "mulathing_4597": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Nýtt deiliskipulag frístundabyggðar í landi Kollsstaðasels á Fljótsdalshéraði",
+    "dek_is": "Umhverfis- og framkvæmdaráð Múlaþings leggur til að heimastjórn samþykki deiliskipulagið eftir auglýsingu.",
+    "summary_is": "Á 202. fundi umhverfis- og framkvæmdaráðs Múlaþings var fjallað um umsagnir sem bárust um tillögu að nýju deiliskipulagi frístundabyggðar í landi Kollsstaðasels, en auglýsingu hennar lauk 26. nóvember 2026. Umsagnir bárust meðal annars frá Landi og skógi, Minjastofnun Íslands, Náttúruverndarstofnun og Landsneti. Ráðið samþykkti samantekt umsagna og svör við þeim og lagði til við heimastjórn Fljótsdalshéraðs að deiliskipulagið yrði samþykkt samkvæmt 3. mgr. 41. gr. skipulagslaga.\n\nAðrir liðir fundarins varða mál í þéttbýli og stjórnsýslu og snerta náttúru ekki beint. Má þar nefna lóðamál á Egilsstöðum, breytta nýtingu Hótels Valaskjálfar, stoppistöðvar landsbyggðarvagna og Vinnuskólann. Ráðið hafnaði því að Orkan fengi að koma fyrir ofanjarðartönkum fyrir dísel og bensín á lóð sinni á Djúpavogi.",
+    "action_needed": "Auglýsingartíma tillögunnar lauk 26. nóvember 2026. Næsta skref er afgreiðsla í heimastjórn Fljótsdalshéraðs. Eftir það tekur deiliskipulagið gildi með auglýsingu í B-deild Stjórnartíðinda. Gögn málsins eru greinargerð og uppdráttur deiliskipulagsins (dags. 27.11.2026) og samantekt umsagna og svara. Málsnúmer sveitarfélagsins er 202510198. Sjá <a href='https://www.mulathing.is/is/stjornsysla/sveitarstjorn-rad-og-stjornir/fundargerdir/umhverfis-og-framkvaemdarad-mulathings/4597'>fundargerð 202. fundar</a>.",
+    "deadline": null,
+    "location": "Kollsstaðasel, Fljótsdalshérað, Múlaþingi",
+    "project_is": "Frístundabyggð í landi Kollsstaðasels",
+    "case_refs": [],
+    "item_id": "mulathing_4597",
+    "source_id": "mulathing",
+    "title": "14.12.2026 -Umhverfis- og framkvæmdaráð Múlaþings - 202",
+    "url": "https://www.mulathing.is/is/stjornsysla/sveitarstjorn-rad-og-stjornir/fundargerdir/umhverfis-og-framkvaemdarad-mulathings/4597",
+    "date": "14.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "austurland",
+    "orgs": [
+      "landvernd"
     ]
   }
 }
