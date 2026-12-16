@@ -68200,5 +68200,410 @@
     "orgs": [
       "landvernd"
     ]
+  },
+  "samradsgatt_4418": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Loftslagsmál"
+    ],
+    "headline_is": "Áform um innleiðingu CSRD-tilskipunar ESB um sjálfbærnireikningsskil fyrirtækja",
+    "dek_is": "Stærri félög munu þurfa að birta samræmdar upplýsingar um umhverfis- og loftslagsáhrif í ársreikningum. Umsagnarfrestur er til 8. janúar 2027.",
+    "summary_is": "Atvinnuvegaráðuneytið áformar frumvarp sem innleiðir þrjár tilskipanir: CSRD-tilskipun ESB 2022/2464 um sjálfbærnireikningsskil, frestunartilskipunina 2025/794 („stop the clock“) og Omnibus I-tilskipunina 2026/470. Með þeim yrðu gerðar breytingar á lögum um ársreikninga nr. 3/2006, lögum um endurskoðendur og endurskoðun nr. 94/2019 og lögum nr. 20/2021 um upplýsingaskyldu útgefenda verðbréfa.\n\nSjálfbærnireikningsskil ná yfir umhverfismál, félagsleg málefni og stjórnarhætti. Félög munu þurfa að gera grein fyrir áhrifum sínum á umhverfið og fyrir áhættu sem stafar af loftslagsbreytingum, auðlindaeyðingu og hnignun umhverfisins. Upplýsingarnar eiga meðal annars að gera kleift að meta samdrátt í losun, orkuskipti og græna fjárfestingu. Með Omnibus I-tilskipuninni hefur ESB þó dregið úr og frestað hluta krafnanna.",
+    "action_needed": "Umsagnarfrestur í Samráðsgátt er til 8. janúar 2027 (mál nr. 271/2026). Áformin og umsagnarform eru á <a href='https://island.is/samradsgatt/mal/4418'>síðu málsins í Samráðsgátt</a>. Frumvarp verður samið í kjölfar samráðsins.",
+    "deadline": "2027-01-08",
+    "location": null,
+    "project_is": "Innleiðing CSRD-tilskipunar um sjálfbærnireikningsskil",
+    "case_refs": [
+      "samradsgatt:S-271/2026"
+    ],
+    "item_id": "samradsgatt_4418",
+    "source_id": "samradsgatt",
+    "title": "[271/2026] Áform um breytingu á lögum vegna innleiðingar á sjálfbærni reikningsskilatilskipun ESB (CSRD)",
+    "url": "https://island.is/samradsgatt/mal/4418",
+    "date": "2026-12-16T15:30:39.183Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5801": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Skipulagsmál",
+      "Umhverfismat"
+    ],
+    "headline_is": "Lýsing að nýju aðalskipulagi sameinaðs sveitarfélags Borgarbyggðar og Skorradalshrepps",
+    "dek_is": "Heildarendurskoðun aðalskipulags fyrir víðfeðmt sveitarfélag er hafin. Umsagnarfrestur um lýsinguna er til 31. janúar 2027.",
+    "summary_is": "Borgarbyggð hefur kynnt skipulagslýsingu að heildarendurskoðun aðalskipulags fyrir tímabilið 2027–2039. Tilefnið er sameining Borgarbyggðar og Skorradalshrepps og markmiðið er eitt samræmt aðalskipulag fyrir sameinað sveitarfélag. Laga á skipulagið að breyttum lögum, reglugerðum og stefnu stjórnvalda. Stefnan á að ná til byggðar og samfélags, atvinnulífs, grunnkerfa og umhverfis.\n\nAðalskipulagið mun ráða landnotkun á stóru svæði sem nær frá ströndinni og upp að hálendisbrún og óbyggðum svæðum. Þar á meðal eru vatnasvæði, votlendi, skóglendi og svæði sem gætu komið til álita fyrir orkuvinnslu. Lýsingin er fyrsta stig málsins og í efninu kemur ekki fram hver stefnan verður í einstökum málaflokkum. Aðalskipulagið fer í umhverfismat áætlana.",
+    "action_needed": "Umsagnarfrestur um skipulagslýsinguna er til 31. janúar 2027. Umsögnum er skilað í Skipulagsgátt undir máli nr. 1446/2026 (<a href='https://www.skipulagsgatt.is/issues/2026/1446/'>Endurskoðun aðalskipulags Borgarbyggðar 2027–2039</a>). Á eftir lýsingunni kemur vinnslutillaga og síðan auglýst tillaga að aðalskipulagi, og þá gefst aftur kostur á athugasemdum.",
+    "deadline": "2027-01-31",
+    "location": "Borgarbyggð og Skorradalur",
+    "project_is": "Aðalskipulag Borgarbyggðar 2027–2039",
+    "case_refs": [
+      "skipulagsgatt:1446/2026"
+    ],
+    "item_id": "skipgatt_5801",
+    "source_id": "skipulagsgatt",
+    "title": "[1446/2026] Endurskoðun aðalskipulags Borgarbyggðar 2027-2039",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1446/",
+    "date": "2026-12-16T15:23:53.123Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5804": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Fiskeldi og sjávarútvegur"
+    ],
+    "headline_is": "Nýtt deiliskipulag fyrir fiskeldi að Núpum 5 í Ölfusi",
+    "dek_is": "Tillagan heimilar allt að 4.170 m² eldis- og klakhús á lóð þar sem fiskeldi hefur verið rekið frá 1985.",
+    "summary_is": "Sveitarfélagið Ölfus kynnir tillögu að nýju deiliskipulagi fyrir um 5,4 ha lóðina Núpar 5 (L171789). Lóðin er hluti iðnaðarsvæðis I12 í aðalskipulagi Ölfuss 2020–2036 og þar hefur verið starfrækt fiskeldi frá 1985.\n\nSamkvæmt tillögunni má reisa allt að 4.170 m² eldishús og klakhús í tveimur áföngum innan byggingarreits. Þetta er landeldi á þegar röskuðu svæði. Í kynningunni kemur ekki fram hvort umfang vatnstöku eða frárennslis breytist.",
+    "action_needed": "Bæjarstjórn Ölfuss samþykkti 10.12.2026 að auglýsa tillöguna. Umsagnarfrestur í <a href='https://www.skipulagsgatt.is/issues/2026/1449/'>Skipulagsgátt (mál 1449/2026)</a> er til 28. janúar 2027.",
+    "deadline": "2027-01-28",
+    "location": "Núpar 5 (L171789), Sveitarfélaginu Ölfusi",
+    "project_is": "Fiskeldi að Núpum 5 í Ölfusi",
+    "case_refs": [
+      "skipulagsgatt:1449/2026"
+    ],
+    "item_id": "skipgatt_5804",
+    "source_id": "skipulagsgatt",
+    "title": "[1449/2026] Núpar 5 (L171789) - Fiskeldi - DSK",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1449/",
+    "date": "2026-12-16T13:19:01.498Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5803": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Nýtt deiliskipulag við íbúðarhús á Gerðakoti í Ölfusi",
+    "dek_is": "Leyfð verða allt að 1.200 m² af byggingum á 6.400 m² reit við núverandi bæjarhús",
+    "summary_is": "Sveitarfélagið Ölfus kynnir tillögu að nýju deiliskipulagi fyrir um 6.400 m² reit umhverfis íbúðarhús á jörðinni Gerðakoti (L171703). Samkvæmt tillögunni má byggja við íbúðarhúsið, reisa bílskúr, stækka hlöðuna sem fyrir er og byggja geymslu eða skemmu, gróðurskála og hús fyrir húsdýr. Heildarflatarmál bygginga má vera allt að 1.200 m².\n\nUppbyggingin verður á bæjarstæði sem þegar er byggt, í dreifbýli. Í efninu kemur ekki fram að reiturinn snerti verndarsvæði, votlendi eða vatn og áhrif á náttúru virðast takmörkuð.",
+    "action_needed": "Bæjarstjórn Ölfuss samþykkti 10. desember 2026 að auglýsa tillöguna. Frestur til að skila umsögn í <a href='https://www.skipulagsgatt.is/issues/2026/1448/'>Skipulagsgátt (mál 1448/2026)</a> er til 28. janúar 2027.",
+    "deadline": "2027-01-28",
+    "location": "Gerðakot (L171703), Sveitarfélagið Ölfus",
+    "project_is": "Deiliskipulag Gerðakots í Ölfusi",
+    "case_refs": [
+      "skipulagsgatt:1448/2026"
+    ],
+    "item_id": "skipgatt_5803",
+    "source_id": "skipulagsgatt",
+    "title": "[1448/2026] Gerðakot (L171703) - Deiliskipulagsreitur við íbúðarhús - DSK",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1448/",
+    "date": "2026-12-16T13:09:02.526Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5802": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Skipulagsmál",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Vatnsvernd létt af um 824 ha lands undir Hjallafjalli í Ölfusi",
+    "dek_is": "Samkvæmt skipulagslýsingu fellur stórt svæði úr vatnsvernd og þjónustusvæði við Raufarhólshelli verður fært úr grannsvæði.",
+    "summary_is": "Sveitarfélagið Ölfus kynnir skipulagslýsingu vegna breytingar á Aðalskipulagi Ölfuss 2020–2036 sem varðar afmörkun vatnsverndar. Eigendur níu landeigna undir Hjallafjalli óska eftir að land þeirra verði leyst undan vatnsvernd. Raufarhóll ehf. óskar jafnframt eftir að þjónustusvæðið við Raufarhólshelli verði fært úr grannsvæði.\n\nSamkvæmt frumtillögu falla um 824 ha undir Hjallafjalli undan vatnsvernd og um 115 ha, frá lóð Raufarhólshellis austur að því svæði, verða fjarsvæði. Breytingin minnkar verndun grunnvatns á hraunsvæði þar sem vatn sígur hratt niður. Skipulags- og umhverfisnefnd leggur áherslu á að fá álit fagstofnana á breytingunni.",
+    "action_needed": "Umsagnarfrestur um skipulagslýsinguna í <a href='https://www.skipulagsgatt.is/issues/2026/1447/'>Skipulagsgátt (mál 1447/2026)</a> er til 28. janúar 2027. Bæjarstjórn Ölfuss samþykkti 10. desember 2026 að auglýsa lýsinguna. Næsta skref er gerð tillögu að aðalskipulagsbreytingu, sem verður auglýst sérstaklega.",
+    "deadline": "2027-01-28",
+    "location": "Hjallafjall og Raufarhólshellir, Sveitarfélaginu Ölfusi",
+    "project_is": "Aflétting vatnsverndar undir Hjallafjalli",
+    "case_refs": [
+      "skipulagsgatt:1447/2026"
+    ],
+    "item_id": "skipgatt_5802",
+    "source_id": "skipulagsgatt",
+    "title": "[1447/2026] Aflétting vatnsverndar Hjallafjall - ASKbr",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1447/",
+    "date": "2026-12-16T13:05:08.878Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5800": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Deiliskipulag íbúðarbyggðar í Gljúfurárholti í Ölfusi endurauglýst",
+    "dek_is": "Skipulagið tók aldrei gildi því að auglýsing um gildistöku var ekki birt í tæka tíð. Það er nú auglýst óbreytt.",
+    "summary_is": "Sveitarfélagið Ölfus endurauglýsir nýtt deiliskipulag fyrir íbúðarbyggð í Gljúfurárholti, sem nær yfir Klettagljúfur, Hellugljúfur, Mýrargljúfur og Holtagljúfur. Skipulagið var samþykkt á sínum tíma en tók aldrei gildi því að auglýsing um gildistöku þess var ekki birt í B-deild Stjórnartíðinda innan lögbundins frests.\n\nTillagan er auglýst í sömu mynd og þegar hún var samþykkt. Svæðið er utan þéttbýlis og íbúðarbyggðin þar getur haft áhrif á landnotkun í dreifbýli.",
+    "action_needed": "Umsagnarfrestur í Skipulagsgátt (mál nr. 1445/2026) er til 27. janúar 2027. Tillagan og gögn hennar eru á <a href='https://www.skipulagsgatt.is/issues/2026/1445/'>Skipulagsgátt</a>.",
+    "deadline": "2027-01-27",
+    "location": "Gljúfurárholt, Sveitarfélagið Ölfus",
+    "project_is": "Deiliskipulag Gljúfurárholts í Ölfusi",
+    "case_refs": [
+      "skipulagsgatt:1445/2026"
+    ],
+    "item_id": "skipgatt_5800",
+    "source_id": "skipulagsgatt",
+    "title": "[1445/2026] Klettagljúfur í Gljúfurárholti - Endurauglýsing - DSK",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1445/",
+    "date": "2026-12-16T12:52:20.092Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "umhverfisraduneytid_2026-12-16-ny-log-styrkja-samkeppnisstodu-islensks-atvinnulifs-og-stydja-vid-lof": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Loftslagsmál"
+    ],
+    "headline_is": "Alþingi samþykkir lög um kolefnisjöfnunarkerfi við landamæri (CBAM)",
+    "dek_is": "Kolefniskostnaður verður lagður á innflutt ál, stál, sement, áburð, vetni og rafmagn frá ríkjum utan EES frá 1. janúar 2027.",
+    "summary_is": "Alþingi hefur samþykkt frumvarp umhverfis-, orku- og loftslagsráðherra sem innleiðir kolefnisjöfnunarkerfi við landamæri (CBAM) samkvæmt <em>reglugerð (ESB) 2023/956</em> og breytingum samkvæmt <em>reglugerð (ESB) 2025/2083</em>. Með kerfinu verður lagður á tilteknar innfluttar vörur frá ríkjum utan EES kostnaður vegna losunar gróðurhúsalofttegunda sem er sambærilegur þeim sem fyrirtæki á EES-svæðinu bera. Markmiðið er að draga úr kolefnisleka og jafna samkeppnisstöðu, einkum fyrir orkufrekan iðnað.\n\nKerfið nær til sex vöruflokka: áburðar, áls og álvara, járns og stáls, sements, vetnis og rafmagns. Innflytjendur sem flytja inn minna en 50 tonn á ári eru almennt undanþegnir, en undanþágan gildir ekki um vetni og rafmagn. Skyldur íslenskra fyrirtækja taka gildi 1. janúar 2027.",
+    "action_needed": "Lögin hafa verið samþykkt á Alþingi og skyldur samkvæmt þeim taka gildi 1. janúar 2027. Gert er ráð fyrir að reglugerð sem útfærir framkvæmd kerfisins taki gildi á sama tíma. Nánar í <a href='https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-16-ny-log-styrkja-samkeppnisstodu-islensks-atvinnulifs-og-stydja-vid-loftslagsmarkmid'>frétt ráðuneytisins</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Kolefnisjöfnunarkerfi við landamæri (CBAM)",
+    "case_refs": [],
+    "item_id": "umhverfisraduneytid_2026-12-16-ny-log-styrkja-samkeppnisstodu-islensks-atvinnulifs-og-stydja-vid-lof",
+    "source_id": "umhverfisraduneytid",
+    "title": "Ný lög styrkja samkeppnisstöðu íslensks atvinnulífs og styðja við loftslagsmarkmið",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-16-ny-log-styrkja-samkeppnisstodu-islensks-atvinnulifs-og-stydja-vid-loftslagsmarkmid",
+    "date": "Wed, 16 Dec 2026 14:46:00 GMT",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "umhverfisraduneytid_2026-12-16-drog-ad-reglugerd-um-mottoku-urgangs-fra-skipum-til-kynningar-i-samra": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun",
+      "Fiskeldi og sjávarútvegur"
+    ],
+    "headline_is": "Drög að reglugerð um móttöku úrgangs frá skipum í höfnum í samráði",
+    "dek_is": "Ný reglugerð á að bæta móttöku úrgangs í höfnum og draga úr losun úrgangs í sjó.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt í Samráðsgátt stjórnvalda drög að nýrri reglugerð um móttöku úrgangs frá skipum í höfnum. Samkvæmt ráðuneytinu er markmiðið að vernda hafið og strendur landsins.\n\nReglugerðinni er ætlað að tryggja að hafnir hafi fullnægjandi aðstöðu til að taka við úrgangi, að skip eigi greiðari aðgang að henni og að minna af úrgangi sé losað í sjó. Hún getur því haft áhrif á mengun í hafi og við strendur til lengri tíma.",
+    "action_needed": "Drögin eru til kynningar í <a href='https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-16-drog-ad-reglugerd-um-mottoku-urgangs-fra-skipum-til-kynningar-i-samradsgatt'>Samráðsgátt stjórnvalda</a>. Í fréttinni kemur hvorki fram umsagnarfrestur né málsnúmer.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Reglugerð um móttöku úrgangs frá skipum",
+    "case_refs": [],
+    "item_id": "umhverfisraduneytid_2026-12-16-drog-ad-reglugerd-um-mottoku-urgangs-fra-skipum-til-kynningar-i-samra",
+    "source_id": "umhverfisraduneytid",
+    "title": "Drög að reglugerð um móttöku úrgangs frá skipum til kynningar í Samráðsgátt",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-16-drog-ad-reglugerd-um-mottoku-urgangs-fra-skipum-til-kynningar-i-samradsgatt",
+    "date": "Wed, 16 Dec 2026 12:01:00 GMT",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "reykjavik_umhverfis-og-skipulagsrad-og-skipulagsrad-midvikudaginn-16-desember-2026-nr-400": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Skógrækt",
+      "Líffræðilegur fjölbreytileiki",
+      "Loftslagsmál"
+    ],
+    "headline_is": "Uppbygging á Höllum í Úlfarsárdal og styrktarsjóður til skógræktar í Reykjavík",
+    "dek_is": "Ný byggð á óbyggðu landi í Úlfarsárdal er í mótun og borgin hefur samþykkt reglur um styrki til skógræktar á eigin landi.",
+    "summary_is": "Umhverfis- og skipulagsráð Reykjavíkur fékk kynningu á niðurstöðum samráðs um rammahluta aðalskipulags fyrir <strong>Halla í Úlfarsárdal</strong>. Vinningstillaga Nordic úr hugmyndaleit liggur til grundvallar skipulagsvinnunni. Í bókunum kemur fram að uppbyggingin felur í sér að brjóta nýtt land. Meirihlutinn leggur áherslu á að varðveita náttúru og útivistarsvæði, og Samfylkingin nefnir kolefnisspor, náttúruvernd og hagkvæma landnýtingu sem þætti sem vega þurfi saman.\n\nRáðið staðfesti einnig leiðrétta bókun um samþykkt úthlutunarskilmála <strong>styrktarsjóðs til skógræktar á landi Reykjavíkurborgar</strong>. Markmið meirihlutans er að gróðursetja 50 þúsund trjáplöntur á kjörtímabilinu. Í bókun minnihlutans er bent á möguleg áhrif skógræktar á núverandi vistkerfi og líffræðilega fjölbreytni. Á fundinum var auk þess kynnt LIFE-IceNAP, sem er sex ára Evrópuverkefni um viðnámsþrótt strandsvæða í Reykjavík gegn loftslagsbreytingum. Aðrir liðir fundarins vörðuðu deiliskipulag innan þéttbýlis og samgöngumál.",
+    "action_needed": "Áfram verður unnið að rammahluta aðalskipulags fyrir Halla (mál USK26050382), og tillagan verður auglýst síðar samkvæmt skipulagslögum. Reglum um styrktarsjóð skógræktar (USK26100517) var vísað til borgarráðs. Gögnin eru í <a href='https://reykjavik.is/fundargerdir/umhverfis-og-skipulagsrad-og-skipulagsrad-midvikudaginn-16-desember-2026-nr-400'>fundargerð umhverfis- og skipulagsráðs nr. 400</a>.",
+    "deadline": null,
+    "location": "Reykjavík, Úlfarsárdalur (Hallar)",
+    "project_is": null,
+    "case_refs": [],
+    "item_id": "reykjavik_umhverfis-og-skipulagsrad-og-skipulagsrad-midvikudaginn-16-desember-2026-nr-400",
+    "source_id": "reykjavik",
+    "title": "Umhverfis- og skipulagsráð - og skipulagsráð miðvikudaginn 16. desember 2026 nr. 400",
+    "url": "https://reykjavik.is/fundargerdir/umhverfis-og-skipulagsrad-og-skipulagsrad-midvikudaginn-16-desember-2026-nr-400",
+    "date": "2026-12-16T09:00:00Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "hofudborgarsvaedid",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skagafjordur_5884": {
+    "relevant": true,
+    "severity": "critical",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Jökulár",
+      "Víðerni",
+      "Skipulagsmál",
+      "Vegagerð",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Deilt um Skatastaðavirkjun í Austari-Jökulsá í sveitarstjórn Skagafjarðar",
+    "dek_is": "Minnihlutinn gagnrýnir meirihlutann fyrir að hafna tillögu um undirbúning Skatastaðavirkjunar. Á sama fundi var samþykkt að vinna aðalskipulagsbreytingu vegna náma fyrir Fljótagöng.",
+    "summary_is": "Á 56. fundi sveitarstjórnar Skagafjarðar 16. desember 2026 lögðu fulltrúar Miðflokks og Framsóknarflokks fram bókun undir lið 24 (fundargerð 112. fundar skipulagsnefndar) um <strong>Skatastaðavirkjun</strong> í Austari-Jökulsá, á vatnasvæði Héraðsvatna. Þar kemur fram að meirihluti Byggðalista og Sjálfstæðisflokks hafnaði í skipulagsnefnd tillögu Miðflokksins um að fela skipulagsfulltrúa að undirbúa og meta næstu skref varðandi virkjunina með hliðsjón af lögum og rammaáætlun. Meirihlutinn vísaði til óvissu og mögulegs kostnaðar. Í bókuninni segir einnig að þingmenn Sjálfstæðisflokks og Miðflokks hafi lagt til að Skatastaðavirkjun verði færð í nýtingarflokk og að sjö þingmenn Sjálfstæðisflokks hafi í september lagt fram frumvarp um málið. Textinn í fundargerðinni slitnar þar í miðju.\n\nAðrir liðir sem snerta náttúru: Sveitarstjórn samþykkti að unnin verði breyting á Aðalskipulagi Skagafjarðar 2025–2040 að beiðni Vegagerðarinnar. Breytingin felur í sér stækkun náma við Hraun í Fljótum (D-44) og Reykjarhól (E-15) og þrjár nýjar námur, Gimbrakletta, Móskóganámu og Skálá, vegna endurbyggingar Siglufjarðarvegar um Fljótagöng. Einnig var veitt framkvæmdaleyfi fyrir bakkavörn við Svartá í landi Reykjavalla með efnistöku úr grjótnámu við Vindheima og úr ánni sjálfri.",
+    "action_needed": "Afstaða sveitarstjórnar til Skatastaðavirkjunar kemur fram í bókunum undir lið 24 í <a href='https://www.skagafjordur.is/is/fundargerdir/sveitarstjorn-skagafjardar-2/5884'>fundargerð 56. fundar sveitarstjórnar Skagafjarðar</a> og í fundargerð 112. fundar skipulagsnefndar frá 14. desember 2026. Aðalskipulagsbreyting vegna náma fyrir Fljótagöng (mál nr. 2611201) verður unnin samkvæmt 30. gr. skipulagslaga og auglýst síðar; þá gefst kostur á athugasemdum. Framkvæmdaleyfi fyrir bakkavörn við Svartá (mál nr. 2612096) var veitt samkvæmt 13. gr. skipulagslaga og má kæra það til ÚUA innan mánaðar frá birtingu.",
+    "deadline": null,
+    "location": "Skagafjörður (Austari-Jökulsá, Fljót, Svartá)",
+    "project_is": "Skatastaðavirkjun",
+    "case_refs": [],
+    "item_id": "skagafjordur_5884",
+    "source_id": "skagafjordur",
+    "title": "16.12.2026 - Sveitarstjórn Skagafjarðar",
+    "url": "https://www.skagafjordur.is/is/fundargerdir/sveitarstjorn-skagafjardar-2/5884",
+    "date": "16.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "skagafjordur_5883": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Fuglalíf",
+      "Náttúruvernd",
+      "Líffræðilegur fjölbreytileiki",
+      "Mengun"
+    ],
+    "headline_is": "Skagafjörður gefur umsögn um frumvarp um breytingu á lögum um vernd villtra fugla og spendýra",
+    "dek_is": "Nefndin leggur áherslu á tjón bænda af völdum gæsa og álfta og á aðkomu landeigenda að stjórnunar- og verndaráætlunum.",
+    "summary_is": "Landbúnaðar- og innviðanefnd Skagafjarðar fjallaði um frumvarpsdrög um breytingu á lögum nr. 64/1994 um vernd, friðun og veiðar á villtum fuglum og villtum spendýrum (mál S-266/2026 í Samráðsgátt). Nefndin fagnar því að styrkja eigi grundvöll ákvarðana um stjórnun og vernd villtra dýrastofna. Hún krefst þess þó að tekið verði fullt tillit til hagsmuna landbúnaðar og eignarréttar landeigenda, að tjón af völdum gæsa og álfta verði skráð með samræmdum hætti og að bændur, landeigendur og sveitarfélög fái beina aðkomu að gerð og endurskoðun stjórnunar- og verndaráætlana, ásamt rétti til að óska eftir endurskoðun þeirra vegna tjóns.\n\nNefndin kallar einnig eftir bótum og stuðningi vegna tjóns og fyrirbyggjandi aðgerða og leggst gegn því að aukin kostnaðarþátttaka ríkisins í minkaveiðum verði fjármögnuð með því að skerða framlög til refaveiða. Á sama fundi gaf nefndin umsögn um áform um breytingu á lögum um úrvinnslugjald án efnislegra athugasemda. Þar voru einnig lögð fram til kynningar drög að móttökuáætlun skemmtiferðaskipa í Skagafjarðarhöfnum 2030–2034.",
+    "action_needed": "Frumvarpsdrögin eru til samráðs í Samráðsgátt stjórnvalda undir máli nr. S-266/2026. Fundargerðin tilgreinir ekki umsagnarfrest. Nefndin óskar eftir því að fjárhagsleg áhrif frumvarpsins á sveitarfélög verði metin samkvæmt 129. gr. sveitarstjórnarlaga áður en það verður lagt fram á Alþingi. <a href='https://www.skagafjordur.is/is/fundargerdir/landbunadar-og-innvidanefnd/5883'>Fundargerð 57. fundar landbúnaðar- og innviðanefndar</a>. Drög að móttökuáætlun skemmtiferðaskipa verða birt á vef Skagafjarðar og óskað verður eftir umsögnum frá hagaðilum og íbúum.",
+    "deadline": null,
+    "location": "Skagafjörður",
+    "project_is": "Breytingar á lögum nr. 64/1994 um vernd, friðun og veiðar á villtum fuglum og spendýrum",
+    "case_refs": [
+      "samradsgatt:S-266/2026"
+    ],
+    "item_id": "skagafjordur_5883",
+    "source_id": "skagafjordur",
+    "title": "16.12.2026 - Landbúnaðar- og innviðanefnd",
+    "url": "https://www.skagafjordur.is/is/fundargerdir/landbunadar-og-innvidanefnd/5883",
+    "date": "16.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "husavik_2194": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Vindorka",
+      "Orkuframkvæmdir",
+      "Umhverfismat",
+      "Mengun",
+      "Vatnsvernd",
+      "Fuglalíf",
+      "Skipulagsmál"
+    ],
+    "headline_is": "Norðurþing gerir athugasemdir við umhverfismat vindorkuvers að Hnotasteini",
+    "dek_is": "Ráðið bendir á olíumengun, grunnvatn, örplast og fuglalíf. Það leggur einnig til að deiliskipulag 3. áfanga á Bakka verði samþykkt.",
+    "summary_is": "Skipulags- og framkvæmdaráð Norðurþings veitti Húsnæðis-, mannvirkja- og skipulagsstofnun umsögn um umhverfismatsskýrslu <strong>vindorkuvers að Hnotasteini</strong>. Ráðið telur skýrsluna um margt greinargóða en óskar eftir nánari umfjöllun um mengunarvarnir vegna olíu. Áætluð olíuþörf hverrar vindmyllu er allt að 1.000 lítrar yfir líftíma hennar. Ráðið vill einnig ítarlegri umfjöllun um vernd grunnvatns og vatnsbóla, fráveitu frá safnstöð og losun örplasts vegna slits á spöðum. Að auki fer það fram á markvissa vöktun fuglalífs með skýrum árangursviðmiðum og að raforkutengingar verði metnar í samhengi við vindorkuverið. Ráðið bendir á að skýrslan metur áhrif á landslag og ásýnd allt að verulega neikvæð og telur að endurskoða þurfi mat á samfélagslegum áhrifum.\n\nÁ sama fundi lagði ráðið til við sveitarstjórn að tillaga að <strong>deiliskipulagi 3. áfanga iðnaðarsvæðis á Bakka</strong> yrði samþykkt ásamt viðbrögðum við athugasemdum frá 16 aðilum. Ráðið vill að gerð verði hljóðvistargreining sem nái meðal annars til lágtíðnihljóða. Jafnframt heimilaði ráðið Eyrie DC ehf. bergrannsóknir með borunum á fyrirhugaðri gagnaverslóð á Bakka, með því skilyrði að vel verði gengið frá borholum. Ráðið gerði ekki athugasemdir við skipulagslýsingu nýs aðalskipulags Langanesbyggðar.",
+    "action_needed": "Umsögn Norðurþings um umhverfismatsskýrslu vindorkuvers að Hnotasteini fer til Húsnæðis-, mannvirkja- og skipulagsstofnunar, sem fer áfram með matsferlið. Tillaga að deiliskipulagi 3. áfanga iðnaðarsvæðis á Bakka fer næst til afgreiðslu í sveitarstjórn Norðurþings. Fundargerðin er aðgengileg á <a href='https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/skipulags-og-framkvaemdarad/2194'>vef Norðurþings</a>.",
+    "deadline": null,
+    "location": "Norðurþing – Hnotasteinn og Bakki við Húsavík",
+    "project_is": "Vindorkuver að Hnotasteini",
+    "case_refs": [],
+    "item_id": "husavik_2194",
+    "source_id": "husavik",
+    "title": "Skipulags- og framkvæmdaráð250. fundur - 15.12.2026",
+    "url": "https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/skipulags-og-framkvaemdarad/2194",
+    "date": "15.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "borgarbyggd_20113": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Frístundahús, lóðastofnanir og deiliskipulagsbreyting í dreifbýli Borgarbyggðar",
+    "dek_is": "Byggingarleyfi fyrir frístundahúsi við Sobbasel án deiliskipulags og meira byggingarmagn í Helluskógum II fara í grenndarkynningu.",
+    "summary_is": "Á 85. afgreiðslufundi skipulagsfulltrúa Borgarbyggðar 15. desember 2026 var samþykkt að grenndarkynna óverulega breytingu á deiliskipulagi fyrir Helluskóga II lóð 1. Með breytingunni eykst heimilað byggingarmagn á lóðinni úr 200 m² í 426 m² og vegghæð má verða allt að 3,0 m. Einnig á að grenndarkynna byggingarleyfi fyrir 68 m² frístundahúsi og 24,6 m² gestahúsi við Sobbasel. Þar er ekkert deiliskipulag í gildi og skipulagsfulltrúi bendir á að frekari uppbygging á svæðinu kalli á deiliskipulag.\n\nÁ fundinum var auk þess samþykkt að stofna eða afmarka lóðir að Sturlureykjum 4a, Kolási 7 og Vatnsholti úr landi Hamraenda og að sameina Vörðuberg jörðinni Munaðarnesi. Framkvæmdaleyfi vegna gatnagerðar við Fjóluklett var framlengt. Öll málin eru smá og varða einkum frístundabyggð og landbúnaðarland. Engin þeirra eru á viðkvæmum svæðum svo vitað sé.",
+    "action_needed": "Grenndarkynningarnar fara fram samkvæmt 2. mgr. 43. gr. og 44. gr. skipulagslaga nr. 123/2010. Þær ná aðeins til tilgreindra nágranna og landeigenda. Byggingarleyfið við Sobbasel verður kynnt í gegnum Skipulagsgátt. Gögn: <a href='https://borgarbyggd.oneportal.is/meetingsearch/displaydocument.aspx?itemid=aSGoiWhkP0KoJwnGfnSKg&meetingid=PoulmoWQZ0G1rL9ye57gUw1&filename=Helluskógar ll lóð 1 deiliskipulagsbreyting.pdf&cc=Document'>Helluskógar II lóð 1 – deiliskipulagsbreyting</a> og <a href='https://borgarbyggd.is/fundargerdir/20113'>fundargerð 85. afgreiðslufundar</a>.",
+    "deadline": null,
+    "location": "Borgarbyggð (Helluskógar II, Sobbasel, Sturlureykir, Munaðarnes, Hamraendar)",
+    "project_is": null,
+    "case_refs": [],
+    "item_id": "borgarbyggd_20113",
+    "source_id": "borgarbyggd",
+    "title": "Afgreiðslufundur skipulagsfulltrúa - 85 - fundur 85",
+    "url": "https://borgarbyggd.is/fundargerdir/20113",
+    "date": "2026-12-15T14:00:00+00:00",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "langanesbyggd_69-fundur-byggdarrads-langanesbyggdar": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Vindorka",
+      "Orkuframkvæmdir",
+      "Skipulagsmál"
+    ],
+    "headline_is": "StormOrka ehf. lýsir áhuga á vindorkuveri í Langanesbyggð",
+    "dek_is": "Fyrsta erindi um vindorkuver í sveitarfélaginu. Staðsetning og stærð koma ekki fram.",
+    "summary_is": "Á aukafundi byggðarráðs Langanesbyggðar 8. desember 2026 var lagt fram erindi frá <strong>StormOrku ehf.</strong>. Félagið hefur áhuga á að byggja vindorkuver í sveitarfélaginu og óskar eftir upplýsingum um land, skipulagsmál og innviði. Byggðarráð fól sveitarstjóra að svara erindinu. Í fundargerðinni kemur hvorki fram hvar vindorkuverið gæti risið né hversu stórt það yrði.\n\nÁ sama fundi voru einnig lögð fram til kynningar drög að umsögn stjórnar SSNE um frumvarp um náttúru- og innviðagjald (mál 328) og erindi innviðaráðuneytisins um frumvarpsdrög um afnám undanþágu orkumannvirkja frá fasteignamati. Aðrir liðir fundarins vörðuðu fjármál og rekstur sveitarfélagsins.",
+    "action_needed": "Málið er á frumstigi. Sveitarstjóri svarar erindi StormOrku ehf. og engin skipulagstillaga liggur fyrir. Umsagnarfrestur í Samráðsgátt um frumvarpsdrög um afnám undanþágu orkumannvirkja frá fasteignamati er til 8. janúar 2027. Fundargerðin er á <a href='https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/39-fundur-byggdarrads/69-fundur-byggdarrads-langanesbyggdar'>vef Langanesbyggðar</a>.",
+    "deadline": null,
+    "location": "Langanesbyggð",
+    "project_is": "Vindorkuver StormOrku í Langanesbyggð",
+    "case_refs": [],
+    "item_id": "langanesbyggd_69-fundur-byggdarrads-langanesbyggdar",
+    "source_id": "langanesbyggd",
+    "title": "Byggðarráð69. fundur byggðarráðs Langanesbyggðar08. des. 2026",
+    "url": "https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/39-fundur-byggdarrads/69-fundur-byggdarrads-langanesbyggdar",
+    "date": "08.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
   }
 }

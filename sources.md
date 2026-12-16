@@ -20,19 +20,19 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 | [Samráðsgátt ríkisins](https://island.is/samradsgatt) — Öll umsagnarmál ríkisins — lögfrumvörp, reglugerðir og stefnumótun | GraphQL API | Virkt |
 | [Skipulagsgátt](https://www.skipulagsgatt.is) — Öll skipulagsmál sveitarfélaga — deiliskipulag, aðalskipulag, umhverfismat, framkvæmdaleyfi | GraphQL API | Virkt |
 | [Skipulagsstofnun (HMS)](https://island.is) — Umhverfismat og skipulagsmál — gagnagrunnur með 1.500+ málum | HTML scrape | Virkt |
-| [Umhverfisstofnun](https://ust.is) — Leyfi á friðlýstum svæðum, akstur utan vega, lífríkismál. UST leyst upp 31.12.2024, síða enn virk. | HTML scrape | Virkt |
+| [Umhverfisstofnun](https://ust.is) — Leyfi á friðlýstum svæðum, akstur utan vega, lífríkismál. UST leyst upp 31.12.2024, síða enn virk. | HTML scrape | Ekkert nýtt lengi |
 | [Umhverfis- og orkustofnun (UOS)](https://uos.is) — Orkumál, nýtingarleyfi og rannsóknarleyfi — áður Orkustofnun | Prismic API | Virkt |
 | [Alþingi](https://www.althingi.is) — Þingmál um umhverfi, orku, náttúruvernd og sjávarútveg | XML API | Virkt |
 | [Vegagerðin](https://vegagerdin.is) — Vegagerð, hafnarframkvæmdir og strandvarnir | RSS | Virkt |
-| [Náttúrufræðistofnun Íslands](https://www.natt.is) — Tegundavernd, válisti og búsvæðarannsóknir | RSS | Virkt |
+| [Náttúrufræðistofnun Íslands](https://www.natt.is) — Tegundavernd, válisti og búsvæðarannsóknir | RSS | Ekkert nýtt lengi |
 | [Matvælastofnun (MAST)](https://www.mast.is) — Fiskeldi, dýraheilbrigði og innflutningur lífvera | RSS | Virkt |
 | [Hafrannsóknastofnun](https://www.hafogvatn.is) — Fiskistofnar, hafrannsóknir og vistkerfi sjávar | RSS | Virkt |
-| [Fiskistofa](https://island.is/s/fiskistofa) — Aflaheimildir, veiðieftirlit og fiskeldisleyfi | GraphQL API | Virkt |
+| [Fiskistofa](https://island.is/s/fiskistofa) — Aflaheimildir, veiðieftirlit og fiskeldisleyfi | GraphQL API | Ekkert nýtt lengi |
 | [Land og skógur](https://island.is/s/land-og-skogur) — Landgræðsla, skógrækt, endurheimt votlendis og uppgræðsla | GraphQL API | Virkt |
 | [Úrskurðarnefnd umhverfis- og auðlindamála](https://uua.is) — Úrskurðir um ágreining í umhverfis- og auðlindamálum — kærumál á stjórnvaldsákvörðunum | RSS | Virkt |
-| [Lögbirtingablaðið](https://logbirtingablad.is) — Lögformlegar auglýsingar — frestir byrja að renna frá birtingardegi. Skipulag, leyfi, friðlýsingar, nauðungarsölur lands. | logbirtingablad | Virkt |
-| [Stjórnartíðindi B-deild](https://island.is/stjornartidindi) — Reglugerðir, skipulagsauglýsingar, friðlýsingar og leyfi — opinber birtingarskyld löggjöf | RSS | Virkt |
-| [Stjórnartíðindi C-deild](https://island.is/stjornartidindi) — Ýmsar opinberar auglýsingar, þ.m.t. um umhverfismál og landnotkun | RSS | Virkt |
+| [Lögbirtingablaðið](https://logbirtingablad.is) — Lögformlegar auglýsingar — frestir byrja að renna frá birtingardegi. Skipulag, leyfi, friðlýsingar, nauðungarsölur lands. | logbirtingablad | Villa |
+| [Stjórnartíðindi B-deild](https://island.is/stjornartidindi) — Reglugerðir, skipulagsauglýsingar, friðlýsingar og leyfi — opinber birtingarskyld löggjöf | RSS | Villa |
+| [Stjórnartíðindi C-deild](https://island.is/stjornartidindi) — Ýmsar opinberar auglýsingar, þ.m.t. um umhverfismál og landnotkun | RSS | Villa |
 | [Umhverfis-, orku- og loftslagsráðuneytið](https://www.stjornarradid.is/raduneyti/umhverfis-orku-og-loftslagsraduneytid/) — Stefnumótun, reglugerðir og fréttir frá ráðuneytinu | RSS | Virkt |
 | [Náttúruverndarstofnun](https://www.nattura.is) — Nýja stofnunin frá 2025 — friðlýst svæði, þjóðgarðar, tegundavernd. Arftaki hluta UST. | payload_api | Virkt |
 | [Vatnajökulsþjóðgarður](https://www.vatnajokulsthjodgardur.is) — Fréttir frá Vatnajökulsþjóðgarði — stærsti þjóðgarður Evrópu | Prismic API | Virkt |
@@ -51,9 +51,9 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 |---|---|---|
 | [Reykjavíkurborg](https://reykjavik.is) | Virkt | Stærsta sveitarfélagið — Heiðmörk, Elliðaárdalur, Viðey |
 | [Kópavogsbær](https://www.kopavogur.is) | Virkt |  |
-| [Hafnarfjarðarkaupstaður](https://www.hafnarfjordur.is) | Virkt |  |
+| [Hafnarfjarðarkaupstaður](https://www.hafnarfjordur.is) | Ekkert nýtt lengi |  |
 | [Garðabær](https://www.gardabaer.is) | Virkt |  |
-| [Mosfellsbær](https://mos.is) | Virkt | Við rætur Esjunnar og Heiðmörk — lénsbreytingin mosfellsbaer.is → mos.is |
+| [Mosfellsbær](https://mos.is) | Ekkert nýtt lengi | Við rætur Esjunnar og Heiðmörk — lénsbreytingin mosfellsbaer.is → mos.is |
 | [Seltjarnarnesbær](https://www.seltjarnarnes.is) | Virkt | Grótta náttúruverndarsvæði — fuglalíf |
 | [Kjósarhreppur](https://www.kjos.is) | Virkt |  |
 
@@ -74,10 +74,10 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 | [Hvalfjarðarsveit](https://www.hvalfjardarsveit.is) | Virkt | Hvalfjörður, Glymur — iðnaðarsvæði og ósnortin náttúra |
 | [Akraneskaupstaður](https://www.akranes.is) | Virkt |  |
 | [Borgarbyggð](https://borgarbyggd.is) | Virkt | Hraunfossar, Deildartunguhver — Next.js/Fundagátt sérscraper |
-| [Dalabyggð](https://dalir.is) | Virkt |  |
-| [Eyja- og Miklaholtshreppur](https://www.eyjaogmikla.is) | Virkt |  |
+| [Dalabyggð](https://dalir.is) | Ekkert nýtt lengi |  |
+| [Eyja- og Miklaholtshreppur](https://www.eyjaogmikla.is) | Ekkert nýtt lengi |  |
 | [Grundarfjarðarbær](https://www.grundarfjordur.is) | Virkt | Kirkjufell og Snæfellsnes — vinsælt ferðamannasvæði |
-| [Skorradalshreppur](https://skorradalur.is) | Virkt | SAMEINING: Sameinast Borgarbyggð eftir kosningar 16. maí 2026. Fjarlægja þessa færslu eftir það. |
+| [Skorradalshreppur](https://skorradalur.is) | Ekkert nýtt lengi | SAMEINING: Sameinast Borgarbyggð eftir kosningar 16. maí 2026. Fjarlægja þessa færslu eftir það. |
 | [Sveitarfélagið Stykkishólmur](https://www.stykkisholmur.is) | Virkt | Breiðafjörður náttúruverndarsvæði — eyjasafn og sjávarauðlindir |
 
 ### Vestfirðir (8)
@@ -86,7 +86,7 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 |---|---|---|
 | [Vesturbyggð](https://www.vesturbyggd.is) | Virkt | Látrabjarg — stærsta fuglabjargi Evrópu, Rauðasandur |
 | [Ísafjarðarbær](https://www.isafjordur.is) | Virkt | Hornstrandir náttúruverndarsvæði — stærsta sveitarfélag Vestfjarða |
-| [Bolungarvíkurkaupstaður](https://www.bolungarvik.is) | Virkt |  |
+| [Bolungarvíkurkaupstaður](https://www.bolungarvik.is) | Ekkert nýtt lengi |  |
 | [Kaldrananeshreppur](https://www.drangsnes.is) | Virkt | SAMEINING: Sameinast Árneshreppi (samþykkt mars 2026). Sameina færslur þegar nýtt sveitarfélag tekur gildi. Allar fundargerðir á PDF, takmarkað skrap. |
 | [Reykhólahreppur](https://www.reykholar.is) | Virkt | Breiðafjörður og þangvinnsla — votlendi og fuglalíf |
 | [Strandabyggð](https://www.strandabyggd.is) | Virkt | Strandir — afskekkt strandlengja og ósnortin víðerni |
@@ -125,7 +125,7 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 | [Sveitarfélagið Hornafjörður](https://www.hornafjordur.is) | Villa | Vatnajökulsþjóðgarður, Skaftafell — ASP.NET form, takmarkað skrap |
 | [Fjarðabyggð](https://www.fjardabyggd.is) | Villa | Álver Fjarðaáls og austfirskir firðir |
 | [Múlaþing](https://www.mulathing.is) | Virkt | Stærsta sveitarfélagið að flatarmáli, hálendissvæði |
-| [Fljótsdalshreppur](https://www.fljotsdalur.is) | Virkt |  |
+| [Fljótsdalshreppur](https://www.fljotsdalur.is) | Ekkert nýtt lengi |  |
 | [Vopnafjarðarhreppur](https://vopnafjardarhreppur.is) | Virkt | Nyrst á Austfjörðum — laxveiðiár og votlendi |
 
 ### Suðurland (14)
@@ -134,16 +134,16 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 |---|---|---|
 | [Rangárþing eystra](https://www.hvolsvollur.is) | Virkt | Eyjafjallajökull, Þórsmörk og Fimmvörðuháls — lénsbreyting á hvolsvollur.is |
 | [Bláskógabyggð](https://www.blaskogabyggd.is) | Virkt | Þingvellir þjóðgarður, Geysir og Gullfoss — Gullni hringurinn |
-| [Sveitarfélagið Ölfus](https://www.olfus.is) | Virkt | Jarðhitasvæði og Krýsuvík — á mörkum Suðurlands og Reykjaness |
-| [Flóahreppur](https://www.floahreppur.is) | Virkt |  |
-| [Grímsnes- og Grafningshreppur](https://www.gogg.is) | Virkt | Þingvallavatn — stærsta náttúrulega stöðuvatn landsins |
+| [Sveitarfélagið Ölfus](https://www.olfus.is) | Ekkert nýtt lengi | Jarðhitasvæði og Krýsuvík — á mörkum Suðurlands og Reykjaness |
+| [Flóahreppur](https://www.floahreppur.is) | Ekkert nýtt lengi |  |
+| [Grímsnes- og Grafningshreppur](https://www.gogg.is) | Ekkert nýtt lengi | Þingvallavatn — stærsta náttúrulega stöðuvatn landsins |
 | [Hrunamannahreppur](https://www.fludir.is) | Virkt | Flúðir og Hekla — ylströndin Secret Lagoon |
 | [Hveragerðisbær](https://www.hveragerdi.is) | Virkt | Jarðhitabær — Reykjadalur og gróðurhús |
 | [Mýrdalshreppur](https://www.vik.is) | Virkt | Kötlujökull og Dyrhólaey — lundi og svartir sandfjöruströndin |
 | [Rangárþing ytra](https://www.ry.is) | Virkt |  |
 | [Skaftárhreppur](https://www.klaustur.is) | Virkt | Eldhraun, Lakagígar og Vatnajökulsþjóðgarður |
 | [Skeiða- og Gnúpverjahreppur](https://www.skeidgnup.is) | Virkt |  |
-| [Sveitarfélagið Árborg](https://www.arborg.is) | Virkt | Stærsta sveitarfélag Suðurlands — SSL vandamál, ssl_verify: false |
+| [Sveitarfélagið Árborg](https://www.arborg.is) | Ekkert nýtt lengi | Stærsta sveitarfélag Suðurlands — SSL vandamál, ssl_verify: false |
 | [Vestmannaeyjabær](https://ibuagatt.vestmannaeyjar.is) | Villa | Eyjabær — lundi, Eldfell, Surtsey (UNESCO) — fundargerðir á aðskildu léni (ASP.NET) |
 | [Ásahreppur](https://www.asahreppur.is) | Villa | Hálendissvæði — fámennasta sveitarfélagið á Suðurlandi |
 
@@ -155,8 +155,8 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 |---|---|
 | Ríkisstofnanir | 23 |
 | Sveitarfélög | 62 |
-| Virk | 79 |
-| Vandamál | 6 |
+| Virk | 62 |
+| Vandamál | 23 |
 | **Samtals** | **85** |
 
 ---
