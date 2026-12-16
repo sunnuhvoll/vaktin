@@ -5,26 +5,26 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 15.12.2026 kl. 12:58</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 16.12.2026 kl. 07:09</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
 <p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.11.2026</span></p>
 <form class="hero-search search-field" action="reports/" method="get" role="search"><label class="sr-only" for="hero-search-input">Leita í málum</label><input class="search-input" id="hero-search-input" type="search" name="q" placeholder="Leita í málum og skjalasafni" enterkeyhint="search" autocomplete="off"></form>
 </div>
 <div class="status-card">
-<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>15.12.2026</span></p>
-<p class="status-total"><span class="status-total-num">390</span> <span class="status-total-label">virk mál</span></p>
+<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>16.12.2026</span></p>
+<p class="status-total"><span class="status-total-num">401</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
 <li data-severity="critical">Aðkallandi <b>18</b></li>
-<li data-severity="important">Mikilvæg <b>63</b></li>
-<li data-severity="monitor">Til eftirlits <b>309</b></li>
+<li data-severity="important">Mikilvæg <b>65</b></li>
+<li data-severity="monitor">Til eftirlits <b>318</b></li>
 </ul>
 </div>
 </section>
 
 <section class="facts">
 <div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.11.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">15.12.2026 kl. 12:52</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">16.12.2026 kl. 07:04</p></div>
 <div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">79 af 85 í lagi</a> &middot; 6 með frávik</p></div>
 </section>
 
@@ -99,59 +99,62 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
-<div class="issue-item" id="althingi_158_379" data-region="landsvitt" data-source="althingi umhverfisraduneytid" data-date="2026-12-15" data-category="loftslagsmál" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">15.12.2026</span></p>
-<h3><a href="https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&amp;mnr=379">Frumvarp um viðskiptakerfi ESB með losunarheimildir (ETS2) lagt fram á Alþingi</a></h3>
-<p class="source-title">[379] viðskiptakerfi ESB með losunarheimildir</p>
-<p class="dek">Frumvarpið varðar innleiðingu ETS2-kerfisins, sem nær til losunar sem fellur utan núverandi viðskiptakerfis</p>
-<p class="summary">Frumvarp til laga um viðskiptakerfi ESB með losunarheimildir er komið fram á 158. löggjafarþingi (mál nr. 379). Samkvæmt efnisgreiningu Alþingis snýst það um ETS2-kerfið. Það er nýtt viðskiptakerfi ESB með losunarheimildir sem nær einkum til eldsneytisbruna í byggingum og vegasamgöngum og í tilteknum öðrum geirum.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Málið er til meðferðar á Alþingi, 158. löggjafarþingi, mál nr. 379. Frumvarpið og feril málsins má finna á <a href="https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&amp;mnr=379" target="_blank" rel="noopener noreferrer">vef Alþingis</a>. Þar birtist umsagnarfrestur þegar nefnd sendir málið til umsagnar.</p>
-<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
-<li id="umhverfisraduneytid_2026-11-24-starfshopur-um-endurskodun-ets-kerfisins-oskar-umsagna" data-severity="monitor"><span class="related-date">24.11.2026</span> <a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-11-24-starfshopur-um-endurskodun-ets-kerfisins-oskar-umsagna">Starfshópur um endurskoðun ETS-kerfis ESB óskar eftir umsögnum</a> <span class="related-meta">Umhverfis-, orku- og loftslagsráðuneytið · Til eftirlits</span></li>
-</ol></details>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Loftslagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.althingi.is">Alþingi</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 15.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
-</div>
-<div class="issue-item" id="althingi_158_396" data-region="landsvitt" data-source="althingi" data-date="2026-12-15" data-category="mengun" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">15.12.2026</span></p>
-<h3><a href="https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&amp;mnr=396">Frumvarp um leiðréttingu laga um hollustuhætti og mengunarvarnir vegna Stofnunar atvinnuveganna</a></h3>
-<p class="source-title">[396] Stofnun atvinnuveganna og hollustuhættir og mengunarvarnir</p>
-<p class="dek">Leiðréttingarfrumvarp sem snertir lög um hollustuhætti og mengunarvarnir og verkefni Stofnunar atvinnuveganna.</p>
-<p class="summary">Frumvarp til laga (mál nr. 396 á 158. löggjafarþingi) varðar Stofnun atvinnuveganna og lög um hollustuhætti og mengunarvarnir. Samkvæmt efnisgreiningu Alþingis er um <em>leiðréttingu</em> að ræða og því líklega tæknilegar breytingar, t.d. á tilvísunum eða verkaskiptingu stofnana.
+<div class="issue-item" id="althingi_158_313" data-region="landsvitt" data-source="althingi" data-date="2026-12-16" data-category="skipulagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">16.12.2026</span></p>
+<h3><a href="https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&amp;mnr=313">Tillaga til þingsályktunar um stefnumótandi byggðaáætlun 2027–2041</a></h3>
+<p class="source-title">[313] stefnumótandi byggðaáætlun fyrir árin 2027--2041</p>
+<p class="dek">Byggðaáætlun til 15 ára er komin fyrir Alþingi. Hún getur haft langtímaáhrif á landnotkun og uppbyggingu innviða.</p>
+<p class="summary">Tillaga til þingsályktunar um stefnumótandi byggðaáætlun fyrir árin 2027–2041 hefur verið lögð fram á 158. löggjafarþingi sem mál nr. 313. Í skjalinu kemur aðeins fram heiti og tegund málsins en ekki efni tillögunnar sjálfrar.
 
-Efni frumvarpsins kemur ekki nánar fram í gögnunum. Breytingar á lögum um mengunarvarnir geta haft áhrif á eftirlit og leyfisveitingar sem tengjast mengun.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Frumvarpið er til meðferðar á Alþingi; <a href="https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&amp;mnr=396" target="_blank" rel="noopener noreferrer">feril málsins má sjá á vef Alþingis</a>. Umsagnarfrestur kemur ekki fram í gögnunum.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.althingi.is">Alþingi</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 15.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+Byggðaáætlanir fjalla að jafnaði um atvinnuuppbyggingu, samgöngur, orkuöflun og aðra innviði á landsbyggðinni. Stefnan getur því haft langtímaáhrif á landnotkun og náttúru, en umfang þeirra áhrifa ræðst af efni tillögunnar.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Málið er til meðferðar á Alþingi (158. löggjafarþing, mál 313). Upplýsingar um feril málsins og þingskjöl eru á <a href="https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&amp;mnr=313" target="_blank" rel="noopener noreferrer">vef Alþingis</a>. Að lokinni fyrri umræðu er tillögunni að jafnaði vísað til þingnefndar sem óskar eftir umsögnum.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.althingi.is">Alþingi</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
 </div>
-<div class="issue-item" id="althingi_158_158" data-region="landsvitt" data-source="althingi" data-date="2026-12-15" data-category="" data-severity="monitor">
+<div class="issue-item" id="samradsgatt_4392" data-region="austurland" data-source="samradsgatt" data-date="2026-12-15" data-category="mengun;fiskeldi og sjávarútvegur" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">15.12.2026</span></p>
-<h3><a href="https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&amp;mnr=158">Þingsályktunartillaga um innleiðingu breytinga á umhverfisviðauka EES-samningsins</a></h3>
-<p class="source-title">[158] ákvarðanir nr. 283/2026 um breytingu á XX. viðauka við EES-samninginn o.fl.</p>
-<p class="dek">Alþingi fjallar um staðfestingu ákvörðunar EES-nefndarinnar nr. 283/2026 sem breytir XX. viðauka, umhverfisviðaukanum.</p>
-<p class="summary">Tillaga til þingsályktunar um staðfestingu ákvörðunar sameiginlegu EES-nefndarinnar nr. 283/2026 o.fl. er komin fram á 158. löggjafarþingi. Ákvörðunin breytir XX. viðauka við EES-samninginn, en undir hann fellur umhverfislöggjöf ESB sem tekin er upp í íslenskan rétt. Málið er flokkað undir umhverfismál.
+<h3><a href="https://island.is/samradsgatt/mal/4392">Drög að reglugerð um móttöku úrgangs frá skipum í höfnum</a></h3>
+<p class="source-title">[245/2026] Drög að reglugerð um móttöku úrgangs í höfnum</p>
+<p class="dek">Ný reglugerð á að tryggja móttökuaðstöðu fyrir úrgang í höfnum og draga úr mengun sjávar frá skipum.</p>
+<p class="deadline" data-deadline="2027-01-11"><strong>Frestur:</strong> <span class="deadline-date">11.01.2027</span></p>
+<p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur birt til umsagnar drög að nýrri reglugerð um móttöku úrgangs frá skipum í höfnum. Hún útfærir lög nr. 33/2004 um varnir gegn mengun hafs og stranda, eins og þeim var breytt með lögum nr. 19/2026 sem taka gildi 1. janúar 2027. Reglugerðin er liður í innleiðingu tilskipunar (ESB) 2019/883 og á að leysa eldri reglugerðir af hólmi.
 
-Í gögnunum sem liggja fyrir kemur ekki fram hvaða ESB-gerðir ákvörðunin tekur til. Því er ekki ljóst hvaða áhrif hún hefur á íslenska löggjöf um náttúru, mengun eða loftslag.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Málið er til meðferðar á Alþingi (158. löggjafarþing, mál nr. 158). Ferill málsins og þingskjöl eru á <a href="https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&amp;mnr=158" target="_blank" rel="noopener noreferrer">vef Alþingis</a>. Þar kemur einnig fram hvort málinu verði vísað til nefndar og umsagna óskað.</p>
-<div class="meta"><span class="meta-part"><strong>Heimild:</strong> <a href="https://www.althingi.is">Alþingi</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 15.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+Í drögunum er fjallað um móttökuaðstöðu og áætlanir hafna um móttöku og meðhöndlun úrgangs, afhendingu úrgangs frá skipum, rafræn upplýsingaskil og gjaldtöku. Þar eru einnig skilyrði fyrir lækkun úrgangsgjalda og undanþágum frá þeim. Markmiðið er að gjaldtaka letji skip ekki til að afhenda úrgang í höfn og dragi þannig úr losun hans í sjó.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Samráðsgátt (mál nr. 245/2026) er til 11. janúar 2027. Drögin og gögn málsins eru á <a href="https://island.is/samradsgatt/mal/4392" target="_blank" rel="noopener noreferrer">síðu málsins í Samráðsgátt</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Mengun, Fiskeldi og sjávarútvegur</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/samradsgatt">Samráðsgátt ríkisins</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 15.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Austurland</span></span></div>
 </div>
-<div class="issue-item" id="althingi_158_233" data-region="landsvitt" data-source="althingi" data-date="2026-12-15" data-category="loftslagsmál" data-severity="monitor">
+<div class="issue-item" id="skipgatt_5795" data-region="sudurland" data-source="skipulagsgatt" data-date="2026-12-15" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">15.12.2026</span></p>
-<h3><a href="https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&amp;mnr=233">Frumvarp um aðlögunarkerfi landamæra vegna kolefnis (CBAM) á Alþingi</a></h3>
-<p class="source-title">[233] aðlögunarkerfi landamæra vegna kolefnis</p>
-<p class="dek">Lagt er til að innleiða kolefnisgjald á innflutning kolefnisfrekra vara, í samræmi við regluverk ESB.</p>
-<p class="summary">Frumvarp til laga um aðlögunarkerfi landamæra vegna kolefnis hefur verið lagt fram á 158. löggjafarþingi (mál nr. 233). Slíkt kerfi, þekkt sem CBAM innan Evrópusambandsins, leggur kolefniskostnað á innfluttar vörur á borð við stál, ál, sement og áburð. Því er ætlað að koma í veg fyrir kolefnisleka og tengist viðskiptakerfi ESB með losunarheimildir (ETS).
+<h3><a href="https://www.skipulagsgatt.is/issues/2026/1440/">Takmarkanir á gestafjölda á landbúnaðarlandi felldar niður í Rangárþingi eystra</a></h3>
+<p class="source-title">[1440/2026] Skilmálabreyting á gestafjölda á landbúnaðarlandi</p>
+<p class="dek">Gestafjöldi í ferðaþjónustu á landbúnaðarlandi verður ekki lengur takmarkaður. Byggingarmagn er óbreytt.</p>
+<p class="deadline" data-deadline="2027-01-12"><strong>Frestur:</strong> <span class="deadline-date">12.01.2027</span></p>
+<p class="summary">Rangárþing eystra leggur til óverulega breytingu á skilmálum aðalskipulags. Samkvæmt henni falla niður takmarkanir á fjölda gesta á landbúnaðarlandi. Áfangaskipting uppbyggingar og hámarksbyggingarmagn fyrir byggingar sem ekki tengjast landbúnaðarstarfsemi, t.d. gistingu, haldast óbreytt.
 
-Frumvarpið varðar loftslagsstefnu og getur haft langtímaáhrif á losun gróðurhúsalofttegunda og stöðu orkufreks iðnaðar á Íslandi. Í gögnunum kemur aðeins fram heiti og tegund málsins en ekki nánara efni þess.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Málið er til meðferðar á Alþingi. Ferill þess og þingskjöl eru á <a href="https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&amp;mnr=233" target="_blank" rel="noopener noreferrer">vef Alþingis (158. þing, mál 233)</a>. Þar birtist umsagnarfrestur þegar þingnefnd sendir málið til umsagnar.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Loftslagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.althingi.is">Alþingi</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 15.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+Breytingin gildir um allt landbúnaðarland sveitarfélagsins. Hún getur leitt til meiri umferðar og ferðaþjónustustarfsemi í dreifbýli, þar á meðal á svæðum nærri viðkvæmri náttúru undir Eyjafjöllum og í Fljótshlíð. Byggingarheimildir aukast þó ekki.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Skipulagsgátt er til 12. janúar 2027 (mál nr. 1440/2026). Málið er skráð í fasanum „staðfesting“. Gögn málsins eru í <a href="https://www.skipulagsgatt.is/issues/2026/1440/" target="_blank" rel="noopener noreferrer">Skipulagsgátt</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 15.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Rangárþing eystra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
 </div>
-<div class="issue-item" id="althingi_158_348" data-region="landsvitt" data-source="althingi" data-date="2026-12-15" data-category="orkuframkvæmdir" data-severity="monitor">
+<div class="issue-item" id="stjornartidindi_b_00ce4de2-9beb-4d44-b938-ecf11cd086f1" data-region="sudurland" data-source="stjornartidindi_b" data-date="2026-12-15" data-category="skipulagsmál" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">15.12.2026</span></p>
-<h3><a href="https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&amp;mnr=348">Frumvarp um frestun gildistöku breytinga á raforkulögum</a></h3>
-<p class="source-title">[348] raforkulög</p>
-<p class="dek">Lagt er til að gildistöku ákvæða raforkulaga verði frestað. Efni frestunarinnar kemur ekki fram.</p>
-<p class="summary">Frumvarp til laga um breytingu á raforkulögum hefur verið lagt fram á 158. löggjafarþingi (mál nr. 348). Samkvæmt efnisgreiningu Alþingis snýst það um að fresta gildistöku.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Málið er til meðferðar á Alþingi (158. löggjafarþing, mál 348). Frumvarpið og feril málsins má finna á <a href="https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&amp;mnr=348" target="_blank" rel="noopener noreferrer">vef Alþingis</a>. Umsagnarfrestur kemur ekki fram.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Orkuframkvæmdir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.althingi.is">Alþingi</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 15.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+<h3><a href="https://www.island.is/stjornartidindi/nr/00ce4de2-9beb-4d44-b938-ecf11cd086f1">Þrjár deiliskipulagsbreytingar í Bláskógabyggð taka gildi</a></h3>
+<p class="source-title">B deild 1417/2026</p>
+<p class="dek">Lóðum fjölgar í frístundabyggð í Snorrastaðalandi og leyfilegt byggingarmagn eykst við Skálabrekkugötu.</p>
+<p class="deadline" data-deadline="2027-01-15"><strong>Frestur:</strong> <span class="deadline-date">15.01.2027</span></p>
+<p class="summary">Sveitarstjórn Bláskógabyggðar hefur samþykkt þrjár deiliskipulagsbreytingar sem hafa öðlast gildi. Í frístundabyggð í Snorrastaðalandi vestan Stekkár er landinu Snorrastöðum (L168101) skipt í fjórar lóðir með byggingarskilmálum og gert ráð fyrir nýrri vegtengingu að Hrannarbóli. Umsagnir og athugasemdir bárust á auglýsingatíma.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingarnar voru birtar í <a href="https://www.island.is/stjornartidindi/nr/00ce4de2-9beb-4d44-b938-ecf11cd086f1" target="_blank" rel="noopener noreferrer">B-deild Stjórnartíðinda nr. 1417/2026</a> 15. desember 2026 og hafa þegar öðlast gildi. Samkvæmt skipulagslögum má kæra samþykkt deiliskipulags til Úrskurðarnefndar umhverfis- og auðlindamála innan mánaðar frá birtingu auglýsingar í B-deild.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 15.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Bláskógabyggð (Reykholt, Skálabrekka, Snorrastaðir)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_7e2bc4c3-1947-4913-81dd-47e81bf36bb4" data-region="sudurland" data-source="stjornartidindi_b" data-date="2026-12-15" data-category="skipulagsmál;víðerni;ferðaþjónusta" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">15.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/7e2bc4c3-1947-4913-81dd-47e81bf36bb4">Nýtt deiliskipulag skálasvæðis við Tjaldafell norðaustan Skjaldbreiðar tekur gildi</a></h3>
+<p class="source-title">B deild 1416/2026</p>
+<p class="dek">Skálasvæði á hálendisjaðri skilgreint fyrir allt að 180 gesti. Áður var gert ráð fyrir fleiri gestum á lóðunum.</p>
+<p class="deadline" data-deadline="2027-01-15"><strong>Frestur:</strong> <span class="deadline-date">15.01.2027</span></p>
+<p class="summary">Sveitarstjórn Grímsnes- og Grafningshrepps samþykkti 4. nóvember 2026 nýtt deiliskipulag fyrir skálasvæðið við Tjaldafell norðaustan Skjaldbreiðar (L175568). Það var gert samhliða aðalskipulagsbreytingu svæðisins og í kjölfar umsagnar Húsnæðis-, mannvirkja- og skipulagsstofnunar í staðfestingarferlinu. Eftir umsögnina var gestum á minni lóðunum fækkað úr 15 í 10 og á stærri lóðunum úr 50 í 40. Heildarfjöldi gesta verður 180. Svæðið er í lítt snortnu landi á jaðri miðhálendisins og skipulagið festir þar í sessi gistiaðstöðu og ferðaþjónustu.
+
+Í sömu auglýsingu er birt óveruleg breyting á deiliskipulagi frístundalóða við Tóftabraut 3 og 6. Hún felur í sér tilfærslu lóðamarka og breytta skilmála um aukahús. Sú breyting hefur lítil sem engin áhrif á náttúru. Báðar áætlanirnar hafa öðlast gildi með birtingu í B-deild Stjórnartíðinda 15. desember 2026.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Deiliskipulagið öðlaðist gildi við birtingu <a href="https://www.island.is/stjornartidindi/nr/7e2bc4c3-1947-4913-81dd-47e81bf36bb4" target="_blank" rel="noopener noreferrer">auglýsingar nr. 1416/2026 í B-deild Stjórnartíðinda</a> 15. desember 2026. Kærufrestur til Úrskurðarnefndar umhverfis- og auðlindamála er einn mánuður frá birtingu, þ.e. til 15. janúar 2027. Skipulags- og byggingarfulltrúi uppsveita bs. á Laugarvatni fer með málið.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Víðerni, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 15.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Tjaldafell norðaustan Skjaldbreiðar, Grímsnes- og Grafningshreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
 </div>
 
 ---
