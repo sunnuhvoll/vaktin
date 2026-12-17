@@ -5,27 +5,27 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 16.12.2026 kl. 21:21</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 17.12.2026 kl. 06:18</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
 <p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.11.2026</span></p>
 <form class="hero-search search-field" action="reports/" method="get" role="search"><label class="sr-only" for="hero-search-input">Leita í málum</label><input class="search-input" id="hero-search-input" type="search" name="q" placeholder="Leita í málum og skjalasafni" enterkeyhint="search" autocomplete="off"></form>
 </div>
 <div class="status-card">
-<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>16.12.2026</span></p>
-<p class="status-total"><span class="status-total-num">412</span> <span class="status-total-label">virk mál</span></p>
+<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>17.12.2026</span></p>
+<p class="status-total"><span class="status-total-num">417</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
 <li data-severity="critical">Aðkallandi <b>19</b></li>
 <li data-severity="important">Mikilvæg <b>67</b></li>
-<li data-severity="monitor">Til eftirlits <b>326</b></li>
+<li data-severity="monitor">Til eftirlits <b>331</b></li>
 </ul>
 </div>
 </section>
 
 <section class="facts">
 <div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.11.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">16.12.2026 kl. 21:16</p></div>
-<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">62 af 85 í lagi</a> &middot; 23 með frávik</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">17.12.2026 kl. 06:14</p></div>
+<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">64 af 85 í lagi</a> &middot; 21 með frávik</p></div>
 </section>
 
 <nav class="quick" aria-label="Flýtileiðir">
@@ -127,40 +127,37 @@ Aðalskipulagið mun ráða landnotkun á stóru svæði sem nær frá ströndin
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Umhverfismat, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Borgarbyggð og Skorradalur</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
 </div>
-<div class="issue-item" id="umhverfisraduneytid_2026-12-16-ny-log-styrkja-samkeppnisstodu-islensks-atvinnulifs-og-stydja-vid-lof" data-region="landsvitt" data-source="umhverfisraduneytid" data-date="2026-12-16" data-category="loftslagsmál" data-severity="monitor">
+<div class="issue-item" id="stjornartidindi_b_c4492251-4844-49cd-afef-b39cd0cb45b8" data-region="sudurland" data-source="stjornartidindi_b" data-date="2026-12-16" data-category="mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">16.12.2026</span></p>
-<h3><a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-16-ny-log-styrkja-samkeppnisstodu-islensks-atvinnulifs-og-stydja-vid-loftslagsmarkmid">Alþingi samþykkir lög um kolefnisjöfnunarkerfi við landamæri (CBAM)</a></h3>
-<p class="source-title">Ný lög styrkja samkeppnisstöðu íslensks atvinnulífs og styðja við loftslagsmarkmið</p>
-<p class="dek">Kolefniskostnaður verður lagður á innflutt ál, stál, sement, áburð, vetni og rafmagn frá ríkjum utan EES frá 1. janúar 2027.</p>
-<p class="summary">Alþingi hefur samþykkt frumvarp umhverfis-, orku- og loftslagsráðherra sem innleiðir kolefnisjöfnunarkerfi við landamæri (CBAM) samkvæmt <em>reglugerð (ESB) 2023/956</em> og breytingum samkvæmt <em>reglugerð (ESB) 2025/2083</em>. Með kerfinu verður lagður á tilteknar innfluttar vörur frá ríkjum utan EES kostnaður vegna losunar gróðurhúsalofttegunda sem er sambærilegur þeim sem fyrirtæki á EES-svæðinu bera. Markmiðið er að draga úr kolefnisleka og jafna samkeppnisstöðu, einkum fyrir orkufrekan iðnað.
-
-Kerfið nær til sex vöruflokka: áburðar, áls og álvara, járns og stáls, sements, vetnis og rafmagns. Innflytjendur sem flytja inn minna en 50 tonn á ári eru almennt undanþegnir, en undanþágan gildir ekki um vetni og rafmagn. Skyldur íslenskra fyrirtækja taka gildi 1. janúar 2027.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Lögin hafa verið samþykkt á Alþingi og skyldur samkvæmt þeim taka gildi 1. janúar 2027. Gert er ráð fyrir að reglugerð sem útfærir framkvæmd kerfisins taki gildi á sama tíma. Nánar í <a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-16-ny-log-styrkja-samkeppnisstodu-islensks-atvinnulifs-og-stydja-vid-loftslagsmarkmid" target="_blank" rel="noopener noreferrer">frétt ráðuneytisins</a>.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Loftslagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.stjornarradid.is/raduneyti/umhverfis-orku-og-loftslagsraduneytid/">Umhverfis-, orku- og loftslagsráðuneytið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+<h3><a href="https://www.island.is/stjornartidindi/nr/c4492251-4844-49cd-afef-b39cd0cb45b8">Ný samþykkt um fráveitur í Flóahreppi birt í Stjórnartíðindum</a></h3>
+<p class="source-title">B deild 1429/2026</p>
+<p class="dek">Samþykktin setur reglur um rotþrær, siturlagnir, tæmingu seyru og mengunarvarnir í fráveitum sveitarfélagsins.</p>
+<p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur birt <a href="https://www.island.is/stjornartidindi/nr/c4492251-4844-49cd-afef-b39cd0cb45b8" target="_blank" rel="noopener noreferrer">samþykkt nr. 1429/2026 um fráveitur í Flóahreppi</a>. Hún nær til allra fasteigna í sveitarfélaginu, þar á meðal sumarhúsa. Í henni segir að frárennsli skuli valda sem minnstum óæskilegum áhrifum á umhverfið. Sveitarfélagið rekur fráveitu í íbúðarbyggðinni að Þingborg. Annars staðar skal leiða frárennsli um stök hreinsivirki, svo sem rotþrær með siturlögn.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Samþykktin var undirrituð 2. desember 2026 og birt í B-deild Stjórnartíðinda 16. desember 2026. Hún byggir meðal annars á lögum nr. 9/2009, lögum nr. 7/1998 og reglugerð nr. 1450/2025 um fráveitur og skólphreinsun. Auk þess er vísað í reglugerðir um varnir gegn mengun vatns og grunnvatns.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Flóahreppur</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
 </div>
-<div class="issue-item" id="skipgatt_5804" data-region="sudurland" data-source="skipulagsgatt" data-date="2026-12-16" data-category="skipulagsmál;fiskeldi og sjávarútvegur" data-severity="monitor">
+<div class="issue-item" id="stjornartidindi_b_428e7250-1525-42a1-8bbb-8986d4627957" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-12-16" data-category="skipulagsmál" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">16.12.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1449/">Nýtt deiliskipulag fyrir fiskeldi að Núpum 5 í Ölfusi</a></h3>
-<p class="source-title">[1449/2026] Núpar 5 (L171789) - Fiskeldi - DSK</p>
-<p class="dek">Tillagan heimilar allt að 4.170 m² eldis- og klakhús á lóð þar sem fiskeldi hefur verið rekið frá 1985.</p>
-<p class="deadline" data-deadline="2027-01-28"><strong>Frestur:</strong> <span class="deadline-date">28.01.2027</span></p>
-<p class="summary">Sveitarfélagið Ölfus kynnir tillögu að nýju deiliskipulagi fyrir um 5,4 ha lóðina Núpar 5 (L171789). Lóðin er hluti iðnaðarsvæðis I12 í aðalskipulagi Ölfuss 2020–2036 og þar hefur verið starfrækt fiskeldi frá 1985.
+<h3><a href="https://www.island.is/stjornartidindi/nr/428e7250-1525-42a1-8bbb-8986d4627957">Deiliskipulag fyrir Svínhaga, Ás 8 í Rangárþingi ytra tekur gildi</a></h3>
+<p class="source-title">B deild 1424/2026</p>
+<p class="dek">Heimilt verður að reisa íbúðarhús, frístunda- og gestahús og landbúnaðarbyggingar, alls allt að 2.100 m².</p>
+<p class="summary">Sveitarstjórn Rangárþings ytra samþykkti 25. nóvember 2026 deiliskipulag fyrir lóðina Svínhaga, Ás 8. Innan byggingarreits verður heimilt að byggja tvö tveggja hæða íbúðarhús, hvort allt að 200 m², og tvö tveggja hæða frístunda- eða gestahús, hvort allt að 150 m², auk annarra bygginga, m.a. til landbúnaðarnota. Hámarksbyggingarmagn er 2.100 m².
 
-Samkvæmt tillögunni má reisa allt að 4.170 m² eldishús og klakhús í tveimur áföngum innan byggingarreits. Þetta er landeldi á þegar röskuðu svæði. Í kynningunni kemur ekki fram hvort umfang vatnstöku eða frárennslis breytist.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Bæjarstjórn Ölfuss samþykkti 10.12.2026 að auglýsa tillöguna. Umsagnarfrestur í <a href="https://www.skipulagsgatt.is/issues/2026/1449/" target="_blank" rel="noopener noreferrer">Skipulagsgátt (mál 1449/2026)</a> er til 28. janúar 2027.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Fiskeldi og sjávarútvegur</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Núpar 5 (L171789), Sveitarfélaginu Ölfusi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+Núverandi 26 m² gestahús á að fjarlægja. Aðkoma að svæðinu er af Svínhagavegi (2753). Þetta er uppbygging í dreifbýli utan þéttbýlis og ekkert í auglýsingunni bendir til þess að svæðið sé friðlýst eða sérstaklega viðkvæmt.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Deiliskipulagið öðlaðist gildi við birtingu auglýsingar nr. 1424/2026 í B-deild Stjórnartíðinda 16. desember 2026 (<a href="https://www.island.is/stjornartidindi/nr/428e7250-1525-42a1-8bbb-8986d4627957" target="_blank" rel="noopener noreferrer">auglýsing í Stjórnartíðindum</a>).</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Svínhagi, Ás 8, Rangárþingi ytra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
 </div>
-<div class="issue-item" id="skipgatt_5803" data-region="sudurland" data-source="skipulagsgatt" data-date="2026-12-16" data-category="skipulagsmál" data-severity="monitor">
+<div class="issue-item" id="stjornartidindi_b_a387e90d-1476-420c-a96d-4b7b726499f5" data-region="sudurland" data-source="stjornartidindi_b" data-date="2026-12-16" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">16.12.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1448/">Nýtt deiliskipulag við íbúðarhús á Gerðakoti í Ölfusi</a></h3>
-<p class="source-title">[1448/2026] Gerðakot (L171703) - Deiliskipulagsreitur við íbúðarhús - DSK</p>
-<p class="dek">Leyfð verða allt að 1.200 m² af byggingum á 6.400 m² reit við núverandi bæjarhús</p>
-<p class="deadline" data-deadline="2027-01-28"><strong>Frestur:</strong> <span class="deadline-date">28.01.2027</span></p>
-<p class="summary">Sveitarfélagið Ölfus kynnir tillögu að nýju deiliskipulagi fyrir um 6.400 m² reit umhverfis íbúðarhús á jörðinni Gerðakoti (L171703). Samkvæmt tillögunni má byggja við íbúðarhúsið, reisa bílskúr, stækka hlöðuna sem fyrir er og byggja geymslu eða skemmu, gróðurskála og hús fyrir húsdýr. Heildarflatarmál bygginga má vera allt að 1.200 m².
+<h3><a href="https://www.island.is/stjornartidindi/nr/a387e90d-1476-420c-a96d-4b7b726499f5">Breytt deiliskipulag við hellana við Hellu tekur gildi: nýjar lóðir fyrir þjónustu og geymslur</a></h3>
+<p class="source-title">B deild 1423/2026</p>
+<p class="dek">Tvær nýjar lóðir eru afmarkaðar við hellana og tengingar við Suðurlandsveg endurskoðaðar.</p>
+<p class="deadline" data-deadline="2027-01-16"><strong>Frestur:</strong> <span class="deadline-date">16.01.2027</span></p>
+<p class="summary">Sveitarstjórn Rangárþings ytra samþykkti 28. október 2026 breytingu á deiliskipulagi fyrir hellana við Hellu og tók breytingin gildi með auglýsingu í B-deild Stjórnartíðinda 16. desember 2026. Með breytingunni eru afmarkaðar tvær nýjar lóðir, önnur fyrir verslun og þjónustu og hin fyrir geymslusvæði sem tengist atvinnustarfsemi á svæðinu. Auk þess eru tengingar við Suðurlandsveg endurskoðaðar.
 
-Uppbyggingin verður á bæjarstæði sem þegar er byggt, í dreifbýli. Í efninu kemur ekki fram að reiturinn snerti verndarsvæði, votlendi eða vatn og áhrif á náttúru virðast takmörkuð.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Bæjarstjórn Ölfuss samþykkti 10. desember 2026 að auglýsa tillöguna. Frestur til að skila umsögn í <a href="https://www.skipulagsgatt.is/issues/2026/1448/" target="_blank" rel="noopener noreferrer">Skipulagsgátt (mál 1448/2026)</a> er til 28. janúar 2027.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Gerðakot (L171703), Sveitarfélagið Ölfus</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+Svæðið er við jaðar þéttbýlisins á Hellu og hellarnir eru ferðamannastaður. Breytingin felur í sér meiri uppbyggingu á svæðinu en búast má við að áhrif hennar á náttúru verði takmörkuð.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingin tók gildi við birtingu <a href="https://www.island.is/stjornartidindi/nr/a387e90d-1476-420c-a96d-4b7b726499f5" target="_blank" rel="noopener noreferrer">auglýsingar nr. 1423/2026 í B-deild Stjórnartíðinda</a> 16. desember 2026. Samkvæmt skipulagslögum má kæra samþykkt deiliskipulags til Úrskurðarnefndar umhverfis- og auðlindamála innan mánaðar frá birtingu auglýsingar, eða til 16. janúar 2027. Sá frestur kemur ekki fram í auglýsingunni sjálfri.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hella, Rangárþing ytra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
 </div>
 
 ---

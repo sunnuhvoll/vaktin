@@ -5,11 +5,11 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 16.12.2026 kl. 21:21</em></p>
+<p><em>Síðast uppfært: 17.12.2026 kl. 06:18</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
-<p>Fjöldi virkra mála: <strong><span id="total-count">412</span></strong> (590 skjöl)</p>
+<p>Fjöldi virkra mála: <strong><span id="total-count">417</span></strong> (595 skjöl)</p>
 
 <p><a href="archive/">Sjá eldri mánuði í skjalasafni</a></p>
 
@@ -1187,7 +1187,7 @@ Sólbrekka ehf. óskar eftir þróunarsamningi til 24 mánaða um landsvæði vi
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">326</span></h2>
+<h2>Til eftirlits <span class="group-count">331</span></h2>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
@@ -1213,6 +1213,61 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 Sjálfbærnireikningsskil ná yfir umhverfismál, félagsleg málefni og stjórnarhætti. Félög munu þurfa að gera grein fyrir áhrifum sínum á umhverfið og fyrir áhættu sem stafar af loftslagsbreytingum, auðlindaeyðingu og hnignun umhverfisins. Upplýsingarnar eiga meðal annars að gera kleift að meta samdrátt í losun, orkuskipti og græna fjárfestingu. Með Omnibus I-tilskipuninni hefur ESB þó dregið úr og frestað hluta krafnanna.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Samráðsgátt er til 8. janúar 2027 (mál nr. 271/2026). Áformin og umsagnarform eru á <a href="https://island.is/samradsgatt/mal/4418" target="_blank" rel="noopener noreferrer">síðu málsins í Samráðsgátt</a>. Frumvarp verður samið í kjölfar samráðsins.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Loftslagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/samradsgatt">Samráðsgátt ríkisins</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_c4492251-4844-49cd-afef-b39cd0cb45b8" data-region="sudurland" data-source="stjornartidindi_b" data-date="2026-12-16" data-category="mengun;vatnsvernd" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">16.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/c4492251-4844-49cd-afef-b39cd0cb45b8">Ný samþykkt um fráveitur í Flóahreppi birt í Stjórnartíðindum</a></h3>
+<p class="source-title">B deild 1429/2026</p>
+<p class="dek">Samþykktin setur reglur um rotþrær, siturlagnir, tæmingu seyru og mengunarvarnir í fráveitum sveitarfélagsins.</p>
+<p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur birt <a href="https://www.island.is/stjornartidindi/nr/c4492251-4844-49cd-afef-b39cd0cb45b8" target="_blank" rel="noopener noreferrer">samþykkt nr. 1429/2026 um fráveitur í Flóahreppi</a>. Hún nær til allra fasteigna í sveitarfélaginu, þar á meðal sumarhúsa. Í henni segir að frárennsli skuli valda sem minnstum óæskilegum áhrifum á umhverfið. Sveitarfélagið rekur fráveitu í íbúðarbyggðinni að Þingborg. Annars staðar skal leiða frárennsli um stök hreinsivirki, svo sem rotþrær með siturlögn.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Samþykktin var undirrituð 2. desember 2026 og birt í B-deild Stjórnartíðinda 16. desember 2026. Hún byggir meðal annars á lögum nr. 9/2009, lögum nr. 7/1998 og reglugerð nr. 1450/2025 um fráveitur og skólphreinsun. Auk þess er vísað í reglugerðir um varnir gegn mengun vatns og grunnvatns.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Flóahreppur</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_428e7250-1525-42a1-8bbb-8986d4627957" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-12-16" data-category="skipulagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">16.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/428e7250-1525-42a1-8bbb-8986d4627957">Deiliskipulag fyrir Svínhaga, Ás 8 í Rangárþingi ytra tekur gildi</a></h3>
+<p class="source-title">B deild 1424/2026</p>
+<p class="dek">Heimilt verður að reisa íbúðarhús, frístunda- og gestahús og landbúnaðarbyggingar, alls allt að 2.100 m².</p>
+<p class="summary">Sveitarstjórn Rangárþings ytra samþykkti 25. nóvember 2026 deiliskipulag fyrir lóðina Svínhaga, Ás 8. Innan byggingarreits verður heimilt að byggja tvö tveggja hæða íbúðarhús, hvort allt að 200 m², og tvö tveggja hæða frístunda- eða gestahús, hvort allt að 150 m², auk annarra bygginga, m.a. til landbúnaðarnota. Hámarksbyggingarmagn er 2.100 m².
+
+Núverandi 26 m² gestahús á að fjarlægja. Aðkoma að svæðinu er af Svínhagavegi (2753). Þetta er uppbygging í dreifbýli utan þéttbýlis og ekkert í auglýsingunni bendir til þess að svæðið sé friðlýst eða sérstaklega viðkvæmt.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Deiliskipulagið öðlaðist gildi við birtingu auglýsingar nr. 1424/2026 í B-deild Stjórnartíðinda 16. desember 2026 (<a href="https://www.island.is/stjornartidindi/nr/428e7250-1525-42a1-8bbb-8986d4627957" target="_blank" rel="noopener noreferrer">auglýsing í Stjórnartíðindum</a>).</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Svínhagi, Ás 8, Rangárþingi ytra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_a387e90d-1476-420c-a96d-4b7b726499f5" data-region="sudurland" data-source="stjornartidindi_b" data-date="2026-12-16" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">16.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/a387e90d-1476-420c-a96d-4b7b726499f5">Breytt deiliskipulag við hellana við Hellu tekur gildi: nýjar lóðir fyrir þjónustu og geymslur</a></h3>
+<p class="source-title">B deild 1423/2026</p>
+<p class="dek">Tvær nýjar lóðir eru afmarkaðar við hellana og tengingar við Suðurlandsveg endurskoðaðar.</p>
+<p class="deadline" data-deadline="2027-01-16"><strong>Frestur:</strong> <span class="deadline-date">16.01.2027</span></p>
+<p class="summary">Sveitarstjórn Rangárþings ytra samþykkti 28. október 2026 breytingu á deiliskipulagi fyrir hellana við Hellu og tók breytingin gildi með auglýsingu í B-deild Stjórnartíðinda 16. desember 2026. Með breytingunni eru afmarkaðar tvær nýjar lóðir, önnur fyrir verslun og þjónustu og hin fyrir geymslusvæði sem tengist atvinnustarfsemi á svæðinu. Auk þess eru tengingar við Suðurlandsveg endurskoðaðar.
+
+Svæðið er við jaðar þéttbýlisins á Hellu og hellarnir eru ferðamannastaður. Breytingin felur í sér meiri uppbyggingu á svæðinu en búast má við að áhrif hennar á náttúru verði takmörkuð.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingin tók gildi við birtingu <a href="https://www.island.is/stjornartidindi/nr/a387e90d-1476-420c-a96d-4b7b726499f5" target="_blank" rel="noopener noreferrer">auglýsingar nr. 1423/2026 í B-deild Stjórnartíðinda</a> 16. desember 2026. Samkvæmt skipulagslögum má kæra samþykkt deiliskipulags til Úrskurðarnefndar umhverfis- og auðlindamála innan mánaðar frá birtingu auglýsingar, eða til 16. janúar 2027. Sá frestur kemur ekki fram í auglýsingunni sjálfri.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hella, Rangárþing ytra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_c1eb98bb-0fac-4408-a7f7-42a57c18b720" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-12-16" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">16.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/c1eb98bb-0fac-4408-a7f7-42a57c18b720">Deiliskipulag fyrir íbúðar- og gistihús á Steig í Mýrdal tekur gildi</a></h3>
+<p class="source-title">B deild 1422/2026</p>
+<p class="dek">Skipulagið heimilar íbúðarhús og gistihús til útleigu á verslunar- og þjónustusvæðinu VÞ26 og tók gildi við birtingu.</p>
+<p class="deadline" data-deadline="2027-01-16"><strong>Frestur:</strong> <span class="deadline-date">16.01.2027</span></p>
+<p class="summary">Sveitarstjórn Mýrdalshrepps samþykkti 22. október 2026 deiliskipulag fyrir verslunar- og þjónustusvæðið Steig (VÞ26). Það nær yfir lóðina Steig, lóð (L216118) og hluta jarðarinnar Steigar (L163109). Skipulagið heimilar uppbyggingu íbúðarhúsa og gistihúsa til útleigu og niðurrif eldri matshluta.
+
+Svæðið er utan þéttbýlis í Mýrdal og uppbyggingin tengist ferðaþjónustu. Deiliskipulagið hlaut meðferð skv. 41. gr. skipulagslaga nr. 123/2010 og tók gildi við birtingu auglýsingarinnar í B-deild Stjórnartíðinda 16. desember 2026.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Deiliskipulagið hefur tekið gildi. Samkvæmt lögum nr. 130/2011 er kærufrestur til Úrskurðarnefndar umhverfis- og auðlindamála einn mánuður frá birtingu auglýsingar. Auglýsingin er birt í <a href="https://www.island.is/stjornartidindi/nr/c1eb98bb-0fac-4408-a7f7-42a57c18b720" target="_blank" rel="noopener noreferrer">B-deild Stjórnartíðinda nr. 1422/2026</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Steig, Mýrdalshreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_faa2174d-fca7-419b-892a-c69dfea39b3e" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-12-16" data-category="skipulagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">16.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/faa2174d-fca7-419b-892a-c69dfea39b3e">Íbúðarbyggð ÍB38 í landi Steinkusels skilgreind í aðalskipulagi Rangárþings ytra</a></h3>
+<p class="source-title">B deild 1421/2026</p>
+<p class="dek">HMS hefur staðfest tæplega 5 ha íbúðarbyggð með allt að átta lóðum. Frístundabyggð F29 í landi Efra-Sels minnkar á móti.</p>
+<p class="summary">Húsnæðis-, mannvirkja- og skipulagsstofnun staðfesti 2. desember 2026 breytingu á aðalskipulagi Rangárþings ytra 2016–2028. Sveitarstjórn samþykkti breytinguna 27. maí 2026. Með henni er skilgreind tæplega 5 ha íbúðarbyggð, ÍB38, sem nær til Steinkusels og fleiri lóða, og þar verða heimilaðar allt að átta lóðir.
+
+Frístundabyggð F29 í landi Efra-Sels minnkar til samræmis og þar verður gert ráð fyrir 24 lóðum í stað 29. Breytingin varðar landnotkun utan þéttbýlis á svæði sem þegar er skipulagt fyrir byggð. Í auglýsingunni kemur ekki fram að hún snerti friðlýst eða sérstaklega viðkvæm svæði.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingin hefur verið staðfest og tók gildi með birtingu í B-deild Stjórnartíðinda 16. desember 2026 (nr. 1421/2026). Málsmeðferð var samkvæmt 1. mgr. 36. gr. skipulagslaga nr. 123/2010. Auglýsinguna má nálgast á <a href="https://www.island.is/stjornartidindi/nr/faa2174d-fca7-419b-892a-c69dfea39b3e" target="_blank" rel="noopener noreferrer">vef Stjórnartíðinda</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Steinkusel og Efra-Sel, Rangárþingi ytra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
 </div>
 <div class="issue-item" id="umhverfisraduneytid_2026-12-16-ny-log-styrkja-samkeppnisstodu-islensks-atvinnulifs-og-stydja-vid-lof" data-region="landsvitt" data-source="umhverfisraduneytid" data-date="2026-12-16" data-category="loftslagsmál" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">16.12.2026</span></p>
