@@ -3,12 +3,12 @@
   "source_name": "Vaktin",
   "source_url": "https://vaktin.logverndarsjodur.org/sunn/",
   "feed_url": "https://vaktin.logverndarsjodur.org/sunn/mal.json",
-  "updated_at": "2026-12-17T06:18",
-  "updated_text": "17.12.2026 kl. 06:18",
-  "fetched_at": "2026-12-17T06:18:22+00:00",
+  "updated_at": "2026-12-17T18:04",
+  "updated_text": "17.12.2026 kl. 18:04",
+  "fetched_at": "2026-12-17T18:04:37+00:00",
   "active_since": "2026-11-01",
-  "case_count": 78,
-  "document_count": 110,
+  "case_count": 82,
+  "document_count": 115,
   "issues": [
     {
       "id": "skagafjordur_5884",
@@ -448,6 +448,80 @@
       "related": []
     },
     {
+      "id": "orkustofnun_norðurland--kortlagning-smavirkjanakosta",
+      "title": "Kortlagning 532 smávirkjanakosta á Norðurlandi fyrir Orkustofnun",
+      "url": "https://uos.is/frettir/norðurland--kortlagning-smavirkjanakosta",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#orkustofnun_nor%C3%B0urland--kortlagning-smavirkjanakosta",
+      "date": "2026-12-17",
+      "severity": "important",
+      "severity_label": "Mikilvægt",
+      "source_name": "Umhverfis- og orkustofnun (UOS)",
+      "latest_date": "2026-12-17",
+      "dek": "Frumathugun Vatnaskila sýnir kosti á bilinu 100 kW til 10 MW, samtals 829 MW, og miðlunarlón við inntök.",
+      "summary": "Verkfræðistofan Vatnaskil hefur fyrir Orkustofnun kortlagt 532 mögulega smávirkjanakosti í vatnsföllum sveitarfélaga á Norðurlandi, á stærðarbilinu 100 kWe til 10 MWe. Samanlagt afl þeirra er 829 MWe. Kostirnir eru fundnir með reiknilíkönum út frá hæðarlíkani, úrkomu og uppgufun. Fyrir hvern kost er reiknað lónrými og stífluhæð svo miðla megi meðalrennsli innan sólarhrings. Kennistærðir og vatnasvið eru sett fram fyrir hvert sveitarfélag. Samkvæmt Orkustofnun er um algjöra frumathugun að ræða. Raunhæfur fjöldi kosta er minni en þetta, þar sem sumir þeirra rekast á í sama vatnsfalli og aðrir geta reynst ógerlegir. Kortlagningin nær yfir vatnsföll víða á Norðurlandi og kann því að varða vatnasvið Héraðsvatna og Skjálfandafljóts. Stíflur og miðlunarlón geta breytt rennsli og farvegum og haft áhrif á lífríki vatnsfalla. Kortlagningin getur orðið grundvöllur að virkjanaáformum á svæðinu.",
+      "action": "Skýrslan Norðurland. Kortlagning smávirkjanakosta er aðgengileg í gegnum frétt Orkustofnunar. Þar er tafla yfir kennistærðir kostanna og kort af vatnasviðum fyrir hvert sveitarfélag. Enginn umsagnarfrestur kemur fram.",
+      "categories": [
+        "orkuframkvæmdir",
+        "vatnsvernd",
+        "jökulár",
+        "líffræðilegur fjölbreytileiki"
+      ],
+      "category_labels": [
+        "Orkuframkvæmdir",
+        "Vatnsvernd",
+        "Jökulár",
+        "Líffræðilegur fjölbreytileiki"
+      ],
+      "place": "Norðurland",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "orkustofnun"
+      ],
+      "source_url": "https://uos.is",
+      "source_title": "Norðurland – kortlagning smávirkjanakosta",
+      "deadline": null,
+      "deadline_text": "",
+      "related": []
+    },
+    {
+      "id": "husavik_2195",
+      "title": "Lóðarleigusamningur við Bakkavík landeldi ehf. vegna landeldis á Bakka við Húsavík",
+      "url": "https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/byggdarrad-nordurthings/2195",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#husavik_2195",
+      "date": "2026-12-17",
+      "severity": "important",
+      "severity_label": "Mikilvægt",
+      "source_name": "Norðurþing (Húsavík)",
+      "latest_date": "2026-12-17",
+      "dek": "Byggðarráð Norðurþings samþykkti drög að lóðarleigusamningi fyrir landeldi á Bakka og vísaði þeim til sveitarstjórnar.",
+      "summary": "Á 535. fundi byggðarráðs Norðurþings 17. desember 2026 voru samþykkt drög að lóðarleigusamningi við Bakkavík landeldi ehf. vegna lóðar á Bakka. Samningurinn er skref í átt að nýrri landeldisstöð á iðnaðarsvæðinu á Bakka norðan Húsavíkur. Í fundargerðinni kemur ekki fram hve stór stöðin verður, hvaðan vatn verður tekið eða hvert frárennsli fer. Á fundinum fól byggðarráð einnig sveitarstjóra að skrifa umsögn um drög að frumvarpi um afnám undanþágu orkumannvirkja frá fasteignamati, sem er í Samráðsgátt. Auk þess óskaði ráðið eftir sömu sérreglum um úthlutun byggðakvóta fyrir Kópasker og Raufarhöfn og undanfarin ár. Fundargerð svæðisráðs norðursvæðis Vatnajökulsþjóðgarðs var lögð fram til kynningar. Aðrir dagskrárliðir snerta ekki náttúru.",
+      "action": "Lóðarleigusamningnum hefur verið vísað til staðfestingar í sveitarstjórn Norðurþings. Fundargerðin er á vef Norðurþings (málsnúmer 202612050). Frumvarpsdrögin um afnám undanþágu orkumannvirkja frá fasteignamati eru til umsagnar í Samráðsgátt.",
+      "categories": [
+        "fiskeldi og sjávarútvegur",
+        "skipulagsmál",
+        "orkuframkvæmdir"
+      ],
+      "category_labels": [
+        "Fiskeldi og sjávarútvegur",
+        "Skipulagsmál",
+        "Orkuframkvæmdir"
+      ],
+      "place": "Bakki við Húsavík, Norðurþing",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "husavik"
+      ],
+      "source_url": "https://www.nordurthing.is",
+      "source_title": "Byggðarráð Norðurþings535. fundur - 17.12.2026",
+      "deadline": null,
+      "deadline_text": "",
+      "related": []
+    },
+    {
       "id": "skagafjordur_5883",
       "title": "Skagafjörður gefur umsögn um frumvarp um breytingu á lögum um vernd villtra fugla og spendýra",
       "url": "https://www.skagafjordur.is/is/fundargerdir/landbunadar-og-innvidanefnd/5883",
@@ -484,6 +558,95 @@
       "deadline": null,
       "deadline_text": "",
       "related": []
+    },
+    {
+      "id": "vegagerdin_umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu",
+      "title": "Umhverfismatsskýrsla Fljótaganga milli Fljóta og Siglufjarðar í kynningu",
+      "url": "https://vegagerdin.is/vegagerdin/starfsemi/frettir/umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#vegagerdin_umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu",
+      "date": "2026-12-04",
+      "severity": "important",
+      "severity_label": "Mikilvægt",
+      "source_name": "Vegagerðin",
+      "latest_date": "2026-12-16",
+      "dek": "Jarðgöng á Siglufjarðarvegi milli Nautadals og Hólsdals. Umsagnarfrestur er til 15. janúar 2027.",
+      "summary": "Vegagerðin hefur birt umhverfismatsskýrslu í Skipulagsgáttinni vegna jarðganga á Siglufjarðarvegi (76). Göngin eiga að liggja milli Nautadals í Fljótum og Hólsdals í Siglufirði. Þau koma í stað núverandi vegar um Almenninga. Framkvæmdin felur í sér jarðgangagerð, nýja vegskála og vegtengingar í báðum dölum. Henni fylgir einnig losun og meðferð mikils magns jarðgangaefnis. Það getur haft áhrif á landslag, gróður, vatnafar og lífríki á framkvæmdasvæðunum.",
+      "action": "Umhverfismatsskýrslan er aðgengileg í Skipulagsgáttinni. Þar er hægt að senda inn umsagnir til og með 15. janúar 2027. Nánari upplýsingar eru í frétt Vegagerðarinnar.",
+      "categories": [
+        "umhverfismat",
+        "vegagerð",
+        "skipulagsmál"
+      ],
+      "category_labels": [
+        "Umhverfismat",
+        "Vegagerð",
+        "Skipulagsmál"
+      ],
+      "place": "Nautadalur í Fljótum og Hólsdalur í Siglufirði (Skagafjörður og Fjallabyggð)",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "vegagerdin",
+        "fjallabyggd",
+        "skagafjordur"
+      ],
+      "source_url": "https://vegagerdin.is",
+      "source_title": "Umhverfismatsskýrsla vegna Siglufjarðarvegar og Fljótaganga í kynningu",
+      "deadline": "2027-01-15",
+      "deadline_text": "15.01.2027",
+      "related": [
+        {
+          "id": "fjallabyggd_2043",
+          "title": "Breytt veglína Fljótaganga í Hólsdal afgreidd sem óveruleg deiliskipulagsbreyting",
+          "url": "https://www.fjallabyggd.is/is/stjornsysla/stjornskipulag/fundargerdir/skipulags-og-umhverfisnefnd-fjallabyggdar/2043",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#fjallabyggd_2043",
+          "date": "2026-12-16",
+          "severity": "monitor",
+          "severity_label": "Til eftirlits",
+          "source_name": "Fjallabyggð"
+        },
+        {
+          "id": "vegagerdin_vel-sottur-ibuafundur-um-fljotagong",
+          "title": "Fljótagöng kynnt á íbúafundi á Siglufirði – framkvæmdir hefjist síðsumars 2027",
+          "url": "https://vegagerdin.is/vegagerdin/starfsemi/frettir/vel-sottur-ibuafundur-um-fljotagong",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#vegagerdin_vel-sottur-ibuafundur-um-fljotagong",
+          "date": "2026-12-10",
+          "severity": "monitor",
+          "severity_label": "Til eftirlits",
+          "source_name": "Vegagerðin"
+        },
+        {
+          "id": "vegagerdin_siglufjordur-road-and-fljot-tunnel-eia-report-open-for-consultation",
+          "title": "Umhverfismatsskýrsla Fljótaganga milli Nautadals og Hólsdals í kynningu",
+          "url": "https://vegagerdin.is/vegagerdin/starfsemi/frettir/siglufjordur-road-and-fljot-tunnel-eia-report-open-for-consultation",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#vegagerdin_siglufjordur-road-and-fljot-tunnel-eia-report-open-for-consultation",
+          "date": "2026-12-04",
+          "severity": "important",
+          "severity_label": "Mikilvægt",
+          "source_name": "Vegagerðin"
+        },
+        {
+          "id": "vegagerdin_ibuafundur-um-fyrirhugud-fljotagong",
+          "title": "Vegagerðin kynnir fyrirhuguð Fljótagöng á íbúafundi á Siglufirði",
+          "url": "https://vegagerdin.is/vegagerdin/starfsemi/frettir/ibuafundur-um-fyrirhugud-fljotagong",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#vegagerdin_ibuafundur-um-fyrirhugud-fljotagong",
+          "date": "2026-11-27",
+          "severity": "monitor",
+          "severity_label": "Til eftirlits",
+          "source_name": "Vegagerðin"
+        },
+        {
+          "id": "skagafjordur_5872",
+          "title": "Aðalskipulagsbreyting vegna náma fyrir Fljótagöng og Siglufjarðarveg í Fljótum",
+          "url": "https://www.skagafjordur.is/is/fundargerdir/skipulagsnefnd/5872",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skagafjordur_5872",
+          "date": "2026-11-26",
+          "severity": "important",
+          "severity_label": "Mikilvægt",
+          "source_name": "Skagafjörður"
+        }
+      ]
     },
     {
       "id": "husavik_2194",
@@ -606,84 +769,6 @@
           "url": "https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5880",
           "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skagafjordur_5880",
           "date": "2026-12-07",
-          "severity": "important",
-          "severity_label": "Mikilvægt",
-          "source_name": "Skagafjörður"
-        }
-      ]
-    },
-    {
-      "id": "vegagerdin_umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu",
-      "title": "Umhverfismatsskýrsla Fljótaganga milli Fljóta og Siglufjarðar í kynningu",
-      "url": "https://vegagerdin.is/vegagerdin/starfsemi/frettir/umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu",
-      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#vegagerdin_umhverfismatsskyrsla-vegna-siglufjardarvegar-og-fljotaganga-i-kynningu",
-      "date": "2026-12-04",
-      "severity": "important",
-      "severity_label": "Mikilvægt",
-      "source_name": "Vegagerðin",
-      "latest_date": "2026-12-10",
-      "dek": "Jarðgöng á Siglufjarðarvegi milli Nautadals og Hólsdals. Umsagnarfrestur er til 15. janúar 2027.",
-      "summary": "Vegagerðin hefur birt umhverfismatsskýrslu í Skipulagsgáttinni vegna jarðganga á Siglufjarðarvegi (76). Göngin eiga að liggja milli Nautadals í Fljótum og Hólsdals í Siglufirði. Þau koma í stað núverandi vegar um Almenninga. Framkvæmdin felur í sér jarðgangagerð, nýja vegskála og vegtengingar í báðum dölum. Henni fylgir einnig losun og meðferð mikils magns jarðgangaefnis. Það getur haft áhrif á landslag, gróður, vatnafar og lífríki á framkvæmdasvæðunum.",
-      "action": "Umhverfismatsskýrslan er aðgengileg í Skipulagsgáttinni. Þar er hægt að senda inn umsagnir til og með 15. janúar 2027. Nánari upplýsingar eru í frétt Vegagerðarinnar.",
-      "categories": [
-        "umhverfismat",
-        "vegagerð",
-        "skipulagsmál"
-      ],
-      "category_labels": [
-        "Umhverfismat",
-        "Vegagerð",
-        "Skipulagsmál"
-      ],
-      "place": "Nautadalur í Fljótum og Hólsdalur í Siglufirði (Skagafjörður og Fjallabyggð)",
-      "region": [
-        "nordurland"
-      ],
-      "source_ids": [
-        "vegagerdin",
-        "skagafjordur"
-      ],
-      "source_url": "https://vegagerdin.is",
-      "source_title": "Umhverfismatsskýrsla vegna Siglufjarðarvegar og Fljótaganga í kynningu",
-      "deadline": "2027-01-15",
-      "deadline_text": "15.01.2027",
-      "related": [
-        {
-          "id": "vegagerdin_vel-sottur-ibuafundur-um-fljotagong",
-          "title": "Fljótagöng kynnt á íbúafundi á Siglufirði – framkvæmdir hefjist síðsumars 2027",
-          "url": "https://vegagerdin.is/vegagerdin/starfsemi/frettir/vel-sottur-ibuafundur-um-fljotagong",
-          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#vegagerdin_vel-sottur-ibuafundur-um-fljotagong",
-          "date": "2026-12-10",
-          "severity": "monitor",
-          "severity_label": "Til eftirlits",
-          "source_name": "Vegagerðin"
-        },
-        {
-          "id": "vegagerdin_siglufjordur-road-and-fljot-tunnel-eia-report-open-for-consultation",
-          "title": "Umhverfismatsskýrsla Fljótaganga milli Nautadals og Hólsdals í kynningu",
-          "url": "https://vegagerdin.is/vegagerdin/starfsemi/frettir/siglufjordur-road-and-fljot-tunnel-eia-report-open-for-consultation",
-          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#vegagerdin_siglufjordur-road-and-fljot-tunnel-eia-report-open-for-consultation",
-          "date": "2026-12-04",
-          "severity": "important",
-          "severity_label": "Mikilvægt",
-          "source_name": "Vegagerðin"
-        },
-        {
-          "id": "vegagerdin_ibuafundur-um-fyrirhugud-fljotagong",
-          "title": "Vegagerðin kynnir fyrirhuguð Fljótagöng á íbúafundi á Siglufirði",
-          "url": "https://vegagerdin.is/vegagerdin/starfsemi/frettir/ibuafundur-um-fyrirhugud-fljotagong",
-          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#vegagerdin_ibuafundur-um-fyrirhugud-fljotagong",
-          "date": "2026-11-27",
-          "severity": "monitor",
-          "severity_label": "Til eftirlits",
-          "source_name": "Vegagerðin"
-        },
-        {
-          "id": "skagafjordur_5872",
-          "title": "Aðalskipulagsbreyting vegna náma fyrir Fljótagöng og Siglufjarðarveg í Fljótum",
-          "url": "https://www.skagafjordur.is/is/fundargerdir/skipulagsnefnd/5872",
-          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skagafjordur_5872",
-          "date": "2026-11-26",
           "severity": "important",
           "severity_label": "Mikilvægt",
           "source_name": "Skagafjörður"
@@ -1245,6 +1330,74 @@
           "source_name": "Hörgársveit"
         }
       ]
+    },
+    {
+      "id": "skipgatt_5813",
+      "title": "Nýtt verslunar- og þjónustusvæði VÞ-3 við Skrúðvang á Laugarbakka",
+      "url": "https://www.skipulagsgatt.is/issues/2026/1458/",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skipgatt_5813",
+      "date": "2026-12-17",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Skipulagsgátt",
+      "latest_date": "2026-12-17",
+      "dek": "Um 3,5 ha svæði fyrir gróðrarstöð, veitingar og gistingu í smáhýsum. Afmörkun skógræktarsvæðis og opins svæðis verður endurskoðuð.",
+      "summary": "Húnaþing vestra kynnir skipulagslýsingu að breytingu á Aðalskipulagi Húnaþings vestra 2014–2026. Með breytingunni yrði til nýtt um 3,5 ha verslunar- og þjónustusvæði, VÞ-3 Skrúðvangur, á Laugarbakka. Þar er gert ráð fyrir að starfsemi gróðrarstöðvar haldi áfram og að byggð verði upp veitinga- og ferðaþjónusta, meðal annars gisting í smáhýsum. Samhliða verður afmörkun aðliggjandi landnotkunarsvæða endurskoðuð, þar á meðal skógræktarsvæðis og opins svæðis. Því getur breytingin dregið úr umfangi þeirra. Svæðið liggur við þorpið og er ekki innan þekktra verndarsvæða.",
+      "action": "Málið er á lýsingarstigi. Samkvæmt Skipulagsgátt er umsagnarfrestur til 13. janúar 2027 en í auglýsingartextanum stendur að skila megi athugasemdum til 22. janúar 2027. Athugasemdum skal skila skriflega í gegnum Skipulagsgátt, mál 1458/2026. Skipulagslýsingin er einnig aðgengileg á vef Húnaþings vestra. Næsta skref er gerð og auglýsing tillögu að aðalskipulagsbreytingu.",
+      "categories": [
+        "skipulagsmál",
+        "ferðaþjónusta",
+        "skógrækt"
+      ],
+      "category_labels": [
+        "Skipulagsmál",
+        "Ferðaþjónusta",
+        "Skógrækt"
+      ],
+      "place": "Skrúðvangur, Laugarbakki, Húnaþing vestra",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "skipulagsgatt"
+      ],
+      "source_url": "https://www.skipulagsgatt.is",
+      "source_title": "[1458/2026] Br. Aðalskipulags Húnaþings vestra -Skrúðvangur",
+      "deadline": "2027-01-13",
+      "deadline_text": "13.01.2027",
+      "related": []
+    },
+    {
+      "id": "langanesbyggd_58fundur-skipulags-og-umhverfisnefndar",
+      "title": "Vinna heldur áfram við aðalskipulag Langanesbyggðar 2026–2038",
+      "url": "https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/skipulags-og-umhverfisnefnd/58fundur-skipulags-og-umhverfisnefndar",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#langanesbyggd_58fundur-skipulags-og-umhverfisnefndar",
+      "date": "2026-12-16",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Langanesbyggð",
+      "latest_date": "2026-12-16",
+      "dek": "Rætt var um forsendur og mörk skipulagssvæða með ráðgjöfum Landslags. Tillaga hefur ekki enn verið kynnt.",
+      "summary": "Skipulags- og umhverfisnefnd Langanesbyggðar hélt vinnufund 16. desember 2026 um Aðalskipulag Langanesbyggðar 2026–2038 með ráðgjöfum frá Landslagi ehf. Þar var rætt um forsendur og mörk skipulagssvæða. Aðalskipulagið mótar landnotkun í öllu sveitarfélaginu, þar á meðal utan þéttbýlis á Langanesi og í Þistilfirði. Aðrir dagskrárliðir snerta lítt náttúru. Nefndin gerði ekki athugasemdir við frumvarp um afnám undanþágu orkumannvirkja frá fasteignamati, sem er í samráðsgátt. Hún fjallaði einnig um stöðuleyfi, gjaldskrár, merkjalýsingu og deiliskipulagsbreytingu innan þéttbýlis á Þórshöfn.",
+      "action": "Næsti vinnufundur nefndarinnar um aðalskipulagið verður 13. janúar 2027 kl. 15. Engin tillaga hefur verið auglýst og enginn frestur til athugasemda er hafinn. Umsagnarfrestur um frumvarp um afnám undanþágu orkumannvirkja frá fasteignamati í Samráðsgátt er til 8. janúar 2027. Fundargerðin er á vef Langanesbyggðar.",
+      "categories": [
+        "skipulagsmál"
+      ],
+      "category_labels": [
+        "Skipulagsmál"
+      ],
+      "place": "Langanesbyggð",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "langanesbyggd"
+      ],
+      "source_url": "https://www.langanesbyggd.is",
+      "source_title": "Skipulags- og umhverfisnefnd58.fundur skipulags- og umhverfisnefndar16. des. 2026",
+      "deadline": null,
+      "deadline_text": "",
+      "related": []
     },
     {
       "id": "eyjafjardarsveit_3126",

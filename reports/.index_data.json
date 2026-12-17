@@ -68748,5 +68748,417 @@
     "orgs": [
       "landvernd"
     ]
+  },
+  "skipgatt_5814": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Umhverfismat",
+      "Ferðaþjónusta",
+      "Vatnsvernd",
+      "Mengun",
+      "Vegagerð"
+    ],
+    "headline_is": "Matsskylda 80 herbergja hótels og starfsmannaíbúða á jörðinni Byrgi í Hornafirði",
+    "dek_is": "Hótel fyrir allt að 216 gesti og allt að 80 starfsmannaíbúðir, samtals um 9.000 m², með nýjum vegi, vatnsöflun og fráveitu",
+    "summary_is": "Sveitarfélagið Hornafjörður hefur tilkynnt framkvæmd til ákvörðunar um matsskyldu. Fyrirhugað er 80 herbergja hótel á jörðinni Byrgi, um 6.000 m² að flatarmáli og með gistirými fyrir allt að 216 manns. Auk þess eru áformaðar allt að 80 íbúðir fyrir starfsfólk, alls um 3.000 m², og 90 bílastæði.",
+    "action_needed": "Umsagnarfrestur í Skipulagsgátt er til 15. janúar 2027 (mál nr. 1459/2026). Tilkynningin og gögn málsins eru á <a href='https://www.skipulagsgatt.is/issues/2026/1459/'>síðu málsins í Skipulagsgátt</a>. Að umsagnarferli loknu verður ákveðið hvort framkvæmdin skuli sæta umhverfismati.",
+    "deadline": "2027-01-15",
+    "location": "Byrgi, Sveitarfélagið Hornafjörður",
+    "project_is": "Hótel á jörðinni Byrgi",
+    "case_refs": [
+      "skipulagsgatt:1459/2026"
+    ],
+    "item_id": "skipgatt_5814",
+    "source_id": "skipulagsgatt",
+    "title": "[1459/2026] Hótel á jörðinni Byrgi",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1459/",
+    "date": "2026-12-17T14:13:35.927Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "austurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5813": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Ferðaþjónusta",
+      "Skógrækt"
+    ],
+    "headline_is": "Nýtt verslunar- og þjónustusvæði VÞ-3 við Skrúðvang á Laugarbakka",
+    "dek_is": "Um 3,5 ha svæði fyrir gróðrarstöð, veitingar og gistingu í smáhýsum. Afmörkun skógræktarsvæðis og opins svæðis verður endurskoðuð.",
+    "summary_is": "Húnaþing vestra kynnir skipulagslýsingu að breytingu á Aðalskipulagi Húnaþings vestra 2014–2026. Með breytingunni yrði til nýtt um 3,5 ha verslunar- og þjónustusvæði, <strong>VÞ-3 Skrúðvangur</strong>, á Laugarbakka. Þar er gert ráð fyrir að starfsemi gróðrarstöðvar haldi áfram og að byggð verði upp veitinga- og ferðaþjónusta, meðal annars gisting í smáhýsum.\n\nSamhliða verður afmörkun aðliggjandi landnotkunarsvæða endurskoðuð, þar á meðal <em>skógræktarsvæðis og opins svæðis</em>. Því getur breytingin dregið úr umfangi þeirra. Svæðið liggur við þorpið og er ekki innan þekktra verndarsvæða.",
+    "action_needed": "Málið er á lýsingarstigi. Samkvæmt Skipulagsgátt er umsagnarfrestur til 13. janúar 2027 en í auglýsingartextanum stendur að skila megi athugasemdum til 22. janúar 2027. Athugasemdum skal skila skriflega í gegnum <a href='https://www.skipulagsgatt.is/issues/2026/1458/'>Skipulagsgátt, mál 1458/2026</a>. Skipulagslýsingin er einnig aðgengileg á <a href='https://www.hunathing.is'>vef Húnaþings vestra</a>. Næsta skref er gerð og auglýsing tillögu að aðalskipulagsbreytingu.",
+    "deadline": "2027-01-13",
+    "location": "Skrúðvangur, Laugarbakki, Húnaþing vestra",
+    "project_is": "Verslunar- og þjónustusvæði VÞ-3 Skrúðvangur á Laugarbakka",
+    "case_refs": [
+      "skipulagsgatt:1458/2026"
+    ],
+    "item_id": "skipgatt_5813",
+    "source_id": "skipulagsgatt",
+    "title": "[1458/2026] Br. Aðalskipulags Húnaþings vestra -Skrúðvangur",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1458/",
+    "date": "2026-12-17T11:54:07.408Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "skipgatt_5812": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Nýr vatnstökustaður við Hvítá fyrir baðlónið Laugarás Lagoon",
+    "dek_is": "Allt að 32 l/sek. af kælivatni verða tekin nærri bakka Hvítár samkvæmt tillögu á vinnslustigi",
+    "summary_is": "Bláskógabyggð kynnir tillögu á vinnslustigi að breytingu á deiliskipulagi Laugaráss (L167138). Samkvæmt henni bætist við nýr vatnstökustaður fyrir kælivatn baðlónsins Laugarás Lagoon. Hann verður skammt frá bakka Hvítár, suðvestan við lónið. Vatn er þegar tekið á svæðinu og notað í starfsemi baðlónsins.\n\nVatnstakan verður að hámarki 32 l/sek. Í tillögunni er gerð krafa um að vatnið sé heilnæmt og að vatnstökumannvirkin séu varin gegn mengun og flóðum. Vatnstakan er auk þess háð samþykki eftirlitsaðila og tilskildum leyfum. Framkvæmdin er við árbakka og getur því haft áhrif á vatnafar og lífríki við Hvítá.",
+    "action_needed": "Umsagnarfrestur í Skipulagsgátt er til 8. janúar 2027 (mál 1457/2026). Tillagan og kynningargögn eru í <a href='https://www.skipulagsgatt.is/issues/2026/1457/'>Skipulagsgátt</a>. Málið er á vinnslustigi og eftir það verður auglýst fullunnin tillaga.",
+    "deadline": "2027-01-08",
+    "location": "Laugarás, Bláskógabyggð, við Hvítá",
+    "project_is": "Vatnstaka fyrir Laugarás Lagoon",
+    "case_refs": [
+      "skipulagsgatt:1457/2026"
+    ],
+    "item_id": "skipgatt_5812",
+    "source_id": "skipulagsgatt",
+    "title": "[1457/2026] Laugarás L167138; Nýr vatnstökustaður; Deiliskipulagsbreyting - 2612017",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1457/",
+    "date": "2026-12-17T11:07:24.202Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "orkustofnun_norðurland--kortlagning-smavirkjanakosta": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Vatnsvernd",
+      "Jökulár",
+      "Líffræðilegur fjölbreytileiki"
+    ],
+    "headline_is": "Kortlagning 532 smávirkjanakosta á Norðurlandi fyrir Orkustofnun",
+    "dek_is": "Frumathugun Vatnaskila sýnir kosti á bilinu 100 kW til 10 MW, samtals 829 MW, og miðlunarlón við inntök.",
+    "summary_is": "Verkfræðistofan Vatnaskil hefur fyrir Orkustofnun kortlagt 532 mögulega smávirkjanakosti í vatnsföllum sveitarfélaga á Norðurlandi, á stærðarbilinu 100 kWe til 10 MWe. Samanlagt afl þeirra er 829 MWe. Kostirnir eru fundnir með reiknilíkönum út frá hæðarlíkani, úrkomu og uppgufun. Fyrir hvern kost er reiknað lónrými og stífluhæð svo miðla megi meðalrennsli innan sólarhrings. Kennistærðir og vatnasvið eru sett fram fyrir hvert sveitarfélag.\n\nSamkvæmt Orkustofnun er um algjöra frumathugun að ræða. Raunhæfur fjöldi kosta er minni en þetta, þar sem sumir þeirra rekast á í sama vatnsfalli og aðrir geta reynst ógerlegir. Kortlagningin nær yfir vatnsföll víða á Norðurlandi og kann því að varða vatnasvið Héraðsvatna og Skjálfandafljóts. Stíflur og miðlunarlón geta breytt rennsli og farvegum og haft áhrif á lífríki vatnsfalla. Kortlagningin getur orðið grundvöllur að virkjanaáformum á svæðinu.",
+    "action_needed": "Skýrslan <em>Norðurland. Kortlagning smávirkjanakosta</em> er aðgengileg í gegnum <a href='https://uos.is/frettir/norðurland--kortlagning-smavirkjanakosta'>frétt Orkustofnunar</a>. Þar er tafla yfir kennistærðir kostanna og kort af vatnasviðum fyrir hvert sveitarfélag. Enginn umsagnarfrestur kemur fram.",
+    "deadline": null,
+    "location": "Norðurland",
+    "project_is": "Kortlagning smávirkjanakosta á Norðurlandi",
+    "case_refs": [],
+    "item_id": "orkustofnun_norðurland--kortlagning-smavirkjanakosta",
+    "source_id": "orkustofnun",
+    "title": "Norðurland – kortlagning smávirkjanakosta",
+    "url": "https://uos.is/frettir/norðurland--kortlagning-smavirkjanakosta",
+    "date": "2026-12-17T14:14:03+0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "reykjavik_heilbrigdisnefnd-fundur-nr-180": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun",
+      "Umhverfismat",
+      "Skipulagsmál",
+      "Vatnsvernd",
+      "Orkuframkvæmdir"
+    ],
+    "headline_is": "Heilbrigðisnefnd Reykjavíkur: kærur vegna skotsvæðis á Álfsnesi og Nesjavallaæð II",
+    "dek_is": "Starfsleyfi skotsvæðis á Álfsnesi er kært til ÚUA. Heilbrigðiseftirlitið veitti umsagnir um Nesjavallaæð II, Langavatnsveg 3 og reglugerð um neysluvatn.",
+    "summary_is": "Á fundi heilbrigðisnefndar Reykjavíkur 17. desember 2026 var lögð fram greinargerð Heilbrigðiseftirlitsins vegna þriggja kæra til ÚUA (UUA26110006, UUA26110007 og UUA26110009). Kærð er útgáfa <strong>bráðabirgðastarfsleyfis til Skotfélags Reykjavíkur á skotsvæði á Álfsnesi</strong>, en starfsemin getur valdið hávaða og blýmengun við ströndina. Einnig var rætt um nýtt starfsleyfi Reykjavíkurflugvallar, sem tekur meðal annars á hávaða og mengun. Næsta endurskoðun þess á að liggja fyrir 1. september 2029.\n\nLagðar voru fram umsagnir Heilbrigðiseftirlitsins um tilkynningu til ákvörðunar um matsskyldu fyrir <strong>Nesjavallaæð II</strong>, hitaveitulögn frá Nesjavöllum (mál nr. 1325/2026 í Skipulagsgátt), og um <strong>Langavatnsveg 3</strong> (mál nr. 695/2026). Nefndin gerði einnig bókun um drög að <strong>reglugerð um neysluvatn</strong> (S-237/2026). Þar lýsir hún áhyggjum af því að eftirlit með neysluvatni færist til ríkisins um áramót án fullnægjandi undirbúnings og hvetur til þess að gildistöku verði frestað. Aðrir dagskrárliðir snerta ekki náttúru.",
+    "action_needed": "Kærur vegna bráðabirgðastarfsleyfis skotsvæðisins á Álfsnesi eru til meðferðar hjá ÚUA (UUA26110006, UUA26110007 og UUA26110009). Skipulagsstofnun tekur ákvörðun um matsskyldu Nesjavallaæðar II í máli nr. 1325/2026 í Skipulagsgátt. Fundargerðin er á <a href='https://reykjavik.is/fundargerdir/heilbrigdisnefnd-fundur-nr-180'>vef Reykjavíkurborgar</a>.",
+    "deadline": null,
+    "location": "Reykjavík (Álfsnes, Nesjavellir)",
+    "project_is": null,
+    "case_refs": [
+      "skipulagsgatt:1325/2026",
+      "skipulagsgatt:695/2026",
+      "samradsgatt:S-237/2026",
+      "uua:26110006",
+      "uua:26110007",
+      "uua:26110009"
+    ],
+    "item_id": "reykjavik_heilbrigdisnefnd-fundur-nr-180",
+    "source_id": "reykjavik",
+    "title": "Heilbrigðisnefnd - Fundur nr. 180",
+    "url": "https://reykjavik.is/fundargerdir/heilbrigdisnefnd-fundur-nr-180",
+    "date": "2026-12-17T09:30:00Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "hofudborgarsvaedid",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "reykjavik_borgarrad-fundur-nr-5851": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skógrækt"
+    ],
+    "headline_is": "Reykjavík samþykkir úthlutunarskilmála styrktarsjóðs til skógræktar á borgarlandi",
+    "dek_is": "Styrkir til félagasamtaka og fagaðila eiga að styðja við markmið um 50 þúsund trjáplöntur á kjörtímabilinu.",
+    "summary_is": "Á fundi borgarráðs 17. desember 2026 voru samþykktir úthlutunarskilmálar styrktarsjóðs Reykjavíkurborgar til skógræktar á landi borgarinnar (mál USK26100517). Í bókun meirihlutans kemur fram að markmiðið sé að gróðursetja 50 þúsund trjáplöntur í borginni á kjörtímabilinu og efla samstarf við félagasamtök og fagaðila um uppbyggingu borgarskóga. Þar segir einnig að tekið verði mið af staðháttum, líffræðilegri fjölbreytni og langtímaumhirðu. Í skilmálunum sem kynntir eru á fundinum kemur ekki fram hvar gróðursett verður.",
+    "action_needed": "Úthlutunarskilmálarnir fylgja bréfi umhverfis- og skipulagssviðs frá 16. desember 2026 sem birt er með <a href='https://reykjavik.is/fundargerdir/borgarrad-fundur-nr-5851'>fundargerð borgarráðs nr. 5851</a>. Umhverfis- og skipulagsráð samþykkti skilmálana 16. desember 2026.",
+    "deadline": null,
+    "location": "Reykjavík",
+    "project_is": null,
+    "case_refs": [],
+    "item_id": "reykjavik_borgarrad-fundur-nr-5851",
+    "source_id": "reykjavik",
+    "title": "Borgarráð - Fundur nr. 5851",
+    "url": "https://reykjavik.is/fundargerdir/borgarrad-fundur-nr-5851",
+    "date": "2026-12-17T09:00:00Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "hofudborgarsvaedid",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "rangarthing_eystra_749": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Ferðaþjónusta",
+      "Skipulagsmál"
+    ],
+    "headline_is": "Rangárþing eystra hyggst auglýsa hluta jarðarinnar Hamragarða til leigu",
+    "dek_is": "Byggðarráð breytti drögum að auglýsingu um leigu á hluta Hamragarða og vísaði ákvörðun um hana til sveitarstjórnar.",
+    "summary_is": "Á 317. fundi byggðarráðs Rangárþings eystra 17. desember 2026 voru lögð fram drög að auglýsingu um leigu á hluta jarðarinnar Hamragarða (mál nr. 2612035). Hamragarðar eru undir Eyjafjöllum, við Seljalandsfoss og Gljúfrabúa, á fjölsóttu ferðamannasvæði. Byggðarráð gerði breytingar á drögunum og vísaði endanlegri ákvörðun um auglýsinguna til sveitarstjórnar. Í fundargerðinni kemur ekki fram til hvaða nota landið verður leigt.\n\nÁ fundinum var einnig staðfest fundargerð markaðs- og menningarnefndar, sem telur nauðsynlegt að kortleggja gönguleiðir í sveitarfélaginu með tilliti til náttúruverndar, öryggis og markaðssjónarmiða og skrá þær í gagnagrunn Ferðamálastofu. Aðrir liðir fundarins varða ekki náttúru.",
+    "action_needed": "Sveitarstjórn Rangárþings eystra tekur endanlega ákvörðun um auglýsingu á hluta Hamragarða til leigu. Fundargerðina má nálgast á <a href='https://www.hvolsvollur.is/is/stjornsysla/stjornsysla/fundargerdir/byggdarrad/749'>vef sveitarfélagsins</a>.",
+    "deadline": null,
+    "location": "Hamragarðar, Rangárþingi eystra",
+    "project_is": "Hamragarðar",
+    "case_refs": [],
+    "item_id": "rangarthing_eystra_749",
+    "source_id": "rangarthing_eystra",
+    "title": "17.12.2026 - Byggðarráð",
+    "url": "https://www.hvolsvollur.is/is/stjornsysla/stjornsysla/fundargerdir/byggdarrad/749",
+    "date": "17.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "husavik_2195": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Fiskeldi og sjávarútvegur",
+      "Skipulagsmál",
+      "Orkuframkvæmdir"
+    ],
+    "headline_is": "Lóðarleigusamningur við Bakkavík landeldi ehf. vegna landeldis á Bakka við Húsavík",
+    "dek_is": "Byggðarráð Norðurþings samþykkti drög að lóðarleigusamningi fyrir landeldi á Bakka og vísaði þeim til sveitarstjórnar.",
+    "summary_is": "Á 535. fundi byggðarráðs Norðurþings 17. desember 2026 voru samþykkt drög að lóðarleigusamningi við <strong>Bakkavík landeldi ehf.</strong> vegna lóðar á Bakka. Samningurinn er skref í átt að nýrri landeldisstöð á iðnaðarsvæðinu á Bakka norðan Húsavíkur. Í fundargerðinni kemur ekki fram hve stór stöðin verður, hvaðan vatn verður tekið eða hvert frárennsli fer.\n\nÁ fundinum fól byggðarráð einnig sveitarstjóra að skrifa umsögn um drög að frumvarpi um afnám undanþágu orkumannvirkja frá fasteignamati, sem er í Samráðsgátt. Auk þess óskaði ráðið eftir sömu sérreglum um úthlutun byggðakvóta fyrir Kópasker og Raufarhöfn og undanfarin ár. Fundargerð svæðisráðs norðursvæðis Vatnajökulsþjóðgarðs var lögð fram til kynningar. Aðrir dagskrárliðir snerta ekki náttúru.",
+    "action_needed": "Lóðarleigusamningnum hefur verið vísað til staðfestingar í sveitarstjórn Norðurþings. Fundargerðin er á <a href='https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/byggdarrad-nordurthings/2195'>vef Norðurþings</a> (málsnúmer 202612050). Frumvarpsdrögin um afnám undanþágu orkumannvirkja frá fasteignamati eru til umsagnar í Samráðsgátt.",
+    "deadline": null,
+    "location": "Bakki við Húsavík, Norðurþing",
+    "project_is": "Landeldi Bakkavíkur á Bakka",
+    "case_refs": [],
+    "item_id": "husavik_2195",
+    "source_id": "husavik",
+    "title": "Byggðarráð Norðurþings535. fundur - 17.12.2026",
+    "url": "https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/byggdarrad-nordurthings/2195",
+    "date": "17.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "ísafjarðarbær_2355": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Ferðaþjónusta",
+      "Fiskeldi og sjávarútvegur"
+    ],
+    "headline_is": "Lóðasamningur vegna lauga og hótels við Hauganes í Skutulsfirði",
+    "dek_is": "Lagt er til að bæjarstjórn samþykki lóðasamning við Fjallaból ehf. um laugar, hótel og heilsuræktarstöð við Hauganes.",
+    "summary_is": "Bæjarráð Ísafjarðarbæjar lagði á fundi sínum 17. desember 2026 fram fundargerð 685. fundar skipulags- og mannvirkjanefndar. Þar leggur nefndin til við bæjarstjórn að samþykkja samning á milli Ísafjarðarbæjar og <strong>Fjallabóls ehf.</strong> um úthlutun lóðar við <strong>Hauganes</strong> í Skutulsfirði. Á lóðinni er fyrirhugað að byggja laugar, hótel og heilsuræktarstöð. Úthlutunin byggir á 6. gr. úthlutunarreglna sveitarfélagsins. Hauganes er strandsvæði utan meginbyggðar og framkvæmdin felur í sér mannvirkjagerð á opnu svæði.\n\nÁ sama fundi var kynnt <em>frumvarp til laga um breytingu á lögum um stjórn fiskveiða nr. 116/2006 (strandveiðar)</em>, mál nr. 260/2026 í samráðsgátt, og bæjarstjóra falið að senda umsögn. Þá leggur bæjarráð til að sérreglur um byggðakvóta fyrir fiskveiðiárið 2026/2027 verði óbreyttar, fyrir utan að ákvæði um frístundabáta falli brott.",
+    "action_needed": "Bæjarstjórn tekur lóðasamninginn um Hauganes til afgreiðslu. Fundargerð skipulags- og mannvirkjanefndar nr. 685 fylgir fundargerð bæjarráðs: <a href='https://www.isafjordur.is/is/stjornsysla/stjornsyslan/fundargerdir/baejarrad/2355'>Bæjarráð, 1392. fundur</a>. Í fundargerðinni segir að umsagnarfrestur um strandveiðifrumvarpið (mál nr. 260/2026) sé til 5. janúar. Þar er ártalið skráð 2026, sem er líklega villa fyrir 2027. Sveitarstjórnir hafa frest til 2. janúar 2027 til að senda innviðaráðuneytinu tillögur að sérreglum um byggðakvóta.",
+    "deadline": "2027-01-05",
+    "location": "Hauganes, Skutulsfjörður, Ísafjarðarbær",
+    "project_is": "Uppbygging lauga og hótels við Hauganes í Skutulsfirði",
+    "case_refs": [
+      "samradsgatt:S-260/2026"
+    ],
+    "item_id": "ísafjarðarbær_2355",
+    "source_id": "ísafjarðarbær",
+    "title": "17.12.2026 - Bæjarráð 1392. fundur",
+    "url": "https://www.isafjordur.is/is/stjornsysla/stjornsyslan/fundargerdir/baejarrad/2355",
+    "date": "17.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vestfirdir",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "seltjarnarnes_12691": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Golfklúbbur óskar eftir breytingu og stækkun Diddó-svæðisins á Seltjarnarnesi",
+    "dek_is": "Bæjarstjórn vísaði beiðni golfklúbbsins aftur til skipulags- og umferðarnefndar til frekari vinnu.",
+    "summary_is": "Golfklúbburinn á Seltjarnarnesi óskar eftir að breyta Diddó-svæðinu og stækka það lítillega, en skila jafnframt hluta þess til baka. Skipulags- og umhverfisnefnd samþykkti að golfvöllurinn nýtti svæðið og að gerður yrði tímabundinn nýtingarsamningur. Bæjarstjórn staðfesti hins vegar ekki þann lið á fundinum 16. desember 2026 heldur vísaði honum samhljóða aftur til nefndarinnar. Svæðið er á opnu grænu svæði í vesturhluta Seltjarnarness, þar sem eru viðkvæm strand- og fuglasvæði. Í fundargerðinni kemur ekki fram nákvæmlega hvar breytingin er.\n\nAðrir liðir fundarins snerta ekki náttúru. Þar á meðal eru innkaupareglur, siðareglur og byggingarleyfi fyrir innanhússbreytingu að Austurströnd 5.",
+    "action_needed": "Málið (nr. 2026120056) er aftur til meðferðar í skipulags- og umferðarnefnd Seltjarnarnesbæjar. Fundargerðin er á <a href='https://www.seltjarnarnes.is/is/stjornsysla/stjornsyslan/fundargerdir/baejarstjorn/12691'>vef Seltjarnarnesbæjar</a>. Engir frestir til athugasemda koma fram.",
+    "deadline": null,
+    "location": "Golfvöllurinn á Seltjarnarnesi",
+    "project_is": "Diddó-svæðið við golfvöllinn á Seltjarnarnesi",
+    "case_refs": [],
+    "item_id": "seltjarnarnes_12691",
+    "source_id": "seltjarnarnes",
+    "title": "16.12.2026 - Bæjarstjórn - 1040. fundur",
+    "url": "https://www.seltjarnarnes.is/is/stjornsysla/stjornsyslan/fundargerdir/baejarstjorn/12691",
+    "date": "16.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "hofudborgarsvaedid",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "fjallabyggd_2043": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Vegagerð",
+      "Skipulagsmál"
+    ],
+    "headline_is": "Breytt veglína Fljótaganga í Hólsdal afgreidd sem óveruleg deiliskipulagsbreyting",
+    "dek_is": "Skipulags- og umhverfisnefnd Fjallabyggðar leggur til að breytingin verði afgreidd án grenndarkynningar.",
+    "summary_is": "Vegagerðin óskaði eftir afstöðu skipulags- og umhverfisnefndar Fjallabyggðar til þess hvort breytingar á veglínu í Hólsdal vegna <strong>Fljótaganga</strong> gætu talist óverulegar. Nefndin telur að gildandi aðal- og deiliskipulag geri ráð fyrir svigrúmi við verkhönnun. Hún leggur því til að breytingin verði afgreidd sem óveruleg breyting á deiliskipulagi skv. 2. mgr. 43. gr. skipulagslaga nr. 123/2010 og að fallið verði frá grenndarkynningu, þar sem breytingin varði aðeins hagsmuni sveitarfélagsins og Vegagerðarinnar. Fundargerðin lýsir hvorki eðli né umfangi breytingarinnar á veglínunni.\n\nÁ sama fundi heimilaði nefndin sérákvæði í aðalskipulagi fyrir Brekkuland í Ólafsfirði og að umsækjandi léti vinna deiliskipulag fyrir landið. Það byggir á minnisblaði frá Eflu en efni þess kemur ekki fram í fundargerðinni. Aðrir liðir fundarins vörðuðu lóðarleigusamninga í þéttbýli og kynningu á fundargerð svæðisskipulagsnefndar Eyjafjarðar.",
+    "action_needed": "Nefndin leggur til að breytingin verði afgreidd sem óveruleg breyting á deiliskipulagi án grenndarkynningar. Því verður engin formleg kynning eða athugasemdafrestur. Óverulegar breytingar á deiliskipulagi taka gildi þegar þær eru birtar í B-deild Stjórnartíðinda. Málsnúmer Fjallabyggðar er 2509034. Fundargerðina má sjá á <a href='https://www.fjallabyggd.is/is/stjornsysla/stjornskipulag/fundargerdir/skipulags-og-umhverfisnefnd-fjallabyggdar/2043'>vef Fjallabyggðar</a>.",
+    "deadline": null,
+    "location": "Hólsdalur, Siglufirði, Fjallabyggð",
+    "project_is": "Fljótagöng",
+    "case_refs": [],
+    "item_id": "fjallabyggd_2043",
+    "source_id": "fjallabyggd",
+    "title": "16.12.2026 - Skipulags- og umhverfisnefnd Fjallabyggðar",
+    "url": "https://www.fjallabyggd.is/is/stjornsysla/stjornskipulag/fundargerdir/skipulags-og-umhverfisnefnd-fjallabyggdar/2043",
+    "date": "16.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "langanesbyggd_58fundur-skipulags-og-umhverfisnefndar": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Vinna heldur áfram við aðalskipulag Langanesbyggðar 2026–2038",
+    "dek_is": "Rætt var um forsendur og mörk skipulagssvæða með ráðgjöfum Landslags. Tillaga hefur ekki enn verið kynnt.",
+    "summary_is": "Skipulags- og umhverfisnefnd Langanesbyggðar hélt vinnufund 16. desember 2026 um <strong>Aðalskipulag Langanesbyggðar 2026–2038</strong> með ráðgjöfum frá Landslagi ehf. Þar var rætt um forsendur og mörk skipulagssvæða. Aðalskipulagið mótar landnotkun í öllu sveitarfélaginu, þar á meðal utan þéttbýlis á Langanesi og í Þistilfirði.\n\nAðrir dagskrárliðir snerta lítt náttúru. Nefndin gerði ekki athugasemdir við frumvarp um afnám undanþágu orkumannvirkja frá fasteignamati, sem er í samráðsgátt. Hún fjallaði einnig um stöðuleyfi, gjaldskrár, merkjalýsingu og deiliskipulagsbreytingu innan þéttbýlis á Þórshöfn.",
+    "action_needed": "Næsti vinnufundur nefndarinnar um aðalskipulagið verður 13. janúar 2027 kl. 15. Engin tillaga hefur verið auglýst og enginn frestur til athugasemda er hafinn. Umsagnarfrestur um frumvarp um afnám undanþágu orkumannvirkja frá fasteignamati í Samráðsgátt er til 8. janúar 2027. Fundargerðin er á <a href='https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/skipulags-og-umhverfisnefnd/58fundur-skipulags-og-umhverfisnefndar'>vef Langanesbyggðar</a>.",
+    "deadline": null,
+    "location": "Langanesbyggð",
+    "project_is": "Aðalskipulag Langanesbyggðar",
+    "case_refs": [],
+    "item_id": "langanesbyggd_58fundur-skipulags-og-umhverfisnefndar",
+    "source_id": "langanesbyggd",
+    "title": "Skipulags- og umhverfisnefnd58.fundur skipulags- og umhverfisnefndar16. des. 2026",
+    "url": "https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/skipulags-og-umhverfisnefnd/58fundur-skipulags-og-umhverfisnefndar",
+    "date": "16.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "hveragerdi_875": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Vegagerð",
+      "Skipulagsmál"
+    ],
+    "headline_is": "Hveragerði óskar eftir framhaldi viðræðna við Vegagerðina um tilfærslu Suðurlandsvegar",
+    "dek_is": "Viðræðurnar um nýja legu vegarins eru á frumstigi. Engin tillaga eða ákvörðun liggur enn fyrir.",
+    "summary_is": "Bæjarráð Hveragerðisbæjar fjallaði á 900. fundi sínum um minnisblað bæjarstjóra um fund með Vegagerðinni 17. nóvember 2026. Þar var rætt hvort endurskoða megi legu Suðurlandsvegar við Hveragerði með hliðsjón af þróun byggðar og skipulagsmálum. Bæjarráð samþykkti að óska eftir upplýsingum frá Vegagerðinni um stöðu vinnunnar, næstu skref og tímasetningu framhaldsfundar. Ef vegurinn verður færður getur það haft áhrif á land og landnotkun utan núverandi vegsvæðis, en engin tillaga um nýja legu hefur verið lögð fram.",
+    "action_needed": "Bæjarstjóri fylgir málinu eftir í samráði við Vegagerðina og upplýsir bæjarráð um framvindu þess. Engin tillaga hefur verið auglýst og enginn frestur til athugasemda er í gangi. Fundargerðin er á <a href='https://www.hveragerdi.is/is/stjornkerfi/baejarstjorn/fundargerdir/baejarrad/875'>vef Hveragerðisbæjar</a> (mál nr. 2609057).",
+    "deadline": null,
+    "location": "Hveragerði",
+    "project_is": "Tilfærsla Suðurlandsvegar við Hveragerði",
+    "case_refs": [],
+    "item_id": "hveragerdi_875",
+    "source_id": "hveragerdi",
+    "title": "17.12.2026 - Bæjarráð",
+    "url": "https://www.hveragerdi.is/is/stjornkerfi/baejarstjorn/fundargerdir/baejarrad/875",
+    "date": "17.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skeida_og_gnupverjahreppur_764": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Víðerni",
+      "Jökulár",
+      "Vatnsvernd",
+      "Náttúruvernd",
+      "Skipulagsmál"
+    ],
+    "headline_is": "Skeiða- og Gnúpverjahreppur gerir ekki athugasemd við rannsóknarleyfi fyrir Kjalölduveitu",
+    "dek_is": "Sveitarstjórn samþykkti umsögnina með fjórum atkvæðum. Á sama fundi var Hrútmúlavirkjun kynnt og forsamráð um Holtavirkjun lagt fram.",
+    "summary_is": "Á fundi 16. desember 2026 fjallaði sveitarstjórn Skeiða- og Gnúpverjahrepps í annað sinn um beiðni um umsögn vegna umsóknar Landsvirkjunar um <strong>rannsóknarleyfi fyrir veitukostinn Kjalölduveitu</strong> í efri hluta Þjórsár á miðhálendinu, í grennd við Þjórsárver. Sveitarstjórn samþykkti með fjórum atkvæðum að gera ekki athugasemd við leyfið en einn fulltrúi, Ingibjörg Sæunn Jónsdóttir, sat hjá. Veitan myndi hafa áhrif á vatnafar jökulárinnar og á víðerni miðhálendisins.\n\nÁ fundinum kynntu fulltrúar WDP einnig fyrirhugaða <strong>Hrútmúlavirkjun</strong>. Þá var lögð fram fundargerð forsamráðs HMS um fyrirhugaða <strong>Holtavirkjun í Þjórsá</strong>. Auk þess fól sveitarstjórn skipulagsfulltrúa að veita umsögn um endurskoðun aðalskipulags Flóahrepps 2025–2037 og oddvita að veita umsögn í Samráðsgátt um frumvarp um afnám undanþágu orkumannvirkja frá fasteignamati. Aðrir dagskrárliðir varða ekki náttúru.",
+    "action_needed": "Umsögn sveitarfélagsins fer til leyfisveitanda vegna umsóknar Landsvirkjunar um rannsóknarleyfi fyrir Kjalölduveitu. Gögn málsins eru fylgiskjölin „Beiðni um umsögn v. Kjalöldu“ og „Fundargerð Forsamráðs Holtavirkjunnar“ með <a href='https://www.skeidgnup.is/is/stjornsysla/fundargerdir/sveitarstjorn/764'>fundargerð 102. fundar sveitarstjórnar</a>. Umsögn um aðalskipulag Flóahrepps fer í gegnum Skipulagsgátt (mál nr. 1589/2025). Næsti fundur sveitarstjórnar verður 20. janúar 2027.",
+    "deadline": null,
+    "location": "Skeiða- og Gnúpverjahreppur; Þjórsá, miðhálendið (Kjalalda)",
+    "project_is": "Kjalölduveita",
+    "case_refs": [
+      "skipulagsgatt:1589/2025"
+    ],
+    "item_id": "skeida_og_gnupverjahreppur_764",
+    "source_id": "skeida_og_gnupverjahreppur",
+    "title": "16.12.2026 - Sveitarstjórn",
+    "url": "https://www.skeidgnup.is/is/stjornsysla/fundargerdir/sveitarstjorn/764",
+    "date": "16.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
   }
 }
