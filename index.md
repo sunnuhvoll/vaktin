@@ -5,7 +5,7 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 17.12.2026 kl. 18:04</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 17.12.2026 kl. 22:22</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
 <p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.11.2026</span></p>
@@ -13,10 +13,10 @@ title: Vaktin — Náttúruverndareftirlit
 </div>
 <div class="status-card">
 <p class="status-card-head eyebrow"><span>Staðan núna</span> <span>17.12.2026</span></p>
-<p class="status-total"><span class="status-total-num">423</span> <span class="status-total-label">virk mál</span></p>
+<p class="status-total"><span class="status-total-num">425</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
 <li data-severity="critical">Aðkallandi <b>19</b></li>
-<li data-severity="important">Mikilvæg <b>69</b></li>
+<li data-severity="important">Mikilvæg <b>71</b></li>
 <li data-severity="monitor">Til eftirlits <b>335</b></li>
 </ul>
 </div>
@@ -24,8 +24,8 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="facts">
 <div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.11.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">17.12.2026 kl. 17:58</p></div>
-<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">62 af 85 í lagi</a> &middot; 23 með frávik</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">17.12.2026 kl. 22:18</p></div>
+<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">61 af 85 í lagi</a> &middot; 24 með frávik</p></div>
 </section>
 
 <nav class="quick" aria-label="Flýtileiðir">
@@ -109,6 +109,27 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
+<div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11388" data-region="landsvitt" data-source="urskurdarnefnd" data-date="2026-12-17" data-category="skipulagsmál;náttúruvernd;vatnsvernd" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">17.12.2026</span></p>
+<h3><a href="https://uua.is/urleits/uua2609019-dimmuhvarf/">ÚUA vísar frá kæru vegna nýbygginga við ána Dimmu að Dimmuhvarfi 10 í Kópavogi</a></h3>
+<p class="source-title">UUA2609019  Dimmuhvarf</p>
+<p class="dek">Neikvætt svar skipulagsfulltrúa telst svar við fyrirspurn en ekki kæranleg ákvörðun. Lóðin er á opnu svæði og á C-hluta náttúruminjaskrár.</p>
+<p class="summary">Úrskurðarnefnd umhverfis- og auðlindamála <strong>vísaði frá</strong> kæru Fastco ehf. vegna neikvæðrar afgreiðslu skipulagsfulltrúa Kópavogsbæjar 25. ágúst 2026. Fyrirtækið hafði óskað eftir að rífa hús frá 1950 á lóðinni Dimmuhvarfi 10 og reisa þar einbýlishús og hesthús, samtals 354,5 m². Nefndin taldi erindið hafa verið lagt fram sem fyrirspurn og afgreitt sem slíkt, og að svarið væri umsögn en ekki kæranleg stjórnvaldsákvörðun. Nefndin gerði þó athugasemd við að sveitarfélagið hefði ekki gengið úr skugga um hvort erindið væri í raun ósk um samþykki byggingaráforma, sbr. leiðbeiningarskyldu 7. gr. stjórnsýslulaga.
+
+Samkvæmt Aðalskipulagi Kópavogs 2019–2040 er lóðin á opnu svæði (OP-5.17, Dimma-vestur). Hún er innan svæðis á C-hluta náttúruminjaskrár og liggur að hverfisverndarsvæði árinnar Dimmu (HV-13), nærri Elliðavatni. Bærinn lítur á byggðina við Dimmu sem víkjandi byggð. Deiliskipulagið Vatnsendi – Hvörf frá 1992 heimilar hins vegar einbýlishús og hesthús á stærri lóðum. Frávísunin þýðir að engin efnisleg niðurstaða liggur fyrir um hvort byggja megi á lóðinni.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Úrskurðurinn er endanlegur á stjórnsýslustigi. Nefndin bendir á að kærandi getur sótt um byggingarleyfi til byggingarfulltrúa skv. 10. gr. laga nr. 160/2010 um mannvirki. Ákvörðun um slíka umsókn má kæra til ÚUA skv. 59. gr. sömu laga. <a href="https://uua.is/urleits/uua2609019-dimmuhvarf/" target="_blank" rel="noopener noreferrer">Úrskurður ÚUA í máli nr. UUA2609019</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Náttúruvernd, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Dimmuhvarf 10, Vatnsendi, Kópavogi (við ána Dimmu)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11389" data-region="hofudborgarsvaedid" data-source="urskurdarnefnd" data-date="2026-12-17" data-category="skipulagsmál;náttúruvernd;fuglalíf" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">17.12.2026</span></p>
+<h3><a href="https://uua.is/urleits/uua2609012-grund-2/">ÚUA fellir úr gildi byggingarleyfi fyrir veislusal í landi Grundar á Álftanesi</a></h3>
+<p class="source-title">UUA2609012  Grund</p>
+<p class="dek">Garðabær mátti ekki sleppa deiliskipulagi fyrir 105 manna veislusal á opnu svæði nærri hverfisverndaðri Breiðabólstaðatjörn.</p>
+<p class="summary">Úrskurðarnefnd umhverfis- og auðlindamála <strong>felldi úr gildi</strong> ákvörðun bæjarráðs Garðabæjar frá 1. september 2026 um að samþykkja byggingarleyfi fyrir breyttri notkun atvinnuhúsnæðis á spildu A úr landi Grundar á Álftanesi. Þar átti að reka veislusal fyrir 105 manns með veitingastað í flokki II. Svæðið er skilgreint sem opið svæði (1.35 OP) í Aðalskipulagi Garðabæjar 2016–2030 og þar er ekkert deiliskipulag í gildi. Nefndin taldi að þótt notkunin kynni að rúmast innan lýsingar aðalskipulagsins dygði það ekki eitt og sér til að veita leyfi með grenndarkynningu skv. 1. mgr. 44. gr. skipulagslaga án deiliskipulags. Sveitarfélagið hefði ekki litið til þeirrar landnotkunar sem fyrir er á svæðinu og rannsókn málsins hefði því verið ófullnægjandi.
+Nefndin benti einnig á að bílastæðafjöldinn í umsókninni gerði beinlínis ráð fyrir deiliskipulagi. Þá væri ekki hægt að byggja á tillögum að deiliskipulagi Norðurness og breytingu á aðalskipulagi, sem kynntar voru í janúar 2026, þar sem þær hafa ekki verið birtar í B-deild Stjórnartíðinda. Í athugasemdum við grenndarkynningu kom fram að starfsemin væri þegar hafin og hefði haft áhrif á kyrrð og fuglalíf við Breiðabólstaðatjörn, sem nýtur hverfisverndar. Í reynd er ekkert gilt leyfi lengur fyrir veislusalnum.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Úrskurðurinn er endanlegur á stjórnsýslustigi. Til að veislusalurinn fái leyfi þarf Garðabær að taka umsóknina fyrir að nýju, að líkindum eftir að deiliskipulag hefur verið gert eða tillögur að deiliskipulagi Norðurness og breytingu á aðalskipulagi hafa tekið gildi. Skipulagsstofnun hefur gert athugasemdir við aðalskipulagsbreytinguna, m.a. um ný verslunar- og þjónustusvæði og breytingar á hverfisverndarsvæðum. Úrskurðinn má lesa á <a href="https://uua.is/urleits/uua2609012-grund-2/" target="_blank" rel="noopener noreferrer">vef ÚUA (mál UUA2609012)</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Náttúruvernd, Fuglalíf</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Spilda A úr landi Grundar, Álftanesi, Garðabæ (við Breiðabólstaðatjörn)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Höfuðborgarsvæðið</span></span></div>
+</div>
 <div class="issue-item" id="orkustofnun_norðurland--kortlagning-smavirkjanakosta" data-region="nordurland" data-source="orkustofnun" data-date="2026-12-17" data-category="orkuframkvæmdir;vatnsvernd;jökulár;líffræðilegur fjölbreytileiki" data-severity="important">
 <p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">17.12.2026</span></p>
 <h3><a href="https://uos.is/frettir/norðurland--kortlagning-smavirkjanakosta">Kortlagning 532 smávirkjanakosta á Norðurlandi fyrir Orkustofnun</a></h3>
@@ -141,27 +162,6 @@ Samkvæmt Orkustofnun er um algjöra frumathugun að ræða. Raunhæfur fjöldi 
 Samhliða verður afmörkun aðliggjandi landnotkunarsvæða endurskoðuð, þar á meðal <em>skógræktarsvæðis og opins svæðis</em>. Því getur breytingin dregið úr umfangi þeirra. Svæðið liggur við þorpið og er ekki innan þekktra verndarsvæða.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Málið er á lýsingarstigi. Samkvæmt Skipulagsgátt er umsagnarfrestur til 13. janúar 2027 en í auglýsingartextanum stendur að skila megi athugasemdum til 22. janúar 2027. Athugasemdum skal skila skriflega í gegnum <a href="https://www.skipulagsgatt.is/issues/2026/1458/" target="_blank" rel="noopener noreferrer">Skipulagsgátt, mál 1458/2026</a>. Skipulagslýsingin er einnig aðgengileg á <a href="https://www.hunathing.is" target="_blank" rel="noopener noreferrer">vef Húnaþings vestra</a>. Næsta skref er gerð og auglýsing tillögu að aðalskipulagsbreytingu.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta, Skógrækt</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Skrúðvangur, Laugarbakki, Húnaþing vestra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
-</div>
-<div class="issue-item" id="skipgatt_5812" data-region="sudurland" data-source="skipulagsgatt" data-date="2026-12-17" data-category="skipulagsmál;vatnsvernd" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">17.12.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1457/">Nýr vatnstökustaður við Hvítá fyrir baðlónið Laugarás Lagoon</a></h3>
-<p class="source-title">[1457/2026] Laugarás L167138; Nýr vatnstökustaður; Deiliskipulagsbreyting - 2612017</p>
-<p class="dek">Allt að 32 l/sek. af kælivatni verða tekin nærri bakka Hvítár samkvæmt tillögu á vinnslustigi</p>
-<p class="deadline" data-deadline="2027-01-08"><strong>Frestur:</strong> <span class="deadline-date">08.01.2027</span></p>
-<p class="summary">Bláskógabyggð kynnir tillögu á vinnslustigi að breytingu á deiliskipulagi Laugaráss (L167138). Samkvæmt henni bætist við nýr vatnstökustaður fyrir kælivatn baðlónsins Laugarás Lagoon. Hann verður skammt frá bakka Hvítár, suðvestan við lónið. Vatn er þegar tekið á svæðinu og notað í starfsemi baðlónsins.
-
-Vatnstakan verður að hámarki 32 l/sek. Í tillögunni er gerð krafa um að vatnið sé heilnæmt og að vatnstökumannvirkin séu varin gegn mengun og flóðum. Vatnstakan er auk þess háð samþykki eftirlitsaðila og tilskildum leyfum. Framkvæmdin er við árbakka og getur því haft áhrif á vatnafar og lífríki við Hvítá.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Skipulagsgátt er til 8. janúar 2027 (mál 1457/2026). Tillagan og kynningargögn eru í <a href="https://www.skipulagsgatt.is/issues/2026/1457/" target="_blank" rel="noopener noreferrer">Skipulagsgátt</a>. Málið er á vinnslustigi og eftir það verður auglýst fullunnin tillaga.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Laugarás, Bláskógabyggð, við Hvítá</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
-</div>
-<div class="issue-item" id="reykjavik_borgarrad-fundur-nr-5851" data-region="hofudborgarsvaedid" data-source="reykjavik" data-date="2026-12-17" data-category="skógrækt" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">17.12.2026</span></p>
-<h3><a href="https://reykjavik.is/fundargerdir/borgarrad-fundur-nr-5851">Reykjavík samþykkir úthlutunarskilmála styrktarsjóðs til skógræktar á borgarlandi</a></h3>
-<p class="source-title">Borgarráð - Fundur nr. 5851</p>
-<p class="dek">Styrkir til félagasamtaka og fagaðila eiga að styðja við markmið um 50 þúsund trjáplöntur á kjörtímabilinu.</p>
-<p class="summary">Á fundi borgarráðs 17. desember 2026 voru samþykktir úthlutunarskilmálar styrktarsjóðs Reykjavíkurborgar til skógræktar á landi borgarinnar (mál USK26100517). Í bókun meirihlutans kemur fram að markmiðið sé að gróðursetja 50 þúsund trjáplöntur í borginni á kjörtímabilinu og efla samstarf við félagasamtök og fagaðila um uppbyggingu borgarskóga. Þar segir einnig að tekið verði mið af staðháttum, líffræðilegri fjölbreytni og langtímaumhirðu. Í skilmálunum sem kynntir eru á fundinum kemur ekki fram hvar gróðursett verður.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Úthlutunarskilmálarnir fylgja bréfi umhverfis- og skipulagssviðs frá 16. desember 2026 sem birt er með <a href="https://reykjavik.is/fundargerdir/borgarrad-fundur-nr-5851" target="_blank" rel="noopener noreferrer">fundargerð borgarráðs nr. 5851</a>. Umhverfis- og skipulagsráð samþykkti skilmálana 16. desember 2026.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skógrækt</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://reykjavik.is">Reykjavíkurborg</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Reykjavík</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Höfuðborgarsvæðið</span></span></div>
 </div>
 
 ---

@@ -5,11 +5,11 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 17.12.2026 kl. 18:04</em></p>
+<p><em>Síðast uppfært: 17.12.2026 kl. 22:22</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
-<p>Fjöldi virkra mála: <strong><span id="total-count">423</span></strong> (609 skjöl)</p>
+<p>Fjöldi virkra mála: <strong><span id="total-count">425</span></strong> (611 skjöl)</p>
 
 <p><a href="archive/">Sjá eldri mánuði í skjalasafni</a></p>
 
@@ -286,7 +286,28 @@ Einar E. Einarsson (Framsókn) lét bóka að Skatastaðavirkjun væri „besti 
 </div>
 </div>
 <div class="severity-section" data-severity="important">
-<h2>Mikilvæg mál <span class="group-count">69</span></h2>
+<h2>Mikilvæg mál <span class="group-count">71</span></h2>
+<div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11388" data-region="landsvitt" data-source="urskurdarnefnd" data-date="2026-12-17" data-category="skipulagsmál;náttúruvernd;vatnsvernd" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">17.12.2026</span></p>
+<h3><a href="https://uua.is/urleits/uua2609019-dimmuhvarf/">ÚUA vísar frá kæru vegna nýbygginga við ána Dimmu að Dimmuhvarfi 10 í Kópavogi</a></h3>
+<p class="source-title">UUA2609019  Dimmuhvarf</p>
+<p class="dek">Neikvætt svar skipulagsfulltrúa telst svar við fyrirspurn en ekki kæranleg ákvörðun. Lóðin er á opnu svæði og á C-hluta náttúruminjaskrár.</p>
+<p class="summary">Úrskurðarnefnd umhverfis- og auðlindamála <strong>vísaði frá</strong> kæru Fastco ehf. vegna neikvæðrar afgreiðslu skipulagsfulltrúa Kópavogsbæjar 25. ágúst 2026. Fyrirtækið hafði óskað eftir að rífa hús frá 1950 á lóðinni Dimmuhvarfi 10 og reisa þar einbýlishús og hesthús, samtals 354,5 m². Nefndin taldi erindið hafa verið lagt fram sem fyrirspurn og afgreitt sem slíkt, og að svarið væri umsögn en ekki kæranleg stjórnvaldsákvörðun. Nefndin gerði þó athugasemd við að sveitarfélagið hefði ekki gengið úr skugga um hvort erindið væri í raun ósk um samþykki byggingaráforma, sbr. leiðbeiningarskyldu 7. gr. stjórnsýslulaga.
+
+Samkvæmt Aðalskipulagi Kópavogs 2019–2040 er lóðin á opnu svæði (OP-5.17, Dimma-vestur). Hún er innan svæðis á C-hluta náttúruminjaskrár og liggur að hverfisverndarsvæði árinnar Dimmu (HV-13), nærri Elliðavatni. Bærinn lítur á byggðina við Dimmu sem víkjandi byggð. Deiliskipulagið Vatnsendi – Hvörf frá 1992 heimilar hins vegar einbýlishús og hesthús á stærri lóðum. Frávísunin þýðir að engin efnisleg niðurstaða liggur fyrir um hvort byggja megi á lóðinni.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Úrskurðurinn er endanlegur á stjórnsýslustigi. Nefndin bendir á að kærandi getur sótt um byggingarleyfi til byggingarfulltrúa skv. 10. gr. laga nr. 160/2010 um mannvirki. Ákvörðun um slíka umsókn má kæra til ÚUA skv. 59. gr. sömu laga. <a href="https://uua.is/urleits/uua2609019-dimmuhvarf/" target="_blank" rel="noopener noreferrer">Úrskurður ÚUA í máli nr. UUA2609019</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Náttúruvernd, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Dimmuhvarf 10, Vatnsendi, Kópavogi (við ána Dimmu)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11389" data-region="hofudborgarsvaedid" data-source="urskurdarnefnd" data-date="2026-12-17" data-category="skipulagsmál;náttúruvernd;fuglalíf" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">17.12.2026</span></p>
+<h3><a href="https://uua.is/urleits/uua2609012-grund-2/">ÚUA fellir úr gildi byggingarleyfi fyrir veislusal í landi Grundar á Álftanesi</a></h3>
+<p class="source-title">UUA2609012  Grund</p>
+<p class="dek">Garðabær mátti ekki sleppa deiliskipulagi fyrir 105 manna veislusal á opnu svæði nærri hverfisverndaðri Breiðabólstaðatjörn.</p>
+<p class="summary">Úrskurðarnefnd umhverfis- og auðlindamála <strong>felldi úr gildi</strong> ákvörðun bæjarráðs Garðabæjar frá 1. september 2026 um að samþykkja byggingarleyfi fyrir breyttri notkun atvinnuhúsnæðis á spildu A úr landi Grundar á Álftanesi. Þar átti að reka veislusal fyrir 105 manns með veitingastað í flokki II. Svæðið er skilgreint sem opið svæði (1.35 OP) í Aðalskipulagi Garðabæjar 2016–2030 og þar er ekkert deiliskipulag í gildi. Nefndin taldi að þótt notkunin kynni að rúmast innan lýsingar aðalskipulagsins dygði það ekki eitt og sér til að veita leyfi með grenndarkynningu skv. 1. mgr. 44. gr. skipulagslaga án deiliskipulags. Sveitarfélagið hefði ekki litið til þeirrar landnotkunar sem fyrir er á svæðinu og rannsókn málsins hefði því verið ófullnægjandi.
+Nefndin benti einnig á að bílastæðafjöldinn í umsókninni gerði beinlínis ráð fyrir deiliskipulagi. Þá væri ekki hægt að byggja á tillögum að deiliskipulagi Norðurness og breytingu á aðalskipulagi, sem kynntar voru í janúar 2026, þar sem þær hafa ekki verið birtar í B-deild Stjórnartíðinda. Í athugasemdum við grenndarkynningu kom fram að starfsemin væri þegar hafin og hefði haft áhrif á kyrrð og fuglalíf við Breiðabólstaðatjörn, sem nýtur hverfisverndar. Í reynd er ekkert gilt leyfi lengur fyrir veislusalnum.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Úrskurðurinn er endanlegur á stjórnsýslustigi. Til að veislusalurinn fái leyfi þarf Garðabær að taka umsóknina fyrir að nýju, að líkindum eftir að deiliskipulag hefur verið gert eða tillögur að deiliskipulagi Norðurness og breytingu á aðalskipulagi hafa tekið gildi. Skipulagsstofnun hefur gert athugasemdir við aðalskipulagsbreytinguna, m.a. um ný verslunar- og þjónustusvæði og breytingar á hverfisverndarsvæðum. Úrskurðinn má lesa á <a href="https://uua.is/urleits/uua2609012-grund-2/" target="_blank" rel="noopener noreferrer">vef ÚUA (mál UUA2609012)</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Náttúruvernd, Fuglalíf</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Spilda A úr landi Grundar, Álftanesi, Garðabæ (við Breiðabólstaðatjörn)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Höfuðborgarsvæðið</span></span></div>
+</div>
 <div class="issue-item" id="orkustofnun_norðurland--kortlagning-smavirkjanakosta" data-region="nordurland" data-source="orkustofnun" data-date="2026-12-17" data-category="orkuframkvæmdir;vatnsvernd;jökulár;líffræðilegur fjölbreytileiki" data-severity="important">
 <p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">17.12.2026</span></p>
 <h3><a href="https://uos.is/frettir/norðurland--kortlagning-smavirkjanakosta">Kortlagning 532 smávirkjanakosta á Norðurlandi fyrir Orkustofnun</a></h3>

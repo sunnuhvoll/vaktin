@@ -49,7 +49,7 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 
 | Sveitarfélag | Staða | Athugasemd |
 |---|---|---|
-| [Reykjavíkurborg](https://reykjavik.is) | Virkt | Stærsta sveitarfélagið — Heiðmörk, Elliðaárdalur, Viðey |
+| [Reykjavíkurborg](https://reykjavik.is) | Villa | Stærsta sveitarfélagið — Heiðmörk, Elliðaárdalur, Viðey |
 | [Kópavogsbær](https://www.kopavogur.is) | Virkt |  |
 | [Hafnarfjarðarkaupstaður](https://www.hafnarfjordur.is) | Ekkert nýtt lengi |  |
 | [Garðabær](https://www.gardabaer.is) | Virkt |  |
@@ -155,8 +155,8 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 |---|---|
 | Ríkisstofnanir | 23 |
 | Sveitarfélög | 62 |
-| Virk | 62 |
-| Vandamál | 23 |
+| Virk | 61 |
+| Vandamál | 24 |
 | **Samtals** | **85** |
 
 ---
