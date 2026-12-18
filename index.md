@@ -5,7 +5,7 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 18.12.2026 kl. 05:43</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 18.12.2026 kl. 17:51</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
 <p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.11.2026</span></p>
@@ -13,18 +13,18 @@ title: Vaktin — Náttúruverndareftirlit
 </div>
 <div class="status-card">
 <p class="status-card-head eyebrow"><span>Staðan núna</span> <span>18.12.2026</span></p>
-<p class="status-total"><span class="status-total-num">425</span> <span class="status-total-label">virk mál</span></p>
+<p class="status-total"><span class="status-total-num">431</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
 <li data-severity="critical">Aðkallandi <b>19</b></li>
 <li data-severity="important">Mikilvæg <b>71</b></li>
-<li data-severity="monitor">Til eftirlits <b>335</b></li>
+<li data-severity="monitor">Til eftirlits <b>341</b></li>
 </ul>
 </div>
 </section>
 
 <section class="facts">
 <div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.11.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">18.12.2026 kl. 05:40</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">18.12.2026 kl. 17:46</p></div>
 <div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">62 af 85 í lagi</a> &middot; 23 með frávik</p></div>
 </section>
 
@@ -109,6 +109,29 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
+<div class="issue-item" id="skipgatt_5815" data-region="austurland" data-source="skipulagsgatt" data-date="2026-12-18" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">18.12.2026</span></p>
+<h3><a href="https://www.skipulagsgatt.is/issues/2026/1460/">Skipulagslýsing fyrir nýjan miðbæ og hótelreit við höfnina á Höfn í Hornafirði</a></h3>
+<p class="source-title">[1460/2026] Deiliskipulag - Nýr miðbær - Bárureitur, Heppuhæð og hótelreitur við höfnina</p>
+<p class="dek">Áformað er nýtt deiliskipulag fyrir Bárureit, Heppuhæð og hótelreit við höfnina. Umsagnarfrestur er til 15. janúar 2027.</p>
+<p class="deadline" data-deadline="2027-01-15"><strong>Frestur:</strong> <span class="deadline-date">15.01.2027</span></p>
+<p class="summary">Sveitarfélagið Hornafjörður hefur auglýst skipulagslýsingu fyrir nýtt deiliskipulag miðbæjar og hafnarsvæðis á Höfn. Það nær yfir Bárureit, Heppuhæð og hótelreit við höfnina og er landnotkun þar miðsvæði, hafnarsvæði og verslun og þjónusta. Lýsingin er ekki bindandi tillaga heldur grundvöllur samráðs á frumstigi.
+
+Svæðið er innan þéttbýlis, en uppbygging hótels við höfnina og á Heppuhæð getur snert strandsvæði og opin svæði í bænum. Í lýsingunni koma ekki fram nánari upplýsingar um umfang framkvæmda.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur um skipulagslýsinguna er til 15. janúar 2027 og skila má umsögnum í <a href="https://www.skipulagsgatt.is/issues/2026/1460/" target="_blank" rel="noopener noreferrer">Skipulagsgátt, mál 1460/2026</a>. Umhverfis- og skipulagsnefnd ákvað á 124. fundi sínum að auglýsa lýsinguna. Næsta skref er gerð deiliskipulagstillögu sem verður auglýst síðar.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 18.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Höfn í Hornafirði, Sveitarfélagið Hornafjörður</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Austurland</span></span></div>
+</div>
+<div class="issue-item" id="land_og_skogur_2RTNlo7WJiwHEkTsPz2Fa9" data-region="vesturland" data-source="land_og_skogur" data-date="2026-12-18" data-category="votlendi;skógrækt;líffræðilegur fjölbreytileiki;fuglalíf;vatnsvernd" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">18.12.2026</span></p>
+<h3><a href="https://island.is/s/land-og-skogur/frett/allinn-faer-aukin-busvaedi-med-endurheimt-votlendis-a-myrum">Endurheimt votlendis á Mýrum lokið: yfir 3 km af skurðum lokað</a></h3>
+<p class="source-title">Állinn fær aukin búsvæði með endurheimt votlendis á Mýrum</p>
+<p class="dek">Fiskar, þar á meðal áll, komast nú um lækjarfarvegi sem manngerðir farartálmar lokuðu áður.</p>
+<p class="summary">Lokið er umfangsmiklu verkefni á Mýrum þar sem rúmum þremur kílómetrum af framræsluskurðum var lokað. Við það opnuðust lækjarfarvegir sem manngerðir farartálmar höfðu lokað og búsvæði fiska, meðal annars álsins, stækkuðu.
+
+Að verkefninu stóðu Fuglavernd og bresku fuglaverndarsamtökin í samstarfi við Land og skóg og landeigendur. Sjóðurinn Mossy Earth styrkti það.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Verkefninu er lokið og engir frestir koma fram. Nánari upplýsingar eru í <a href="https://island.is/s/land-og-skogur/frett/allinn-faer-aukin-busvaedi-med-endurheimt-votlendis-a-myrum" target="_blank" rel="noopener noreferrer">frétt Lands og skógar</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Votlendi, Skógrækt, Líffræðilegur fjölbreytileiki, Fuglalíf, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/s/land-og-skogur">Land og skógur</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 18.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Mýrar, Borgarbyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
+</div>
 <div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11388" data-region="landsvitt" data-source="urskurdarnefnd" data-date="2026-12-17" data-category="skipulagsmál;náttúruvernd;vatnsvernd" data-severity="important">
 <p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">17.12.2026</span></p>
 <h3><a href="https://uua.is/urleits/uua2609019-dimmuhvarf/">ÚUA vísar frá kæru vegna nýbygginga við ána Dimmu að Dimmuhvarfi 10 í Kópavogi</a></h3>
@@ -140,28 +163,6 @@ Nefndin benti einnig á að bílastæðafjöldinn í umsókninni gerði beinlín
 Samkvæmt Orkustofnun er um algjöra frumathugun að ræða. Raunhæfur fjöldi kosta er minni en þetta, þar sem sumir þeirra rekast á í sama vatnsfalli og aðrir geta reynst ógerlegir. Kortlagningin nær yfir vatnsföll víða á Norðurlandi og kann því að varða vatnasvið Héraðsvatna og Skjálfandafljóts. Stíflur og miðlunarlón geta breytt rennsli og farvegum og haft áhrif á lífríki vatnsfalla. Kortlagningin getur orðið grundvöllur að virkjanaáformum á svæðinu.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Skýrslan <em>Norðurland. Kortlagning smávirkjanakosta</em> er aðgengileg í gegnum <a href="https://uos.is/frettir/norðurland--kortlagning-smavirkjanakosta" target="_blank" rel="noopener noreferrer">frétt Orkustofnunar</a>. Þar er tafla yfir kennistærðir kostanna og kort af vatnasviðum fyrir hvert sveitarfélag. Enginn umsagnarfrestur kemur fram.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Orkuframkvæmdir, Vatnsvernd, Jökulár, Líffræðilegur fjölbreytileiki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uos.is">Umhverfis- og orkustofnun (UOS)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Norðurland</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
-</div>
-<div class="issue-item" id="skipgatt_5814" data-region="austurland" data-source="skipulagsgatt" data-date="2026-12-17" data-category="umhverfismat;ferðaþjónusta;vatnsvernd;mengun;vegagerð" data-severity="important">
-<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">17.12.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1459/">Matsskylda 80 herbergja hótels og starfsmannaíbúða á jörðinni Byrgi í Hornafirði</a></h3>
-<p class="source-title">[1459/2026] Hótel á jörðinni Byrgi</p>
-<p class="dek">Hótel fyrir allt að 216 gesti og allt að 80 starfsmannaíbúðir, samtals um 9.000 m², með nýjum vegi, vatnsöflun og fráveitu</p>
-<p class="deadline" data-deadline="2027-01-15"><strong>Frestur:</strong> <span class="deadline-date">15.01.2027</span></p>
-<p class="summary">Sveitarfélagið Hornafjörður hefur tilkynnt framkvæmd til ákvörðunar um matsskyldu. Fyrirhugað er 80 herbergja hótel á jörðinni Byrgi, um 6.000 m² að flatarmáli og með gistirými fyrir allt að 216 manns. Auk þess eru áformaðar allt að 80 íbúðir fyrir starfsfólk, alls um 3.000 m², og 90 bílastæði.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Skipulagsgátt er til 15. janúar 2027 (mál nr. 1459/2026). Tilkynningin og gögn málsins eru á <a href="https://www.skipulagsgatt.is/issues/2026/1459/" target="_blank" rel="noopener noreferrer">síðu málsins í Skipulagsgátt</a>. Að umsagnarferli loknu verður ákveðið hvort framkvæmdin skuli sæta umhverfismati.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Umhverfismat, Ferðaþjónusta, Vatnsvernd, Mengun, Vegagerð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Byrgi, Sveitarfélagið Hornafjörður</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Austurland</span></span></div>
-</div>
-<div class="issue-item" id="skipgatt_5813" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-12-17" data-category="skipulagsmál;ferðaþjónusta;skógrækt" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">17.12.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1458/">Nýtt verslunar- og þjónustusvæði VÞ-3 við Skrúðvang á Laugarbakka</a></h3>
-<p class="source-title">[1458/2026] Br. Aðalskipulags Húnaþings vestra -Skrúðvangur</p>
-<p class="dek">Um 3,5 ha svæði fyrir gróðrarstöð, veitingar og gistingu í smáhýsum. Afmörkun skógræktarsvæðis og opins svæðis verður endurskoðuð.</p>
-<p class="deadline" data-deadline="2027-01-13"><strong>Frestur:</strong> <span class="deadline-date">13.01.2027</span></p>
-<p class="summary">Húnaþing vestra kynnir skipulagslýsingu að breytingu á Aðalskipulagi Húnaþings vestra 2014–2026. Með breytingunni yrði til nýtt um 3,5 ha verslunar- og þjónustusvæði, <strong>VÞ-3 Skrúðvangur</strong>, á Laugarbakka. Þar er gert ráð fyrir að starfsemi gróðrarstöðvar haldi áfram og að byggð verði upp veitinga- og ferðaþjónusta, meðal annars gisting í smáhýsum.
-
-Samhliða verður afmörkun aðliggjandi landnotkunarsvæða endurskoðuð, þar á meðal <em>skógræktarsvæðis og opins svæðis</em>. Því getur breytingin dregið úr umfangi þeirra. Svæðið liggur við þorpið og er ekki innan þekktra verndarsvæða.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Málið er á lýsingarstigi. Samkvæmt Skipulagsgátt er umsagnarfrestur til 13. janúar 2027 en í auglýsingartextanum stendur að skila megi athugasemdum til 22. janúar 2027. Athugasemdum skal skila skriflega í gegnum <a href="https://www.skipulagsgatt.is/issues/2026/1458/" target="_blank" rel="noopener noreferrer">Skipulagsgátt, mál 1458/2026</a>. Skipulagslýsingin er einnig aðgengileg á <a href="https://www.hunathing.is" target="_blank" rel="noopener noreferrer">vef Húnaþings vestra</a>. Næsta skref er gerð og auglýsing tillögu að aðalskipulagsbreytingu.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta, Skógrækt</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Skrúðvangur, Laugarbakki, Húnaþing vestra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 
 ---

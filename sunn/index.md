@@ -5,11 +5,11 @@ title: SUNN
 
 <h1>SUNN — Samtök um náttúruvernd á Norðurlandi</h1>
 
-<p><em>Síðast uppfært: 18.12.2026 kl. 05:43</em></p>
+<p><em>Síðast uppfært: 18.12.2026 kl. 17:51</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong>.</p>
 
-<p>Fjöldi virkra mála: <strong>82</strong> (115 skjöl)</p>
+<p>Fjöldi virkra mála: <strong>83</strong> (116 skjöl)</p>
 
 <div class="severity-section" data-severity="critical">
 <h2>Aðkallandi mál <span class="group-count">9</span></h2>
@@ -354,7 +354,7 @@ Einnig var lagt fram minnisblað Vegagerðarinnar um stækkun Sauðárkrókshafn
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">56</span></h2>
+<h2>Til eftirlits <span class="group-count">57</span></h2>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
@@ -391,6 +391,17 @@ Samhliða verður afmörkun aðliggjandi landnotkunarsvæða endurskoðuð, þar
 Aðrir dagskrárliðir snerta lítt náttúru. Nefndin gerði ekki athugasemdir við frumvarp um afnám undanþágu orkumannvirkja frá fasteignamati, sem er í samráðsgátt. Hún fjallaði einnig um stöðuleyfi, gjaldskrár, merkjalýsingu og deiliskipulagsbreytingu innan þéttbýlis á Þórshöfn.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Næsti vinnufundur nefndarinnar um aðalskipulagið verður 13. janúar 2027 kl. 15. Engin tillaga hefur verið auglýst og enginn frestur til athugasemda er hafinn. Umsagnarfrestur um frumvarp um afnám undanþágu orkumannvirkja frá fasteignamati í Samráðsgátt er til 8. janúar 2027. Fundargerðin er á <a href="https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/skipulags-og-umhverfisnefnd/58fundur-skipulags-og-umhverfisnefndar" target="_blank" rel="noopener noreferrer">vef Langanesbyggðar</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.langanesbyggd.is">Langanesbyggð</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Langanesbyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="grytubakkahreppur_sveitarstjornarfundur-nr-556" data-region="nordurland" data-source="grytubakkahreppur" data-date="2026-12-14" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">14.12.2026</span></p>
+<h3><a href="https://www.grenivik.is/is/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjornarfundur-nr-556">Óveruleg breyting á deiliskipulagi hótellóðar á Skælu í Grýtubakkahreppi</a></h3>
+<p class="source-title">SveitarstjórnSveitarstjórnarfundur nr. 55514. des. 2026</p>
+<p class="dek">Sveitarstjórn samþykkti breytinguna án grenndarkynningar. Hún tekur gildi þegar breyting á aðalskipulagi fyrir svæði 209VÞ hefur tekið gildi.</p>
+<p class="summary">Sveitarstjórn Grýtubakkahrepps samþykkti 14. desember 2026 uppfærða tillögu að breytingu á deiliskipulagi hótellóðar á Skælu. Breytingin var afgreidd sem óveruleg skv. 2. mgr. 43. gr. skipulagslaga nr. 123/2010. Fallið var frá grenndarkynningu þar sem breytingin var talin varða aðeins hagsmuni sveitarfélagsins og umsækjanda. Efni breytingarinnar er ekki lýst í fundargerðinni.
+
+Breytingin er háð því að breyting á aðalskipulagi vegna verslunar- og þjónustusvæðis 209VÞ taki gildi. Aðrir liðir fundarins, t.d. fjárhagsáætlun, lántaka, gatnagerðargjöld og sérreglur um úthlutun byggðakvóta, snerta ekki náttúru beint.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Skipulagsfulltrúa var falið að annast gildistöku breytingarinnar. Hún tekur gildi þegar breyting á aðalskipulagi vegna svæðis 209VÞ hefur tekið gildi. Málið var áður á dagskrá sveitarstjórnar 16. nóvember 2026. <a href="https://www.grenivik.is/is/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjornarfundur-nr-556" target="_blank" rel="noopener noreferrer">Fundargerð sveitarstjórnar</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.grenivik.is">Grýtubakkahreppur</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 14.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Skæla, Grýtubakkahreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="eyjafjardarsveit_3126" data-region="nordurland" data-source="eyjafjardarsveit" data-date="2026-12-10" data-category="skipulagsmál;vatnsvernd;vegagerð" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">10.12.2026</span></p>

@@ -3,12 +3,12 @@
   "source_name": "Vaktin",
   "source_url": "https://vaktin.logverndarsjodur.org/sunn/",
   "feed_url": "https://vaktin.logverndarsjodur.org/sunn/mal.json",
-  "updated_at": "2026-12-18T05:43",
-  "updated_text": "18.12.2026 kl. 05:43",
-  "fetched_at": "2026-12-18T05:43:40+00:00",
+  "updated_at": "2026-12-18T17:51",
+  "updated_text": "18.12.2026 kl. 17:51",
+  "fetched_at": "2026-12-18T17:51:26+00:00",
   "active_since": "2026-11-01",
-  "case_count": 82,
-  "document_count": 115,
+  "case_count": 83,
+  "document_count": 116,
   "issues": [
     {
       "id": "skagafjordur_5884",
@@ -1395,6 +1395,40 @@
       ],
       "source_url": "https://www.langanesbyggd.is",
       "source_title": "Skipulags- og umhverfisnefnd58.fundur skipulags- og umhverfisnefndar16. des. 2026",
+      "deadline": null,
+      "deadline_text": "",
+      "related": []
+    },
+    {
+      "id": "grytubakkahreppur_sveitarstjornarfundur-nr-556",
+      "title": "Óveruleg breyting á deiliskipulagi hótellóðar á Skælu í Grýtubakkahreppi",
+      "url": "https://www.grenivik.is/is/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjornarfundur-nr-556",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#grytubakkahreppur_sveitarstjornarfundur-nr-556",
+      "date": "2026-12-14",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Grýtubakkahreppur",
+      "latest_date": "2026-12-14",
+      "dek": "Sveitarstjórn samþykkti breytinguna án grenndarkynningar. Hún tekur gildi þegar breyting á aðalskipulagi fyrir svæði 209VÞ hefur tekið gildi.",
+      "summary": "Sveitarstjórn Grýtubakkahrepps samþykkti 14. desember 2026 uppfærða tillögu að breytingu á deiliskipulagi hótellóðar á Skælu. Breytingin var afgreidd sem óveruleg skv. 2. mgr. 43. gr. skipulagslaga nr. 123/2010. Fallið var frá grenndarkynningu þar sem breytingin var talin varða aðeins hagsmuni sveitarfélagsins og umsækjanda. Efni breytingarinnar er ekki lýst í fundargerðinni. Breytingin er háð því að breyting á aðalskipulagi vegna verslunar- og þjónustusvæðis 209VÞ taki gildi. Aðrir liðir fundarins, t.d. fjárhagsáætlun, lántaka, gatnagerðargjöld og sérreglur um úthlutun byggðakvóta, snerta ekki náttúru beint.",
+      "action": "Skipulagsfulltrúa var falið að annast gildistöku breytingarinnar. Hún tekur gildi þegar breyting á aðalskipulagi vegna svæðis 209VÞ hefur tekið gildi. Málið var áður á dagskrá sveitarstjórnar 16. nóvember 2026. Fundargerð sveitarstjórnar.",
+      "categories": [
+        "skipulagsmál",
+        "ferðaþjónusta"
+      ],
+      "category_labels": [
+        "Skipulagsmál",
+        "Ferðaþjónusta"
+      ],
+      "place": "Skæla, Grýtubakkahreppi",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "grytubakkahreppur"
+      ],
+      "source_url": "https://www.grenivik.is",
+      "source_title": "SveitarstjórnSveitarstjórnarfundur nr. 55514. des. 2026",
       "deadline": null,
       "deadline_text": "",
       "related": []

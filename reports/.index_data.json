@@ -69220,5 +69220,259 @@
     "orgs": [
       "landvernd"
     ]
+  },
+  "skipgatt_5815": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Skipulagslýsing fyrir nýjan miðbæ og hótelreit við höfnina á Höfn í Hornafirði",
+    "dek_is": "Áformað er nýtt deiliskipulag fyrir Bárureit, Heppuhæð og hótelreit við höfnina. Umsagnarfrestur er til 15. janúar 2027.",
+    "summary_is": "Sveitarfélagið Hornafjörður hefur auglýst skipulagslýsingu fyrir nýtt deiliskipulag miðbæjar og hafnarsvæðis á Höfn. Það nær yfir Bárureit, Heppuhæð og hótelreit við höfnina og er landnotkun þar miðsvæði, hafnarsvæði og verslun og þjónusta. Lýsingin er ekki bindandi tillaga heldur grundvöllur samráðs á frumstigi.\n\nSvæðið er innan þéttbýlis, en uppbygging hótels við höfnina og á Heppuhæð getur snert strandsvæði og opin svæði í bænum. Í lýsingunni koma ekki fram nánari upplýsingar um umfang framkvæmda.",
+    "action_needed": "Umsagnarfrestur um skipulagslýsinguna er til 15. janúar 2027 og skila má umsögnum í <a href='https://www.skipulagsgatt.is/issues/2026/1460/'>Skipulagsgátt, mál 1460/2026</a>. Umhverfis- og skipulagsnefnd ákvað á 124. fundi sínum að auglýsa lýsinguna. Næsta skref er gerð deiliskipulagstillögu sem verður auglýst síðar.",
+    "deadline": "2027-01-15",
+    "location": "Höfn í Hornafirði, Sveitarfélagið Hornafjörður",
+    "project_is": "Nýr miðbær á Höfn – Bárureitur, Heppuhæð og hótelreitur",
+    "case_refs": [
+      "skipulagsgatt:1460/2026"
+    ],
+    "item_id": "skipgatt_5815",
+    "source_id": "skipulagsgatt",
+    "title": "[1460/2026] Deiliskipulag - Nýr miðbær - Bárureitur, Heppuhæð og hótelreitur við höfnina",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1460/",
+    "date": "2026-12-18T11:12:34.776Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "austurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skip_7GHjv7n0ZvTUT6mwFVHbie": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Umhverfismat",
+      "Fiskeldi og sjávarútvegur"
+    ],
+    "headline_is": "Fjarskiptastrengur frá Íslandi til Skotlands ekki háður umhverfismati",
+    "dek_is": "Skipulagsstofnun telur lagningu sæstrengsins ekki líklega til að hafa umtalsverð umhverfisáhrif.",
+    "summary_is": "Skipulagsstofnun ákvað 16. desember 2026 að lagning fjarskiptastrengs á hafsbotni frá Íslandi til Skotlands skuli ekki fara í mat á umhverfisáhrifum. Samkvæmt gagnagrunni umhverfismats hefur ákvörðunin ekki verið kærð.\n\nÍ skránni koma hvorki fram nánari upplýsingar um leið strengsins, landtökustað hans á Íslandi né forsendur ákvörðunarinnar. Framkvæmdin snertir hafsbotn og strandsvæði við landtökustað.",
+    "action_needed": "Matsskylduákvarðanir Skipulagsstofnunar má kæra til Úrskurðarnefndar umhverfis- og auðlindamála. Kærufrestur er almennt einn mánuður frá birtingu ákvörðunar, sem í þessu tilviki væri til um 16. janúar 2027. Ákvörðunina og tengd gögn er að finna í <a href='https://island.is/s/hms/gagnagrunnur-umhverfismats/lagning-fjarskiptastrengs-fra-islandi-til-skotlands-16-12-2026'>gagnagrunni umhverfismats</a>.",
+    "deadline": "2027-01-16",
+    "location": "Hafsvæðið milli Íslands og Skotlands",
+    "project_is": "Fjarskiptastrengur frá Íslandi til Skotlands",
+    "case_refs": [],
+    "item_id": "skip_7GHjv7n0ZvTUT6mwFVHbie",
+    "source_id": "skipulagsstofnun",
+    "title": "Lagning fjarskiptastrengs frá Íslandi til Skotlands",
+    "url": "https://island.is/s/hms/gagnagrunnur-umhverfismats/lagning-fjarskiptastrengs-fra-islandi-til-skotlands-16-12-2026",
+    "date": "2026-12-16",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "land_og_skogur_2RTNlo7WJiwHEkTsPz2Fa9": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Votlendi",
+      "Skógrækt",
+      "Líffræðilegur fjölbreytileiki",
+      "Fuglalíf",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Endurheimt votlendis á Mýrum lokið: yfir 3 km af skurðum lokað",
+    "dek_is": "Fiskar, þar á meðal áll, komast nú um lækjarfarvegi sem manngerðir farartálmar lokuðu áður.",
+    "summary_is": "Lokið er umfangsmiklu verkefni á Mýrum þar sem rúmum þremur kílómetrum af framræsluskurðum var lokað. Við það opnuðust lækjarfarvegir sem manngerðir farartálmar höfðu lokað og búsvæði fiska, meðal annars álsins, stækkuðu.\n\nAð verkefninu stóðu Fuglavernd og bresku fuglaverndarsamtökin í samstarfi við Land og skóg og landeigendur. Sjóðurinn Mossy Earth styrkti það.",
+    "action_needed": "Verkefninu er lokið og engir frestir koma fram. Nánari upplýsingar eru í <a href='https://island.is/s/land-og-skogur/frett/allinn-faer-aukin-busvaedi-med-endurheimt-votlendis-a-myrum'>frétt Lands og skógar</a>.",
+    "deadline": null,
+    "location": "Mýrar, Borgarbyggð",
+    "project_is": "Endurheimt votlendis á Mýrum",
+    "case_refs": [],
+    "item_id": "land_og_skogur_2RTNlo7WJiwHEkTsPz2Fa9",
+    "source_id": "land_og_skogur",
+    "title": "Állinn fær aukin búsvæði með endurheimt votlendis á Mýrum",
+    "url": "https://island.is/s/land-og-skogur/frett/allinn-faer-aukin-busvaedi-med-endurheimt-votlendis-a-myrum",
+    "date": "2026-12-18",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "ísafjarðarbær_2356": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Bæjarstjórn samþykkir lóðasamning um laugar og hótel við Hauganes í Skutulsfirði",
+    "dek_is": "Fjallaból ehf. fær lóð fyrir laugar, hótel og heilsuræktarstöð við Hauganes í Skutulsfirði.",
+    "summary_is": "Bæjarstjórn Ísafjarðarbæjar samþykkti 9-0 á fundi sínum 17. desember 2026 samning milli Ísafjarðarbæjar og Fjallabóls ehf. um lóðaúthlutun. Lóðin er við Hauganes í Skutulsfirði og þar eru fyrirhugaðar laugar, hótel og heilsuræktarstöð. Úthlutunin byggir á 6. gr. úthlutunarreglna sveitarfélagsins. Hauganes er við strönd fjarðarins og uppbyggingin getur haft áhrif á strandsvæði og útivistarsvæði.",
+    "action_needed": "Tillagan kom frá 685. fundi skipulags- og mannvirkjanefndar 15. desember 2026. Fundargerðin vísar á úthlutunarreglur Ísafjarðarbæjar (reglur-um-uthlutun-loda-2023.pdf) en birtir ekki slóð á samninginn sjálfan. Þar kemur hvorki fram skipulagsferli vegna uppbyggingarinnar né frestur til athugasemda. Málsnúmer sveitarfélagsins er 2026040101.",
+    "deadline": null,
+    "location": "Hauganes, Skutulsfirði, Ísafjarðarbæ",
+    "project_is": "Uppbygging lauga og hótels við Hauganes í Skutulsfirði",
+    "case_refs": [],
+    "item_id": "ísafjarðarbær_2356",
+    "source_id": "ísafjarðarbær",
+    "title": "17.12.2026 - Bæjarstjórn 581. fundur",
+    "url": "https://www.isafjordur.is/is/stjornsysla/stjornsyslan/fundargerdir/baejarstjorn/2356",
+    "date": "17.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vestfirdir",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "blaskogabyggd_8548": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Vatnsvernd",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Nýr vatnstökustaður við Hvítá fyrir Laugarás Lagoon og ferðaþjónustuuppbygging í Bláskógabyggð",
+    "dek_is": "Allt að 32 l/sek. kælivatn verður tekið skammt frá bakka Hvítár. Einnig var heimilað að auka byggingarmagn fyrir hótel á Kistutjörnum.",
+    "summary_is": "Sveitarstjórn Bláskógabyggðar samþykkti að kynna tillögu að breytingu á deiliskipulagi Laugaráss. Samkvæmt henni bætist við nýr vatnstökustaður fyrir kælivatn baðlónsins Laugarás Lagoon, skammt frá bakka Hvítár og suðvestan við lónið. Vatnstakan má mest vera 32 l/sek. Í tillögunni er gerð krafa um að vatnstökumannvirki verði varin gegn mengun og flóðum, og vatnstakan er háð samþykki eftirlitsaðila og tilskildum leyfum.\n\nÁ sama fundi var breyting á deiliskipulagi Kistutjarna samþykkt sem óveruleg og send í grenndarkynningu. Með henni má reisa allt að 3.100 m² á reit B10, meðal annars hótel og svítur, en samanlagt byggingarmagn reitanna er óbreytt. Afgreiðslu lóðabreytinga í Efri-Ártungu við Brúará var frestað, og skipulagslýsing vegna fjölgunar gistirýma að Varmagerði var samþykkt til kynningar. Einnig var lögð fram umsögn sveitarfélagsins um frumvarp til laga um náttúru- og innviðagjald. Í fjárhagsáætlun 2027 lýsir sveitarfélagið áhyggjum af fyrirhugaðri gjaldtöku ríkisins við Gullfoss, Geysi og á Þingvöllum.",
+    "action_needed": "Deiliskipulagsbreytingin í Laugarási (mál 2612017) verður kynnt til umsagnar samkvæmt 40. gr. skipulagslaga nr. 123/2010. Breytingin á deiliskipulagi Kistutjarna (mál 2611054) fer í grenndarkynningu samkvæmt 2. mgr. 43. gr. sömu laga. Skipulagslýsing vegna Varmagerðis (mál 2605040) verður kynnt samkvæmt 30. gr. laganna. Frestir hafa ekki verið birtir. Gögnin eru í <a href='https://www.blaskogabyggd.is/is/stjornsysla/sveitarstjorn-1/fundargerdir/sveitarstjorn-blaskogabyggdar/8548'>fundargerð 423. fundar sveitarstjórnar</a> og fylgiskjalinu „Skipulagsnefnd - 338“.",
+    "deadline": null,
+    "location": "Laugarás, Hvítá og Kistutjarnir, Bláskógabyggð",
+    "project_is": null,
+    "case_refs": [],
+    "item_id": "blaskogabyggd_8548",
+    "source_id": "blaskogabyggd",
+    "title": "Sveitarstjórn Bláskógabyggðar - 423",
+    "url": "https://www.blaskogabyggd.is/is/stjornsysla/sveitarstjorn-1/fundargerdir/sveitarstjorn-blaskogabyggdar/8548",
+    "date": "09.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "hvalfjardarsveit_1635": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Umhverfismat",
+      "Skipulagsmál",
+      "Mengun",
+      "Orkuframkvæmdir",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Hvalfjarðarsveit veitir umsögn um matsáætlun Galtarhafnar og starfsleyfi Als Álvinnslu",
+    "dek_is": "Ný 101 ha djúpsjávarhöfn á Galtarlæk er í umhverfismati. Nefndin gerir einnig athugasemdir við breytt starfsleyfi Als vegna ítrekaðra frávika.",
+    "summary_is": "Umhverfis-, skipulags-, náttúruverndar- og landbúnaðarnefnd Hvalfjarðarsveitar fjallaði um <strong>matsáætlun Galtarhafnar</strong>. Höfnin er fyrirhuguð ásamt athafnasvæði á um 101 ha í landi Galtarlækjar, með 1 km löngum viðlegukanti fyrir flutninga- og skemmtiferðaskip, og fellur í flokk A, svo hún er ávallt háð umhverfismati. Nefndin telur matsáætlunina að flestu leyti fullnægjandi en segir að í umhverfismatinu þurfi að fjalla um meðhöndlun úrgangs frá skipum, viðbrögð við mengunaróhöppum og áhrif á íbúa. Hún bendir einnig á að umhverfisþáttinn loftgæði vanti í upptalningu matsáætlunarinnar. Vinna þarf deiliskipulag samhliða umhverfismatinu.\n\nNefndin fjallaði líka um tillögu Umhverfis- og orkustofnunar að <strong>breyttu starfsleyfi Als Álvinnslu á Grundartanga</strong>. Breytingin afléttir takmörkunum á endurvinnslu saltgjalls og gjallsands. Nefndin bendir á að átta frávik séu enn opin, m.a. vegna losunar mengunarefna umfram mörk, og gerir athugasemdir við að fella eigi niður árlegt mat á heildarlosun, við breyttar kröfur um vöktun fráveituvatns og við losun í flæðigryfjur. Auk þess samþykkti nefndin deiliskipulag Þórisstaða, sem tekur til frístundabyggðar og smávirkjunar í Kúhallará, ásamt umsókn um undanþágu frá fjarlægðarmörkum. Hún fjallaði einnig um að MAST hyggist leggja til að sauðfjárvarnargirðing á Botnsheiði verði lögð niður.",
+    "action_needed": "Kynningartími matsáætlunar Galtarhafnar (mál nr. 1347/2026 í Skipulagsgátt) stendur til 22. desember 2026. Athugasemdum skal skila til HMS í gegnum Skipulagsgátt. Sveitarfélagið hefur frest til 15. janúar 2027 og sveitarstjórn afgreiðir umsögnina á fundi 14. janúar 2027. Frestur til athugasemda við tillögu UOS að breyttu starfsleyfi Als Álvinnslu er til 11. janúar 2027. Deiliskipulag Þórisstaða fer til sveitarstjórnar og verður auglýst í B-deild Stjórnartíðinda eftir aðkomu HMS. Fundargerðin er á <a href='https://www.hvalfjardarsveit.is/is/stjornsysla/fundargerdir-og-skyrslur/allar-fundargerdir/umhverfis-skipulags-natturuverndar-og-landbunadarnefnd/1635'>vef Hvalfjarðarsveitar</a>.",
+    "deadline": "2026-12-22",
+    "location": "Hvalfjarðarsveit – Galtarlækur og Grundartangi",
+    "project_is": "Hafnar- og athafnasvæði á Galtarlæk",
+    "case_refs": [
+      "skipulagsgatt:1347/2026"
+    ],
+    "item_id": "hvalfjardarsveit_1635",
+    "source_id": "hvalfjardarsveit",
+    "title": "17.12.2026 - Umhverfis- skipulags- náttúruverndar- og landbúnaðarnefnd 74. fundur",
+    "url": "https://www.hvalfjardarsveit.is/is/stjornsysla/fundargerdir-og-skyrslur/allar-fundargerdir/umhverfis-skipulags-natturuverndar-og-landbunadarnefnd/1635",
+    "date": "17.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "akranes_4375": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Deiliskipulag vegna 4,5 ha landfyllingar í Akraneshöfn afgreitt til bæjarstjórnar",
+    "dek_is": "Skipulags- og umhverfisráð leggur til að breytingin verði samþykkt án endurauglýsingar þótt sex umsagnir hafi borist.",
+    "summary_is": "Breyting á deiliskipulagi Akraneshafnar nær til um 7,2 ha svæðis. Í henni felst um <strong>4,5 ha landfylling</strong> í sjó og tilfærsla sjóvarnargarðs. Þar verða skilgreindar þrjár nýjar lóðir: tvær fyrir hafsækna atvinnu- og iðnaðarstarfsemi og ein fyrir þjónustubyggingu vegna farþegaskipa. Tillagan var auglýst frá 19. október til 30. nóvember 2026 og bárust sex umsagnir. Greinargerð og skilmálar voru uppfærð í kjölfarið en meginatriði og skipulagsuppdráttur eru óbreytt.\n\nAðrir liðir fundarins varða einkum mál innan þéttbýlis, t.d. byggingarleyfi, skólalóð og úrgangsmál. Auk þess var lagt fram erindi landeiganda Ytri-Hólms um hlið og aðgengi að skógræktinni í Slögu.",
+    "action_needed": "Ráðið leggur til við bæjarstjórn að samþykkja breytinguna skv. 1. mgr. 43. gr. skipulagslaga nr. 123/2010. Eftir það verður hún send Húsnæðis-, mannvirkja- og skipulagsstofnun og birt í B-deild Stjórnartíðinda. Fundargerðin er á <a href='https://www.akranes.is/stjornsysla/fundargerdir/skipulags-og-umhverfisrad/4375'>vef Akraneskaupstaðar</a> (mál 2512-5187).",
+    "deadline": null,
+    "location": "Akraneshöfn, Akranesi",
+    "project_is": "Landfylling í Akraneshöfn",
+    "case_refs": [],
+    "item_id": "akranes_4375",
+    "source_id": "akranes",
+    "title": "14.12.2026 - Skipulags- og umhverfisráð 368. fundur",
+    "url": "https://www.akranes.is/stjornsysla/fundargerdir/skipulags-og-umhverfisrad/4375",
+    "date": "14.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "grytubakkahreppur_sveitarstjornarfundur-nr-556": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Óveruleg breyting á deiliskipulagi hótellóðar á Skælu í Grýtubakkahreppi",
+    "dek_is": "Sveitarstjórn samþykkti breytinguna án grenndarkynningar. Hún tekur gildi þegar breyting á aðalskipulagi fyrir svæði 209VÞ hefur tekið gildi.",
+    "summary_is": "Sveitarstjórn Grýtubakkahrepps samþykkti 14. desember 2026 uppfærða tillögu að breytingu á deiliskipulagi hótellóðar á Skælu. Breytingin var afgreidd sem óveruleg skv. 2. mgr. 43. gr. skipulagslaga nr. 123/2010. Fallið var frá grenndarkynningu þar sem breytingin var talin varða aðeins hagsmuni sveitarfélagsins og umsækjanda. Efni breytingarinnar er ekki lýst í fundargerðinni.\n\nBreytingin er háð því að breyting á aðalskipulagi vegna verslunar- og þjónustusvæðis 209VÞ taki gildi. Aðrir liðir fundarins, t.d. fjárhagsáætlun, lántaka, gatnagerðargjöld og sérreglur um úthlutun byggðakvóta, snerta ekki náttúru beint.",
+    "action_needed": "Skipulagsfulltrúa var falið að annast gildistöku breytingarinnar. Hún tekur gildi þegar breyting á aðalskipulagi vegna svæðis 209VÞ hefur tekið gildi. Málið var áður á dagskrá sveitarstjórnar 16. nóvember 2026. <a href='https://www.grenivik.is/is/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjornarfundur-nr-556'>Fundargerð sveitarstjórnar</a>.",
+    "deadline": null,
+    "location": "Skæla, Grýtubakkahreppi",
+    "project_is": "Hótellóð á Skælu",
+    "case_refs": [],
+    "item_id": "grytubakkahreppur_sveitarstjornarfundur-nr-556",
+    "source_id": "grytubakkahreppur",
+    "title": "SveitarstjórnSveitarstjórnarfundur nr. 55514. des. 2026",
+    "url": "https://www.grenivik.is/is/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjornarfundur-nr-556",
+    "date": "14.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "hrunamannahreppur_13.-fundur-sveitarstjornar-17.-desember-2026.pdf": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Skógrækt"
+    ],
+    "headline_is": "Landgræðslugirðing á Hrunamannaafrétti tekin upp og deiliskipulag við Efra-Sel stækkað",
+    "dek_is": "Sveitarstjórn samþykkir samning við Landgræðsluna um að landgræðslugirðingin verði afhent og rifin upp. Tillaga um stækkun skipulagssvæðis við golfvöll fer í kynningu.",
+    "summary_is": "Sveitarstjórn Hrunamannahrepps samþykkti samhljóða drög að samningi við Landgræðslu ríkisins um <strong>afhendingu og upprif landgræðslugirðingar á Hrunamannaafrétti</strong>. Samningnum var vísað til kynningar í Afréttarmálanefnd og hjá Landgræðslufélagi Hrunamanna. Í fundargerðinni kemur ekki fram hvort landgræðslusvæðið innan girðingarinnar verði opnað fyrir beit eða hvernig landgræðslu þar verði háttað eftir að girðingin hefur verið tekin niður.\n\nSveitarstjórn samþykkti einnig að kynna tillögu að breytingu á deiliskipulagi ferðaþjónustu- og golfvallarsvæðis við Efra-Sel, á landi Fagra-Sels L203094. Með breytingunni stækkar skipulagssvæðið og þar verður stofnuð ný lóð, Fagra-Sel 1, fyrir allt að 300 m² geymslu eða verkstæði. Aðkoma verður sameiginleg frá Hvítárholtsvegi og sameiginlegt hreinsivirki á að þjóna báðum lóðunum. Á fundinum var jafnframt samþykkt að segja upp aðild sveitarfélagsins að UTU og flytja skipulags- og byggingarmál til sveitarfélagsins sjálfs.",
+    "action_needed": "Deiliskipulagstillagan fyrir Efra-Sel / Fagra-Sel verður kynnt til umsagnar samkvæmt 40. gr. skipulagslaga nr. 123/2010 og grenndarkynnt aðliggjandi lóðarhöfum. Frestur til athugasemda kemur ekki fram í fundargerðinni. Samningurinn um landgræðslugirðinguna verður kynntur í Afréttarmálanefnd og hjá Landgræðslufélagi Hrunamanna. Heimild: <a href='https://www.fludir.is/static/files/Fundargerdir/sveitarstjorn/2026-2030/13.-fundur-sveitarstjornar-17.-desember-2026.pdf'>Fundargerð 13. fundar sveitarstjórnar Hrunamannahrepps</a>.",
+    "deadline": null,
+    "location": "Hrunamannahreppur – Hrunamannaafréttur og Efra-Sel",
+    "project_is": null,
+    "case_refs": [],
+    "item_id": "hrunamannahreppur_13.-fundur-sveitarstjornar-17.-desember-2026.pdf",
+    "source_id": "hrunamannahreppur",
+    "title": "17.12.2026 Fundargerð 13. fundar sveitarstjórnar, Tímabilið 2026-2030",
+    "url": "https://www.fludir.is/static/files/Fundargerdir/sveitarstjorn/2026-2030/13.-fundur-sveitarstjornar-17.-desember-2026.pdf",
+    "date": "17.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
   }
 }
