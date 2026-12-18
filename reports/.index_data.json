@@ -69474,5 +69474,31 @@
     "orgs": [
       "landvernd"
     ]
+  },
+  "ísafjarðarbær_2357": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Byggingarheimildir fyrir sex frístundahúsum Fjallasýnar ehf. í Ísafjarðarbæ",
+    "dek_is": "Byggingarfulltrúi veitti heimild fyrir sex timburfrístundahúsum við Hnífalaut, Hádegislaut og Skíðalaut.",
+    "summary_is": "Á 96. afgreiðslufundi byggingarfulltrúa Ísafjarðarbæjar 17. desember 2026 voru samþykktar byggingarheimildir fyrir sex frístundahúsum úr timbri á vegum Fjallasýnar ehf. Lóðirnar eru Hnífalaut 9 og 19, Hádegislaut 6, 10 og 12 og Skíðalaut 8. Í fundargerðinni kemur ekki fram hvar frístundabyggðin er né hvaða deiliskipulagi hún fylgir. Uppbyggingin felur í sér mannvirkjagerð utan þéttbýlis og getur haft staðbundin áhrif á land og gróður.\n\nAðrir liðir fundarins varða breytingar á húsum innan þéttbýlis á Ísafirði (Mánagata 6, Hafnarstræti 1 og 5 og Menntaskólinn á Ísafirði) og snerta ekki náttúru.",
+    "action_needed": "Byggingarheimildirnar voru veittar á <a href='https://www.isafjordur.is/is/stjornsysla/stjornsyslan/fundargerdir/afgreidslufundir-byggingarfulltrua/2357'>96. afgreiðslufundi byggingarfulltrúa</a> 17. desember 2026 (mál nr. 2026110077–2026110082). Í fundargerðinni er hvorki getið um kærufrest né frekari meðferð málsins.",
+    "deadline": null,
+    "location": "Ísafjarðarbær (Hnífalaut, Hádegislaut og Skíðalaut)",
+    "project_is": "Frístundabyggð Fjallasýnar ehf. í Ísafjarðarbæ",
+    "case_refs": [],
+    "item_id": "ísafjarðarbær_2357",
+    "source_id": "ísafjarðarbær",
+    "title": "17.12.2026 - Afgreiðslufundir byggingarfulltrúa 96. fundur",
+    "url": "https://www.isafjordur.is/is/stjornsysla/stjornsyslan/fundargerdir/afgreidslufundir-byggingarfulltrua/2357",
+    "date": "17.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vestfirdir",
+    "orgs": [
+      "landvernd"
+    ]
   }
 }

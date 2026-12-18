@@ -24,7 +24,7 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 | [Umhverfis- og orkustofnun (UOS)](https://uos.is) — Orkumál, nýtingarleyfi og rannsóknarleyfi — áður Orkustofnun | Prismic API | Virkt |
 | [Alþingi](https://www.althingi.is) — Þingmál um umhverfi, orku, náttúruvernd og sjávarútveg | XML API | Virkt |
 | [Vegagerðin](https://vegagerdin.is) — Vegagerð, hafnarframkvæmdir og strandvarnir | RSS | Virkt |
-| [Náttúrufræðistofnun Íslands](https://www.natt.is) — Tegundavernd, válisti og búsvæðarannsóknir | RSS | Ekkert nýtt lengi |
+| [Náttúrufræðistofnun Íslands](https://www.natt.is) — Tegundavernd, válisti og búsvæðarannsóknir | RSS | Villa |
 | [Matvælastofnun (MAST)](https://www.mast.is) — Fiskeldi, dýraheilbrigði og innflutningur lífvera | RSS | Virkt |
 | [Hafrannsóknastofnun](https://www.hafogvatn.is) — Fiskistofnar, hafrannsóknir og vistkerfi sjávar | RSS | Virkt |
 | [Fiskistofa](https://island.is/s/fiskistofa) — Aflaheimildir, veiðieftirlit og fiskeldisleyfi | GraphQL API | Ekkert nýtt lengi |
@@ -90,7 +90,7 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 | [Kaldrananeshreppur](https://www.drangsnes.is) | Virkt | SAMEINING: Sameinast Árneshreppi (samþykkt mars 2026). Sameina færslur þegar nýtt sveitarfélag tekur gildi. Allar fundargerðir á PDF, takmarkað skrap. |
 | [Reykhólahreppur](https://www.reykholar.is) | Virkt | Breiðafjörður og þangvinnsla — votlendi og fuglalíf |
 | [Strandabyggð](https://www.strandabyggd.is) | Virkt | Strandir — afskekkt strandlengja og ósnortin víðerni |
-| [Súðavíkurhreppur](https://www.sudavik.is) | Virkt |  |
+| [Súðavíkurhreppur](https://www.sudavik.is) | Ekkert nýtt lengi |  |
 | [Árneshreppur](https://arneshreppur.is) | Virkt | SAMEINING: Sameinast Kaldrananeshreppi (samþykkt mars 2026). Sameina færslur þegar nýtt sveitarfélag tekur gildi. Strandir, Hvalárvirkjun. |
 
 ### Norðurland vestra (4)
@@ -155,8 +155,8 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 |---|---|
 | Ríkisstofnanir | 23 |
 | Sveitarfélög | 62 |
-| Virk | 62 |
-| Vandamál | 23 |
+| Virk | 61 |
+| Vandamál | 24 |
 | **Samtals** | **85** |
 
 ---

@@ -5,11 +5,11 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 18.12.2026 kl. 17:51</em></p>
+<p><em>Síðast uppfært: 18.12.2026 kl. 22:17</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
-<p>Fjöldi virkra mála: <strong><span id="total-count">431</span></strong> (620 skjöl)</p>
+<p>Fjöldi virkra mála: <strong><span id="total-count">432</span></strong> (621 skjal)</p>
 
 <p><a href="archive/">Sjá eldri mánuði í skjalasafni</a></p>
 
@@ -1240,7 +1240,7 @@ Sólbrekka ehf. óskar eftir þróunarsamningi til 24 mánaða um landsvæði vi
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">341</span></h2>
+<h2>Til eftirlits <span class="group-count">342</span></h2>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
@@ -1368,6 +1368,17 @@ Vatnstakan verður að hámarki 32 l/sek. Í tillögunni er gerð krafa um að v
 Sveitarstjórn samþykkti einnig að kynna tillögu að breytingu á deiliskipulagi ferðaþjónustu- og golfvallarsvæðis við Efra-Sel, á landi Fagra-Sels L203094. Með breytingunni stækkar skipulagssvæðið og þar verður stofnuð ný lóð, Fagra-Sel 1, fyrir allt að 300 m² geymslu eða verkstæði. Aðkoma verður sameiginleg frá Hvítárholtsvegi og sameiginlegt hreinsivirki á að þjóna báðum lóðunum. Á fundinum var jafnframt samþykkt að segja upp aðild sveitarfélagsins að UTU og flytja skipulags- og byggingarmál til sveitarfélagsins sjálfs.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Deiliskipulagstillagan fyrir Efra-Sel / Fagra-Sel verður kynnt til umsagnar samkvæmt 40. gr. skipulagslaga nr. 123/2010 og grenndarkynnt aðliggjandi lóðarhöfum. Frestur til athugasemda kemur ekki fram í fundargerðinni. Samningurinn um landgræðslugirðinguna verður kynntur í Afréttarmálanefnd og hjá Landgræðslufélagi Hrunamanna. Heimild: <a href="https://www.fludir.is/static/files/Fundargerdir/sveitarstjorn/2026-2030/13.-fundur-sveitarstjornar-17.-desember-2026.pdf" target="_blank" rel="noopener noreferrer">Fundargerð 13. fundar sveitarstjórnar Hrunamannahrepps</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Skógrækt</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.fludir.is">Hrunamannahreppur</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hrunamannahreppur – Hrunamannaafréttur og Efra-Sel</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+</div>
+<div class="issue-item" id="ísafjarðarbær_2357" data-region="vestfirdir" data-source="ísafjarðarbær" data-date="2026-12-17" data-category="skipulagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">17.12.2026</span></p>
+<h3><a href="https://www.isafjordur.is/is/stjornsysla/stjornsyslan/fundargerdir/afgreidslufundir-byggingarfulltrua/2357">Byggingarheimildir fyrir sex frístundahúsum Fjallasýnar ehf. í Ísafjarðarbæ</a></h3>
+<p class="source-title">17.12.2026 - Afgreiðslufundir byggingarfulltrúa 96. fundur</p>
+<p class="dek">Byggingarfulltrúi veitti heimild fyrir sex timburfrístundahúsum við Hnífalaut, Hádegislaut og Skíðalaut.</p>
+<p class="summary">Á 96. afgreiðslufundi byggingarfulltrúa Ísafjarðarbæjar 17. desember 2026 voru samþykktar byggingarheimildir fyrir sex frístundahúsum úr timbri á vegum Fjallasýnar ehf. Lóðirnar eru Hnífalaut 9 og 19, Hádegislaut 6, 10 og 12 og Skíðalaut 8. Í fundargerðinni kemur ekki fram hvar frístundabyggðin er né hvaða deiliskipulagi hún fylgir. Uppbyggingin felur í sér mannvirkjagerð utan þéttbýlis og getur haft staðbundin áhrif á land og gróður.
+
+Aðrir liðir fundarins varða breytingar á húsum innan þéttbýlis á Ísafirði (Mánagata 6, Hafnarstræti 1 og 5 og Menntaskólinn á Ísafirði) og snerta ekki náttúru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Byggingarheimildirnar voru veittar á <a href="https://www.isafjordur.is/is/stjornsysla/stjornsyslan/fundargerdir/afgreidslufundir-byggingarfulltrua/2357" target="_blank" rel="noopener noreferrer">96. afgreiðslufundi byggingarfulltrúa</a> 17. desember 2026 (mál nr. 2026110077–2026110082). Í fundargerðinni er hvorki getið um kærufrest né frekari meðferð málsins.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.isafjordur.is">Ísafjarðarbær</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Ísafjarðarbær (Hnífalaut, Hádegislaut og Skíðalaut)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vestfirðir</span></span></div>
 </div>
 <div class="issue-item" id="samradsgatt_4418" data-region="landsvitt" data-source="samradsgatt" data-date="2026-12-16" data-category="loftslagsmál" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">16.12.2026</span></p>
