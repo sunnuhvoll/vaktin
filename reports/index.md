@@ -5,7 +5,7 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 17.12.2026 kl. 22:22</em></p>
+<p><em>Síðast uppfært: 18.12.2026 kl. 05:43</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
@@ -23,7 +23,7 @@ title: Virk mál
 <h3><a href="https://island.is/samradsgatt/mal/4379">Frumvarp hækkar stærðarmörk rammaáætlunar í 25 MW og breytir umhverfismati</a></h3>
 <p class="source-title">[232/2026] Frumvarp til laga um breytingu á ýmsum lögum vegna flýtingar uppbyggingar raforkuinnviða, einföldunar leyfisferla og annarra úrbóta</p>
 <p class="dek">Virkjanir að 25 MW færu fram hjá rammaáætlun. Leyfisvinnsla gæti hafist meðan umhverfismat stendur yfir.</p>
-<p class="deadline" data-deadline="2026-12-17"><strong>Frestur:</strong> <span class="deadline-date">17.12.2026</span></p>
+<p class="deadline" data-deadline="2026-11-26"><strong>Frestur:</strong> <span class="deadline-date">26.11.2026</span></p>
 <p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur lagt fram til samráðs drög að frumvarpi sem breytir ýmsum lögum til að flýta uppbyggingu raforkuinnviða. Lagt er til að stærðarmörk virkjunarkosta sem falla undir rammaáætlun hækki úr <strong>10 MW í 25 MW</strong> fyrir rafafl og úr <strong>50 MW í 125 MW</strong> fyrir varmaafl. Sérreglur um vindorku haldast óbreyttar. Ef þetta nær fram að ganga færu vatnsafls- og jarðvarmavirkjanir á bilinu 10–25 MW ekki lengur í gegnum mat rammaáætlunar.
 
 Jafnframt er lagt til að <strong>samþætt leyfisumsókn og umhverfismat</strong> verði meginregla við virkjunarleyfi, nýtingarleyfi, starfsleyfi og heimildir til breytinga á vatnshloti. Leyfisumsóknir yrðu þá unnar meðan umhverfismat stendur yfir. Einnig yrði einfaldara að uppfæra umhverfismat þegar forsendur breytast eða leyfi hefur verið fellt úr gildi vegna annmarka á mati, og viðbótarvinna og kynning yrðu bundin við þau atriði sem breytingarnar varða. Frumvarpið kveður auk þess á um skýrari reglur um eignarnám og samninga við landeigendur, um að raforkulagnir verði að jafnaði lagðar innan veghelgunarsvæða, um tengigjöld og innmötunargjald Landsnets og um vernd raflína.</p>
@@ -2587,7 +2587,7 @@ Svæðið er utan þéttbýlis á sandinum við Hjörleifshöfða, sem er ábera
 <h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-225-2026.pdf">Deiliskipulag efnistökusvæða E2 og E3 í Lambafelli við Þrengslaveg auglýst</a></h3>
 <p class="source-title">Lbl. 225/2026: Auglýsing um skipulag - Sveitafélagið Ölfus</p>
 <p class="dek">Ölfus auglýsir skipulag fyrir áratugagamla efnistöku í Lambafelli ásamt tveimur minni skipulagsmálum. Athugasemdafrestur er til 14. janúar 2027.</p>
-<p class="deadline" data-deadline="2026-12-17"><strong>Frestur:</strong> <span class="deadline-date">17.12.2026</span></p>
+<p class="deadline" data-deadline="2027-01-14"><strong>Frestur:</strong> <span class="deadline-date">14.01.2027</span></p>
 <p class="summary">Sveitarfélagið Ölfus auglýsir nýtt deiliskipulag fyrir efnistökusvæðin E2 og E3 í Lambafelli við Þrengslaveg, þar sem efni hefur verið tekið í áratugi. Í skipulaginu eru skilgreind vinnslu- og efnislosunarsvæði og settir skilmálar um vinnslu, aðkomu og frágang þegar efnistöku lýkur. Samhliða var gerð óveruleg breyting á Aðalskipulagi Ölfuss 2020–2036 sem uppfærir heimilað efnismagn. Bæjarstjórn samþykkti hana 28. október 2026.
 
 Í sömu auglýsingu er óveruleg breyting á aðalskipulagi við Tangagljúfur og Háagljúfur. Þar verður til verslunar- og þjónustusvæðið VÞ20 (8,2 ha) og íbúðarsvæðið ÍB36 (2,4 ha), og stækkar byggt svæði um 2,3 ha á kostnað landbúnaðarlands. Einnig er auglýst deiliskipulag fyrir íbúðarbyggðina við Klettagljúfur í Gljúfurárholti, sem þegar er byggð.</p>

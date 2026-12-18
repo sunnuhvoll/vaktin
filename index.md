@@ -5,14 +5,14 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 17.12.2026 kl. 22:22</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 18.12.2026 kl. 05:43</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
 <p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.11.2026</span></p>
 <form class="hero-search search-field" action="reports/" method="get" role="search"><label class="sr-only" for="hero-search-input">Leita í málum</label><input class="search-input" id="hero-search-input" type="search" name="q" placeholder="Leita í málum og skjalasafni" enterkeyhint="search" autocomplete="off"></form>
 </div>
 <div class="status-card">
-<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>17.12.2026</span></p>
+<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>18.12.2026</span></p>
 <p class="status-total"><span class="status-total-num">425</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
 <li data-severity="critical">Aðkallandi <b>19</b></li>
@@ -24,8 +24,8 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="facts">
 <div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.11.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">17.12.2026 kl. 22:18</p></div>
-<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">61 af 85 í lagi</a> &middot; 24 með frávik</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">18.12.2026 kl. 05:40</p></div>
+<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">62 af 85 í lagi</a> &middot; 23 með frávik</p></div>
 </section>
 
 <nav class="quick" aria-label="Flýtileiðir">
@@ -44,7 +44,7 @@ title: Vaktin — Náttúruverndareftirlit
 <h3><a href="https://island.is/samradsgatt/mal/4379">Frumvarp hækkar stærðarmörk rammaáætlunar í 25 MW og breytir umhverfismati</a></h3>
 <p class="source-title">[232/2026] Frumvarp til laga um breytingu á ýmsum lögum vegna flýtingar uppbyggingar raforkuinnviða, einföldunar leyfisferla og annarra úrbóta</p>
 <p class="dek">Virkjanir að 25 MW færu fram hjá rammaáætlun. Leyfisvinnsla gæti hafist meðan umhverfismat stendur yfir.</p>
-<p class="deadline" data-deadline="2026-12-17"><strong>Frestur:</strong> <span class="deadline-date">17.12.2026</span></p>
+<p class="deadline" data-deadline="2026-11-26"><strong>Frestur:</strong> <span class="deadline-date">26.11.2026</span></p>
 <p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur lagt fram til samráðs drög að frumvarpi sem breytir ýmsum lögum til að flýta uppbyggingu raforkuinnviða. Lagt er til að stærðarmörk virkjunarkosta sem falla undir rammaáætlun hækki úr <strong>10 MW í 25 MW</strong> fyrir rafafl og úr <strong>50 MW í 125 MW</strong> fyrir varmaafl. Sérreglur um vindorku haldast óbreyttar. Ef þetta nær fram að ganga færu vatnsafls- og jarðvarmavirkjanir á bilinu 10–25 MW ekki lengur í gegnum mat rammaáætlunar.
 
 Jafnframt er lagt til að <strong>samþætt leyfisumsókn og umhverfismat</strong> verði meginregla við virkjunarleyfi, nýtingarleyfi, starfsleyfi og heimildir til breytinga á vatnshloti. Leyfisumsóknir yrðu þá unnar meðan umhverfismat stendur yfir. Einnig yrði einfaldara að uppfæra umhverfismat þegar forsendur breytast eða leyfi hefur verið fellt úr gildi vegna annmarka á mati, og viðbótarvinna og kynning yrðu bundin við þau atriði sem breytingarnar varða. Frumvarpið kveður auk þess á um skýrari reglur um eignarnám og samninga við landeigendur, um að raforkulagnir verði að jafnaði lagðar innan veghelgunarsvæða, um tengigjöld og innmötunargjald Landsnets og um vernd raflína.</p>
