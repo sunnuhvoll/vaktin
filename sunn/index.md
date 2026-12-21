@@ -5,11 +5,11 @@ title: SUNN
 
 <h1>SUNN — Samtök um náttúruvernd á Norðurlandi</h1>
 
-<p><em>Síðast uppfært: 18.12.2026 kl. 22:17</em></p>
+<p><em>Síðast uppfært: 21.12.2026 kl. 06:02</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong>.</p>
 
-<p>Fjöldi virkra mála: <strong>83</strong> (116 skjöl)</p>
+<p>Fjöldi virkra mála: <strong>83</strong> (117 skjöl)</p>
 
 <div class="severity-section" data-severity="critical">
 <h2>Aðkallandi mál <span class="group-count">9</span></h2>
@@ -369,6 +369,20 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
+<div class="issue-item" id="langanesbyggd_68-fundur-sveitarstjornar-langanesbyggdar" data-region="nordurland" data-source="langanesbyggd" data-date="2026-12-18" data-category="vindorka;orkuframkvæmdir;skipulagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">18.12.2026</span></p>
+<h3><a href="https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/sveitarstjorn/68-fundur-sveitarstjornar-langanesbyggdar">Íbúakönnun í Langanesbyggð um vindorku og iðnaðarsvæði í Finnafirði</a></h3>
+<p class="source-title">Sveitarstjórn68. fundur sveitarstjórnar Langanesbyggðar18. des. 2026</p>
+<p class="dek">Niðurstöður könnunar á viðhorfi íbúa til vindorku og hafnar í Finnafirði liggja fyrir og nýtast við gerð nýs aðalskipulags.</p>
+<p class="summary">Á 68. fundi sveitarstjórnar Langanesbyggðar 18. desember 2026 var lögð fram samantekt RHA á könnun á viðhorfi íbúa til búsetugæða, þjónustu, <strong>virkjunar vindorku</strong> og <strong>uppbyggingar hafnar og iðnaðarsvæðis í Finnafirði</strong>. Niðurstöðurnar voru ekki birtar í fundargerðinni og engin ákvörðun var tekin.
+
+Í skýrslu sveitarstjóra kemur fram að skipulagsnefnd vinni að nýju aðalskipulagi og fundi oftar en venjulega vegna þess. Niðurstöður könnunarinnar verða nýttar til að móta stefnu um þróunarverkefni í skipulaginu. Aðrir dagskrárliðir, t.d. gjaldskrár, fjárhagsáætlun og fundargerðir annarra stjórna, snerta ekki náttúru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Samantekt RHA á niðurstöðum íbúakönnunarinnar var lögð fram á fundinum en er ekki birt í fundargerðinni. Skipulagsnefnd vinnur áfram að nýju aðalskipulagi Langanesbyggðar. Tillagan verður kynnt síðar og þá gefst kostur á athugasemdum. <a href="https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/sveitarstjorn/68-fundur-sveitarstjornar-langanesbyggdar" target="_blank" rel="noopener noreferrer">Fundargerð 68. fundar sveitarstjórnar</a>.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
+<li id="langanesbyggd_58fundur-skipulags-og-umhverfisnefndar" data-severity="monitor"><span class="related-date">16.12.2026</span> <a href="https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/skipulags-og-umhverfisnefnd/58fundur-skipulags-og-umhverfisnefndar">Vinna heldur áfram við aðalskipulag Langanesbyggðar 2026–2038</a> <span class="related-meta">Langanesbyggð · Til eftirlits</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vindorka, Orkuframkvæmdir, Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.langanesbyggd.is">Langanesbyggð</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 18.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Langanesbyggð, Finnafjörður</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
 <div class="issue-item" id="skipgatt_5813" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-12-17" data-category="skipulagsmál;ferðaþjónusta;skógrækt" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">17.12.2026</span></p>
 <h3><a href="https://www.skipulagsgatt.is/issues/2026/1458/">Nýtt verslunar- og þjónustusvæði VÞ-3 við Skrúðvang á Laugarbakka</a></h3>
@@ -380,17 +394,6 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 Samhliða verður afmörkun aðliggjandi landnotkunarsvæða endurskoðuð, þar á meðal <em>skógræktarsvæðis og opins svæðis</em>. Því getur breytingin dregið úr umfangi þeirra. Svæðið liggur við þorpið og er ekki innan þekktra verndarsvæða.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Málið er á lýsingarstigi. Samkvæmt Skipulagsgátt er umsagnarfrestur til 13. janúar 2027 en í auglýsingartextanum stendur að skila megi athugasemdum til 22. janúar 2027. Athugasemdum skal skila skriflega í gegnum <a href="https://www.skipulagsgatt.is/issues/2026/1458/" target="_blank" rel="noopener noreferrer">Skipulagsgátt, mál 1458/2026</a>. Skipulagslýsingin er einnig aðgengileg á <a href="https://www.hunathing.is" target="_blank" rel="noopener noreferrer">vef Húnaþings vestra</a>. Næsta skref er gerð og auglýsing tillögu að aðalskipulagsbreytingu.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta, Skógrækt</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Skrúðvangur, Laugarbakki, Húnaþing vestra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
-</div>
-<div class="issue-item" id="langanesbyggd_58fundur-skipulags-og-umhverfisnefndar" data-region="nordurland" data-source="langanesbyggd" data-date="2026-12-16" data-category="skipulagsmál" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">16.12.2026</span></p>
-<h3><a href="https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/skipulags-og-umhverfisnefnd/58fundur-skipulags-og-umhverfisnefndar">Vinna heldur áfram við aðalskipulag Langanesbyggðar 2026–2038</a></h3>
-<p class="source-title">Skipulags- og umhverfisnefnd58.fundur skipulags- og umhverfisnefndar16. des. 2026</p>
-<p class="dek">Rætt var um forsendur og mörk skipulagssvæða með ráðgjöfum Landslags. Tillaga hefur ekki enn verið kynnt.</p>
-<p class="summary">Skipulags- og umhverfisnefnd Langanesbyggðar hélt vinnufund 16. desember 2026 um <strong>Aðalskipulag Langanesbyggðar 2026–2038</strong> með ráðgjöfum frá Landslagi ehf. Þar var rætt um forsendur og mörk skipulagssvæða. Aðalskipulagið mótar landnotkun í öllu sveitarfélaginu, þar á meðal utan þéttbýlis á Langanesi og í Þistilfirði.
-
-Aðrir dagskrárliðir snerta lítt náttúru. Nefndin gerði ekki athugasemdir við frumvarp um afnám undanþágu orkumannvirkja frá fasteignamati, sem er í samráðsgátt. Hún fjallaði einnig um stöðuleyfi, gjaldskrár, merkjalýsingu og deiliskipulagsbreytingu innan þéttbýlis á Þórshöfn.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Næsti vinnufundur nefndarinnar um aðalskipulagið verður 13. janúar 2027 kl. 15. Engin tillaga hefur verið auglýst og enginn frestur til athugasemda er hafinn. Umsagnarfrestur um frumvarp um afnám undanþágu orkumannvirkja frá fasteignamati í Samráðsgátt er til 8. janúar 2027. Fundargerðin er á <a href="https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/skipulags-og-umhverfisnefnd/58fundur-skipulags-og-umhverfisnefndar" target="_blank" rel="noopener noreferrer">vef Langanesbyggðar</a>.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.langanesbyggd.is">Langanesbyggð</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Langanesbyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="grytubakkahreppur_sveitarstjornarfundur-nr-556" data-region="nordurland" data-source="grytubakkahreppur" data-date="2026-12-14" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">14.12.2026</span></p>
