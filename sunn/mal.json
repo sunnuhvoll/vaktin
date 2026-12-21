@@ -3,12 +3,12 @@
   "source_name": "Vaktin",
   "source_url": "https://vaktin.logverndarsjodur.org/sunn/",
   "feed_url": "https://vaktin.logverndarsjodur.org/sunn/mal.json",
-  "updated_at": "2026-12-21T06:02",
-  "updated_text": "21.12.2026 kl. 06:02",
-  "fetched_at": "2026-12-21T06:02:57+00:00",
+  "updated_at": "2026-12-21T21:17",
+  "updated_text": "21.12.2026 kl. 21:17",
+  "fetched_at": "2026-12-21T21:17:00+00:00",
   "active_since": "2026-11-01",
-  "case_count": 83,
-  "document_count": 117,
+  "case_count": 84,
+  "document_count": 120,
   "issues": [
     {
       "id": "skagafjordur_5884",
@@ -448,6 +448,97 @@
       "related": []
     },
     {
+      "id": "hunathing_vestra_345",
+      "title": "Húnaþing vestra mótmælir því að vindorkuver í Garpsdal fari í nýtingarflokk",
+      "url": "https://www.hunathing.is/is/stjornsysla/stjornir-og-rad/fundargerdir/byggdarrad/345",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#hunathing_vestra_345",
+      "date": "2026-12-21",
+      "severity": "important",
+      "severity_label": "Mikilvægt",
+      "source_name": "Húnaþing vestra",
+      "latest_date": "2026-12-21",
+      "dek": "Byggðarráð vill að Garpsdalur verði áfram í biðflokki vegna hættu á að hafernir fljúgi á vindmyllurnar. Það vísar til varúðarreglu náttúruverndarlaga.",
+      "summary": "Byggðarráð Húnaþings vestra veitti umsögn um tillögu verkefnisstjórnar 6. áfanga rammaáætlunar um flokkun sjö vindorkuverkefna (S-202/2026). Ráðið er sammála tillögunni um að Alviðra fari í biðflokk og Sólheimar í verndarflokk. Það mótmælir hins vegar harðlega því að Garpsdalur (R4328A) fari í nýtingarflokk. Rökin eru þau að óvissu um áflug hafarna hafi ekki verið eytt. Haförn er á válista sem tegund í hættu og stofninn telur um 75 varppör. Byggðarráðið telur að meginfarleið hafarna milli Breiðafjarðar og Húnaflóa liggi um svæðið og vísar til gagna Náttúrufræðistofnunar: 39 af 53 GPS-merktum örnum hafa farið um svæði innan við 40 km frá fyrirhuguðu virkjunarsvæði. Að mati ráðsins snýr tillagan varúðarreglu 9. gr. náttúruverndarlaga á hvolf. Á sama fundi gaf ráðið umsagnir um fleiri mál. Það gerði athugasemdir við umhverfismat á stefnu stjórnvalda um uppbyggingu flutningskerfis raforku (S-241/2026). Þar var meðal annars krafist mats á landnotkun og samanburðar á lífferilskostnaði loftlínu og jarðstrengs, og vísað til Holtavörðuheiðarlína 1 og 3. Ráðið fjallaði einnig um frumvarp um stórþörungarækt í sjó (387. mál), þar sem það fagnaði meðal annars hækkun viðmiðs um tilkynningarskyldu í umhverfismati úr 20 í 25 hektara. Auk þess voru gefnar umsagnir um strandveiðar og um fasteignamat orkumannvirkja.",
+      "action": "Tillagan að flokkun sjö vindorkuverkefna er til samráðs í Samráðsgátt sem mál nr. S-202/2026 og umhverfismat stefnu um flutningskerfi raforku sem mál nr. S-241/2026. Frumvarp um stórþörungarækt í sjó (387. mál) er til umfjöllunar hjá atvinnuveganefnd Alþingis. Umsagnarfrestir koma ekki fram í fundargerðinni. Fundargerðin er á vef Húnaþings vestra.",
+      "categories": [
+        "vindorka",
+        "orkuframkvæmdir",
+        "fuglalíf",
+        "líffræðilegur fjölbreytileiki",
+        "náttúruvernd",
+        "umhverfismat",
+        "fiskeldi og sjávarútvegur",
+        "skipulagsmál",
+        "vatnsvernd"
+      ],
+      "category_labels": [
+        "Vindorka",
+        "Orkuframkvæmdir",
+        "Fuglalíf",
+        "Líffræðilegur fjölbreytileiki",
+        "Náttúruvernd",
+        "Umhverfismat",
+        "Fiskeldi og sjávarútvegur",
+        "Skipulagsmál",
+        "Vatnsvernd"
+      ],
+      "place": "Garpsdalur í Reykhólahreppi; Húnaþing vestra",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "hunathing_vestra",
+        "langanesbyggd",
+        "skagafjordur"
+      ],
+      "source_url": "https://www.hunathing.is",
+      "source_title": "21.12.2026 - Byggðarráð - 1304. fundur",
+      "deadline": "2027-01-04",
+      "deadline_text": "04.01.2027",
+      "related": [
+        {
+          "id": "langanesbyggd_67-fundur-sveitarstjornar-langanesbyggdar",
+          "title": "Langanesbyggð fjallar um umhverfismat á stefnu um flutningskerfi raforku",
+          "url": "https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/sveitarstjorn/67-fundur-sveitarstjornar-langanesbyggdar",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#langanesbyggd_67-fundur-sveitarstjornar-langanesbyggdar",
+          "date": "2026-12-11",
+          "severity": "important",
+          "severity_label": "Mikilvægt",
+          "source_name": "Langanesbyggð"
+        },
+        {
+          "id": "skagafjordur_5880",
+          "title": "Byggðarráð Skagafjarðar fær umhverfismat stefnu um flutningskerfi raforku til samráðs",
+          "url": "https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5880",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skagafjordur_5880",
+          "date": "2026-12-07",
+          "severity": "important",
+          "severity_label": "Mikilvægt",
+          "source_name": "Skagafjörður"
+        },
+        {
+          "id": "skagafjordur_5875",
+          "title": "Skagafjörður gefur umsögn um frumvarp um flýtingu raforkuinnviða og neysluvatnsreglugerð",
+          "url": "https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5875",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skagafjordur_5875",
+          "date": "2026-12-04",
+          "severity": "important",
+          "severity_label": "Mikilvægt",
+          "source_name": "Skagafjörður"
+        },
+        {
+          "id": "skagafjordur_5873",
+          "title": "Drög að nýrri reglugerð um neysluvatn í samráði – kynnt í byggðarráði Skagafjarðar",
+          "url": "https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5873",
+          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skagafjordur_5873",
+          "date": "2026-11-26",
+          "severity": "monitor",
+          "severity_label": "Til eftirlits",
+          "source_name": "Skagafjörður"
+        }
+      ]
+    },
+    {
       "id": "orkustofnun_norðurland--kortlagning-smavirkjanakosta",
       "title": "Kortlagning 532 smávirkjanakosta á Norðurlandi fyrir Orkustofnun",
       "url": "https://uos.is/frettir/norðurland--kortlagning-smavirkjanakosta",
@@ -730,52 +821,6 @@
       ]
     },
     {
-      "id": "langanesbyggd_67-fundur-sveitarstjornar-langanesbyggdar",
-      "title": "Langanesbyggð fjallar um umhverfismat á stefnu um flutningskerfi raforku",
-      "url": "https://www.langanesbyggd.is/is/stjornsysla/fundargerdir-1/fundargerdir/sveitarstjorn/67-fundur-sveitarstjornar-langanesbyggdar",
-      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#langanesbyggd_67-fundur-sveitarstjornar-langanesbyggdar",
-      "date": "2026-12-11",
-      "severity": "important",
-      "severity_label": "Mikilvægt",
-      "source_name": "Langanesbyggð",
-      "latest_date": "2026-12-11",
-      "dek": "Umhverfismat á drögum að stefnu stjórnvalda um flutningskerfi raforku var lagt fram til kynningar. Umsagnarfrestur er til 5. janúar 2027.",
-      "summary": "Á 67. fundi sveitarstjórnar Langanesbyggðar 11. desember 2026 var umhverfismat á drögum að stefnu stjórnvalda um uppbyggingu flutningskerfis raforku lagt fram til kynningar. Sveitarstjórnin gerði enga bókun um málið og ákvað ekki að senda umsögn. Stefnan varðar uppbyggingu raflína og flutningsmannvirkja á landsvísu og getur haft áhrif á landslag og víðerni. Aðrir liðir fundarins snerta ekki náttúru beint. Þar má nefna óbreyttar sérreglur um úthlutun byggðakvóta, almannavarnir, útsvar, gjaldskrár og fjárhagsáætlun 2027–2030.",
-      "action": "Frestur til að skila umsögn um umhverfismat á drögum að stefnu stjórnvalda um uppbyggingu flutningskerfis raforku er til 5. janúar 2027. Fundargerðin tilgreinir ekki hvar umsögnum er skilað. Fundargerð 67. fundar sveitarstjórnar Langanesbyggðar.",
-      "categories": [
-        "orkuframkvæmdir",
-        "umhverfismat"
-      ],
-      "category_labels": [
-        "Orkuframkvæmdir",
-        "Umhverfismat"
-      ],
-      "place": "Langanesbyggð",
-      "region": [
-        "nordurland"
-      ],
-      "source_ids": [
-        "langanesbyggd",
-        "skagafjordur"
-      ],
-      "source_url": "https://www.langanesbyggd.is",
-      "source_title": "Sveitarstjórn67. fundur sveitarstjórnar Langanesbyggðar11. des. 2026",
-      "deadline": "2027-01-04",
-      "deadline_text": "04.01.2027",
-      "related": [
-        {
-          "id": "skagafjordur_5880",
-          "title": "Byggðarráð Skagafjarðar fær umhverfismat stefnu um flutningskerfi raforku til samráðs",
-          "url": "https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5880",
-          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skagafjordur_5880",
-          "date": "2026-12-07",
-          "severity": "important",
-          "severity_label": "Mikilvægt",
-          "source_name": "Skagafjörður"
-        }
-      ]
-    },
-    {
       "id": "skipgatt_5735",
       "title": "Nýjar iðnaðarlóðir við Þeistareykjastöð – breyting á deiliskipulagi",
       "url": "https://www.skipulagsgatt.is/issues/2026/1380/",
@@ -885,55 +930,6 @@
           "severity": "important",
           "severity_label": "Mikilvægt",
           "source_name": "Skipulagsgátt"
-        }
-      ]
-    },
-    {
-      "id": "skagafjordur_5875",
-      "title": "Skagafjörður gefur umsögn um frumvarp um flýtingu raforkuinnviða og neysluvatnsreglugerð",
-      "url": "https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5875",
-      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skagafjordur_5875",
-      "date": "2026-12-04",
-      "severity": "important",
-      "severity_label": "Mikilvægt",
-      "source_name": "Skagafjörður",
-      "latest_date": "2026-12-04",
-      "dek": "Byggðarráð styður markmið frumvarpsins en vill að hærri stærðarmörk í rammaáætlun dragi ekki úr kröfum um umhverfismat.",
-      "summary": "Byggðarráð Skagafjarðar fjallaði á 220. fundi sínum um frumvarp umhverfis-, orku- og loftslagsráðuneytisins um flýtingu uppbyggingar raforkuinnviða og einföldun leyfisferla (mál nr. 232/2026 í Samráðsgátt). Ráðið styður markmið frumvarpsins en leggur áherslu á að einföldun leyfisferla skerði ekki skipulagsvald sveitarfélaga eða réttindi landeigenda. Það leggur einnig áherslu á að samhliða vinnsla leyfisumsókna og umhverfismats skerði ekki aðkomu sveitarfélaga og að fyrirhuguð hækkun stærðarmarka virkjunarkosta í rammaáætlun dragi ekki úr kröfum um fullnægjandi mat á umhverfisáhrifum eða möguleikum almennings til þátttöku. Byggðarráðið gaf einnig umsögn um drög að reglugerð um neysluvatn (mál nr. 237/2026). Þar óskar það eftir skýrari reglum um eftirlit með litlum heimaveitum í dreifbýli og að hlutverk sveitarfélaga við vatnsvernd og skipulag verði skýrt aðgreint frá reglubundnu eftirliti. Aðrir dagskrárliðir fundarins snerta ekki náttúru.",
-      "action": "Umsagnarfrestur um drög að reglugerð um neysluvatn (mál nr. 237/2026) í Samráðsgátt er til og með 8. desember 2026. Umsagnarfrestur um frumvarp um flýtingu uppbyggingar raforkuinnviða (mál nr. 232/2026) í Samráðsgátt er til og með 11. desember 2026. Fundargerðin er á vef Skagafjarðar.",
-      "categories": [
-        "orkuframkvæmdir",
-        "umhverfismat",
-        "skipulagsmál",
-        "vatnsvernd"
-      ],
-      "category_labels": [
-        "Orkuframkvæmdir",
-        "Umhverfismat",
-        "Skipulagsmál",
-        "Vatnsvernd"
-      ],
-      "place": "Skagafjörður",
-      "region": [
-        "nordurland"
-      ],
-      "source_ids": [
-        "skagafjordur"
-      ],
-      "source_url": "https://www.skagafjordur.is",
-      "source_title": "04.12.2026 - Byggðarráð Skagafjarðar",
-      "deadline": "2026-12-08",
-      "deadline_text": "08.12.2026",
-      "related": [
-        {
-          "id": "skagafjordur_5873",
-          "title": "Drög að nýrri reglugerð um neysluvatn í samráði – kynnt í byggðarráði Skagafjarðar",
-          "url": "https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5873",
-          "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#skagafjordur_5873",
-          "date": "2026-11-26",
-          "severity": "monitor",
-          "severity_label": "Til eftirlits",
-          "source_name": "Skagafjörður"
         }
       ]
     },
@@ -1330,6 +1326,74 @@
           "source_name": "Hörgársveit"
         }
       ]
+    },
+    {
+      "id": "hafrannsoknastofnun_vidbrogd-og-adgerdir-vegna-komu-hvitabjarna-til-islands",
+      "title": "Viðbrögð og aðgerðir stjórnvalda vegna komu hvítabjarna til Íslands",
+      "url": "https://www.hafogvatn.is/is/moya/news/vidbrogd-og-adgerdir-vegna-komu-hvitabjarna-til-islands",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#hafrannsoknastofnun_vidbrogd-og-adgerdir-vegna-komu-hvitabjarna-til-islands",
+      "date": "2026-12-21",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Hafrannsóknastofnun",
+      "latest_date": "2026-12-21",
+      "dek": "Sex stofnanir gefa út sameiginlega tilkynningu um viðbrögð við landgöngu hvítabjarna.",
+      "summary": "Lögreglustjórinn á Norðurlandi vestra, Matvælastofnun, Keldur, Náttúrufræðistofnun, Náttúruverndarstofnun og Hafrannsóknastofnun hafa gefið út sameiginlega fréttatilkynningu um viðbrögð og aðgerðir vegna landgöngu hvítabjarna á Íslandi. Hvítabirnir eru alfriðaðir samkvæmt lögum nr. 64/1994. Viðbrögðin varða því meðferð friðaðrar tegundar, meðal annars hvort dýrin eru felld eða þeim bjargað. Efnið sem barst er stytt, svo nánari útfærsla aðgerða kemur ekki fram.",
+      "action": "Fréttatilkynningin í heild er birt á vef Hafrannsóknastofnunar. Engir frestir koma fram í efninu.",
+      "categories": [
+        "náttúruvernd",
+        "líffræðilegur fjölbreytileiki"
+      ],
+      "category_labels": [
+        "Náttúruvernd",
+        "Líffræðilegur fjölbreytileiki"
+      ],
+      "place": "Norðurland vestra",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "hafrannsoknastofnun"
+      ],
+      "source_url": "https://www.hafogvatn.is",
+      "source_title": "Viðbrögð og aðgerðir vegna komu hvítabjarna til Íslands",
+      "deadline": null,
+      "deadline_text": "",
+      "related": []
+    },
+    {
+      "id": "mast_vidbrogd-og-adgerdir-vegna-komu-hvitabjarna-til-islands",
+      "title": "Stjórnvöld staðfesta að hvítabirnir sem ganga hér á land verði felldir",
+      "url": "https://www.mast.is/is/um-mast/frettir/frettir/vidbrogd-og-adgerdir-vegna-komu-hvitabjarna-til-islands",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#mast_vidbrogd-og-adgerdir-vegna-komu-hvitabjarna-til-islands",
+      "date": "2026-12-21",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Matvælastofnun (MAST)",
+      "latest_date": "2026-12-21",
+      "dek": "Fimmta landganga hvítabjarna síðan 2010. Byggt er á áliti sérfræðihóps IUCN sem ráðleggur gegn flutningi dýranna til Grænlands.",
+      "summary": "Viðbragðsaðilar og stofnanir segja í sameiginlegri fréttatilkynningu að meginreglan sé að fella hvítabirni sem taka land á Íslandi, með mannúðlegum hætti og eins fljótt og auðið er. Hvítabirnir eru friðaðir samkvæmt íslenskum lögum en fella má þá og ber að gera það ef fólki eða búfénaði stafar hætta af þeim. Lögregla tekur ákvörðunina. Landgangan um helgina, í umdæmi lögreglustjórans á Norðurlandi vestra, er sú fimmta síðan 2010. Afstaðan byggir á áliti sérfræðihóps IUCN um hvítabirni (IUCN/SSC Polar Bear Specialist Group) til Umhverfis-, orku- og loftslagsráðuneytisins frá febrúar 2025. Þar er ráðlagt gegn flutningi dýranna til Grænlands vegna hættu á smiti milli stofna, áhættu fyrir velferð dýranna og starfsfólk og hættu á að dýrin sæki aftur í mannabyggð. Einnig er mælt gegn vistun í dýragörðum. Sérfræðihópurinn telur að einstakir flækingar hafi ekki markverð áhrif á stofnstærð hvítabjarna á Grænlandi. Felld dýr eru skimuð fyrir smitsjúkdómum og gögnum safnað um uppruna þeirra, aldur og heilsufar.",
+      "action": "Málið byggir á sameiginlegri fréttatilkynningu Matvælastofnunar og fleiri stofnana og áliti sérfræðihóps IUCN til Umhverfis-, orku- og loftslagsráðuneytisins frá febrúar 2025. Hvorki er tilgreindur umsagnar- né kærufrestur.",
+      "categories": [
+        "náttúruvernd",
+        "líffræðilegur fjölbreytileiki"
+      ],
+      "category_labels": [
+        "Náttúruvernd",
+        "Líffræðilegur fjölbreytileiki"
+      ],
+      "place": "Norðurland vestra",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "mast"
+      ],
+      "source_url": "https://www.mast.is",
+      "source_title": "Viðbrögð og aðgerðir vegna komu hvítabjarna til Íslands",
+      "deadline": null,
+      "deadline_text": "",
+      "related": []
     },
     {
       "id": "langanesbyggd_68-fundur-sveitarstjornar-langanesbyggdar",
