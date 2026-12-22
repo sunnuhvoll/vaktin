@@ -5,7 +5,7 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 21.12.2026 kl. 21:17</em></p>
+<p><em>Síðast uppfært: 22.12.2026 kl. 06:56</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
@@ -1307,13 +1307,13 @@ Ekki liggur fyrir nákvæmlega hve mikið magn verður endurvinnsluhæft, en sto
 </div>
 <div class="issue-item" id="orkustofnun_ny-log-i-urgangsmalum-taka-gildi-2023-hvad-mun-breytast" data-region="landsvitt" data-source="orkustofnun" data-date="2026-12-21" data-category="mengun;loftslagsmál" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">21.12.2026</span></p>
-<h3><a href="https://uos.is/frettir/ny-log-i-urgangsmalum-taka-gildi-2023-hvad-mun-breytast">Hringrásarlögin: breytingar á úrgangslöggjöf sem tóku gildi 1. janúar 2023</a></h3>
+<h3><a href="https://uos.is/frettir/ny-log-i-urgangsmalum-taka-gildi-2023-hvad-mun-breytast">Hringrásarlögin: skyldubundin flokkun úrgangs í sjö flokka um allt land</a></h3>
 <p class="source-title">Ný lög í úrgangsmálum taka gildi 2023 – hvað mun breytast?</p>
-<p class="dek">Skylt að flokka úrgang í sjö flokka um allt land og bannað að urða eða brenna sérsöfnuðum úrgangi.</p>
-<p class="summary">Í fréttinni, sem nú er birt á vef Umhverfis- og orkustofnunar, er fjallað um svonefnd <strong>hringrásarlög</strong>. Þau eru breytingar á lögum um hollustuhætti og mengunarvarnir, meðhöndlun úrgangs og úrvinnslugjald og tóku gildi 1. janúar 2023. Heimili og vinnustaðir eiga að flokka úrgang í að minnsta kosti sjö flokka: pappír, plast, lífúrgang, textíl, málma, gler og spilliefni. Bannað er að urða eða brenna úrgangi sem safnað hefur verið sérstaklega. Byggingar- og niðurrifsúrgang þarf að flokka. Sveitarfélögum er heimilt að innheimta gjöld eftir kerfinu <em>Borgað þegar hent er</em>.
+<p class="dek">Frétt um breytingar á úrgangslöggjöf sem tóku gildi 1. janúar 2023. Bannað er að urða eða brenna sérsöfnuðum úrgangi.</p>
+<p class="summary">Í fréttinni er farið yfir breytingar á lögum um hollustuhætti og mengunarvarnir, meðhöndlun úrgangs og úrvinnslugjald, svokölluð <em>hringrásarlög</em>, sem tóku gildi 1. janúar 2023. Heimili og vinnustaðir um allt land eiga að flokka úrgang í að minnsta kosti sjö flokka: pappír, plast, lífúrgang, textíl, málma, gler og spilliefni. Bannað er að urða eða brenna sérsöfnuðum úrgangi, byggingar- og niðurrifsúrgang á að flokka og sveitarfélög geta innheimt gjöld eftir kerfinu <em>Borgað þegar hent er</em>.
 
-Úrvinnslugjald var einnig lagt á umbúðir úr gleri, málmum og viði og á meðal annars að standa undir kostnaði við hreinsun á víðavangi. Lagabreytingunum er ætlað að draga úr myndun úrgangs og urðun og eru þær liður í að Ísland standi við skuldbindingar sínar í loftslagsmálum. Fréttin er upplýsingaefni um lög sem þegar eru í gildi og hún greinir ekki frá nýrri ákvörðun.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Lögin tóku gildi 1. janúar 2023. Ekkert umsagnar- eða kæruferli er opið. Fréttin er á vef UOS: <a href="https://uos.is/frettir/ny-log-i-urgangsmalum-taka-gildi-2023-hvad-mun-breytast" target="_blank" rel="noopener noreferrer">Ný lög í úrgangsmálum taka gildi 2023</a>.</p>
+Úrvinnslugjald nær nú einnig til umbúða úr gleri, málmum og viði og á meðal annars að standa undir hreinsun á víðavangi. Í fréttinni eru breytingarnar tengdar skuldbindingum Íslands í loftslagsmálum. Fréttin fjallar um löggjöf sem þegar er í gildi. Hún er birt aftur á vef Umhverfis- og orkustofnunar og í henni kemur engin ný ákvörðun fram.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Lögin tóku gildi 1. janúar 2023. Engir umsagnar- eða kærufrestir koma fram. Fréttin er á vef Umhverfis- og orkustofnunar: <a href="https://uos.is/frettir/ny-log-i-urgangsmalum-taka-gildi-2023-hvad-mun-breytast" target="_blank" rel="noopener noreferrer">Ný lög í úrgangsmálum taka gildi 2023</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Mengun, Loftslagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uos.is">Umhverfis- og orkustofnun (UOS)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 21.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Ísland</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
 </div>
 <div class="issue-item" id="orkustofnun_ny-reglugerd-um-vistvaena-honnun-tekur-gildi-i-evropu" data-region="landsvitt" data-source="orkustofnun" data-date="2026-12-21" data-category="mengun" data-severity="monitor">
