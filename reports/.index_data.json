@@ -70120,5 +70120,472 @@
     "orgs": [
       "landvernd"
     ]
+  },
+  "samradsgatt_4431": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Loftslagsmál",
+      "Mengun",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Drög að breyttri reglugerð um könnunarleyfi fyrir geymslu koldíoxíðs í jörðu",
+    "dek_is": "Reglur um umsóknir og skilyrði könnunarleyfa, gildistíma þeirra og auglýsingu tillagna í tvær vikur.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt til samráðs drög að 2. breytingu á reglugerð nr. 1430/2022 um geymslu koldíoxíðs í jörðu. Drögin kveða nánar á um efni umsókna um könnunarleyfi og skilyrði þeirra. Umhverfis- og orkustofnun gefur slík leyfi út, og könnun getur falið í sér jarðfræðirannsóknir á yfirborði, rannsóknarboranir og niðurdælingarpróf.\n\nSamkvæmt drögunum á að auglýsa tillögu að könnunarleyfi ásamt umsókn í minnst tvær vikur svo að almenningur geti veitt umsögn. Einnig á að setja hámarksgildistíma leyfa og heimildir stofnunarinnar til að endurskoða og framlengja þau. Reglugerðin byggir á 33. gr. b laga nr. 7/1998 um hollustuhætti og mengunarvarnir.",
+    "action_needed": "Umsagnarfrestur í <a href='https://island.is/samradsgatt/mal/4431'>Samráðsgátt (mál nr. 284/2026)</a> er til 11. janúar 2027.",
+    "deadline": "2027-01-11",
+    "location": null,
+    "project_is": "Reglugerð um geymslu koldíoxíðs í jörðu nr. 1430/2022",
+    "case_refs": [
+      "samradsgatt:S-284/2026"
+    ],
+    "item_id": "samradsgatt_4431",
+    "source_id": "samradsgatt",
+    "title": "[284/2026] Drög að reglugerð um (2.) breytingu á reglugerð nr. 1430/2022 um geymslu koldíoxíðs í jörðu",
+    "url": "https://island.is/samradsgatt/mal/4431",
+    "date": "2026-12-22T14:45:19.940Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "samradsgatt_4428": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Orkuframkvæmdir"
+    ],
+    "headline_is": "Drög að reglugerð um mat og birtingu á stöðu raforkuöryggis",
+    "dek_is": "Ráðuneytið leggur til opinbert mat á raforkuöryggi með öryggismörkum og birtingu á þriggja mánaða fresti. Umsagnarfrestur er til 14. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt í Samráðsgátt drög að reglugerð um mat á raforkuöryggi. Reglugerðin byggir á 1. gr. a raforkulaga nr. 65/2003. Í drögunum eru skilgreind viðmið, mælikvarðar og öryggismörk og skipt verkum milli Umhverfis- og orkustofnunar, Raforkueftirlitsins og Landsnets. Árlega á að gera heildarmat og uppfæra stöðuna ársfjórðungslega á mælaborði. Mat til tveggja til fimm ára verður birt í skýrslu um kerfisjöfnuð.\n\nMatið tekur meðal annars mið af stöðu miðlunarlóna, vatnsbúskap og flutningstakmörkunum. Einnig er metið hvort framleiðslu- og flutningsgeta geti mætt aukinni eftirspurn á næstu árum. Niðurstöður matsins geta orðið forsendur fyrir ákvörðunum um nýja orkuöflun og uppbyggingu flutningskerfis til lengri tíma, og þar með haft óbein áhrif á náttúru.",
+    "action_needed": "Umsagnarfrestur í Samráðsgátt (mál nr. 281/2026) er til 14. janúar 2027. Umsögnum er skilað á <a href='https://island.is/samradsgatt/mal/4428'>síðu málsins í Samráðsgátt</a>. Með reglugerðardrögunum fylgja í viðhengi drög að aðferðalýsingu fyrir mat á raforkuöryggi, sbr. 10. gr. draganna.",
+    "deadline": "2027-01-14",
+    "location": "Ísland",
+    "project_is": "Reglugerð um mat á raforkuöryggi",
+    "case_refs": [
+      "samradsgatt:S-281/2026"
+    ],
+    "item_id": "samradsgatt_4428",
+    "source_id": "samradsgatt",
+    "title": "[281/2026] Drög að reglugerð um framkvæmd mats og birtingu á stöðu raforkuöryggis",
+    "url": "https://island.is/samradsgatt/mal/4428",
+    "date": "2026-12-22T08:18:47.703Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "samradsgatt_4429": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Fiskeldi og sjávarútvegur",
+      "Orkuframkvæmdir"
+    ],
+    "headline_is": "Áform um lög um vernd fjarskipta- og raforkustrengja í sjó",
+    "dek_is": "Innviðaráðuneytið vill samræma reglur um sæstrengi. Reglurnar geta haft áhrif á veiðar og aðra nýtingu hafsvæða.",
+    "summary_is": "Innviðaráðuneytið hefur birt í Samráðsgátt áform um að breyta lögum um fjarskipti. Breytingin snýr að ákvæðum um vernd fjarskipta- og rafmagnsstrengja í sjó. Ráðuneytið vinnur verkið með umhverfis-, orku- og loftslagsráðuneytinu. Ekki hefur verið ákveðið hvort reglurnar fari í sérstök lög um sæstrengi eða í hvorn lagabálkinn fyrir sig.",
+    "action_needed": "Umsagnarfrestur í <a href='https://island.is/samradsgatt/mal/4429'>Samráðsgátt (mál 282/2026)</a> er til og með 27. janúar 2027. Ráðuneytið óskar sérstaklega eftir sjónarmiðum um liði D og F í áformunum. Umsagnirnar verða nýttar við frekari undirbúning frumvarpsins.",
+    "deadline": "2027-01-27",
+    "location": "Hafsvæði Íslands",
+    "project_is": "Vernd fjarskipta- og raforkustrengja í sjó",
+    "case_refs": [
+      "samradsgatt:S-282/2026"
+    ],
+    "item_id": "samradsgatt_4429",
+    "source_id": "samradsgatt",
+    "title": "[282/2026] áform um frumvarp til laga um breytingu á lögum um fjarskipti (vernd fjarskipta- og raforkustrengja í sjó)",
+    "url": "https://island.is/samradsgatt/mal/4429",
+    "date": "2026-12-22T11:28:08.090Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5826": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Skipulagsmál",
+      "Náttúruvernd",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Deiliskipulag íbúðarbyggðar á reit ÍB654 (Rauðaborg) á Skútustöðum við Mývatn",
+    "dek_is": "Allt að 20 íbúðir í 3–6 húsum á verndarsvæði Mývatns og Laxár. Lýsing er í kynningu og umsagnarfrestur er til 17. janúar 2027.",
+    "summary_is": "Þingeyjarsveit vinnur að nýju deiliskipulagi fyrir íbúðarbyggð á reit ÍB654 (Rauðaborg) á Skútustöðum 3b. Samkvæmt aðalskipulagi má reisa þar allt að 20 íbúðir í 3–6 húsum, alls allt að 900 m². Uppbyggingin skal takmarkast við land sem þegar hefur verið raskað.\n\nÍ deiliskipulaginu verður meðal annars gerð grein fyrir byggingarreitum, aðkomu, veitum og fráveitu. Skútustaðir eru við Mývatn, innan verndarsvæðis Mývatns og Laxár og nærri Skútustaðagígum. Fráveita og frágangur skipta því máli fyrir vatnsgæði og lífríki vatnsins. Í lýsingunni segir að tekið verði mið af sérstöðu og verndargildi Mývatnssvæðisins.",
+    "action_needed": "Umsagnarfrestur um skipulagslýsinguna er til 17. janúar 2027. Umsögnum er skilað í <a href='https://www.skipulagsgatt.is/issues/2026/1471/'>Skipulagsgátt, mál nr. 1471/2026</a>. Næsta skref er að vinna tillögu að deiliskipulagi, sem verður síðan auglýst til athugasemda.",
+    "deadline": "2027-01-17",
+    "location": "Skútustaðir, Mývatnssveit, Þingeyjarsveit",
+    "project_is": "Deiliskipulag Rauðaborgar ÍB654 á Skútustöðum",
+    "case_refs": [
+      "skipulagsgatt:1471/2026"
+    ],
+    "item_id": "skipgatt_5826",
+    "source_id": "skipulagsgatt",
+    "title": "[1471/2026] Rauðaborg ÍB654 Skútustöðum 3b",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1471/",
+    "date": "2026-12-22T14:27:45.222Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "skipgatt_5824": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Grenndarkynning á byggingarleyfi fyrir frístundahúsi á Ísleifsstöðum í Borgarbyggð",
+    "dek_is": "Um er að ræða 54,7 m² frístundahús úr timbri á landbúnaðarlandi. Hægt er að gera athugasemdir til 24. janúar 2027.",
+    "summary_is": "Borgarbyggð grenndarkynnir umsókn um byggingarleyfi fyrir frístundahúsi á einni hæð á Ísleifsstöðum. Húsið er 54,7 m² og byggt úr timbri. Það er klætt timbri að utan og með risþaki úr báraðri málmklæðningu.\n\nÞetta er stakt frístundahús utan þéttbýlis á landi sem merkt er sem landbúnaðarland. Í gögnum málsins kemur ekki fram að svæðið sé friðlýst eða viðkvæmt, og áhrif á náttúru eru því líklega lítil.",
+    "action_needed": "Umsagnarfrestur í <a href='https://www.skipulagsgatt.is/issues/2026/1469/'>Skipulagsgátt (mál 1469/2026)</a> er til 24. janúar 2027.",
+    "deadline": "2027-01-24",
+    "location": "Ísleifsstaðir, Borgarbyggð",
+    "project_is": "Frístundahús á Ísleifsstöðum",
+    "case_refs": [
+      "skipulagsgatt:1469/2026"
+    ],
+    "item_id": "skipgatt_5824",
+    "source_id": "skipulagsgatt",
+    "title": "[1469/2026] Ísleifsstaðir",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1469/",
+    "date": "2026-12-22T11:53:37.223Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5823": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Aukið byggingarmagn á frístundalóð í Helluskógi II í Borgarbyggð",
+    "dek_is": "Heimilað byggingarmagn á lóð 1 fer úr 200 m² í 426 m² og vegghæð má verða allt að 3,0 m.",
+    "summary_is": "Borgarbyggð kynnir tillögu að óverulegri breytingu á deiliskipulagi frístundabyggðar í Helluskógi II sem nær til lóðar 1. Byggingarmagn á lóðinni eykst úr 200 m², að meðtalinni 25 m² geymslu, í 426 m², og heimiluð vegghæð verður allt að 3,0 m.\n\nBreytingin nær aðeins til einnar lóðar í frístundabyggð sem þegar er skipulögð. Hún felur í sér meira en tvöfalt byggingarmagn og getur því haft áhrif á ásýnd og umfang byggðar á svæðinu.",
+    "action_needed": "Umsagnarfrestur í <a href='https://www.skipulagsgatt.is/issues/2026/1468/'>Skipulagsgátt (mál 1468/2026)</a> er til 24. janúar 2027. Tillagan er á kynningarstigi sem óveruleg breyting á deiliskipulagi.",
+    "deadline": "2027-01-24",
+    "location": "Helluskógur II, Borgarbyggð",
+    "project_is": "Deiliskipulag Helluskógar II",
+    "case_refs": [
+      "skipulagsgatt:1468/2026"
+    ],
+    "item_id": "skipgatt_5823",
+    "source_id": "skipulagsgatt",
+    "title": "[1468/2026] Helluskógur II lóð 1",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1468/",
+    "date": "2026-12-22T11:47:59.543Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "skipgatt_5822": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Grenndarkynning á frístundahúsi og gestahúsi að Sobbaseli í Borgarbyggð",
+    "dek_is": "Sótt er um byggingarleyfi fyrir tveimur húsum. Ekkert deiliskipulag er í gildi fyrir svæðið.",
+    "summary_is": "Borgarbyggð grenndarkynnir umsókn um byggingarleyfi fyrir 68 m² frístundahúsi og 24,6 m² gestahúsi að Sobbaseli. Húsin eru úr timbri og standa á steyptum undirstöðum. Ekki liggur fyrir samþykkt deiliskipulag af svæðinu og því fer umsóknin í grenndarkynningu.",
+    "action_needed": "Umsagnarfrestur í <a href='https://www.skipulagsgatt.is/issues/2026/1467/'>Skipulagsgátt (mál 1467/2026)</a> er til 24. janúar 2027.",
+    "deadline": "2027-01-24",
+    "location": "Sobbasel, Borgarbyggð",
+    "project_is": "Frístundahús að Sobbaseli",
+    "case_refs": [
+      "skipulagsgatt:1467/2026"
+    ],
+    "item_id": "skipgatt_5822",
+    "source_id": "skipulagsgatt",
+    "title": "[1467/2026] Sobbasel ",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1467/",
+    "date": "2026-12-22T11:32:33.162Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "orkustofnun_loftmengun-oftast-undir-heilsuverndarmorkum-arid-2025": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Mengun",
+      "Orkuframkvæmdir"
+    ],
+    "headline_is": "Brennisteinsvetni frá jarðvarmavirkjunum yfir mörkum í Hveragerði árið 2025",
+    "dek_is": "Ársskýrsla UOS um loftgæði: loftgæði almennt góð en H₂S fór yfir mörk í Hveragerði",
+    "summary_is": "Samkvæmt nýrri ársskýrslu Umhverfis- og orkustofnunar um loftgæði var styrkur svifryks, NO₂, SO₂ og H₂S undir heilsuverndarmörkum í langflestum tilvikum árið 2025. Loftgæði á Íslandi eru talin með þeim bestu í Evrópu. Í skýrslunni er einnig fjallað um áhrif eldgosa og svifryks um áramót.\n\nUndantekningin er Hveragerði. Þar fór ársmeðaltal brennisteinsvetnis lítillega yfir mörk og 24 klukkustunda hlaupandi meðaltal fór 5 sinnum yfir mörk, en leyfilegt er að fara 3 sinnum yfir þau á ári. Mengunin kemur frá jarðvarmavirkjunum í nágrenninu. Langtímaáhrif hennar á heilsu hafa lítið verið rannsökuð og hún hefur tærandi áhrif á rafbúnað.",
+    "action_needed": "Ársskýrsla Umhverfis- og orkustofnunar um loftgæði árið 2025 og samantekt úr henni eru aðgengilegar í <a href='https://uos.is/frettir/loftmengun-oftast-undir-heilsuverndarmorkum-arid-2025'>frétt stofnunarinnar</a>. Í skýrslunni eru allar mælingar loftmengunarefna á Íslandi frá upphafi.",
+    "deadline": null,
+    "location": "Hveragerði",
+    "project_is": null,
+    "case_refs": [],
+    "item_id": "orkustofnun_loftmengun-oftast-undir-heilsuverndarmorkum-arid-2025",
+    "source_id": "orkustofnun",
+    "title": "Loftmengun oftast undir heilsuverndarmörkum árið 2025",
+    "url": "https://uos.is/frettir/loftmengun-oftast-undir-heilsuverndarmorkum-arid-2025",
+    "date": "2026-12-22T11:20:09+0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "urskurdarnefnd__post_type_urleit_posts_p_11390": {
+    "relevant": true,
+    "severity": "critical",
+    "categories": [
+      "Umhverfismat",
+      "Orkuframkvæmdir",
+      "Náttúruvernd",
+      "Jökulár",
+      "Víðerni",
+      "Votlendi",
+      "Vatnsvernd",
+      "Fuglalíf",
+      "Líffræðilegur fjölbreytileiki"
+    ],
+    "headline_is": "ÚUA fellir aftur úr gildi ákvörðun um að veiting Austurkvíslar sé ekki matsskyld",
+    "dek_is": "Ekki er búið að sýna fram á að veiting Austurkvíslar í friðlandi Þjórsárvera hafi ekki umtalsverð umhverfisáhrif. Ákvörðun HMS fellur úr gildi öðru sinni.",
+    "summary_is": "Úrskurðarnefnd umhverfis- og auðlindamála felldi 21. desember 2026 úr gildi ákvörðun HMS frá 28. ágúst 2026 um að veiting Landsvirkjunar á Austurkvísl Þjórsárkvísla í fyrri farveg skuli ekki háð mati á umhverfisáhrifum. Kærendur voru Landvernd, Náttúrugrið og Vinir Þjórsárvera. Þetta er í annað sinn sem ákvörðun um matsskyldu framkvæmdarinnar er felld úr gildi, en áður felldi nefndin ákvörðun Skipulagsstofnunar frá 4. júlí 2025 úr gildi í máli nr. UUA2602014. Framkvæmdin felst í tæplega 600 m langri og 50 m breiðri rás og leiðigarði innan friðlands Þjórsárvera, sem er Ramsar-svæði á miðhálendinu. Á meðan engin gild matsskylduákvörðun liggur fyrir eru ekki forsendur fyrir leyfisveitingu.\n\nAð mati nefndarinnar var mótsögn í ákvörðun HMS. Stofnunin taldi verndargildi svæðisins mjög hátt en áhrifin samt óveruleg. Samkvæmt friðlýsingarskilmálum (auglýsingu nr. 870/2017) á svæðið að fá að þróast eftir náttúrulegum lögmálum, og inngrip í vatnafar getur því tæplega talist eðlileg breyting. Endurtekin inngrip vegna viðhalds leiðigarðsins, sem talinn er duga í 5–10 ár, eru fremur rök fyrir því að áhrifin séu umtalsverð. Nefndin vísaði til varúðarreglunnar og sagði að á svo verðmætu svæði þurfi minna til svo framkvæmd teljist líkleg til að hafa umtalsverð áhrif. Nefndin gagnrýndi einnig að HMS leitaði ekki nýrra umsagna um viðbótargögnin og að ekki væri stofnað nýtt mál í Skipulagsgátt, svo áskrifendur fengu enga tilkynningu.",
+    "action_needed": "Úrskurðurinn er endanlegur á stjórnsýslustigi. Til að framkvæmdin geti haldið áfram þarf HMS að taka nýja ákvörðun um matsskyldu, eða framkvæmdin þarf að fara í umhverfismat samkvæmt 21.–24. gr. laga nr. 111/2021. Úrskurðurinn er birtur á vef nefndarinnar: <a href='https://uua.is/urleits/uua2609006-thjorsarkvisl-2/'>úrskurður ÚUA í máli nr. UUA2609006</a>.",
+    "deadline": null,
+    "location": "Þjórsárver, Austurkvísl Þjórsárkvísla ofan Þjórsárlóns, Skeiða- og Gnúpverjahreppi",
+    "project_is": "Veiting Austurkvíslar Þjórsárkvísla",
+    "case_refs": [
+      "uua:2609006",
+      "uua:2602014"
+    ],
+    "item_id": "urskurdarnefnd__post_type_urleit_posts_p_11390",
+    "source_id": "urskurdarnefnd",
+    "title": "UUA2609006 Þjórsárkvísl",
+    "url": "https://uua.is/urleits/uua2609006-thjorsarkvisl-2/",
+    "date": "Tue, 22 Dec 2026 12:00:31 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "umhverfisraduneytid_2026-12-22-ny-reglugerd-um-mat-a-raforkuoryggi-til-samrads": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Orkuframkvæmdir"
+    ],
+    "headline_is": "Drög að reglugerð um mat á raforkuöryggi kynnt í Samráðsgátt",
+    "dek_is": "Reglugerðin setur í fyrsta sinn mælanleg öryggismörk fyrir raforkukerfið. Umsagnarfrestur er til 14. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur birt í Samráðsgátt drög að reglugerð um framkvæmd mats og birtingu á stöðu raforkuöryggis. Reglugerðin byggist á breytingum á raforkulögum sem Alþingi samþykkti árið 2025. Með henni á í fyrsta sinn að setja samræmd viðmið og skilgreind öryggismörk. Meta á hvort næg orka og afl verði til staðar næstu tólf mánuði og hvort framleiðslu- og flutningsgeta geti mætt aukinni eftirspurn næstu 2–5 ár.\n\nLandsnet annast tæknilega framkvæmd matsins og Raforkueftirlitið birtir niðurstöður ársfjórðungslega á mælaborði, en mat til lengri tíma birtist í skýrslu um kerfisjöfnuð. Reglugerðin hefur ekki bein áhrif á náttúru. Niðurstöður matsins gætu þó orðið forsenda þegar rætt er um hve brýnt sé að ráðast í nýjar virkjanir og flutningslínur.",
+    "action_needed": "Umsagnarfrestur í Samráðsgátt stjórnvalda er til og með 14. janúar 2027. Gögn: drög að reglugerð um framkvæmd mats og birtingu á stöðu raforkuöryggis (sjá <a href='https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-22-ny-reglugerd-um-mat-a-raforkuoryggi-til-samrads'>frétt ráðuneytisins</a>).",
+    "deadline": "2027-01-14",
+    "location": null,
+    "project_is": "Reglugerð um mat á raforkuöryggi",
+    "case_refs": [],
+    "item_id": "umhverfisraduneytid_2026-12-22-ny-reglugerd-um-mat-a-raforkuoryggi-til-samrads",
+    "source_id": "umhverfisraduneytid",
+    "title": "Ný reglugerð um mat á raforkuöryggi til samráðs",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-22-ny-reglugerd-um-mat-a-raforkuoryggi-til-samrads",
+    "date": "Tue, 22 Dec 2026 09:00:00 GMT",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "natturuverndastofnun_6b2a8886015351ee598467bc": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Náttúruvernd",
+      "Víðerni",
+      "Líffræðilegur fjölbreytileiki",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Umsagnir um verkefnislýsingu fyrir endurskoðun verndaráætlunar Vatnajökulsþjóðgarðs",
+    "dek_is": "Fjórtán aðilar sendu umsagnir. Verkefnislýsingunni verður ekki breytt, en ábendingarnar nýtast áfram í vinnunni.",
+    "summary_is": "Verkefnislýsing fyrir heildarendurskoðun <strong>stjórnunar- og verndaráætlunar Vatnajökulsþjóðgarðs</strong> var kynnt frá 1. til 28. október 2026. Svæðisstjórn þjóðgarðsins fór yfir umsagnirnar á fundi 16. desember 2026. Umsagnir bárust meðal annars frá Landvernd, Náttúrufræðistofnun, Landvarðafélagi Íslands, Landi og skógi og heimastjórn Múlaþings. Verkefnislýsingunni verður ekki breytt, en ábendingarnar verða hafðar til hliðsjónar við nánari útfærslu.\nÍ umsögnunum er lögð áhersla á að mat á verndargildi og ástandi náttúru liggi til grundvallar ákvörðunum um starfsemi og uppbyggingu í þjóðgarðinum. Þar er einnig fjallað um vernd víðerna og lífríkis, heimsminjagildi, áhrif hörfunar jökla og tillögu um að endurheimta veiðigriðland við Snæfell og á Eyjabökkum. Aðrar ábendingar varða uppbyggingu, svo sem þjónustumiðstöð við Jökulsárlón, heilsársopnun inn í Ásbyrgi og lendingar léttra loftfara. Einnig var bent á að meta þurfi hvernig gengið hafi að framfylgja gildandi áætlun.",
+    "action_needed": "Enginn umsagnarfrestur er opinn. Kynningartímabili verkefnislýsingarinnar lauk 28. október 2026. Svæðisstjórn Vatnajökulsþjóðgarðs fjallaði um umsagnirnar á fundi 16. desember 2026. Framundan er áframhaldandi samráð við gerð nýrrar stjórnunar- og verndaráætlunar. Innsendar athugasemdir og fundargerð svæðisstjórnar eru aðgengilegar á vef Vatnajökulsþjóðgarðs, sjá <a href='https://www.nattura.is/vernd/fjolbreyttar-abendingar-barust-vid-kynningu-verkefnislysingar'>frétt Náttúruverndarstofnunar</a>.",
+    "deadline": null,
+    "location": "Vatnajökulsþjóðgarður",
+    "project_is": "Stjórnunar- og verndaráætlun Vatnajökulsþjóðgarðs",
+    "case_refs": [],
+    "item_id": "natturuverndastofnun_6b2a8886015351ee598467bc",
+    "source_id": "natturuverndastofnun",
+    "title": "Fjölbreyttar ábendingar bárust við kynningu verkefnislýsingar",
+    "url": "https://www.nattura.is/vernd/fjolbreyttar-abendingar-barust-vid-kynningu-verkefnislysingar",
+    "date": "2026-12-22T14:26:14.261Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "vatnajokulsthjodgardur_fjolbreyttar-abendingar-barust-við-kynningu-verkefnislysingar": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Náttúruvernd",
+      "Víðerni",
+      "Líffræðilegur fjölbreytileiki",
+      "Ferðaþjónusta",
+      "Skipulagsmál"
+    ],
+    "headline_is": "Ábendingar um verkefnislýsingu endurskoðunar verndaráætlunar Vatnajökulsþjóðgarðs",
+    "dek_is": "Fjórtán aðilar, þar á meðal Landvernd, sendu inn umsagnir. Verkefnislýsingunni verður ekki breytt en ábendingarnar verða hafðar til hliðsjónar.",
+    "summary_is": "Svæðisstjórn Vatnajökulsþjóðgarðs fjallaði 16. desember 2026 um umsagnir sem bárust við kynningu verkefnislýsingar fyrir heildarendurskoðun stjórnunar- og verndaráætlunar þjóðgarðsins. Lýsingin var kynnt 1.–28. október 2026. Í umsögnunum var lögð áhersla á að mat á verndargildi og ástandi náttúru yrði grundvöllur ákvarðana um uppbyggingu. Einnig var fjallað um vernd víðerna og lífríkis, heimsminjagildi, áhrif hörfunar jökla og tillögu um að endurheimta veiðigriðland við Snæfell og á Eyjabökkum.\n\nAðrar ábendingar vörðuðu þjónustu- og samgöngunet, upplýsinga- og þjónustumiðstöð við Jökulsárlón, heilsársopnun inn í Ásbyrgi, lendingar léttra loftfara og leyfisskyldu flugs. Einnig var bent á að meta þyrfti árangur gildandi áætlunar. Umsagnaraðilar voru meðal annars Landvernd, Náttúrufræðistofnun, Landvarðafélag Íslands, Land og skógur, Heimastjórn Múlaþings og Skipulags- og framkvæmdaráð Norðurþings. Verkefnislýsingunni verður ekki breytt, en efni umsagnanna verður nýtt við gerð nýrrar áætlunar.",
+    "action_needed": "Kynningartíma verkefnislýsingarinnar lauk 28. október 2026. Áfram verður haft samráð við gerð nýrrar stjórnunar- og verndaráætlunar. Fundargerð svæðisstjórnar frá 16. desember 2026 og allar innsendar athugasemdir eru aðgengilegar á vef Vatnajökulsþjóðgarðs (<a href='https://www.vatnajokulsthjodgardur.is/frettir/fjolbreyttar-abendingar-barust-við-kynningu-verkefnislysingar'>frétt um niðurstöður kynningarinnar</a>). Þar er einnig upptaka af kynningarfundinum frá 7. október 2026.",
+    "deadline": null,
+    "location": "Vatnajökulsþjóðgarður",
+    "project_is": "Stjórnunar- og verndaráætlun Vatnajökulsþjóðgarðs",
+    "case_refs": [],
+    "item_id": "vatnajokulsthjodgardur_fjolbreyttar-abendingar-barust-við-kynningu-verkefnislysingar",
+    "source_id": "vatnajokulsthjodgardur",
+    "title": "Fjöl­breytt­ar ábend­ingar bárust við kynningu verk­efn­is­lýs­ingar",
+    "url": "https://www.vatnajokulsthjodgardur.is/frettir/fjolbreyttar-abendingar-barust-við-kynningu-verkefnislysingar",
+    "date": "2026-12-22T14:33:15+0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "skagafjordur_5885": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Umhverfismat"
+    ],
+    "headline_is": "Byggðarráð Skagafjarðar fær til sín samráð um umhverfismat stefnu um flutningskerfi raforku",
+    "dek_is": "Umhverfismat á drögum að stefnu stjórnvalda um flutningskerfi raforku er í samráði til 4. janúar 2027.",
+    "summary_is": "Á 222. fundi byggðarráðs Skagafjarðar 17. desember 2026 var lagt fram samráðsmál umhverfis-, orku- og loftslagsráðuneytisins nr. 241/2026, <em>Umhverfismat á drögum að stefnu stjórnvalda um uppbyggingu flutningskerfis raforku</em>. Stefnan mótar hvar og hvernig flutningskerfi raforku, þar á meðal háspennulínur, verður byggt upp. Slíkt getur haft áhrif á landslag, víðerni og náttúrusvæði, einnig í Skagafirði. Engin afstaða var bókuð á fundinum.\n\nÁ fundinum var einnig lagt fram samráðsmál innviðaráðuneytisins nr. 256/2026 um breytingar á lögum um mat fasteigna og tekjustofna sveitarfélaga, sem varðar meðal annars orkumannvirki. Aðrir dagskrárliðir snúa ekki að náttúru.",
+    "action_needed": "Umsagnarfrestur í Samráðsgátt um mál nr. 241/2026 (umhverfismat stefnu um flutningskerfi raforku) er til og með 4. janúar 2027. Umsagnarfrestur um mál nr. 256/2026 (rýmiseignir og orkumannvirki) er til og með 8. janúar 2027. <a href='https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5885'>Fundargerð byggðarráðs</a>.",
+    "deadline": "2027-01-04",
+    "location": "Skagafjörður",
+    "project_is": "Stefna stjórnvalda um uppbyggingu flutningskerfis raforku",
+    "case_refs": [
+      "samradsgatt:S-241/2026",
+      "samradsgatt:S-256/2026"
+    ],
+    "item_id": "skagafjordur_5885",
+    "source_id": "skagafjordur",
+    "title": "17.12.2026 - Byggðarráð Skagafjarðar",
+    "url": "https://www.skagafjordur.is/is/fundargerdir/byggdarrad-skagafjardar/5885",
+    "date": "17.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
+  },
+  "vesturbyggd_2611005F": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Orkuframkvæmdir",
+      "Skógrækt"
+    ],
+    "headline_is": "Efnistaka í landi Kvígindisfells í Tálknafirði og ný jarðhitahola á Patreksfirði",
+    "dek_is": "Lagt til að veitt verði framkvæmdaleyfi fyrir allt að 20.000 m³ efnistöku á tíu árum. Einnig er óskað eftir að tengja nýja vinnsluholu við hitaveitu.",
+    "summary_is": "Skipulags- og umhverfisráð Vesturbyggðar leggur til við heimastjórn Tálknafjarðar að Kvígindisfell ehf. fái framkvæmdaleyfi fyrir efnistöku á efnistökusvæði E-8 samkvæmt Aðalskipulagi Tálknafjarðarhrepps 2019–2039. Leyfið nær til allt að 2.000 m³ á ári í tíu ár, samtals allt að 20.000 m³, á um 0,7 ha svæði, og efnið verður malað og sigtað á staðnum. Ráðið leggur einnig til að framkvæmdaleyfi Orkubús Vestfjarða á Patreksfirði verði uppfært. Breytingin færir lagnaleið við Sigtún og tengir nýja vinnsluholu, GE-21, við stofnlögn frá jarðhitasvæðinu að kyndistöðinni við Aðalstræti 112. Ráðið telur þær breytingar óverulegar.\n\nÁ fundinum var einnig rætt hvort takmarka eigi skotveiðar á skógræktar- og útivistarsvæðum í eigu sveitarfélagsins. Byggingarfulltrúa var falið að afmarka slík svæði á uppdrætti.",
+    "action_needed": "Heimastjórn Tálknafjarðar afgreiðir tillöguna um efnistökuleyfið næst. Skipulagsfulltrúi aflar umsagna og metur hvort þörf sé á grenndarkynningu. Ef athugasemdir koma fram sem breyta forsendum fer málið aftur fyrir ráðið. Heimastjórn Patreksfjarðar afgreiðir breytingu á framkvæmdaleyfi hitaveitunnar. Tillaga um takmörkun skotveiða verður lögð aftur fyrir ráðið. Gögn: <a href='https://www.vesturbyggd.is/stjornsysla/baejarstjorn-og-nefndir/fundargerdir/skipulags-og-umhverfisrad/2611005F/'>fundargerð skipulags- og umhverfisráðs 21. desember 2026</a>.",
+    "deadline": null,
+    "location": "Kvígindisfell, Tálknafirði; Patreksfjörður, Vesturbyggð",
+    "project_is": "Efnistaka í landi Kvígindisfells",
+    "case_refs": [],
+    "item_id": "vesturbyggd_2611005F",
+    "source_id": "vesturbyggd",
+    "title": "Skipulags- og umhverfisráð",
+    "url": "https://www.vesturbyggd.is/stjornsysla/baejarstjorn-og-nefndir/fundargerdir/skipulags-og-umhverfisrad/2611005F/",
+    "date": "21.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vestfirdir",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "blaskogabyggd_8549": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Vatnsvernd"
+    ],
+    "headline_is": "Staða borholuvirkjunar á Laugarvatni og vöktun vatnsgæða í Laugarvatni",
+    "dek_is": "Veitustjóri kynnti stöðu verksins á Laugarvatni. Ný sýnatökugreining vegna vöktunar vatnsins var lögð fram.",
+    "summary_is": "Á 88. fundi framkvæmda- og veitunefndar Bláskógabyggðar fór veitustjóri yfir stöðu verks við virkjun borholu á Laugarvatni (mál 2503035). Fundargerðin segir ekki frá efni kynningarinnar. Borhola RH 07 í Reykholti hefur verið í rekstri í tvær vikur og hefur reksturinn gengið vel.",
+    "action_needed": "Minnisblað og greiningar ReSource International, dags. 13.11.2026, vegna sýnatöku við Laugarvatn voru lögð fram til kynningar (mál 2604028). Minnisblaðið fylgir ekki fundargerðinni. Engir frestir koma fram.",
+    "deadline": null,
+    "location": "Laugarvatn, Bláskógabyggð",
+    "project_is": "Virkjun borholu á Laugarvatni",
+    "case_refs": [],
+    "item_id": "blaskogabyggd_8549",
+    "source_id": "blaskogabyggd",
+    "title": "Framkvæmda- og veitunefnd - 88",
+    "url": "https://www.blaskogabyggd.is/is/stjornsysla/sveitarstjorn-1/fundargerdir/framkvaemda-og-veitustjorn/8549",
+    "date": "27.11.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "fjallabyggd_2046": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Vegagerð",
+      "Skipulagsmál"
+    ],
+    "headline_is": "Óveruleg breyting á deiliskipulagi Fljótaganga samþykkt í Fjallabyggð",
+    "dek_is": "Bæjarstjórn samþykkti breytingar Vegagerðarinnar sem óverulegar og án grenndarkynningar.",
+    "summary_is": "Bæjarstjórn Fjallabyggðar staðfesti 17. desember 2026 tillögu skipulags- og umhverfisnefndar um breytingu á deiliskipulagi vegna <strong>Fljótaganga</strong>. Breytingarnar lagði Vegagerðin fram í tengslum við verkhönnun. Nefndin taldi þær rúmast innan svigrúms í gildandi aðal- og deiliskipulagi og afgreiddi þær því sem óverulega breytingu skv. 2. mgr. 43. gr. skipulagslaga nr. 123/2010. Fallið var frá grenndarkynningu þar sem breytingin var talin varða aðeins hagsmuni sveitarfélagsins og Vegagerðarinnar. Í fundargerðinni kemur ekki fram í hverju breytingarnar felast.\nAðrir liðir fundarins vörðuðu ekki náttúru, t.d. sérreglur um úthlutun byggðakvóta, húsnæðisáætlun og fjárhagsmál.",
+    "action_needed": "Breytingin var samþykkt sem óveruleg breyting á deiliskipulagi (málsnúmer sveitarfélagsins 2509034) án grenndarkynningar og tekur gildi við auglýsingu í B-deild Stjórnartíðinda. Afgreiðslan byggir á tillögu Vegagerðarinnar og 339. fundi skipulags- og umhverfisnefndar 16. desember 2026. Fundargerðin er á <a href='https://www.fjallabyggd.is/is/stjornsysla/stjornskipulag/fundargerdir/baejarstjorn-fjallabyggdar/2046'>vef Fjallabyggðar</a>.",
+    "deadline": null,
+    "location": "Fljót og Siglufjörður, Fjallabyggð",
+    "project_is": "Fljótagöng",
+    "case_refs": [],
+    "item_id": "fjallabyggd_2046",
+    "source_id": "fjallabyggd",
+    "title": "17.12.2026 - Bæjarstjórn Fjallabyggðar",
+    "url": "https://www.fjallabyggd.is/is/stjornsysla/stjornskipulag/fundargerdir/baejarstjorn-fjallabyggdar/2046",
+    "date": "17.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "nordurland",
+    "orgs": [
+      "landvernd",
+      "sunn"
+    ]
   }
 }
