@@ -1,9 +1,9 @@
 {
-  "run_start": "2026-12-23T06:20:13.067894",
+  "run_start": "2026-12-23T19:12:02.000925",
   "sources": {
     "samradsgatt": {
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "fetched": 68,
       "last_new": "2026-12-23T06:23:37"
     },
@@ -27,9 +27,9 @@
     },
     "orkustofnun": {
       "status": "ok",
-      "items": 0,
-      "fetched": 2,
-      "last_new": "2026-12-22T19:32:44"
+      "items": 1,
+      "fetched": 1,
+      "last_new": "2026-12-23T19:15:12"
     },
     "althingi": {
       "status": "ok",
@@ -39,9 +39,9 @@
     },
     "vegagerdin": {
       "status": "ok",
-      "items": 0,
-      "fetched": 830,
-      "last_new": "2026-12-22T19:32:44"
+      "items": 1,
+      "fetched": 831,
+      "last_new": "2026-12-23T19:15:12"
     },
     "natturufraedistofnun": {
       "status": "stale",
@@ -51,9 +51,9 @@
     },
     "mast": {
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "fetched": 20,
-      "last_new": "2026-12-22T19:32:44"
+      "last_new": "2026-12-23T19:15:12"
     },
     "hafrannsoknastofnun": {
       "status": "ok",
@@ -62,10 +62,10 @@
       "last_new": "2026-12-21T21:14:43"
     },
     "fiskistofa": {
-      "status": "stale",
-      "items": 0,
-      "fetched": 0,
-      "last_new": "2026-10-17T18:25:58"
+      "status": "ok",
+      "items": 1,
+      "fetched": 1,
+      "last_new": "2026-12-23T19:15:12"
     },
     "land_og_skogur": {
       "status": "ok",
@@ -81,15 +81,15 @@
     },
     "logbirtingablad": {
       "status": "ok",
-      "items": 12,
+      "items": 5,
       "fetched": 0,
-      "last_new": "2026-12-23T06:23:37"
+      "last_new": "2026-12-23T19:15:12"
     },
     "stjornartidindi_b": {
       "status": "ok",
-      "items": 25,
+      "items": 24,
       "fetched": 100,
-      "last_new": "2026-12-23T06:23:37"
+      "last_new": "2026-12-23T19:15:12"
     },
     "stjornartidindi_c": {
       "status": "ok",
@@ -99,9 +99,9 @@
     },
     "umhverfisraduneytid": {
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "fetched": 10,
-      "last_new": "2026-12-22T19:32:44"
+      "last_new": "2026-12-23T19:15:12"
     },
     "natturuverndastofnun": {
       "status": "ok",
@@ -112,7 +112,7 @@
     "vatnajokulsthjodgardur": {
       "status": "ok",
       "items": 0,
-      "fetched": 1,
+      "fetched": 0,
       "last_new": "2026-12-22T19:32:44"
     },
     "haestirettur": {
@@ -129,9 +129,9 @@
     },
     "heradsdomar": {
       "status": "ok",
-      "items": 0,
-      "fetched": 4,
-      "last_new": "2026-12-22T19:32:44"
+      "items": 7,
+      "fetched": 7,
+      "last_new": "2026-12-23T19:15:12"
     },
     "ferdamalastofa": {
       "status": "ok",
@@ -141,14 +141,14 @@
     },
     "reykjavik": {
       "status": "ok",
-      "items": 0,
+      "items": 4,
       "fetched": 50,
-      "last_new": "2026-12-21T21:14:43"
+      "last_new": "2026-12-23T19:15:12"
     },
     "kopavogur": {
       "status": "ok",
       "items": 0,
-      "fetched": 12,
+      "fetched": 0,
       "last_new": "2026-12-18T17:49:55"
     },
     "hafnarfjordur": {
@@ -372,9 +372,9 @@
     },
     "hunathing_vestra": {
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "fetched": 56,
-      "last_new": "2026-12-21T21:14:43"
+      "last_new": "2026-12-23T19:15:12"
     },
     "skagastrond": {
       "status": "ok",
@@ -519,9 +519,9 @@
     }
   },
   "analysis": {
-    "total": 38,
-    "relevant": 4,
-    "not_relevant": 34,
+    "total": 46,
+    "relevant": 9,
+    "not_relevant": 37,
     "failed": 0,
     "skipped_no_content": 0,
     "no_content_sources": {},
@@ -530,9 +530,9 @@
     "failed_details": []
   },
   "errors": [
-    "No new items for a long time: ust (66 d), natturufraedistofnun (66 d), fiskistofa (66 d), hafnarfjordur (66 d), mosfellsbaer (66 d), olfus (66 d), dalabyggd (66 d), eyja_og_miklaholtshreppur (66 d), skorradalshreppur (66 d), bolungarvik (66 d), sudavik (64 d), fljotsdalshreppur (66 d), floahreppur (66 d), grimsnes_og_grafningshreppur (66 d), arborg (66 d)",
+    "No new items for a long time: ust (67 d), natturufraedistofnun (67 d), hafnarfjordur (67 d), mosfellsbaer (67 d), olfus (67 d), dalabyggd (67 d), eyja_og_miklaholtshreppur (67 d), skorradalshreppur (67 d), bolungarvik (67 d), sudavik (65 d), fljotsdalshreppur (67 d), floahreppur (67 d), grimsnes_og_grafningshreppur (67 d), arborg (67 d)",
     "Sources failed: akureyri (3 failed request(s), first: HTTP 429 (https://www.akureyri.is/stjornskipulag/fundargerdir)); hornafjordur (1 failed request(s), first: HTTP 404 (https://www.hornafjordur.is/stjornsysla/stjorn/fundargerdir/SearchMeetings.aspx)); fjardabyggd (1 failed request(s), first: HTTP 404 (https://www.fjardabyggd.is/stjornsysla/utgafa-tolfraedi/fundargerdir)); dalvikurbyggd (1 failed request(s), first: HTTP 404 (https://www.dalvikurbyggd.is/is/stjornsysla/stjornkerfi/fundargerdir)); vestmannaeyjar (2 failed request(s), first: ConnectTimeout (https://ibuagatt.vestmannaeyjar.is/meetingsearch/searchmeetings.aspx)); asahreppur (1 failed request(s), first: HTTP 404 (https://www.asahreppur.is/fundargerdir))"
   ],
-  "run_end": "2026-12-23T06:25:13.160273",
+  "run_end": "2026-12-23T19:17:06.687022",
   "ok": false
 }

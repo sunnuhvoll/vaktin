@@ -5,7 +5,7 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 23.12.2026 kl. 06:25</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 23.12.2026 kl. 19:17</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
 <p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.11.2026</span></p>
@@ -13,19 +13,19 @@ title: Vaktin — Náttúruverndareftirlit
 </div>
 <div class="status-card">
 <p class="status-card-head eyebrow"><span>Staðan núna</span> <span>23.12.2026</span></p>
-<p class="status-total"><span class="status-total-num">456</span> <span class="status-total-label">virk mál</span></p>
+<p class="status-total"><span class="status-total-num">461</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
 <li data-severity="critical">Aðkallandi <b>19</b></li>
-<li data-severity="important">Mikilvæg <b>72</b></li>
-<li data-severity="monitor">Til eftirlits <b>365</b></li>
+<li data-severity="important">Mikilvæg <b>73</b></li>
+<li data-severity="monitor">Til eftirlits <b>369</b></li>
 </ul>
 </div>
 </section>
 
 <section class="facts">
 <div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.11.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">23.12.2026 kl. 06:20</p></div>
-<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">64 af 85 í lagi</a> &middot; 21 með frávik</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">23.12.2026 kl. 19:12</p></div>
+<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">65 af 85 í lagi</a> &middot; 20 með frávik</p></div>
 </section>
 
 <nav class="quick" aria-label="Flýtileiðir">
@@ -133,6 +133,41 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
+<div class="issue-item" id="stjornartidindi_b_61d69325-da63-40e5-95e4-65ace60c8b05" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-12-23" data-category="skipulagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">23.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/61d69325-da63-40e5-95e4-65ace60c8b05">Deiliskipulag Vaðlabrekku stækkað vegna íbúðarlóðar Halllands 7 á Svalbarðsströnd</a></h3>
+<p class="source-title">B deild 1490/2026</p>
+<p class="dek">Skipulagssvæðið stækkar til norðurs með einni rúmlega 4.000 m² íbúðarlóð. Breytingin hefur þegar tekið gildi.</p>
+<p class="summary">Sveitarstjórn Svalbarðsstrandarhrepps samþykkti 10. nóvember 2026 breytingu á deiliskipulagi Vaðlabrekku. Með henni stækkar skipulagssvæðið til norðurs og þar bætist við íbúðarlóðin Hallland 7 (L222164). Lóðin er 4.007 m² og liggur að Blásölum til suðurs.
+Á lóðinni er byggingarreitur fyrir tveggja hæða íbúðarhús með sambyggðri bílgeymslu, að hámarki 400 m² og 9 m á hæð. Aðkoma verður úr norðri um landið Hallland (L152900). Um er að ræða eina íbúðarlóð við núverandi byggð og áhrif á náttúru eru takmörkuð.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingin öðlaðist gildi með <a href="https://www.island.is/stjornartidindi/nr/61d69325-da63-40e5-95e4-65ace60c8b05" target="_blank" rel="noopener noreferrer">auglýsingu nr. 1490/2026 í B-deild Stjórnartíðinda</a> þann 23. desember 2026. Að öðru leyti gildir greinargerð gildandi deiliskipulags.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 23.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Vaðlabrekka, Hallland 7, Svalbarðsstrandarhreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="vegagerdin_tilbodi-thg-verk-i-bru-yfir-djupafjord-tekid" data-region="landsvitt vestfirdir" data-source="vegagerdin vesturbyggd" data-date="2026-12-23" data-category="vegagerð;náttúruvernd;fiskeldi og sjávarútvegur" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">23.12.2026</span></p>
+<h3><a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/tilbodi-thg-verk-i-bru-yfir-djupafjord-tekid">ÞG Verk byggir 210 m brú yfir Djúpafjörð og 4,6 km veg í Gufudalssveit</a></h3>
+<p class="source-title">Tilboði ÞG Verk í brú yfir Djúpafjörð tekið</p>
+<p class="dek">Vegagerðin semur við ÞG Verk eftir samkeppnisviðræður. Framkvæmdir við Vestfjarðaveg þvera fjörð innan Breiðafjarðarsvæðisins.</p>
+<p class="summary">Vegagerðin hefur ákveðið að ganga til samninga við <strong>ÞG Verk</strong> um byggingu 210 m langrar brúar yfir Djúpafjörð í Gufudalssveit og 4,6 km vegar. Ákvörðunin var tekin að loknum samkeppnisviðræðum við þá tvo bjóðendur sem buðu í verkið í upphaflegu útboði.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Fréttin segir ekki frá frestum eða frekari meðferð málsins. Heimild: <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/tilbodi-thg-verk-i-bru-yfir-djupafjord-tekid" target="_blank" rel="noopener noreferrer">frétt Vegagerðarinnar</a>.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">2</span></summary><ol class="related-list">
+<li id="vesturbyggd_2612002F" data-severity="monitor"><span class="related-date">14.12.2026</span> <a href="https://www.vesturbyggd.is/stjornsysla/baejarstjorn-og-nefndir/fundargerdir/baejarrad/2612002F/">Vesturbyggð þrýstir á að lokið verði við Vestfjarðaveg um Gufudalssveit</a> <span class="related-meta">Vesturbyggð · Til eftirlits</span></li>
+<li id="vegagerdin_bruarsmidi-i-gufudalssveit" data-severity="monitor"><span class="related-date">20.11.2026</span> <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/bruarsmidi-i-gufudalssveit">Breytt hönnun brúa á Vestfjarðavegi um Gufudalssveit vegna jarðvegsaðstæðna</a> <span class="related-meta">Vegagerðin · Til eftirlits</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vegagerð, Náttúruvernd, Fiskeldi og sjávarútvegur</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://vegagerdin.is">Vegagerðin</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 23.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Djúpifjörður, Gufudalssveit, Reykhólahreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="umhverfisraduneytid_2026-12-23-skyrt-ferli-vid-veitingu-konnunarleyfa-vegna-geymslu-koldioxids-i-jor" data-region="landsvitt" data-source="umhverfisraduneytid" data-date="2026-12-23" data-category="loftslagsmál;mengun" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">23.12.2026</span></p>
+<h3><a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-23-skyrt-ferli-vid-veitingu-konnunarleyfa-vegna-geymslu-koldioxids-i-jordu">Drög að breyttu ferli við könnunarleyfi vegna geymslu koldíoxíðs í jörðu</a></h3>
+<p class="source-title">Skýrt ferli við veitingu könnunarleyfa vegna geymslu koldíoxíðs í jörðu</p>
+<p class="dek">Breytingin skýrir hvernig Umhverfis- og orkustofnun veitir leyfi til rannsóknarborana og niðurdælingarprófa. Umsagnarfrestur er til 11. janúar 2027.</p>
+<p class="deadline" data-deadline="2027-01-11"><strong>Frestur:</strong> <span class="deadline-date">11.01.2027</span></p>
+<p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur birt í Samráðsgátt drög að (2.) breytingu á <em>reglugerð nr. 1430/2022 um geymslu koldíoxíðs í jörðu</em>. Henni er ætlað að skýra stjórnsýslu við veitingu könnunarleyfa. Breytingarnar byggja á tillögum frá Umhverfis- og orkustofnun og frá atvinnulífinu. Könnunarleyfi ná til jarðfræðirannsókna á yfirborði, rannsóknarborana og niðurdælingarprófa á mögulegum geymslusvæðum fyrir koldíoxíð.
+
+Málið tengist stuðningi stjórnvalda við föngun og förgun koldíoxíðs frá iðnaði innan ETS-kerfisins. Loftslags- og orkusjóður hefur veitt 200 milljóna króna styrk til að kanna hvort jarðlög á Grundartanga henti til niðurdælingar. Leyfisferlið hefur áhrif á hvernig og hvar boranir og niðurdæling geta farið fram. Það getur snert jarðlög, grunnvatn og land á rannsóknarsvæðum.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Samráðsgátt stjórnvalda er til og með 11. janúar 2027. Gögn málsins eru drög að reglugerð um (2.) breytingu á reglugerð nr. 1430/2022 um geymslu koldíoxíðs í jörðu. Nánari upplýsingar eru í <a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-23-skyrt-ferli-vid-veitingu-konnunarleyfa-vegna-geymslu-koldioxids-i-jordu" target="_blank" rel="noopener noreferrer">frétt ráðuneytisins</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Loftslagsmál, Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.stjornarradid.is/raduneyti/umhverfis-orku-og-loftslagsraduneytid/">Umhverfis-, orku- og loftslagsráðuneytið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 23.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
 <div class="issue-item" id="stjornartidindi_b_1d9cfffb-1f20-424a-974b-ac30943f0e43" data-region="sudurland" data-source="stjornartidindi_b" data-date="2026-12-22" data-category="skipulagsmál" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">22.12.2026</span></p>
 <h3><a href="https://www.island.is/stjornartidindi/nr/1d9cfffb-1f20-424a-974b-ac30943f0e43">Deiliskipulag námusvæðis E17 í Klausturhólum tekur gildi – allt að 150.000 m³ efnistaka</a></h3>
@@ -156,44 +191,6 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 Hinar tvær eru breytingar á gildandi deiliskipulagi. Við Vistarveg í Skógum (reitur ÍB23) má reisa allt að 16 íbúðir og í Hlíðarendakoti verður hámarksbyggingarmagn 600 m² með 100 m² kjallara. Þetta eru allt smærri skipulagsákvarðanir og í auglýsingunni kemur ekkert fram um að þær snerti friðlýst eða sérstaklega viðkvæm svæði.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Deiliskipulögin hafa öðlast gildi við birtingu í B-deild Stjórnartíðinda 22. desember 2026. Samkvæmt almennum reglum er kærufrestur til Úrskurðarnefndar umhverfis- og auðlindamála einn mánuður frá birtingu. Gögn: <a href="https://www.island.is/stjornartidindi/nr/d2c470d5-578e-43f8-88e5-44a0952353c0" target="_blank" rel="noopener noreferrer">Auglýsing nr. 1465/2026</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 22.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Rangárþing eystra (Skógar, Hlíðarendakot, Fossengi við Auraveg, Garðatún, Réttarsandur)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
-</div>
-<div class="issue-item" id="stjornartidindi_b_433d6c36-a230-4e5f-bc8d-dd34ad72cb23" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-12-22" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">22.12.2026</span></p>
-<h3><a href="https://www.island.is/stjornartidindi/nr/433d6c36-a230-4e5f-bc8d-dd34ad72cb23">Byggingarreitur Hótels Dyrhólaeyjar stækkaður til austurs í Mýrdal</a></h3>
-<p class="source-title">B deild 1463/2026</p>
-<p class="dek">Breyting á deiliskipulagi hefur tekið gildi. Byggingarreiturinn stækkar um allt að 27 m til austurs.</p>
-<p class="deadline" data-deadline="2027-01-22"><strong>Frestur:</strong> <span class="deadline-date">22.01.2027</span></p>
-<p class="summary">Sveitarstjórn Mýrdalshrepps samþykkti 22. apríl 2026 breytingu á deiliskipulagi Hótels Dyrhólaeyjar. Breytingin fór í meðferð sem óveruleg breyting skv. 2. mgr. 43. gr. skipulagslaga nr. 123/2010. Með henni stækkar byggingarreitur hótelsins um allt að 27 m til austurs. Breytingin öðlaðist gildi við birtingu í B-deild Stjórnartíðinda 22. desember 2026.
-
-Hótelið stendur í dreifbýli í Mýrdal, í grennd við friðlandið í Dyrhólaey. Breytingin heimilar aukið byggingarmagn á ferðaþjónustusvæði utan þéttbýlis, en í auglýsingunni er ekkert sagt um áhrif hennar á náttúru.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Breytingin hefur þegar tekið gildi. Samkvæmt almennum reglum er kærufrestur til Úrskurðarnefndar umhverfis- og auðlindamála einn mánuður frá birtingu auglýsingar, sem var 22. desember 2026. Auglýsingin sjálf nefnir engan kærufrest. Gögn: <a href="https://www.island.is/stjornartidindi/nr/433d6c36-a230-4e5f-bc8d-dd34ad72cb23" target="_blank" rel="noopener noreferrer">Auglýsing nr. 1463/2026 í B-deild Stjórnartíðinda</a>.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 22.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hótel Dyrhólaey, Mýrdalshreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
-</div>
-<div class="issue-item" id="samradsgatt_4431" data-region="landsvitt" data-source="samradsgatt" data-date="2026-12-22" data-category="loftslagsmál;mengun;vatnsvernd" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">22.12.2026</span></p>
-<h3><a href="https://island.is/samradsgatt/mal/4431">Drög að breyttri reglugerð um könnunarleyfi fyrir geymslu koldíoxíðs í jörðu</a></h3>
-<p class="source-title">[284/2026] Drög að reglugerð um (2.) breytingu á reglugerð nr. 1430/2022 um geymslu koldíoxíðs í jörðu</p>
-<p class="dek">Reglur um umsóknir og skilyrði könnunarleyfa, gildistíma þeirra og auglýsingu tillagna í tvær vikur.</p>
-<p class="deadline" data-deadline="2027-01-11"><strong>Frestur:</strong> <span class="deadline-date">11.01.2027</span></p>
-<p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur birt til samráðs drög að 2. breytingu á reglugerð nr. 1430/2022 um geymslu koldíoxíðs í jörðu. Drögin kveða nánar á um efni umsókna um könnunarleyfi og skilyrði þeirra. Umhverfis- og orkustofnun gefur slík leyfi út, og könnun getur falið í sér jarðfræðirannsóknir á yfirborði, rannsóknarboranir og niðurdælingarpróf.
-
-Samkvæmt drögunum á að auglýsa tillögu að könnunarleyfi ásamt umsókn í minnst tvær vikur svo að almenningur geti veitt umsögn. Einnig á að setja hámarksgildistíma leyfa og heimildir stofnunarinnar til að endurskoða og framlengja þau. Reglugerðin byggir á 33. gr. b laga nr. 7/1998 um hollustuhætti og mengunarvarnir.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í <a href="https://island.is/samradsgatt/mal/4431" target="_blank" rel="noopener noreferrer">Samráðsgátt (mál nr. 284/2026)</a> er til 11. janúar 2027.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Loftslagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/samradsgatt">Samráðsgátt ríkisins</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 22.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
-</div>
-<div class="issue-item" id="vatnajokulsthjodgardur_fjolbreyttar-abendingar-barust-við-kynningu-verkefnislysingar" data-region="nordurland" data-source="vatnajokulsthjodgardur natturuverndastofnun" data-date="2026-12-22" data-category="náttúruvernd;víðerni;líffræðilegur fjölbreytileiki;ferðaþjónusta;skipulagsmál" data-severity="important">
-<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">22.12.2026</span></p>
-<h3><a href="https://www.vatnajokulsthjodgardur.is/frettir/fjolbreyttar-abendingar-barust-við-kynningu-verkefnislysingar">Ábendingar um verkefnislýsingu endurskoðunar verndaráætlunar Vatnajökulsþjóðgarðs</a></h3>
-<p class="source-title">Fjöl­breytt­ar ábend­ingar bárust við kynningu verk­efn­is­lýs­ingar</p>
-<p class="dek">Fjórtán aðilar, þar á meðal Landvernd, sendu inn umsagnir. Verkefnislýsingunni verður ekki breytt en ábendingarnar verða hafðar til hliðsjónar.</p>
-<p class="summary">Svæðisstjórn Vatnajökulsþjóðgarðs fjallaði 16. desember 2026 um umsagnir sem bárust við kynningu verkefnislýsingar fyrir heildarendurskoðun stjórnunar- og verndaráætlunar þjóðgarðsins. Lýsingin var kynnt 1.–28. október 2026. Í umsögnunum var lögð áhersla á að mat á verndargildi og ástandi náttúru yrði grundvöllur ákvarðana um uppbyggingu. Einnig var fjallað um vernd víðerna og lífríkis, heimsminjagildi, áhrif hörfunar jökla og tillögu um að endurheimta veiðigriðland við Snæfell og á Eyjabökkum.
-
-Aðrar ábendingar vörðuðu þjónustu- og samgöngunet, upplýsinga- og þjónustumiðstöð við Jökulsárlón, heilsársopnun inn í Ásbyrgi, lendingar léttra loftfara og leyfisskyldu flugs. Einnig var bent á að meta þyrfti árangur gildandi áætlunar. Umsagnaraðilar voru meðal annars Landvernd, Náttúrufræðistofnun, Landvarðafélag Íslands, Land og skógur, Heimastjórn Múlaþings og Skipulags- og framkvæmdaráð Norðurþings. Verkefnislýsingunni verður ekki breytt, en efni umsagnanna verður nýtt við gerð nýrrar áætlunar.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Kynningartíma verkefnislýsingarinnar lauk 28. október 2026. Áfram verður haft samráð við gerð nýrrar stjórnunar- og verndaráætlunar. Fundargerð svæðisstjórnar frá 16. desember 2026 og allar innsendar athugasemdir eru aðgengilegar á vef Vatnajökulsþjóðgarðs (<a href="https://www.vatnajokulsthjodgardur.is/frettir/fjolbreyttar-abendingar-barust-við-kynningu-verkefnislysingar" target="_blank" rel="noopener noreferrer">frétt um niðurstöður kynningarinnar</a>). Þar er einnig upptaka af kynningarfundinum frá 7. október 2026.</p>
-<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
-<li id="natturuverndastofnun_6b2a8886015351ee598467bc" data-severity="important"><span class="related-date">22.12.2026</span> <a href="https://www.nattura.is/vernd/fjolbreyttar-abendingar-barust-vid-kynningu-verkefnislysingar">Umsagnir um verkefnislýsingu fyrir endurskoðun verndaráætlunar Vatnajökulsþjóðgarðs</a> <span class="related-meta">Náttúruverndarstofnun · Mikilvægt</span></li>
-</ol></details>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Náttúruvernd, Víðerni, Líffræðilegur fjölbreytileiki, Ferðaþjónusta, Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.vatnajokulsthjodgardur.is">Vatnajökulsþjóðgarður</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 22.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Vatnajökulsþjóðgarður</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 
 ---

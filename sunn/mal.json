@@ -3,12 +3,12 @@
   "source_name": "Vaktin",
   "source_url": "https://vaktin.logverndarsjodur.org/sunn/",
   "feed_url": "https://vaktin.logverndarsjodur.org/sunn/mal.json",
-  "updated_at": "2026-12-23T06:25",
-  "updated_text": "23.12.2026 kl. 06:25",
-  "fetched_at": "2026-12-23T06:25:14+00:00",
+  "updated_at": "2026-12-23T19:17",
+  "updated_text": "23.12.2026 kl. 19:17",
+  "fetched_at": "2026-12-23T19:17:08+00:00",
   "active_since": "2026-11-01",
-  "case_count": 86,
-  "document_count": 125,
+  "case_count": 87,
+  "document_count": 126,
   "issues": [
     {
       "id": "skagafjordur_5884",
@@ -1465,6 +1465,40 @@
       ],
       "source_url": "https://www.hafogvatn.is",
       "source_title": "Viðbrögð og aðgerðir vegna komu hvítabjarna til Íslands",
+      "deadline": null,
+      "deadline_text": "",
+      "related": []
+    },
+    {
+      "id": "mast_joint-press-release-from-the-chief-of-police-commissioner-of-northwest-iceland-t",
+      "title": "Viðbrögð stjórnvalda við landtöku hvítabjarna á Norðurlandi vestra",
+      "url": "https://www.mast.is/is/um-mast/frettir/frettir/joint-press-release-from-the-chief-of-police-commissioner-of-northwest-iceland-the-icelandic-food-and-veterinary-authority-the-institute-for-experimental-pathology-at-keldur-university-of-iceland-the-natural-science-institute-of-iceland-the-nature-conserv",
+      "vaktin_url": "https://vaktin.logverndarsjodur.org/sunn/#mast_joint-press-release-from-the-chief-of-police-commissioner-of-northwest-iceland-t",
+      "date": "2026-12-21",
+      "severity": "monitor",
+      "severity_label": "Til eftirlits",
+      "source_name": "Matvælastofnun (MAST)",
+      "latest_date": "2026-12-21",
+      "dek": "Stjórnvöld halda sig við þá meginreglu að aflífa hvítabirni sem ganga á land. Byggt er á ráðgjöf sérfræðingahóps IUCN.",
+      "summary": "Hvítabirnir gengu á land um síðustu helgi og er það fimmta skráða tilvikið á Íslandi frá 2010. Í sameiginlegri tilkynningu lögreglustjórans á Norðurlandi vestra, MAST, Keldna, Náttúrufræðistofnunar, Náttúruverndarstofnunar og Hafrannsóknastofnunar segir að ekki sé raunhæft að svæfa hvítabirni og flytja þá aftur á náttúruleg búsvæði sín. Ástæðurnar eru smithætta, óvissa um uppruna dýranna, velferð dýranna og öryggi fólks og búfjár. Sérfræðingahópur IUCN/SSC um hvítabirni lagðist í febrúar 2025 gegn því að dýrin yrðu flutt til Grænlands og einnig gegn vistun þeirra í dýragörðum.",
+      "action": "Fréttatilkynningin er birt á vef MAST. Álit sérfræðingahóps IUCN/SSC var sent umhverfis-, orku- og loftslagsráðuneytinu í febrúar 2025. Ákvörðun um aflífun hvítabjarna er í höndum lögreglu.",
+      "categories": [
+        "náttúruvernd",
+        "líffræðilegur fjölbreytileiki"
+      ],
+      "category_labels": [
+        "Náttúruvernd",
+        "Líffræðilegur fjölbreytileiki"
+      ],
+      "place": "Norðurland vestra",
+      "region": [
+        "nordurland"
+      ],
+      "source_ids": [
+        "mast"
+      ],
+      "source_url": "https://www.mast.is",
+      "source_title": "Responses and actions regarding the arrival of stray polar bears in Iceland",
       "deadline": null,
       "deadline_text": "",
       "related": []

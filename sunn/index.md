@@ -5,11 +5,11 @@ title: SUNN
 
 <h1>SUNN — Samtök um náttúruvernd á Norðurlandi</h1>
 
-<p><em>Síðast uppfært: 23.12.2026 kl. 06:25</em></p>
+<p><em>Síðast uppfært: 23.12.2026 kl. 19:17</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong>.</p>
 
-<p>Fjöldi virkra mála: <strong>86</strong> (125 skjöl)</p>
+<p>Fjöldi virkra mála: <strong>87</strong> (126 skjöl)</p>
 
 <div class="severity-section" data-severity="critical">
 <h2>Aðkallandi mál <span class="group-count">9</span></h2>
@@ -369,7 +369,7 @@ Einnig var lagt fram minnisblað Vegagerðarinnar um stækkun Sauðárkrókshafn
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">59</span></h2>
+<h2>Til eftirlits <span class="group-count">60</span></h2>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
@@ -392,6 +392,15 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 <p class="summary">Lögreglustjórinn á Norðurlandi vestra, Matvælastofnun, Keldur, Náttúrufræðistofnun, Náttúruverndarstofnun og Hafrannsóknastofnun hafa gefið út <a href="https://www.hafogvatn.is/is/moya/news/vidbrogd-og-adgerdir-vegna-komu-hvitabjarna-til-islands" target="_blank" rel="noopener noreferrer">sameiginlega fréttatilkynningu</a> um viðbrögð og aðgerðir vegna landgöngu hvítabjarna á Íslandi. Hvítabirnir eru alfriðaðir samkvæmt lögum nr. 64/1994. Viðbrögðin varða því meðferð friðaðrar tegundar, meðal annars hvort dýrin eru felld eða þeim bjargað. Efnið sem barst er stytt, svo nánari útfærsla aðgerða kemur ekki fram.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Fréttatilkynningin í heild er birt á <a href="https://www.hafogvatn.is/is/moya/news/vidbrogd-og-adgerdir-vegna-komu-hvitabjarna-til-islands" target="_blank" rel="noopener noreferrer">vef Hafrannsóknastofnunar</a>. Engir frestir koma fram í efninu.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Náttúruvernd, Líffræðilegur fjölbreytileiki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.hafogvatn.is">Hafrannsóknastofnun</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 21.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Norðurland vestra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="mast_joint-press-release-from-the-chief-of-police-commissioner-of-northwest-iceland-t" data-region="nordurland" data-source="mast" data-date="2026-12-21" data-category="náttúruvernd;líffræðilegur fjölbreytileiki" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">21.12.2026</span></p>
+<h3><a href="https://www.mast.is/is/um-mast/frettir/frettir/joint-press-release-from-the-chief-of-police-commissioner-of-northwest-iceland-the-icelandic-food-and-veterinary-authority-the-institute-for-experimental-pathology-at-keldur-university-of-iceland-the-natural-science-institute-of-iceland-the-nature-conserv">Viðbrögð stjórnvalda við landtöku hvítabjarna á Norðurlandi vestra</a></h3>
+<p class="source-title">Responses and actions regarding the arrival of stray polar bears in Iceland</p>
+<p class="dek">Stjórnvöld halda sig við þá meginreglu að aflífa hvítabirni sem ganga á land. Byggt er á ráðgjöf sérfræðingahóps IUCN.</p>
+<p class="summary">Hvítabirnir gengu á land um síðustu helgi og er það fimmta skráða tilvikið á Íslandi frá 2010. Í sameiginlegri tilkynningu lögreglustjórans á Norðurlandi vestra, MAST, Keldna, Náttúrufræðistofnunar, Náttúruverndarstofnunar og Hafrannsóknastofnunar segir að ekki sé raunhæft að svæfa hvítabirni og flytja þá aftur á náttúruleg búsvæði sín. Ástæðurnar eru smithætta, óvissa um uppruna dýranna, velferð dýranna og öryggi fólks og búfjár. Sérfræðingahópur IUCN/SSC um hvítabirni lagðist í febrúar 2025 gegn því að dýrin yrðu flutt til Grænlands og einnig gegn vistun þeirra í dýragörðum.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Fréttatilkynningin er birt á <a href="https://www.mast.is/is/um-mast/frettir/frettir/joint-press-release-from-the-chief-of-police-commissioner-of-northwest-iceland-the-icelandic-food-and-veterinary-authority-the-institute-for-experimental-pathology-at-keldur-university-of-iceland-the-natural-science-institute-of-iceland-the-nature-conserv" target="_blank" rel="noopener noreferrer">vef MAST</a>. Álit sérfræðingahóps IUCN/SSC var sent umhverfis-, orku- og loftslagsráðuneytinu í febrúar 2025. Ákvörðun um aflífun hvítabjarna er í höndum lögreglu.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Náttúruvernd, Líffræðilegur fjölbreytileiki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.mast.is">Matvælastofnun (MAST)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 21.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Norðurland vestra</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
 <div class="issue-item" id="mast_vidbrogd-og-adgerdir-vegna-komu-hvitabjarna-til-islands" data-region="nordurland" data-source="mast" data-date="2026-12-21" data-category="náttúruvernd;líffræðilegur fjölbreytileiki" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">21.12.2026</span></p>
