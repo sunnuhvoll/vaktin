@@ -70587,5 +70587,122 @@
       "landvernd",
       "sunn"
     ]
+  },
+  "lbl_2026_235_20261218017A": {
+    "relevant": true,
+    "severity": "critical",
+    "categories": [
+      "Skipulagsmál",
+      "Umhverfismat",
+      "Orkuframkvæmdir",
+      "Náttúruvernd"
+    ],
+    "headline_is": "Skipulagstillögur um jarðhitanýtingu í Eldvörpum auglýstar ásamt umhverfismatsskýrslu",
+    "dek_is": "Iðnaðarsvæði í Eldvörpum stækkar og heimilt uppsett afl Svartsengisvirkjunar fer í 110 MW. Athugasemdafrestur er til 2. febrúar 2027.",
+    "summary_is": "Grindavíkurbær hefur auglýst tillögu að breytingu á <strong>Aðalskipulagi Grindavíkur 2018–2032</strong> og tillögu að nýju deiliskipulagi fyrir jarðhitanýtingu í Eldvörpum. Iðnaðarsvæði i4 stækkar vegna nýs niðurdælingarsvæðis og borteigar mega verða allt að 10.000 m². Lega hitaveitu- og fráveitulagna er uppfærð og heimilt uppsett rafafl Svartsengisvirkjunar fer í 110 MW.\n\nDeiliskipulagið nær til vinnsluhola, rannsóknarholu, niðurdælingarhola, mannvirkjabelta og tenginga við orkuverið í Svartsengi. Deiliskipulag fyrir rannsóknarboranir frá 2015 fellur úr gildi. Tillögurnar eru auglýstar samhliða umhverfismatsskýrslu HS Orku. Eldvörp eru gígaröð á Reykjanesskaga og framkvæmdirnar fela í sér rask á hrauni og breytingar á landslagi.",
+    "action_needed": "Frestur til að skila umsögnum og athugasemdum er til og með <strong>2. febrúar 2027</strong>. Þeim skal skilað í gegnum <a href='https://www.skipulagsgatt.is'>Skipulagsgátt</a>, mál nr. 153/2026. Tillögurnar og umhverfismatsskýrsla HS Orku eru aðgengilegar í Skipulagsgátt, á vef Grindavíkurbæjar og á bæjarskrifstofunum að Víkurbraut 62. Skipulagsfulltrúi veitir nánari upplýsingar í síma 420-1100 og á netfanginu skipulag@grindavik.is. Heimild: <a href='https://files.logbirtingablad.is/adverts/issues/2026/lbl-235-2026.pdf'>Lögbirtingablaðið 235/2026</a>.",
+    "deadline": "2027-02-02",
+    "location": "Eldvörp, Grindavík, Reykjanesskagi",
+    "project_is": "Jarðhitanýting í Eldvörpum",
+    "case_refs": [
+      "skipulagsgatt:153/2026"
+    ],
+    "item_id": "lbl_2026_235_20261218017A",
+    "source_id": "logbirtingablad",
+    "title": "Lbl. 235/2026: Auglýsing um skipulag - Grindavík",
+    "url": "https://files.logbirtingablad.is/adverts/issues/2026/lbl-235-2026.pdf",
+    "date": "23.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurnes",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_1d9cfffb-1f20-424a-974b-ac30943f0e43": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál"
+    ],
+    "headline_is": "Deiliskipulag námusvæðis E17 í Klausturhólum tekur gildi – allt að 150.000 m³ efnistaka",
+    "dek_is": "Um 15 ha námusvæði skipt í tvennt og nýtt efnistökusvæði E32 skilgreint; vinnslu á að ljúka árið 2040.",
+    "summary_is": "Sveitarstjórn Grímsnes- og Grafningshrepps samþykkti 21. október 2026 nýtt deiliskipulag fyrir um 15 ha hluta námusvæðis E17 í landi Klausturhóla (L177600). Það tekur til uppskiptingar efnistökusvæðisins og skilmála um efnistöku, efnislosun, landmótun og frágang. Gert er ráð fyrir efnistöku allt að 150.000 m³ á næstu 15 árum og að svæðinu verði lokað árið 2040. Samhliða var aðalskipulagi breytt þannig að E17 er skipt upp og nýtt efnistökusvæði, E32, skilgreint fyrir nyrsta hluta svæðisins.\n\nÍ sömu auglýsingu er birt óveruleg breyting á deiliskipulagi fyrir Oddsholt 22 (L194797), þar sem byggingarreitur er færður til. Sú breyting hefur engin sjáanleg áhrif á náttúru. Skipulagsáætlanirnar öðluðust gildi við birtingu í B-deild Stjórnartíðinda 22. desember 2026.",
+    "action_needed": "Skipulagsáætlanirnar tóku gildi við birtingu <a href='https://www.island.is/stjornartidindi/nr/1d9cfffb-1f20-424a-974b-ac30943f0e43'>auglýsingar nr. 1470/2026 í B-deild Stjórnartíðinda</a> 22. desember 2026. Samkvæmt almennum reglum má kæra samþykkt deiliskipulags til Úrskurðarnefndar umhverfis- og auðlindamála innan mánaðar frá birtingu auglýsingar, eða til 22. janúar 2027. Umsagnir og athugasemdir sem bárust á kynningarstigi hafa verið lagðar fram ásamt viðbrögðum og uppfærðum gögnum hjá Skipulags- og byggingarfulltrúa uppsveita bs.",
+    "deadline": "2027-01-22",
+    "location": "Klausturhólar, Grímsnes- og Grafningshreppi",
+    "project_is": "Námusvæði E17 í Klausturhólum",
+    "case_refs": [
+      "stjornartidindi:B-1470/2026"
+    ],
+    "item_id": "stjornartidindi_b_1d9cfffb-1f20-424a-974b-ac30943f0e43",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1470/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/1d9cfffb-1f20-424a-974b-ac30943f0e43",
+    "date": "Tue, 22 Dec 2026 15:40:36 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_d2c470d5-578e-43f8-88e5-44a0952353c0": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Fimm deiliskipulög í Rangárþingi eystra taka gildi, m.a. gistihús í dreifbýli",
+    "dek_is": "Nýtt deiliskipulag í Fossengi, Garðatúni og Réttarsandi heimilar íbúðarhús, frístundahús og gistihús utan þéttbýlis.",
+    "summary_is": "Rangárþing eystra auglýsir gildistöku fimm deiliskipulagsákvarðana. Þrjár eru ný deiliskipulög í dreifbýli. Í <strong>Fossengi</strong> úr landi Brúar við Auraveg má byggja 300 m² íbúðarhús, 60 m² bílskúr og fjögur 30 m² gistihús. Í <strong>Garðatúni</strong> úr landi Stóra-Moshvolls má reisa 160 m² frístundahús, 120 m² gestahús og bílskúr. Í <strong>Réttarsandi</strong> (L233917) má byggja íbúðarhús, gripahús, skemmu og sex 50 m² gestahús fyrir allt að 20 gesti.\n\nHinar tvær eru breytingar á gildandi deiliskipulagi. Við Vistarveg í Skógum (reitur ÍB23) má reisa allt að 16 íbúðir og í Hlíðarendakoti verður hámarksbyggingarmagn 600 m² með 100 m² kjallara. Þetta eru allt smærri skipulagsákvarðanir og í auglýsingunni kemur ekkert fram um að þær snerti friðlýst eða sérstaklega viðkvæm svæði.",
+    "action_needed": "Deiliskipulögin hafa öðlast gildi við birtingu í B-deild Stjórnartíðinda 22. desember 2026. Samkvæmt almennum reglum er kærufrestur til Úrskurðarnefndar umhverfis- og auðlindamála einn mánuður frá birtingu. Gögn: <a href='https://www.island.is/stjornartidindi/nr/d2c470d5-578e-43f8-88e5-44a0952353c0'>Auglýsing nr. 1465/2026</a>.",
+    "deadline": "2027-01-22",
+    "location": "Rangárþing eystra (Skógar, Hlíðarendakot, Fossengi við Auraveg, Garðatún, Réttarsandur)",
+    "project_is": null,
+    "case_refs": [
+      "stjornartidindi:B-1465/2026"
+    ],
+    "item_id": "stjornartidindi_b_d2c470d5-578e-43f8-88e5-44a0952353c0",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1465/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/d2c470d5-578e-43f8-88e5-44a0952353c0",
+    "date": "Tue, 22 Dec 2026 15:40:19 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_433d6c36-a230-4e5f-bc8d-dd34ad72cb23": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Ferðaþjónusta"
+    ],
+    "headline_is": "Byggingarreitur Hótels Dyrhólaeyjar stækkaður til austurs í Mýrdal",
+    "dek_is": "Breyting á deiliskipulagi hefur tekið gildi. Byggingarreiturinn stækkar um allt að 27 m til austurs.",
+    "summary_is": "Sveitarstjórn Mýrdalshrepps samþykkti 22. apríl 2026 breytingu á deiliskipulagi Hótels Dyrhólaeyjar. Breytingin fór í meðferð sem óveruleg breyting skv. 2. mgr. 43. gr. skipulagslaga nr. 123/2010. Með henni stækkar byggingarreitur hótelsins um allt að 27 m til austurs. Breytingin öðlaðist gildi við birtingu í B-deild Stjórnartíðinda 22. desember 2026.\n\nHótelið stendur í dreifbýli í Mýrdal, í grennd við friðlandið í Dyrhólaey. Breytingin heimilar aukið byggingarmagn á ferðaþjónustusvæði utan þéttbýlis, en í auglýsingunni er ekkert sagt um áhrif hennar á náttúru.",
+    "action_needed": "Breytingin hefur þegar tekið gildi. Samkvæmt almennum reglum er kærufrestur til Úrskurðarnefndar umhverfis- og auðlindamála einn mánuður frá birtingu auglýsingar, sem var 22. desember 2026. Auglýsingin sjálf nefnir engan kærufrest. Gögn: <a href='https://www.island.is/stjornartidindi/nr/433d6c36-a230-4e5f-bc8d-dd34ad72cb23'>Auglýsing nr. 1463/2026 í B-deild Stjórnartíðinda</a>.",
+    "deadline": "2027-01-22",
+    "location": "Hótel Dyrhólaey, Mýrdalshreppi",
+    "project_is": "Hótel Dyrhólaey",
+    "case_refs": [
+      "stjornartidindi:B-1463/2026"
+    ],
+    "item_id": "stjornartidindi_b_433d6c36-a230-4e5f-bc8d-dd34ad72cb23",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1463/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/433d6c36-a230-4e5f-bc8d-dd34ad72cb23",
+    "date": "Tue, 22 Dec 2026 15:33:36 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
   }
 }

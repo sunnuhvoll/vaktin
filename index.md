@@ -5,27 +5,27 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 22.12.2026 kl. 19:34</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 23.12.2026 kl. 06:25</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
 <p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.11.2026</span></p>
 <form class="hero-search search-field" action="reports/" method="get" role="search"><label class="sr-only" for="hero-search-input">Leita í málum</label><input class="search-input" id="hero-search-input" type="search" name="q" placeholder="Leita í málum og skjalasafni" enterkeyhint="search" autocomplete="off"></form>
 </div>
 <div class="status-card">
-<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>22.12.2026</span></p>
-<p class="status-total"><span class="status-total-num">453</span> <span class="status-total-label">virk mál</span></p>
+<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>23.12.2026</span></p>
+<p class="status-total"><span class="status-total-num">456</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
 <li data-severity="critical">Aðkallandi <b>19</b></li>
 <li data-severity="important">Mikilvæg <b>72</b></li>
-<li data-severity="monitor">Til eftirlits <b>362</b></li>
+<li data-severity="monitor">Til eftirlits <b>365</b></li>
 </ul>
 </div>
 </section>
 
 <section class="facts">
 <div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.11.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">22.12.2026 kl. 19:29</p></div>
-<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">61 af 85 í lagi</a> &middot; 24 með frávik</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">23.12.2026 kl. 06:20</p></div>
+<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">64 af 85 í lagi</a> &middot; 21 með frávik</p></div>
 </section>
 
 <nav class="quick" aria-label="Flýtileiðir">
@@ -39,6 +39,22 @@ title: Vaktin — Náttúruverndareftirlit
 
 <p class="section-lede">Þessi mál ættu að vera efst á blaði núna.</p>
 
+<div class="issue-item" id="lbl_2026_235_20261218017A" data-region="sudurnes" data-source="logbirtingablad grindavik" data-date="2026-12-23" data-category="skipulagsmál;umhverfismat;orkuframkvæmdir;náttúruvernd;vatnsvernd" data-severity="critical">
+<p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">23.12.2026</span></p>
+<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-235-2026.pdf">Skipulagstillögur um jarðhitanýtingu í Eldvörpum auglýstar ásamt umhverfismatsskýrslu</a></h3>
+<p class="source-title">Lbl. 235/2026: Auglýsing um skipulag - Grindavík</p>
+<p class="dek">Iðnaðarsvæði í Eldvörpum stækkar og heimilt uppsett afl Svartsengisvirkjunar fer í 110 MW. Athugasemdafrestur er til 2. febrúar 2027.</p>
+<p class="deadline" data-deadline="2027-02-02"><strong>Frestur:</strong> <span class="deadline-date">02.02.2027</span></p>
+<p class="summary">Grindavíkurbær hefur auglýst tillögu að breytingu á <strong>Aðalskipulagi Grindavíkur 2018–2032</strong> og tillögu að nýju deiliskipulagi fyrir jarðhitanýtingu í Eldvörpum. Iðnaðarsvæði i4 stækkar vegna nýs niðurdælingarsvæðis og borteigar mega verða allt að 10.000 m². Lega hitaveitu- og fráveitulagna er uppfærð og heimilt uppsett rafafl Svartsengisvirkjunar fer í 110 MW.
+
+Deiliskipulagið nær til vinnsluhola, rannsóknarholu, niðurdælingarhola, mannvirkjabelta og tenginga við orkuverið í Svartsengi. Deiliskipulag fyrir rannsóknarboranir frá 2015 fellur úr gildi. Tillögurnar eru auglýstar samhliða umhverfismatsskýrslu HS Orku. Eldvörp eru gígaröð á Reykjanesskaga og framkvæmdirnar fela í sér rask á hrauni og breytingar á landslagi.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Frestur til að skila umsögnum og athugasemdum er til og með <strong>2. febrúar 2027</strong>. Þeim skal skilað í gegnum <a href="https://www.skipulagsgatt.is" target="_blank" rel="noopener noreferrer">Skipulagsgátt</a>, mál nr. 153/2026. Tillögurnar og umhverfismatsskýrsla HS Orku eru aðgengilegar í Skipulagsgátt, á vef Grindavíkurbæjar og á bæjarskrifstofunum að Víkurbraut 62. Skipulagsfulltrúi veitir nánari upplýsingar í síma 420-1100 og á netfanginu skipulag@grindavik.is. Heimild: <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-235-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaðið 235/2026</a>.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">2</span></summary><ol class="related-list">
+<li id="grindavik_7FUC9xokO_G67oyp20xw1" data-severity="critical"><span class="related-date">14.12.2026</span> <a href="https://www.grindavik.is/fundargerdir/innvidanefnd/7FUC9xokO_G67oyp20xw1">Skipulag og umhverfismat jarðhitanýtingar HS Orku í Eldvörpum á leið í auglýsingu</a> <span class="related-meta">Grindavíkurbær · Aðkallandi</span></li>
+<li id="grindavik_XMWSMOao80ywR9SwTrdEcA1" data-severity="important"><span class="related-date">08.12.2026</span> <a href="https://www.grindavik.is/fundargerdir/baejarrad-grindavikur/XMWSMOao80ywR9SwTrdEcA1">Grindavík undirbýr kynningu umhverfisskýrslu um jarðhitanýtingu í Eldvörpum</a> <span class="related-meta">Grindavíkurbær · Mikilvægt</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Umhverfismat, Orkuframkvæmdir, Náttúruvernd, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 23.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Eldvörp, Grindavík, Reykjanesskagi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurnes</span></span></div>
+</div>
 <div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11390" data-region="landsvitt" data-source="urskurdarnefnd" data-date="2026-12-22" data-category="umhverfismat;orkuframkvæmdir;náttúruvernd;jökulár;víðerni;votlendi;vatnsvernd;fuglalíf;líffræðilegur fjölbreytileiki" data-severity="critical">
 <p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">22.12.2026</span></p>
 <h3><a href="https://uua.is/urleits/uua2609006-thjorsarkvisl-2/">ÚUA fellir aftur úr gildi ákvörðun um að veiting Austurkvíslar sé ekki matsskyld</a></h3>
@@ -98,17 +114,6 @@ Flokkunin ræður því hvort vindorkukostirnir fara í orkunýtingarflokk, bið
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vindorka, Orkuframkvæmdir, Fuglalíf, Líffræðilegur fjölbreytileiki, Náttúruvernd, Umhverfismat, Fiskeldi og sjávarútvegur, Mengun, Skipulagsmál, Vatnsvernd, Ferðaþjónusta, Jökulár, Víðerni, Loftslagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 11.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
 </div>
-<div class="issue-item" id="skagafjordur_5884" data-region="nordurland" data-source="skagafjordur" data-date="2026-12-16" data-category="orkuframkvæmdir;jökulár;víðerni;skipulagsmál;vegagerð;vatnsvernd" data-severity="critical">
-<p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">16.12.2026</span></p>
-<h3><a href="https://www.skagafjordur.is/is/fundargerdir/sveitarstjorn-skagafjardar-2/5884">Deilt um Skatastaðavirkjun í Austari-Jökulsá í sveitarstjórn Skagafjarðar</a></h3>
-<p class="source-title">16.12.2026 - Sveitarstjórn Skagafjarðar</p>
-<p class="dek">Minnihlutinn gagnrýnir meirihlutann fyrir að hafna tillögu um undirbúning Skatastaðavirkjunar. Á sama fundi var samþykkt að vinna aðalskipulagsbreytingu vegna náma fyrir Fljótagöng.</p>
-<p class="summary">Á 56. fundi sveitarstjórnar Skagafjarðar 16. desember 2026 lögðu fulltrúar Miðflokks og Framsóknarflokks fram bókun undir lið 24 (fundargerð 112. fundar skipulagsnefndar) um <strong>Skatastaðavirkjun</strong> í Austari-Jökulsá, á vatnasvæði Héraðsvatna. Þar kemur fram að meirihluti Byggðalista og Sjálfstæðisflokks hafnaði í skipulagsnefnd tillögu Miðflokksins um að fela skipulagsfulltrúa að undirbúa og meta næstu skref varðandi virkjunina með hliðsjón af lögum og rammaáætlun. Meirihlutinn vísaði til óvissu og mögulegs kostnaðar. Í bókuninni segir einnig að þingmenn Sjálfstæðisflokks og Miðflokks hafi lagt til að Skatastaðavirkjun verði færð í nýtingarflokk og að sjö þingmenn Sjálfstæðisflokks hafi í september lagt fram frumvarp um málið. Textinn í fundargerðinni slitnar þar í miðju.
-
-Aðrir liðir sem snerta náttúru: Sveitarstjórn samþykkti að unnin verði breyting á Aðalskipulagi Skagafjarðar 2025–2040 að beiðni Vegagerðarinnar. Breytingin felur í sér stækkun náma við Hraun í Fljótum (D-44) og Reykjarhól (E-15) og þrjár nýjar námur, Gimbrakletta, Móskóganámu og Skálá, vegna endurbyggingar Siglufjarðarvegar um Fljótagöng. Einnig var veitt framkvæmdaleyfi fyrir bakkavörn við Svartá í landi Reykjavalla með efnistöku úr grjótnámu við Vindheima og úr ánni sjálfri.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Afstaða sveitarstjórnar til Skatastaðavirkjunar kemur fram í bókunum undir lið 24 í <a href="https://www.skagafjordur.is/is/fundargerdir/sveitarstjorn-skagafjardar-2/5884" target="_blank" rel="noopener noreferrer">fundargerð 56. fundar sveitarstjórnar Skagafjarðar</a> og í fundargerð 112. fundar skipulagsnefndar frá 14. desember 2026. Aðalskipulagsbreyting vegna náma fyrir Fljótagöng (mál nr. 2611201) verður unnin samkvæmt 30. gr. skipulagslaga og auglýst síðar; þá gefst kostur á athugasemdum. Framkvæmdaleyfi fyrir bakkavörn við Svartá (mál nr. 2612096) var veitt samkvæmt 13. gr. skipulagslaga og má kæra það til ÚUA innan mánaðar frá birtingu.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Orkuframkvæmdir, Jökulár, Víðerni, Skipulagsmál, Vegagerð, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skagafjordur.is">Skagafjörður</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 16.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Skagafjörður (Austari-Jökulsá, Fljót, Svartá)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
-</div>
 
 ## Nýjustu mál
 
@@ -127,6 +132,42 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 <li id="horgarsveit_skipulagsnefnd-fundur-nr-128" data-severity="monitor"><span class="related-date">26.12.2026</span> <a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/skipulagsnefnd-1/skipulagsnefnd-fundur-nr-128">Fyrirspurn um færanlega malbikunarstöð á iðnaðarsvæði Skúta í Hörgársveit</a> <span class="related-meta">Hörgársveit · Til eftirlits</span></li>
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_1d9cfffb-1f20-424a-974b-ac30943f0e43" data-region="sudurland" data-source="stjornartidindi_b" data-date="2026-12-22" data-category="skipulagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">22.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/1d9cfffb-1f20-424a-974b-ac30943f0e43">Deiliskipulag námusvæðis E17 í Klausturhólum tekur gildi – allt að 150.000 m³ efnistaka</a></h3>
+<p class="source-title">B deild 1470/2026</p>
+<p class="dek">Um 15 ha námusvæði skipt í tvennt og nýtt efnistökusvæði E32 skilgreint; vinnslu á að ljúka árið 2040.</p>
+<p class="deadline" data-deadline="2027-01-22"><strong>Frestur:</strong> <span class="deadline-date">22.01.2027</span></p>
+<p class="summary">Sveitarstjórn Grímsnes- og Grafningshrepps samþykkti 21. október 2026 nýtt deiliskipulag fyrir um 15 ha hluta námusvæðis E17 í landi Klausturhóla (L177600). Það tekur til uppskiptingar efnistökusvæðisins og skilmála um efnistöku, efnislosun, landmótun og frágang. Gert er ráð fyrir efnistöku allt að 150.000 m³ á næstu 15 árum og að svæðinu verði lokað árið 2040. Samhliða var aðalskipulagi breytt þannig að E17 er skipt upp og nýtt efnistökusvæði, E32, skilgreint fyrir nyrsta hluta svæðisins.
+
+Í sömu auglýsingu er birt óveruleg breyting á deiliskipulagi fyrir Oddsholt 22 (L194797), þar sem byggingarreitur er færður til. Sú breyting hefur engin sjáanleg áhrif á náttúru. Skipulagsáætlanirnar öðluðust gildi við birtingu í B-deild Stjórnartíðinda 22. desember 2026.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Skipulagsáætlanirnar tóku gildi við birtingu <a href="https://www.island.is/stjornartidindi/nr/1d9cfffb-1f20-424a-974b-ac30943f0e43" target="_blank" rel="noopener noreferrer">auglýsingar nr. 1470/2026 í B-deild Stjórnartíðinda</a> 22. desember 2026. Samkvæmt almennum reglum má kæra samþykkt deiliskipulags til Úrskurðarnefndar umhverfis- og auðlindamála innan mánaðar frá birtingu auglýsingar, eða til 22. janúar 2027. Umsagnir og athugasemdir sem bárust á kynningarstigi hafa verið lagðar fram ásamt viðbrögðum og uppfærðum gögnum hjá Skipulags- og byggingarfulltrúa uppsveita bs.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 22.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Klausturhólar, Grímsnes- og Grafningshreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_d2c470d5-578e-43f8-88e5-44a0952353c0" data-region="sudurland" data-source="stjornartidindi_b" data-date="2026-12-22" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">22.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/d2c470d5-578e-43f8-88e5-44a0952353c0">Fimm deiliskipulög í Rangárþingi eystra taka gildi, m.a. gistihús í dreifbýli</a></h3>
+<p class="source-title">B deild 1465/2026</p>
+<p class="dek">Nýtt deiliskipulag í Fossengi, Garðatúni og Réttarsandi heimilar íbúðarhús, frístundahús og gistihús utan þéttbýlis.</p>
+<p class="deadline" data-deadline="2027-01-22"><strong>Frestur:</strong> <span class="deadline-date">22.01.2027</span></p>
+<p class="summary">Rangárþing eystra auglýsir gildistöku fimm deiliskipulagsákvarðana. Þrjár eru ný deiliskipulög í dreifbýli. Í <strong>Fossengi</strong> úr landi Brúar við Auraveg má byggja 300 m² íbúðarhús, 60 m² bílskúr og fjögur 30 m² gistihús. Í <strong>Garðatúni</strong> úr landi Stóra-Moshvolls má reisa 160 m² frístundahús, 120 m² gestahús og bílskúr. Í <strong>Réttarsandi</strong> (L233917) má byggja íbúðarhús, gripahús, skemmu og sex 50 m² gestahús fyrir allt að 20 gesti.
+
+Hinar tvær eru breytingar á gildandi deiliskipulagi. Við Vistarveg í Skógum (reitur ÍB23) má reisa allt að 16 íbúðir og í Hlíðarendakoti verður hámarksbyggingarmagn 600 m² með 100 m² kjallara. Þetta eru allt smærri skipulagsákvarðanir og í auglýsingunni kemur ekkert fram um að þær snerti friðlýst eða sérstaklega viðkvæm svæði.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Deiliskipulögin hafa öðlast gildi við birtingu í B-deild Stjórnartíðinda 22. desember 2026. Samkvæmt almennum reglum er kærufrestur til Úrskurðarnefndar umhverfis- og auðlindamála einn mánuður frá birtingu. Gögn: <a href="https://www.island.is/stjornartidindi/nr/d2c470d5-578e-43f8-88e5-44a0952353c0" target="_blank" rel="noopener noreferrer">Auglýsing nr. 1465/2026</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 22.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Rangárþing eystra (Skógar, Hlíðarendakot, Fossengi við Auraveg, Garðatún, Réttarsandur)</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_433d6c36-a230-4e5f-bc8d-dd34ad72cb23" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-12-22" data-category="skipulagsmál;ferðaþjónusta" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">22.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/433d6c36-a230-4e5f-bc8d-dd34ad72cb23">Byggingarreitur Hótels Dyrhólaeyjar stækkaður til austurs í Mýrdal</a></h3>
+<p class="source-title">B deild 1463/2026</p>
+<p class="dek">Breyting á deiliskipulagi hefur tekið gildi. Byggingarreiturinn stækkar um allt að 27 m til austurs.</p>
+<p class="deadline" data-deadline="2027-01-22"><strong>Frestur:</strong> <span class="deadline-date">22.01.2027</span></p>
+<p class="summary">Sveitarstjórn Mýrdalshrepps samþykkti 22. apríl 2026 breytingu á deiliskipulagi Hótels Dyrhólaeyjar. Breytingin fór í meðferð sem óveruleg breyting skv. 2. mgr. 43. gr. skipulagslaga nr. 123/2010. Með henni stækkar byggingarreitur hótelsins um allt að 27 m til austurs. Breytingin öðlaðist gildi við birtingu í B-deild Stjórnartíðinda 22. desember 2026.
+
+Hótelið stendur í dreifbýli í Mýrdal, í grennd við friðlandið í Dyrhólaey. Breytingin heimilar aukið byggingarmagn á ferðaþjónustusvæði utan þéttbýlis, en í auglýsingunni er ekkert sagt um áhrif hennar á náttúru.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingin hefur þegar tekið gildi. Samkvæmt almennum reglum er kærufrestur til Úrskurðarnefndar umhverfis- og auðlindamála einn mánuður frá birtingu auglýsingar, sem var 22. desember 2026. Auglýsingin sjálf nefnir engan kærufrest. Gögn: <a href="https://www.island.is/stjornartidindi/nr/433d6c36-a230-4e5f-bc8d-dd34ad72cb23" target="_blank" rel="noopener noreferrer">Auglýsing nr. 1463/2026 í B-deild Stjórnartíðinda</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 22.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hótel Dyrhólaey, Mýrdalshreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
 </div>
 <div class="issue-item" id="samradsgatt_4431" data-region="landsvitt" data-source="samradsgatt" data-date="2026-12-22" data-category="loftslagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">22.12.2026</span></p>
@@ -153,42 +194,6 @@ Aðrar ábendingar vörðuðu þjónustu- og samgöngunet, upplýsinga- og þjó
 <li id="natturuverndastofnun_6b2a8886015351ee598467bc" data-severity="important"><span class="related-date">22.12.2026</span> <a href="https://www.nattura.is/vernd/fjolbreyttar-abendingar-barust-vid-kynningu-verkefnislysingar">Umsagnir um verkefnislýsingu fyrir endurskoðun verndaráætlunar Vatnajökulsþjóðgarðs</a> <span class="related-meta">Náttúruverndarstofnun · Mikilvægt</span></li>
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Náttúruvernd, Víðerni, Líffræðilegur fjölbreytileiki, Ferðaþjónusta, Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.vatnajokulsthjodgardur.is">Vatnajökulsþjóðgarður</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 22.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Vatnajökulsþjóðgarður</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
-</div>
-<div class="issue-item" id="skipgatt_5826" data-region="nordurland" data-source="skipulagsgatt" data-date="2026-12-22" data-category="skipulagsmál;náttúruvernd;vatnsvernd" data-severity="important">
-<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">22.12.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1471/">Deiliskipulag íbúðarbyggðar á reit ÍB654 (Rauðaborg) á Skútustöðum við Mývatn</a></h3>
-<p class="source-title">[1471/2026] Rauðaborg ÍB654 Skútustöðum 3b</p>
-<p class="dek">Allt að 20 íbúðir í 3–6 húsum á verndarsvæði Mývatns og Laxár. Lýsing er í kynningu og umsagnarfrestur er til 17. janúar 2027.</p>
-<p class="deadline" data-deadline="2027-01-17"><strong>Frestur:</strong> <span class="deadline-date">17.01.2027</span></p>
-<p class="summary">Þingeyjarsveit vinnur að nýju deiliskipulagi fyrir íbúðarbyggð á reit ÍB654 (Rauðaborg) á Skútustöðum 3b. Samkvæmt aðalskipulagi má reisa þar allt að 20 íbúðir í 3–6 húsum, alls allt að 900 m². Uppbyggingin skal takmarkast við land sem þegar hefur verið raskað.
-
-Í deiliskipulaginu verður meðal annars gerð grein fyrir byggingarreitum, aðkomu, veitum og fráveitu. Skútustaðir eru við Mývatn, innan verndarsvæðis Mývatns og Laxár og nærri Skútustaðagígum. Fráveita og frágangur skipta því máli fyrir vatnsgæði og lífríki vatnsins. Í lýsingunni segir að tekið verði mið af sérstöðu og verndargildi Mývatnssvæðisins.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur um skipulagslýsinguna er til 17. janúar 2027. Umsögnum er skilað í <a href="https://www.skipulagsgatt.is/issues/2026/1471/" target="_blank" rel="noopener noreferrer">Skipulagsgátt, mál nr. 1471/2026</a>. Næsta skref er að vinna tillögu að deiliskipulagi, sem verður síðan auglýst til athugasemda.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Náttúruvernd, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 22.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Skútustaðir, Mývatnssveit, Þingeyjarsveit</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
-</div>
-<div class="issue-item" id="skipgatt_5824" data-region="vesturland" data-source="skipulagsgatt" data-date="2026-12-22" data-category="skipulagsmál" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">22.12.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1469/">Grenndarkynning á byggingarleyfi fyrir frístundahúsi á Ísleifsstöðum í Borgarbyggð</a></h3>
-<p class="source-title">[1469/2026] Ísleifsstaðir</p>
-<p class="dek">Um er að ræða 54,7 m² frístundahús úr timbri á landbúnaðarlandi. Hægt er að gera athugasemdir til 24. janúar 2027.</p>
-<p class="deadline" data-deadline="2027-01-24"><strong>Frestur:</strong> <span class="deadline-date">24.01.2027</span></p>
-<p class="summary">Borgarbyggð grenndarkynnir umsókn um byggingarleyfi fyrir frístundahúsi á einni hæð á Ísleifsstöðum. Húsið er 54,7 m² og byggt úr timbri. Það er klætt timbri að utan og með risþaki úr báraðri málmklæðningu.
-
-Þetta er stakt frístundahús utan þéttbýlis á landi sem merkt er sem landbúnaðarland. Í gögnum málsins kemur ekki fram að svæðið sé friðlýst eða viðkvæmt, og áhrif á náttúru eru því líklega lítil.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í <a href="https://www.skipulagsgatt.is/issues/2026/1469/" target="_blank" rel="noopener noreferrer">Skipulagsgátt (mál 1469/2026)</a> er til 24. janúar 2027.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 22.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Ísleifsstaðir, Borgarbyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
-</div>
-<div class="issue-item" id="skipgatt_5823" data-region="vesturland" data-source="skipulagsgatt" data-date="2026-12-22" data-category="skipulagsmál" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">22.12.2026</span></p>
-<h3><a href="https://www.skipulagsgatt.is/issues/2026/1468/">Aukið byggingarmagn á frístundalóð í Helluskógi II í Borgarbyggð</a></h3>
-<p class="source-title">[1468/2026] Helluskógur II lóð 1</p>
-<p class="dek">Heimilað byggingarmagn á lóð 1 fer úr 200 m² í 426 m² og vegghæð má verða allt að 3,0 m.</p>
-<p class="deadline" data-deadline="2027-01-24"><strong>Frestur:</strong> <span class="deadline-date">24.01.2027</span></p>
-<p class="summary">Borgarbyggð kynnir tillögu að óverulegri breytingu á deiliskipulagi frístundabyggðar í Helluskógi II sem nær til lóðar 1. Byggingarmagn á lóðinni eykst úr 200 m², að meðtalinni 25 m² geymslu, í 426 m², og heimiluð vegghæð verður allt að 3,0 m.
-
-Breytingin nær aðeins til einnar lóðar í frístundabyggð sem þegar er skipulögð. Hún felur í sér meira en tvöfalt byggingarmagn og getur því haft áhrif á ásýnd og umfang byggðar á svæðinu.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í <a href="https://www.skipulagsgatt.is/issues/2026/1468/" target="_blank" rel="noopener noreferrer">Skipulagsgátt (mál 1468/2026)</a> er til 24. janúar 2027. Tillagan er á kynningarstigi sem óveruleg breyting á deiliskipulagi.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 22.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Helluskógur II, Borgarbyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
 </div>
 
 ---
