@@ -3,9 +3,9 @@
   "source_name": "Vaktin",
   "source_url": "https://vaktin.logverndarsjodur.org/sunn/",
   "feed_url": "https://vaktin.logverndarsjodur.org/sunn/mal.json",
-  "updated_at": "2026-12-23T19:17",
-  "updated_text": "23.12.2026 kl. 19:17",
-  "fetched_at": "2026-12-23T19:17:08+00:00",
+  "updated_at": "2026-12-24T06:32",
+  "updated_text": "24.12.2026 kl. 06:32",
+  "fetched_at": "2026-12-24T06:32:33+00:00",
   "active_since": "2026-11-01",
   "case_count": 87,
   "document_count": 126,
@@ -1016,8 +1016,8 @@
       ],
       "source_url": "https://www.nordurthing.is",
       "source_title": "Skipulags- og framkvæmdaráð249. fundur - 01.12.2026",
-      "deadline": "2026-12-23",
-      "deadline_text": "23.12.2026",
+      "deadline": null,
+      "deadline_text": "",
       "related": [
         {
           "id": "husavik_2189",

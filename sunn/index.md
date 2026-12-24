@@ -5,7 +5,7 @@ title: SUNN
 
 <h1>SUNN — Samtök um náttúruvernd á Norðurlandi</h1>
 
-<p><em>Síðast uppfært: 23.12.2026 kl. 19:17</em></p>
+<p><em>Síðast uppfært: 24.12.2026 kl. 06:32</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong>.</p>
 
@@ -261,7 +261,6 @@ Nefndin kallar einnig eftir bótum og stuðningi vegna tjóns og fyrirbyggjandi 
 <h3><a href="https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/skipulags-og-framkvaemdarad/2185">Norðurþing telur 120 MW gagnaver EyrieDC á Bakka ekki þurfa umhverfismat</a></h3>
 <p class="source-title">Skipulags- og framkvæmdaráð249. fundur - 01.12.2026</p>
 <p class="dek">Gagnaverið á að rísa á grónu mólendi norðan Húsavíkur og þarf allt að 120 MW af raforku.</p>
-<p class="deadline" data-deadline="2026-12-23"><strong>Frestur:</strong> <span class="deadline-date">23.12.2026</span></p>
 <p class="summary">Skipulags- og framkvæmdaráð Norðurþings gaf Húsnæðis-, mannvirkja- og skipulagsstofnun umsögn vegna fyrirspurnar um matsskyldu nýs gagnavers EyrieDC á iðnaðarsvæðinu á Bakka. Gagnaverið verður hannað fyrir allt að 100 MW uppsett afl fyrir tölvubúnað og heildaraflþörf starfseminnar verður allt að 120 MW. Lóðin er í opnu landi, að mestu gróið mólendi með melum, og liggur meðfram þjóðvegi nr. 85. Ráðið telur að nálægðin við veginn dragi úr verndargildi lóðarinnar og að framkvæmdin þurfi ekki að fara í umhverfismat.
 
 Svæðið hefur lengi verið skilgreint sem iðnaðarsvæði í aðalskipulagi og sveitarfélagið kynnir nú deiliskipulagstillögu fyrir 3. áfanga iðnaðarsvæðisins á Bakka, sem tekur mið af framkvæmdinni. Framkvæmdin er háð framkvæmda- og byggingarleyfum frá Norðurþingi. Á fundinum var einnig rætt um refa- og minkaveiði 2027 en þeirri umræðu var frestað.</p>

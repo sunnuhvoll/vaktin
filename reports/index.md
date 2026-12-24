@@ -5,7 +5,7 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 23.12.2026 kl. 19:17</em></p>
+<p><em>Síðast uppfært: 24.12.2026 kl. 06:32</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
@@ -632,7 +632,6 @@ Sveitarstjórnin samþykkti einnig umsögn til félags- og húsnæðismálaráð
 <h3><a href="https://www.nordurthing.is/is/stjornsysla/skjol-og-utgefid-efni/fundargerdir/skipulags-og-framkvaemdarad/2185">Norðurþing telur 120 MW gagnaver EyrieDC á Bakka ekki þurfa umhverfismat</a></h3>
 <p class="source-title">Skipulags- og framkvæmdaráð249. fundur - 01.12.2026</p>
 <p class="dek">Gagnaverið á að rísa á grónu mólendi norðan Húsavíkur og þarf allt að 120 MW af raforku.</p>
-<p class="deadline" data-deadline="2026-12-23"><strong>Frestur:</strong> <span class="deadline-date">23.12.2026</span></p>
 <p class="summary">Skipulags- og framkvæmdaráð Norðurþings gaf Húsnæðis-, mannvirkja- og skipulagsstofnun umsögn vegna fyrirspurnar um matsskyldu nýs gagnavers EyrieDC á iðnaðarsvæðinu á Bakka. Gagnaverið verður hannað fyrir allt að 100 MW uppsett afl fyrir tölvubúnað og heildaraflþörf starfseminnar verður allt að 120 MW. Lóðin er í opnu landi, að mestu gróið mólendi með melum, og liggur meðfram þjóðvegi nr. 85. Ráðið telur að nálægðin við veginn dragi úr verndargildi lóðarinnar og að framkvæmdin þurfi ekki að fara í umhverfismat.
 
 Svæðið hefur lengi verið skilgreint sem iðnaðarsvæði í aðalskipulagi og sveitarfélagið kynnir nú deiliskipulagstillögu fyrir 3. áfanga iðnaðarsvæðisins á Bakka, sem tekur mið af framkvæmdinni. Framkvæmdin er háð framkvæmda- og byggingarleyfum frá Norðurþingi. Á fundinum var einnig rætt um refa- og minkaveiði 2027 en þeirri umræðu var frestað.</p>
@@ -1688,11 +1687,13 @@ Samhliða verður afmörkun aðliggjandi landnotkunarsvæða endurskoðuð, þar
 </div>
 <div class="issue-item" id="reykjavik_borgarrad-fundur-nr-5851" data-region="hofudborgarsvaedid" data-source="reykjavik" data-date="2026-12-17" data-category="skógrækt" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">17.12.2026</span></p>
-<h3><a href="https://reykjavik.is/fundargerdir/borgarrad-fundur-nr-5851">Reykjavík samþykkir úthlutunarskilmála styrktarsjóðs til skógræktar á borgarlandi</a></h3>
+<h3><a href="https://reykjavik.is/fundargerdir/borgarrad-fundur-nr-5851">Borgarráð samþykkir úthlutunarskilmála styrktarsjóðs til skógræktar á landi Reykjavíkur</a></h3>
 <p class="source-title">Borgarráð - Fundur nr. 5851</p>
-<p class="dek">Styrkir til félagasamtaka og fagaðila eiga að styðja við markmið um 50 þúsund trjáplöntur á kjörtímabilinu.</p>
-<p class="summary">Á fundi borgarráðs 17. desember 2026 voru samþykktir úthlutunarskilmálar styrktarsjóðs Reykjavíkurborgar til skógræktar á landi borgarinnar (mál USK26100517). Í bókun meirihlutans kemur fram að markmiðið sé að gróðursetja 50 þúsund trjáplöntur í borginni á kjörtímabilinu og efla samstarf við félagasamtök og fagaðila um uppbyggingu borgarskóga. Þar segir einnig að tekið verði mið af staðháttum, líffræðilegri fjölbreytni og langtímaumhirðu. Í skilmálunum sem kynntir eru á fundinum kemur ekki fram hvar gróðursett verður.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Úthlutunarskilmálarnir fylgja bréfi umhverfis- og skipulagssviðs frá 16. desember 2026 sem birt er með <a href="https://reykjavik.is/fundargerdir/borgarrad-fundur-nr-5851" target="_blank" rel="noopener noreferrer">fundargerð borgarráðs nr. 5851</a>. Umhverfis- og skipulagsráð samþykkti skilmálana 16. desember 2026.</p>
+<p class="dek">Félagasamtök og fagaðilar geta sótt um styrki til skógræktar á borgarlandi. Markmiðið er að gróðursetja 50 þúsund trjáplöntur á kjörtímabilinu.</p>
+<p class="summary">Borgarráð Reykjavíkur staðfesti 17. desember 2026 úthlutunarskilmála styrktarsjóðs Reykjavíkurborgar til skógræktar á landi borgarinnar (mál USK26100517). Umhverfis- og skipulagsráð hafði áður samþykkt þá. Í bókun meirihlutans segir að markmiðið sé að gróðursetja 50 þúsund trjáplöntur á kjörtímabilinu í samstarfi við félagasamtök og fagaðila. Þar segir einnig að tekið verði mið af staðháttum, líffræðilegri fjölbreytni og langtímaumhirðu. Ekki kemur fram á hvaða svæðum verður gróðursett.
+
+Aðrir liðir fundarins varða náttúru lítið eða ekki. Þeir snúast meðal annars um sölu fasteignar að Gufunesvegi 40, nýtt götuheiti við Elliðaárvog, afnám hámarksgilda um fjölda bílastæða við nýbyggingar, niðurrif stúkunnar við Laugardalslaug og fjármál borgarinnar.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Úthlutunarskilmálarnir og bréf umhverfis- og skipulagssviðs eru fylgigögn með <a href="https://reykjavik.is/fundargerdir/borgarrad-fundur-nr-5851" target="_blank" rel="noopener noreferrer">fundargerð borgarráðs nr. 5851</a>. Enginn frestur til umsagnar kemur fram.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skógrækt</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://reykjavik.is">Reykjavíkurborg</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 17.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Reykjavík</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Höfuðborgarsvæðið</span></span></div>
 </div>
 <div class="issue-item" id="rangarthing_eystra_749" data-region="sudurland" data-source="rangarthing_eystra skipulagsgatt logbirtingablad" data-date="2026-12-17" data-category="ferðaþjónusta;skipulagsmál;fuglalíf;náttúruvernd;vegagerð" data-severity="monitor">
