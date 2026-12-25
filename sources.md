@@ -84,7 +84,7 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 
 | Sveitarfélag | Staða | Athugasemd |
 |---|---|---|
-| [Vesturbyggð](https://www.vesturbyggd.is) | Virkt | Látrabjarg — stærsta fuglabjargi Evrópu, Rauðasandur |
+| [Vesturbyggð](https://www.vesturbyggd.is) | Villa | Látrabjarg — stærsta fuglabjargi Evrópu, Rauðasandur |
 | [Ísafjarðarbær](https://www.isafjordur.is) | Virkt | Hornstrandir náttúruverndarsvæði — stærsta sveitarfélag Vestfjarða |
 | [Bolungarvíkurkaupstaður](https://www.bolungarvik.is) | Ekkert nýtt lengi |  |
 | [Kaldrananeshreppur](https://www.drangsnes.is) | Virkt | SAMEINING: Sameinast Árneshreppi (samþykkt mars 2026). Sameina færslur þegar nýtt sveitarfélag tekur gildi. Allar fundargerðir á PDF, takmarkað skrap. |
@@ -155,8 +155,8 @@ Allar gagnalindir eru sóttar daglega á virkum dögum á miðnætti.
 |---|---|
 | Ríkisstofnanir | 23 |
 | Sveitarfélög | 62 |
-| Virk | 62 |
-| Vandamál | 23 |
+| Virk | 61 |
+| Vandamál | 24 |
 | **Samtals** | **85** |
 
 ---
