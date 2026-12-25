@@ -5,7 +5,7 @@ title: SUNN
 
 <h1>SUNN — Samtök um náttúruvernd á Norðurlandi</h1>
 
-<p><em>Síðast uppfært: 24.12.2026 kl. 19:04</em></p>
+<p><em>Síðast uppfært: 25.12.2026 kl. 06:37</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong>.</p>
 
@@ -61,7 +61,7 @@ Rennsli Eyjafjarðarár skerðist á um 4,6 km kafla milli stíflu og stöðvarh
 <h3><a href="https://island.is/s/hms/gagnagrunnur-umhverfismats/tunguarvirkjun-i-thistilfirdi-langanesbyggd-24-11-2026">Tunguárvirkjun í Þistilfirði ekki háð mati á umhverfisáhrifum</a></h3>
 <p class="source-title">Tunguárvirkjun í Þistilfirði, Langanesbyggð</p>
 <p class="dek">Skipulagsstofnun telur að vatnsaflsvirkjun í Tunguá þurfi ekki umhverfismat. Ákvörðunin hefur ekki verið kærð.</p>
-<p class="deadline" data-deadline="2026-12-24"><strong>Frestur:</strong> <span class="deadline-date">24.12.2026</span></p>
+<p class="deadline" data-deadline="2026-12-29"><strong>Frestur:</strong> <span class="deadline-date">29.12.2026</span></p>
 <p class="summary">Skipulagsstofnun hefur ákveðið að fyrirhuguð Tunguárvirkjun í Þistilfirði í Langanesbyggð sé ekki háð mati á umhverfisáhrifum. Samkvæmt <a href="https://island.is/s/hms/gagnagrunnur-umhverfismats/tunguarvirkjun-i-thistilfirdi-langanesbyggd-24-11-2026" target="_blank" rel="noopener noreferrer">gagnagrunni umhverfismats</a> hefur ákvörðunin ekki verið kærð.
 
 Í tilkynningunni kemur ekki fram hversu stór virkjunin er, né hvort henni fylgi inntakslón, stífla eða veita. Vatnsaflsvirkjun tekur þó jafnan vatn úr farvegi árinnar og breytir rennsli á þeim kafla. Það getur haft áhrif á vatnalíf og landslag við ána. Án umhverfismats fer málið næst í skipulags- og leyfisferli hjá sveitarfélaginu.</p>

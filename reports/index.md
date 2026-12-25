@@ -5,7 +5,7 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 24.12.2026 kl. 19:04</em></p>
+<p><em>Síðast uppfært: 25.12.2026 kl. 06:37</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
@@ -235,7 +235,7 @@ Samkvæmt fréttinni var fyrra umsagnarferlið um drög að tillögunum frá 12.
 <h3><a href="https://island.is/s/hms/gagnagrunnur-umhverfismats/tunguarvirkjun-i-thistilfirdi-langanesbyggd-24-11-2026">Tunguárvirkjun í Þistilfirði ekki háð mati á umhverfisáhrifum</a></h3>
 <p class="source-title">Tunguárvirkjun í Þistilfirði, Langanesbyggð</p>
 <p class="dek">Skipulagsstofnun telur að vatnsaflsvirkjun í Tunguá þurfi ekki umhverfismat. Ákvörðunin hefur ekki verið kærð.</p>
-<p class="deadline" data-deadline="2026-12-24"><strong>Frestur:</strong> <span class="deadline-date">24.12.2026</span></p>
+<p class="deadline" data-deadline="2026-12-29"><strong>Frestur:</strong> <span class="deadline-date">29.12.2026</span></p>
 <p class="summary">Skipulagsstofnun hefur ákveðið að fyrirhuguð Tunguárvirkjun í Þistilfirði í Langanesbyggð sé ekki háð mati á umhverfisáhrifum. Samkvæmt <a href="https://island.is/s/hms/gagnagrunnur-umhverfismats/tunguarvirkjun-i-thistilfirdi-langanesbyggd-24-11-2026" target="_blank" rel="noopener noreferrer">gagnagrunni umhverfismats</a> hefur ákvörðunin ekki verið kærð.
 
 Í tilkynningunni kemur ekki fram hversu stór virkjunin er, né hvort henni fylgi inntakslón, stífla eða veita. Vatnsaflsvirkjun tekur þó jafnan vatn úr farvegi árinnar og breytir rennsli á þeim kafla. Það getur haft áhrif á vatnalíf og landslag við ána. Án umhverfismats fer málið næst í skipulags- og leyfisferli hjá sveitarfélaginu.</p>
@@ -485,7 +485,6 @@ Nefndin kallar einnig eftir bótum og stuðningi vegna tjóns og fyrirbyggjandi 
 <h3><a href="https://www.skeidgnup.is/is/stjornsysla/fundargerdir/sveitarstjorn/764">Skeiða- og Gnúpverjahreppur gerir ekki athugasemd við rannsóknarleyfi fyrir Kjalölduveitu</a></h3>
 <p class="source-title">16.12.2026 - Sveitarstjórn</p>
 <p class="dek">Sveitarstjórn samþykkti umsögnina með fjórum atkvæðum. Á sama fundi var Hrútmúlavirkjun kynnt og forsamráð um Holtavirkjun lagt fram.</p>
-<p class="deadline" data-deadline="2026-12-24"><strong>Frestur:</strong> <span class="deadline-date">24.12.2026</span></p>
 <p class="summary">Á fundi 16. desember 2026 fjallaði sveitarstjórn Skeiða- og Gnúpverjahrepps í annað sinn um beiðni um umsögn vegna umsóknar Landsvirkjunar um <strong>rannsóknarleyfi fyrir veitukostinn Kjalölduveitu</strong> í efri hluta Þjórsár á miðhálendinu, í grennd við Þjórsárver. Sveitarstjórn samþykkti með fjórum atkvæðum að gera ekki athugasemd við leyfið en einn fulltrúi, Ingibjörg Sæunn Jónsdóttir, sat hjá. Veitan myndi hafa áhrif á vatnafar jökulárinnar og á víðerni miðhálendisins.
 
 Á fundinum kynntu fulltrúar WDP einnig fyrirhugaða <strong>Hrútmúlavirkjun</strong>. Þá var lögð fram fundargerð forsamráðs HMS um fyrirhugaða <strong>Holtavirkjun í Þjórsá</strong>. Auk þess fól sveitarstjórn skipulagsfulltrúa að veita umsögn um endurskoðun aðalskipulags Flóahrepps 2025–2037 og oddvita að veita umsögn í Samráðsgátt um frumvarp um afnám undanþágu orkumannvirkja frá fasteignamati. Aðrir dagskrárliðir varða ekki náttúru.</p>
