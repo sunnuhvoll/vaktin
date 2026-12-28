@@ -70896,5 +70896,113 @@
     "orgs": [
       "landvernd"
     ]
+  },
+  "skipgatt_5829": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Orkuframkvæmdir",
+      "Umhverfismat"
+    ],
+    "headline_is": "Jarðstrengur frá Kvíslatunguvirkjun í Selárdal til Hólmavíkur – matsskylda",
+    "dek_is": "Orkubú Vestfjarða hyggst leggja 20 km langan 33 kV jarðstreng, að mestu meðfram vegum.",
+    "summary_is": "Orkubú Vestfjarða hefur sent tilkynningu um framkvæmd til ákvörðunar um matsskyldu. Fyrirhugað er að leggja 33 kV jarðstreng um 20 km leið frá <strong>Kvíslatunguvirkjun</strong> í Selárdal til Hólmavíkur í Strandabyggð. Strengurinn á að flytja orku frá virkjuninni inn á dreifikerfið.\n\nSamkvæmt tilkynningunni liggur strengurinn að mestu meðfram vegum. Þar sem hann víkur frá vegsvæði getur jarðrask haft áhrif á gróður, votlendi og vatnsföll á leiðinni. Framkvæmdin er fylgiframkvæmd virkjunarinnar.",
+    "action_needed": "Umsagnarfrestur í Skipulagsgátt (mál nr. 1474/2026) er til 26. janúar 2027. Gögn málsins eru á <a href='https://www.skipulagsgatt.is/issues/2026/1474/'>Skipulagsgátt</a>. Eftir það tekur Skipulagsstofnun ákvörðun um hvort framkvæmdin sé háð mati á umhverfisáhrifum.",
+    "deadline": "2027-01-26",
+    "location": "Selárdalur–Hólmavík, Strandabyggð",
+    "project_is": "Kvíslatunguvirkjun",
+    "case_refs": [
+      "skipulagsgatt:1474/2026"
+    ],
+    "item_id": "skipgatt_5829",
+    "source_id": "skipulagsgatt",
+    "title": "[1474/2026] Lagning jarðstrengs frá Kvíslatunguvirkjun til Hólmavíkur",
+    "url": "https://www.skipulagsgatt.is/issues/2026/1474/",
+    "date": "2026-12-28T12:38:31.316Z",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vestfirdir",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "mast_stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agu": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Fiskeldi og sjávarútvegur"
+    ],
+    "headline_is": "MAST sektar fiskeldisfyrirtæki um 1 milljón kr. vegna sjúks eldisfisks í kví",
+    "dek_is": "Fyrirtækið fjarlægði ekki og aflífaði sjúkan og slasaðan eldisfisk úr kví í tæka tíð.",
+    "summary_is": "Matvælastofnun hefur birt yfirlit yfir stjórnvaldsákvarðanir sínar í dýravelferðarmálum frá júní til september 2026. Þar á meðal er <strong>1.000.000 kr. stjórnvaldssekt</strong> á fiskeldisfyrirtæki fyrir að hafa ekki fjarlægt og aflífað sjúkan og slasaðan eldisfisk úr kví í tæka tíð. Hvorki fyrirtækið né eldissvæðið eru nafngreind.\n\nÖnnur atriði yfirlitsins snúa að velferð búfjár, hrossa og gæludýra, t.d. vörslusviptingum og sektum. Þau tengjast ekki náttúruvernd. Yfirlitið er birt í <a href='https://www.mast.is/is/um-mast/frettir/frettir/stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agust-og-september-2026'>frétt Matvælastofnunar</a>.",
+    "action_needed": "Yfirlitið er birt í <a href='https://www.mast.is/is/um-mast/frettir/frettir/stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agust-og-september-2026'>frétt Matvælastofnunar</a>. Þar kemur ekki fram hvaða fiskeldisfyrirtæki var sektað né hvaða eldissvæði á í hlut.",
+    "deadline": null,
+    "location": null,
+    "project_is": null,
+    "case_refs": [],
+    "item_id": "mast_stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agu",
+    "source_id": "mast",
+    "title": "Stjórnvaldsákvarðanir Matvælastofnunar í dýravelferðarmálum o.fl. í júní, júlí, ágúst og september 2026",
+    "url": "https://www.mast.is/is/um-mast/frettir/frettir/stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agust-og-september-2026",
+    "date": "Mon, 28 Dec 2026 11:23:00 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "lbl_2026_238_20261223001A": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Mengun"
+    ],
+    "headline_is": "Þjónustustöð N1 í Fossnesi og íbúðabyggð Langadæl á Stokkseyri – deiliskipulag í Árborg",
+    "dek_is": "Ný lóð fyrir eldsneytis- og þjónustustöð N1 með nýrri aðkomu frá Ölfusvegi á Selfossi. Athugasemdafrestur er til 5. febrúar 2027.",
+    "summary_is": "Sveitarfélagið Árborg auglýsir tvær deiliskipulagstillögur. Önnur þeirra er breyting á deiliskipulagi Fossness og Mýrarlands á Selfossi. Þar er skilgreind ný lóð fyrir þjónustustöð N1 með byggingarreit, byggingarheimildum og nýrri aðkomu frá Ölfusvegi. Í eldsneytisstöðvum er meðhöndlað olíuefni, en tillagan segir ekki hversu langt lóðin er frá Ölfusá.",
+    "action_needed": "Tillögurnar eru auglýstar frá 23. desember 2026 til og með 5. febrúar 2027. Þær liggja frammi á skrifstofu skipulagsfulltrúa að Austurvegi 67 á Selfossi og eru einnig birtar á www.arborg.is og <a href='https://www.skipulagsgatt.is'>Skipulagsgátt</a>. Athugasemdum má skila undir viðeigandi máli í Skipulagsgátt, skriflega á skrifstofu skipulagsfulltrúa eða í tölvupósti á skipulag@arborg.is. Frestur til athugasemda er til og með 5. febrúar 2027. Kæra má ákvörðunina til ÚUA innan mánaðar frá því að auglýsing um gildistöku birtist í B-deild Stjórnartíðinda. Auglýsingin sjálf er í <a href='https://files.logbirtingablad.is/adverts/issues/2026/lbl-238-2026.pdf'>Lögbirtingablaði 238/2026</a>.",
+    "deadline": "2027-02-05",
+    "location": "Fossnes og Mýrar, Selfossi, Sveitarfélaginu Árborg",
+    "project_is": "Þjónustustöð N1 í Fossnesi á Selfossi",
+    "case_refs": [],
+    "item_id": "lbl_2026_238_20261223001A",
+    "source_id": "logbirtingablad",
+    "title": "Lbl. 238/2026: Auglýsing um skipulag - Sveitarfélagið Árborg",
+    "url": "https://files.logbirtingablad.is/adverts/issues/2026/lbl-238-2026.pdf",
+    "date": "28.12.2026",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "umhverfisraduneytid_2026-12-23": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Loftslagsmál"
+    ],
+    "headline_is": "Samráði lokið um fyrstu heildstæðu loftslagsstefnu Íslands – drög væntanleg 2027",
+    "dek_is": "Niðurstöður fimm vinnufunda liggja fyrir. Drög að stefnunni fara í Samráðsgátt snemma árs 2027.",
+    "summary_is": "Ráðgefandi stýrihópur um samráð vegna fyrstu heildstæðu loftslagsstefnu Íslands hefur lokið störfum. Fulltrúi umhverfis- og náttúruverndarsamtaka sat í hópnum. Haldnir voru fimm vinnufundir um megináherslur stefnunnar: orkuskipti, náttúrumiðaðar lausnir, tæknilausnir og nýsköpun, innviði og hlutverk sveitarfélaga og réttlát umskipti. Sjálfbærnistofnun Háskóla Íslands tók niðurstöðurnar saman. Þar var nokkur samhljómur um langtímasýn og um að loftslagsmarkmiðum fylgi raunhæfar og fjármagnaðar aðgerðir.\n\nKveðið er á um gerð stefnunnar í frumvarpi til nýrra <strong>loftslagslaga</strong> sem ráðherra lagði fram í október 2026. Í stefnunni eiga að vera skammtímamarkmið til eins árs, millimarkmið til fimm ára og langtímamarkmið til 25 ára. Hún á að vera grunnur aðgerða til að draga úr losun og aðlagast loftslagsbreytingum. Þar sem orkuskipti og náttúrumiðaðar lausnir eru meðal megináherslna getur stefnan til lengri tíma haft áhrif á orkuframkvæmdir og landnotkun.",
+    "action_needed": "Lokasamantekt Sjálfbærnistofnunar Háskóla Íslands um vinnufundina hefur verið birt á vef Stjórnarráðsins (<a href='https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-23'>frétt ráðuneytisins</a>). Stefnt er að því að birta drög að loftslagsstefnunni í Samráðsgátt stjórnvalda snemma árs 2027. Þá gefst almenningi og hagaðilum kostur á að senda umsagnir.",
+    "deadline": null,
+    "location": "Ísland",
+    "project_is": "Loftslagsstefna Íslands",
+    "case_refs": [],
+    "item_id": "umhverfisraduneytid_2026-12-23",
+    "source_id": "umhverfisraduneytid",
+    "title": "Áfanga lokið í samráði um fyrstu loftslagsstefnu Íslands",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-23",
+    "date": "Mon, 28 Dec 2026 11:18:00 GMT",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
   }
 }

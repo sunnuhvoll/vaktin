@@ -5,11 +5,11 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 28.12.2026 kl. 07:05</em></p>
+<p><em>Síðast uppfært: 28.12.2026 kl. 22:54</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
-<p>Fjöldi virkra mála: <strong><span id="total-count">461</span></strong> (670 skjöl)</p>
+<p>Fjöldi virkra mála: <strong><span id="total-count">464</span></strong> (674 skjöl)</p>
 
 <p><a href="archive/">Sjá eldri mánuði í skjalasafni</a></p>
 
@@ -18,6 +18,23 @@ title: Virk mál
 <div class="reports-list">
 <div class="severity-section" data-severity="critical">
 <h2>Aðkallandi mál <span class="group-count">19</span></h2>
+<div class="issue-item" id="lbl_2026_199_20261029019A" data-region="vestfirdir" data-source="logbirtingablad skipulagsgatt skipulagsstofnun strandabyggd" data-date="2026-12-28" data-category="skipulagsmál;orkuframkvæmdir;víðerni;vatnsvernd;vegagerð;umhverfismat;jökulár" data-severity="critical">
+<p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">18.11.2026</span></p>
+<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-199-2026.pdf">Breyting á deiliskipulagi Kvíslatunguvirkjunar í Strandabyggð auglýst</a></h3>
+<p class="source-title">Lbl. 199/2026: Auglýsing um skipulag - Strandabyggð</p>
+<p class="dek">Vinnuvegir verða færðir og efnistökusvæðum, framkvæmdareitum og mannvirkjum breytt. Frestur til athugasemda er til 11. desember.</p>
+<p class="deadline" data-deadline="2027-01-26"><strong>Frestur:</strong> <span class="deadline-date">26.01.2027</span></p>
+<p class="summary">Sveitarstjórn Strandabyggðar samþykkti 13. október 2026 að auglýsa tillögu að breytingu á deiliskipulagi <strong>Kvíslatunguvirkjunar</strong>, samkvæmt 1. mgr. 43. gr. skipulagslaga nr. 123/2010. Í breytingunni felst að vinnuvegir verða færðir til og breytingar gerðar á efnistökusvæðum, framkvæmdareitum, lóðamörkum og mannvirkjum.
+
+Kvíslatunguvirkjun er vatnsaflsvirkjun með miðlun og veitum á heiðum Stranda, á lítt snortnu landi. Tilfærsla vinnuvega og breytt efnistaka getur breytt umfangi rasks á svæðinu frá því sem gildandi deiliskipulag gerir ráð fyrir.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Tillagan er aðgengileg í Skipulagsgátt, mál nr. 1242/2026. Þar má skila skriflegum athugasemdum til og með 11. desember 2026. Auglýsingin birtist í <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-199-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaðinu nr. 199/2026</a>.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">3</span></summary><ol class="related-list">
+<li id="skipgatt_5829" data-severity="important"><span class="related-date">28.12.2026</span> <a href="https://www.skipulagsgatt.is/issues/2026/1474/">Jarðstrengur frá Kvíslatunguvirkjun í Selárdal til Hólmavíkur – matsskylda</a> <span class="related-meta">Skipulagsgátt · Mikilvægt</span></li>
+<li id="skip_4lBtYeHFa3TwvP1pX4POqN" data-severity="important"><span class="related-date">01.12.2026</span> <a href="https://island.is/s/hms/gagnagrunnur-umhverfismats/kvislatunguvirkjun-breytingar-a-efnistoku-1-12-2026">Breytt efnistaka vegna Kvíslatunguvirkjunar ekki háð umhverfismati</a> <span class="related-meta">Skipulagsstofnun (HMS) · Mikilvægt</span></li>
+<li id="strandabyggd_sveitarstjorn-strandabyggdar-1397" data-severity="critical"><span class="related-date">11.11.2026</span> <a href="https://www.strandabyggd.is/stjornsysla/fundargerdir/sveitarstjorn-strandabyggdar/sveitarstjorn-strandabyggdar-1397">Kvíslatunguvirkjun í kynningarferli í Skipulagsgátt – Strandabyggð fær umsögn HMS</a> <span class="related-meta">Strandabyggð · Aðkallandi</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Orkuframkvæmdir, Víðerni, Vatnsvernd, Vegagerð, Umhverfismat, Jökulár</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 18.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Strandabyggð, Strandir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vestfirðir</span></span></div>
+</div>
 <div class="issue-item" id="lbl_2026_235_20261218017A" data-region="sudurnes" data-source="logbirtingablad grindavik" data-date="2026-12-23" data-category="skipulagsmál;umhverfismat;orkuframkvæmdir;náttúruvernd;vatnsvernd" data-severity="critical">
 <p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">23.12.2026</span></p>
 <h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-235-2026.pdf">Skipulagstillögur um jarðhitanýtingu í Eldvörpum auglýstar ásamt umhverfismatsskýrslu</a></h3>
@@ -176,22 +193,6 @@ Rennsli Eyjafjarðarár skerðist á um 4,6 km kafla milli stíflu og stöðvarh
 Umsókninni frá 28. júní 2026 var <strong>vísað frá með ákvörðun Umhverfis- og orkustofnunar 6. nóvember 2026</strong>. Samkvæmt stofnuninni fylgdi henni hvorki samningur við flutningsfyrirtæki né dreifiveitu, eins og áskilið er í 3. mgr. 5. gr. raforkulaga nr. 65/2003. Kærandi heldur því fram að Landsnet hafi ekki lokið gerð tengisamnings og að áður hafi verið veitt virkjunarleyfi með skilyrði um að slíkur samningur yrði gerður síðar. Í reynd hefur vindorkuverið ekki virkjunarleyfi og framkvæmdir geta ekki hafist að svo stöddu.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Úrskurður ÚUA er endanlegur á stjórnsýslustigi. Ákvörðun Umhverfis- og orkustofnunar frá 6. nóvember 2026 um að vísa umsókninni frá má kæra sérstaklega til ÚUA á grundvelli 2. mgr. 37. gr. raforkulaga nr. 65/2003. Úrskurðurinn er birtur á <a href="https://uua.is/urleits/uua2609026-vindorkuver-ad-hrodnyjarstodum/" target="_blank" rel="noopener noreferrer">vef ÚUA (mál nr. UUA2609026)</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vindorka, Orkuframkvæmdir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 01.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hróðnýjarstaðir, Dalabyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
-</div>
-<div class="issue-item" id="lbl_2026_199_20261029019A" data-region="vestfirdir" data-source="logbirtingablad skipulagsstofnun strandabyggd" data-date="2026-12-01" data-category="skipulagsmál;orkuframkvæmdir;víðerni;vatnsvernd;vegagerð;umhverfismat;jökulár" data-severity="critical">
-<p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">18.11.2026</span></p>
-<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-199-2026.pdf">Breyting á deiliskipulagi Kvíslatunguvirkjunar í Strandabyggð auglýst</a></h3>
-<p class="source-title">Lbl. 199/2026: Auglýsing um skipulag - Strandabyggð</p>
-<p class="dek">Vinnuvegir verða færðir og efnistökusvæðum, framkvæmdareitum og mannvirkjum breytt. Frestur til athugasemda er til 11. desember.</p>
-<p class="deadline" data-deadline="2026-12-11"><strong>Frestur:</strong> <span class="deadline-date">11.12.2026</span></p>
-<p class="summary">Sveitarstjórn Strandabyggðar samþykkti 13. október 2026 að auglýsa tillögu að breytingu á deiliskipulagi <strong>Kvíslatunguvirkjunar</strong>, samkvæmt 1. mgr. 43. gr. skipulagslaga nr. 123/2010. Í breytingunni felst að vinnuvegir verða færðir til og breytingar gerðar á efnistökusvæðum, framkvæmdareitum, lóðamörkum og mannvirkjum.
-
-Kvíslatunguvirkjun er vatnsaflsvirkjun með miðlun og veitum á heiðum Stranda, á lítt snortnu landi. Tilfærsla vinnuvega og breytt efnistaka getur breytt umfangi rasks á svæðinu frá því sem gildandi deiliskipulag gerir ráð fyrir.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Tillagan er aðgengileg í Skipulagsgátt, mál nr. 1242/2026. Þar má skila skriflegum athugasemdum til og með 11. desember 2026. Auglýsingin birtist í <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-199-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaðinu nr. 199/2026</a>.</p>
-<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">2</span></summary><ol class="related-list">
-<li id="skip_4lBtYeHFa3TwvP1pX4POqN" data-severity="important"><span class="related-date">01.12.2026</span> <a href="https://island.is/s/hms/gagnagrunnur-umhverfismats/kvislatunguvirkjun-breytingar-a-efnistoku-1-12-2026">Breytt efnistaka vegna Kvíslatunguvirkjunar ekki háð umhverfismati</a> <span class="related-meta">Skipulagsstofnun (HMS) · Mikilvægt</span></li>
-<li id="strandabyggd_sveitarstjorn-strandabyggdar-1397" data-severity="critical"><span class="related-date">11.11.2026</span> <a href="https://www.strandabyggd.is/stjornsysla/fundargerdir/sveitarstjorn-strandabyggdar/sveitarstjorn-strandabyggdar-1397">Kvíslatunguvirkjun í kynningarferli í Skipulagsgátt – Strandabyggð fær umsögn HMS</a> <span class="related-meta">Strandabyggð · Aðkallandi</span></li>
-</ol></details>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Orkuframkvæmdir, Víðerni, Vatnsvernd, Vegagerð, Umhverfismat, Jökulár</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 18.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Strandabyggð, Strandir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vestfirðir</span></span></div>
 </div>
 <div class="issue-item" id="orkustofnun_verkefnisstjorn-rammaaaetlunar-kynnir-tillogur-ad-flokkun-tiu-vindorkukosta" data-region="sudurnes" data-source="orkustofnun" data-date="2026-11-27" data-category="vindorka;orkuframkvæmdir;náttúruvernd;skipulagsmál" data-severity="critical">
 <p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">27.11.2026</span></p>
@@ -1274,7 +1275,7 @@ Sólbrekka ehf. óskar eftir þróunarsamningi til 24 mánaða um landsvæði vi
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">369</span></h2>
+<h2>Til eftirlits <span class="group-count">372</span></h2>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
@@ -1288,6 +1289,38 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 <li id="horgarsveit_skipulagsnefnd-fundur-nr-128" data-severity="monitor"><span class="related-date">26.12.2026</span> <a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/skipulagsnefnd-1/skipulagsnefnd-fundur-nr-128">Fyrirspurn um færanlega malbikunarstöð á iðnaðarsvæði Skúta í Hörgársveit</a> <span class="related-meta">Hörgársveit · Til eftirlits</span></li>
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
+</div>
+<div class="issue-item" id="mast_stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agu" data-region="landsvitt" data-source="mast" data-date="2026-12-28" data-category="fiskeldi og sjávarútvegur" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">28.12.2026</span></p>
+<h3><a href="https://www.mast.is/is/um-mast/frettir/frettir/stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agust-og-september-2026">MAST sektar fiskeldisfyrirtæki um 1 milljón kr. vegna sjúks eldisfisks í kví</a></h3>
+<p class="source-title">Stjórnvaldsákvarðanir Matvælastofnunar í dýravelferðarmálum o.fl. í júní, júlí, ágúst og september 2026</p>
+<p class="dek">Fyrirtækið fjarlægði ekki og aflífaði sjúkan og slasaðan eldisfisk úr kví í tæka tíð.</p>
+<p class="summary">Matvælastofnun hefur birt yfirlit yfir stjórnvaldsákvarðanir sínar í dýravelferðarmálum frá júní til september 2026. Þar á meðal er <strong>1.000.000 kr. stjórnvaldssekt</strong> á fiskeldisfyrirtæki fyrir að hafa ekki fjarlægt og aflífað sjúkan og slasaðan eldisfisk úr kví í tæka tíð. Hvorki fyrirtækið né eldissvæðið eru nafngreind.
+
+Önnur atriði yfirlitsins snúa að velferð búfjár, hrossa og gæludýra, t.d. vörslusviptingum og sektum. Þau tengjast ekki náttúruvernd. Yfirlitið er birt í <a href="https://www.mast.is/is/um-mast/frettir/frettir/stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agust-og-september-2026" target="_blank" rel="noopener noreferrer">frétt Matvælastofnunar</a>.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Yfirlitið er birt í <a href="https://www.mast.is/is/um-mast/frettir/frettir/stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agust-og-september-2026" target="_blank" rel="noopener noreferrer">frétt Matvælastofnunar</a>. Þar kemur ekki fram hvaða fiskeldisfyrirtæki var sektað né hvaða eldissvæði á í hlut.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Fiskeldi og sjávarútvegur</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.mast.is">Matvælastofnun (MAST)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 28.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="umhverfisraduneytid_2026-12-23" data-region="landsvitt" data-source="umhverfisraduneytid" data-date="2026-12-28" data-category="loftslagsmál" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">28.12.2026</span></p>
+<h3><a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-23">Samráði lokið um fyrstu heildstæðu loftslagsstefnu Íslands – drög væntanleg 2027</a></h3>
+<p class="source-title">Áfanga lokið í samráði um fyrstu loftslagsstefnu Íslands</p>
+<p class="dek">Niðurstöður fimm vinnufunda liggja fyrir. Drög að stefnunni fara í Samráðsgátt snemma árs 2027.</p>
+<p class="summary">Ráðgefandi stýrihópur um samráð vegna fyrstu heildstæðu loftslagsstefnu Íslands hefur lokið störfum. Fulltrúi umhverfis- og náttúruverndarsamtaka sat í hópnum. Haldnir voru fimm vinnufundir um megináherslur stefnunnar: orkuskipti, náttúrumiðaðar lausnir, tæknilausnir og nýsköpun, innviði og hlutverk sveitarfélaga og réttlát umskipti. Sjálfbærnistofnun Háskóla Íslands tók niðurstöðurnar saman. Þar var nokkur samhljómur um langtímasýn og um að loftslagsmarkmiðum fylgi raunhæfar og fjármagnaðar aðgerðir.
+
+Kveðið er á um gerð stefnunnar í frumvarpi til nýrra <strong>loftslagslaga</strong> sem ráðherra lagði fram í október 2026. Í stefnunni eiga að vera skammtímamarkmið til eins árs, millimarkmið til fimm ára og langtímamarkmið til 25 ára. Hún á að vera grunnur aðgerða til að draga úr losun og aðlagast loftslagsbreytingum. Þar sem orkuskipti og náttúrumiðaðar lausnir eru meðal megináherslna getur stefnan til lengri tíma haft áhrif á orkuframkvæmdir og landnotkun.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Lokasamantekt Sjálfbærnistofnunar Háskóla Íslands um vinnufundina hefur verið birt á vef Stjórnarráðsins (<a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-23" target="_blank" rel="noopener noreferrer">frétt ráðuneytisins</a>). Stefnt er að því að birta drög að loftslagsstefnunni í Samráðsgátt stjórnvalda snemma árs 2027. Þá gefst almenningi og hagaðilum kostur á að senda umsagnir.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Loftslagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.stjornarradid.is/raduneyti/umhverfis-orku-og-loftslagsraduneytid/">Umhverfis-, orku- og loftslagsráðuneytið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 28.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Ísland</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="lbl_2026_238_20261223001A" data-region="vesturland" data-source="logbirtingablad" data-date="2026-12-28" data-category="skipulagsmál;mengun" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">28.12.2026</span></p>
+<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-238-2026.pdf">Þjónustustöð N1 í Fossnesi og íbúðabyggð Langadæl á Stokkseyri – deiliskipulag í Árborg</a></h3>
+<p class="source-title">Lbl. 238/2026: Auglýsing um skipulag - Sveitarfélagið Árborg</p>
+<p class="dek">Ný lóð fyrir eldsneytis- og þjónustustöð N1 með nýrri aðkomu frá Ölfusvegi á Selfossi. Athugasemdafrestur er til 5. febrúar 2027.</p>
+<p class="deadline" data-deadline="2027-02-05"><strong>Frestur:</strong> <span class="deadline-date">05.02.2027</span></p>
+<p class="summary">Sveitarfélagið Árborg auglýsir tvær deiliskipulagstillögur. Önnur þeirra er breyting á deiliskipulagi Fossness og Mýrarlands á Selfossi. Þar er skilgreind ný lóð fyrir þjónustustöð N1 með byggingarreit, byggingarheimildum og nýrri aðkomu frá Ölfusvegi. Í eldsneytisstöðvum er meðhöndlað olíuefni, en tillagan segir ekki hversu langt lóðin er frá Ölfusá.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Tillögurnar eru auglýstar frá 23. desember 2026 til og með 5. febrúar 2027. Þær liggja frammi á skrifstofu skipulagsfulltrúa að Austurvegi 67 á Selfossi og eru einnig birtar á www.arborg.is og <a href="https://www.skipulagsgatt.is" target="_blank" rel="noopener noreferrer">Skipulagsgátt</a>. Athugasemdum má skila undir viðeigandi máli í Skipulagsgátt, skriflega á skrifstofu skipulagsfulltrúa eða í tölvupósti á skipulag@arborg.is. Frestur til athugasemda er til og með 5. febrúar 2027. Kæra má ákvörðunina til ÚUA innan mánaðar frá því að auglýsing um gildistöku birtist í B-deild Stjórnartíðinda. Auglýsingin sjálf er í <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-238-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaði 238/2026</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 28.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Fossnes og Mýrar, Selfossi, Sveitarfélaginu Árborg</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
 </div>
 <div class="issue-item" id="stjornartidindi_b_61d69325-da63-40e5-95e4-65ace60c8b05" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-12-23" data-category="skipulagsmál" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">23.12.2026</span></p>
