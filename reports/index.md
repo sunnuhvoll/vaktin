@@ -5,11 +5,11 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 29.12.2026 kl. 07:31</em></p>
+<p><em>Síðast uppfært: 29.12.2026 kl. 20:16</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
-<p>Fjöldi virkra mála: <strong><span id="total-count">464</span></strong> (674 skjöl)</p>
+<p>Fjöldi virkra mála: <strong><span id="total-count">465</span></strong> (675 skjöl)</p>
 
 <p><a href="archive/">Sjá eldri mánuði í skjalasafni</a></p>
 
@@ -1275,7 +1275,7 @@ Sólbrekka ehf. óskar eftir þróunarsamningi til 24 mánaða um landsvæði vi
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">372</span></h2>
+<h2>Til eftirlits <span class="group-count">373</span></h2>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
@@ -1343,6 +1343,18 @@ Kveðið er á um gerð stefnunnar í frumvarpi til nýrra <strong>loftslagslaga
 Málið tengist stuðningi stjórnvalda við föngun og förgun koldíoxíðs frá iðnaði innan ETS-kerfisins. Loftslags- og orkusjóður hefur veitt 200 milljóna króna styrk til að kanna hvort jarðlög á Grundartanga henti til niðurdælingar. Leyfisferlið hefur áhrif á hvernig og hvar boranir og niðurdæling geta farið fram. Það getur snert jarðlög, grunnvatn og land á rannsóknarsvæðum.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Samráðsgátt stjórnvalda er til og með 11. janúar 2027. Gögn málsins eru drög að reglugerð um (2.) breytingu á reglugerð nr. 1430/2022 um geymslu koldíoxíðs í jörðu. Nánari upplýsingar eru í <a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-23-skyrt-ferli-vid-veitingu-konnunarleyfa-vegna-geymslu-koldioxids-i-jordu" target="_blank" rel="noopener noreferrer">frétt ráðuneytisins</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Loftslagsmál, Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.stjornarradid.is/raduneyti/umhverfis-orku-og-loftslagsraduneytid/">Umhverfis-, orku- og loftslagsráðuneytið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 23.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
+<div class="issue-item" id="skip_4OkMhFsH961xXcHtoIKjQE" data-region="vesturland" data-source="skipulagsstofnun" data-date="2026-12-23" data-category="vegagerð;umhverfismat" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">23.12.2026</span></p>
+<h3><a href="https://island.is/s/hms/gagnagrunnur-umhverfismats/endurbygging-snaefellsnesvegar-i-dalabyggd-23-12-2026">Endurbygging Snæfellsnesvegar í Dalabyggð ekki háð mati á umhverfisáhrifum</a></h3>
+<p class="source-title">Endurbygging Snæfellsnesvegar í Dalabyggð</p>
+<p class="dek">Skipulagsstofnun hefur ákveðið að endurbyggingin þurfi ekki umhverfismat. Ákvörðunin hefur ekki verið kærð.</p>
+<p class="deadline" data-deadline="2027-01-23"><strong>Frestur:</strong> <span class="deadline-date">23.01.2027</span></p>
+<p class="summary">Skipulagsstofnun birti 23. desember 2026 ákvörðun um matsskyldu vegna endurbyggingar Snæfellsnesvegar í Dalabyggð. Niðurstaðan er að framkvæmdin sé <strong>ekki háð mati á umhverfisáhrifum</strong>. Í birtu efninu kemur ekki fram hvaða vegkafla framkvæmdin nær til, hversu umfangsmikil hún er eða á hverju stofnunin byggði niðurstöðu sína.
+
+Endurbygging vegar utan þéttbýlis getur meðal annars falið í sér efnistöku, breytta veglínu og rask á gróðri og votlendi við veginn. Ákvörðunin hefur ekki verið kærð.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Ákvörðunin er birt í <a href="https://island.is/s/hms/gagnagrunnur-umhverfismats/endurbygging-snaefellsnesvegar-i-dalabyggd-23-12-2026" target="_blank" rel="noopener noreferrer">gagnagrunni umhverfismats</a>. Kæra má ákvarðanir um matsskyldu til Úrskurðarnefndar umhverfis- og auðlindamála innan mánaðar frá birtingu. Miðað við birtingu 23. desember 2026 er það til 23. janúar 2027. Ákvörðunin hefur ekki verið kærð.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vegagerð, Umhverfismat</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is">Skipulagsstofnun (HMS)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 23.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Snæfellsnesvegur, Dalabyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
 </div>
 <div class="issue-item" id="stjornartidindi_b_1d9cfffb-1f20-424a-974b-ac30943f0e43" data-region="sudurland" data-source="stjornartidindi_b" data-date="2026-12-22" data-category="skipulagsmál" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">22.12.2026</span></p>

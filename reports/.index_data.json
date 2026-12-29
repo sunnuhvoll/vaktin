@@ -71004,5 +71004,32 @@
     "orgs": [
       "landvernd"
     ]
+  },
+  "skip_4OkMhFsH961xXcHtoIKjQE": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Vegagerð",
+      "Umhverfismat"
+    ],
+    "headline_is": "Endurbygging Snæfellsnesvegar í Dalabyggð ekki háð mati á umhverfisáhrifum",
+    "dek_is": "Skipulagsstofnun hefur ákveðið að endurbyggingin þurfi ekki umhverfismat. Ákvörðunin hefur ekki verið kærð.",
+    "summary_is": "Skipulagsstofnun birti 23. desember 2026 ákvörðun um matsskyldu vegna endurbyggingar Snæfellsnesvegar í Dalabyggð. Niðurstaðan er að framkvæmdin sé <strong>ekki háð mati á umhverfisáhrifum</strong>. Í birtu efninu kemur ekki fram hvaða vegkafla framkvæmdin nær til, hversu umfangsmikil hún er eða á hverju stofnunin byggði niðurstöðu sína.\n\nEndurbygging vegar utan þéttbýlis getur meðal annars falið í sér efnistöku, breytta veglínu og rask á gróðri og votlendi við veginn. Ákvörðunin hefur ekki verið kærð.",
+    "action_needed": "Ákvörðunin er birt í <a href='https://island.is/s/hms/gagnagrunnur-umhverfismats/endurbygging-snaefellsnesvegar-i-dalabyggd-23-12-2026'>gagnagrunni umhverfismats</a>. Kæra má ákvarðanir um matsskyldu til Úrskurðarnefndar umhverfis- og auðlindamála innan mánaðar frá birtingu. Miðað við birtingu 23. desember 2026 er það til 23. janúar 2027. Ákvörðunin hefur ekki verið kærð.",
+    "deadline": "2027-01-23",
+    "location": "Snæfellsnesvegur, Dalabyggð",
+    "project_is": "Endurbygging Snæfellsnesvegar í Dalabyggð",
+    "case_refs": [],
+    "item_id": "skip_4OkMhFsH961xXcHtoIKjQE",
+    "source_id": "skipulagsstofnun",
+    "title": "Endurbygging Snæfellsnesvegar í Dalabyggð",
+    "url": "https://island.is/s/hms/gagnagrunnur-umhverfismats/endurbygging-snaefellsnesvegar-i-dalabyggd-23-12-2026",
+    "date": "2026-12-23",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vesturland",
+    "orgs": [
+      "landvernd"
+    ]
   }
 }
