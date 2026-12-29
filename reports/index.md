@@ -5,7 +5,7 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 28.12.2026 kl. 22:54</em></p>
+<p><em>Síðast uppfært: 29.12.2026 kl. 07:31</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
@@ -1733,7 +1733,7 @@ Aðrir liðir fundarins varða náttúru lítið eða ekki. Þeir snúast meðal
 <h3><a href="https://www.hvolsvollur.is/is/stjornsysla/stjornsysla/fundargerdir/byggdarrad/749">Rangárþing eystra hyggst auglýsa hluta jarðarinnar Hamragarða til leigu</a></h3>
 <p class="source-title">17.12.2026 - Byggðarráð</p>
 <p class="dek">Byggðarráð breytti drögum að auglýsingu um leigu á hluta Hamragarða og vísaði ákvörðun um hana til sveitarstjórnar.</p>
-<p class="deadline" data-deadline="2026-12-28"><strong>Frestur:</strong> <span class="deadline-date">28.12.2026</span></p>
+<p class="deadline" data-deadline="2027-01-05"><strong>Frestur:</strong> <span class="deadline-date">05.01.2027</span></p>
 <p class="summary">Á 317. fundi byggðarráðs Rangárþings eystra 17. desember 2026 voru lögð fram drög að auglýsingu um leigu á hluta jarðarinnar Hamragarða (mál nr. 2612035). Hamragarðar eru undir Eyjafjöllum, við Seljalandsfoss og Gljúfrabúa, á fjölsóttu ferðamannasvæði. Byggðarráð gerði breytingar á drögunum og vísaði endanlegri ákvörðun um auglýsinguna til sveitarstjórnar. Í fundargerðinni kemur ekki fram til hvaða nota landið verður leigt.
 
 Á fundinum var einnig staðfest fundargerð markaðs- og menningarnefndar, sem telur nauðsynlegt að kortleggja gönguleiðir í sveitarfélaginu með tilliti til náttúruverndar, öryggis og markaðssjónarmiða og skrá þær í gagnagrunn Ferðamálastofu. Aðrir liðir fundarins varða ekki náttúru.</p>
