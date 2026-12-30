@@ -5,7 +5,7 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 30.12.2026 kl. 06:57</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 30.12.2026 kl. 23:43</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
 <p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.11.2026</span></p>
@@ -13,10 +13,10 @@ title: Vaktin — Náttúruverndareftirlit
 </div>
 <div class="status-card">
 <p class="status-card-head eyebrow"><span>Staðan núna</span> <span>30.12.2026</span></p>
-<p class="status-total"><span class="status-total-num">465</span> <span class="status-total-label">virk mál</span></p>
+<p class="status-total"><span class="status-total-num">467</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
-<li data-severity="critical">Aðkallandi <b>19</b></li>
-<li data-severity="important">Mikilvæg <b>73</b></li>
+<li data-severity="critical">Aðkallandi <b>20</b></li>
+<li data-severity="important">Mikilvæg <b>74</b></li>
 <li data-severity="monitor">Til eftirlits <b>373</b></li>
 </ul>
 </div>
@@ -24,7 +24,7 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="facts">
 <div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.11.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">30.12.2026 kl. 06:54</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">30.12.2026 kl. 23:40</p></div>
 <div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">61 af 85 í lagi</a> &middot; 24 með frávik</p></div>
 </section>
 
@@ -39,6 +39,17 @@ title: Vaktin — Náttúruverndareftirlit
 
 <p class="section-lede">Þessi mál ættu að vera efst á blaði núna.</p>
 
+<div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11396" data-region="vesturland" data-source="urskurdarnefnd" data-date="2026-12-30" data-category="vindorka;orkuframkvæmdir;umhverfismat" data-severity="critical">
+<p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">30.12.2026</span></p>
+<h3><a href="https://uua.is/urleits/uua2611008-vindorkugardur-ad-hrodnyjarstodum/">ÚUA staðfestir frávísun umsóknar um virkjunarleyfi fyrir vindorkuver á Hróðnýjarstöðum</a></h3>
+<p class="source-title">UUA2611008 Vindorkugarður að Hróðnýjarstöðum</p>
+<p class="dek">Ekki má veita virkjunarleyfi fyrir 77,4 MW vindorkuverinu Storm I fyrr en það hefur verið flokkað í rammaáætlun.</p>
+<p class="summary">Úrskurðarnefnd umhverfis- og auðlindamála <strong>hafnaði kröfu Stormorku ehf.</strong> um að ógilda ákvörðun Umhverfis- og orkustofnunar frá 6. nóvember 2026. Með henni var vísað frá umsókn um virkjunarleyfi fyrir vindorkuverið Storm I á Hróðnýjarstöðum í Dalabyggð. Fyrsti áfangi versins átti að vera 18 vindmyllur, samtals 77,4 MW. Frávísunin stendur og virkjunarleyfi verður ekki veitt að svo stöddu.
+
+Nefndin taldi að lög nr. 66/2026 um breytingu á lögum nr. 48/2011 um verndar- og orkunýtingaráætlun hefðu öðlast gildi strax og án fyrirvara um umsóknir í vinnslu, og þau gilda því um umsóknina. Vindorkuver með 10 MW afl eða meira eða mannvirki hærri en 30 m falla undir rammaáætlun. Óflokkaðar virkjunarhugmyndir eru í sömu stöðu og hugmyndir í biðflokki, og því er óheimilt að veita leyfi tengd orkuvinnslu. Staða virkjunarhugmyndar innan flokkunarkerfisins þarf að liggja fyrir áður en leyfismeðferð getur hafist. Nefndin benti á að samkvæmt 2. mgr. 9. gr. laga nr. 48/2011 má senda beiðni um umfjöllun verkefnisstjórnar rammaáætlunar til Umhverfis- og orkustofnunar. Úrskurðurinn er fordæmisgefandi fyrir önnur vindorkuverkefni sem hafa ekki verið flokkuð í rammaáætlun.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Úrskurðurinn er endanlegur á stjórnsýslustigi og frávísun umsóknarinnar stendur. Framkvæmdaraðili getur sent beiðni um að verkefnisstjórn rammaáætlunar fjalli um virkjunarhugmyndina til Umhverfis- og orkustofnunar, sbr. 2. og 3. mgr. 9. gr. laga nr. 48/2011. Gögn: <a href="https://uua.is/urleits/uua2611008-vindorkugardur-ad-hrodnyjarstodum/" target="_blank" rel="noopener noreferrer">úrskurður ÚUA í máli nr. UUA2611008</a>. Fyrir liggur einnig álit Húsnæðis-, mannvirkja- og skipulagsstofnunar frá 13. júlí 2026 um matsskýrslu framkvæmdaraðila.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vindorka, Orkuframkvæmdir, Umhverfismat</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hróðnýjarstaðir, Dalabyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
+</div>
 <div class="issue-item" id="lbl_2026_199_20261029019A" data-region="vestfirdir" data-source="logbirtingablad skipulagsgatt skipulagsstofnun strandabyggd" data-date="2026-12-28" data-category="skipulagsmál;orkuframkvæmdir;víðerni;vatnsvernd;vegagerð;umhverfismat;jökulár" data-severity="critical">
 <p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">18.11.2026</span></p>
 <h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-199-2026.pdf">Breyting á deiliskipulagi Kvíslatunguvirkjunar í Strandabyggð auglýst</a></h3>
@@ -72,22 +83,22 @@ Deiliskipulagið nær til vinnsluhola, rannsóknarholu, niðurdælingarhola, man
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Umhverfismat, Orkuframkvæmdir, Náttúruvernd, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 23.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Eldvörp, Grindavík, Reykjanesskagi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurnes</span></span></div>
 </div>
-<div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11390" data-region="landsvitt" data-source="urskurdarnefnd" data-date="2026-12-22" data-category="umhverfismat;orkuframkvæmdir;náttúruvernd;jökulár;víðerni;votlendi;vatnsvernd;fuglalíf;líffræðilegur fjölbreytileiki" data-severity="critical">
-<p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">22.12.2026</span></p>
-<h3><a href="https://uua.is/urleits/uua2609006-thjorsarkvisl-2/">ÚUA fellir aftur úr gildi ákvörðun um að veiting Austurkvíslar sé ekki matsskyld</a></h3>
-<p class="source-title">UUA2609006 Þjórsárkvísl</p>
-<p class="dek">Ekki er búið að sýna fram á að veiting Austurkvíslar í friðlandi Þjórsárvera hafi ekki umtalsverð umhverfisáhrif. Ákvörðun HMS fellur úr gildi öðru sinni.</p>
-<p class="summary">Úrskurðarnefnd umhverfis- og auðlindamála felldi 21. desember 2026 úr gildi ákvörðun HMS frá 28. ágúst 2026 um að veiting Landsvirkjunar á Austurkvísl Þjórsárkvísla í fyrri farveg skuli ekki háð mati á umhverfisáhrifum. Kærendur voru Landvernd, Náttúrugrið og Vinir Þjórsárvera. Þetta er í annað sinn sem ákvörðun um matsskyldu framkvæmdarinnar er felld úr gildi, en áður felldi nefndin ákvörðun Skipulagsstofnunar frá 4. júlí 2025 úr gildi í máli nr. UUA2602014. Framkvæmdin felst í tæplega 600 m langri og 50 m breiðri rás og leiðigarði innan friðlands Þjórsárvera, sem er Ramsar-svæði á miðhálendinu. Á meðan engin gild matsskylduákvörðun liggur fyrir eru ekki forsendur fyrir leyfisveitingu.
-
-Að mati nefndarinnar var mótsögn í ákvörðun HMS. Stofnunin taldi verndargildi svæðisins mjög hátt en áhrifin samt óveruleg. Samkvæmt friðlýsingarskilmálum (auglýsingu nr. 870/2017) á svæðið að fá að þróast eftir náttúrulegum lögmálum, og inngrip í vatnafar getur því tæplega talist eðlileg breyting. Endurtekin inngrip vegna viðhalds leiðigarðsins, sem talinn er duga í 5–10 ár, eru fremur rök fyrir því að áhrifin séu umtalsverð. Nefndin vísaði til varúðarreglunnar og sagði að á svo verðmætu svæði þurfi minna til svo framkvæmd teljist líkleg til að hafa umtalsverð áhrif. Nefndin gagnrýndi einnig að HMS leitaði ekki nýrra umsagna um viðbótargögnin og að ekki væri stofnað nýtt mál í Skipulagsgátt, svo áskrifendur fengu enga tilkynningu.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Úrskurðurinn er endanlegur á stjórnsýslustigi. Til að framkvæmdin geti haldið áfram þarf HMS að taka nýja ákvörðun um matsskyldu, eða framkvæmdin þarf að fara í umhverfismat samkvæmt 21.–24. gr. laga nr. 111/2021. Úrskurðurinn er birtur á vef nefndarinnar: <a href="https://uua.is/urleits/uua2609006-thjorsarkvisl-2/" target="_blank" rel="noopener noreferrer">úrskurður ÚUA í máli nr. UUA2609006</a>.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Umhverfismat, Orkuframkvæmdir, Náttúruvernd, Jökulár, Víðerni, Votlendi, Vatnsvernd, Fuglalíf, Líffræðilegur fjölbreytileiki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 22.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Þjórsárver, Austurkvísl Þjórsárkvísla ofan Þjórsárlóns, Skeiða- og Gnúpverjahreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
-</div>
 
 ## Nýjustu mál
 
 <p class="section-lede">Nýjustu færslurnar sem eru nú virkar í kerfinu.</p>
 
+<div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11394" data-region="vesturland" data-source="urskurdarnefnd" data-date="2026-12-30" data-category="vindorka;orkuframkvæmdir" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">30.12.2026</span></p>
+<h3><a href="https://uua.is/urleits/uua2612007-vindorkugardur-ad-hrodnyjarstodum/">ÚUA fellir úr gildi gjaldtöku vegna umsóknar um virkjunarleyfi á Hróðnýjarstöðum</a></h3>
+<p class="source-title">UUA2612007 Vindorkugarður að Hróðnýjarstöðum</p>
+<p class="dek">Ekki má rukka fyrir vinnu við umsókn um virkjunarleyfi sem er vísað frá. Lögin heimila gjald aðeins þegar leyfi er veitt.</p>
+<p class="summary">Úrskurðarnefnd umhverfis- og auðlindamála felldi úr gildi ákvörðun Umhverfis- og orkustofnunar frá 3. desember 2026. Með henni hafði stofnunin hafnað kröfu Stormorku ehf. um að fella niður reikning upp á 269.920 kr. vegna vinnu við umsókn um virkjunarleyfi fyrir vindorkuverið <strong>Storm I</strong> á Hróðnýjarstöðum í Dalabyggð. Stofnunin hafði áður vísað umsókninni frá án efnislegrar meðferðar. Nefndin telur að 33. gr. raforkulaga nr. 65/2003 heimili aðeins gjald fyrir útgefið virkjunarleyfi. Gjaldskrá nr. 1033/2025 geti ekki aukið við þá heimild og gjaldtakan brjóti því gegn lögmætisreglunni.
+
+Nefndin tók ekki afstöðu til kröfu um endurgreiðslu, enda tekur hún ekki nýjar ákvarðanir í málum. Úrskurðurinn breytir engu um stöðu vindorkuversins sjálfs, því virkjunarleyfisumsókninni var vísað frá. Hann gefur þó fordæmi um hvenær Umhverfis- og orkustofnun má innheimta gjald vegna leyfisumsókna samkvæmt raforkulögum.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Úrskurðurinn er endanlegur á stjórnsýslustigi. Krafa um endurgreiðslu reikningsins kemur til kasta Umhverfis- og orkustofnunar. Úrskurðinn má lesa á vef ÚUA: <a href="https://uua.is/urleits/uua2612007-vindorkugardur-ad-hrodnyjarstodum/" target="_blank" rel="noopener noreferrer">Úrskurður UUA2612007</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vindorka, Orkuframkvæmdir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hróðnýjarstaðir, Dalabyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
+</div>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>
@@ -143,19 +154,6 @@ Kveðið er á um gerð stefnunnar í frumvarpi til nýrra <strong>loftslagslaga
 Á lóðinni er byggingarreitur fyrir tveggja hæða íbúðarhús með sambyggðri bílgeymslu, að hámarki 400 m² og 9 m á hæð. Aðkoma verður úr norðri um landið Hallland (L152900). Um er að ræða eina íbúðarlóð við núverandi byggð og áhrif á náttúru eru takmörkuð.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Breytingin öðlaðist gildi með <a href="https://www.island.is/stjornartidindi/nr/61d69325-da63-40e5-95e4-65ace60c8b05" target="_blank" rel="noopener noreferrer">auglýsingu nr. 1490/2026 í B-deild Stjórnartíðinda</a> þann 23. desember 2026. Að öðru leyti gildir greinargerð gildandi deiliskipulags.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 23.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Vaðlabrekka, Hallland 7, Svalbarðsstrandarhreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
-</div>
-<div class="issue-item" id="vegagerdin_tilbodi-thg-verk-i-bru-yfir-djupafjord-tekid" data-region="landsvitt vestfirdir" data-source="vegagerdin vesturbyggd" data-date="2026-12-23" data-category="vegagerð;náttúruvernd;fiskeldi og sjávarútvegur" data-severity="important">
-<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">23.12.2026</span></p>
-<h3><a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/tilbodi-thg-verk-i-bru-yfir-djupafjord-tekid">ÞG Verk byggir 210 m brú yfir Djúpafjörð og 4,6 km veg í Gufudalssveit</a></h3>
-<p class="source-title">Tilboði ÞG Verk í brú yfir Djúpafjörð tekið</p>
-<p class="dek">Vegagerðin semur við ÞG Verk eftir samkeppnisviðræður. Framkvæmdir við Vestfjarðaveg þvera fjörð innan Breiðafjarðarsvæðisins.</p>
-<p class="summary">Vegagerðin hefur ákveðið að ganga til samninga við <strong>ÞG Verk</strong> um byggingu 210 m langrar brúar yfir Djúpafjörð í Gufudalssveit og 4,6 km vegar. Ákvörðunin var tekin að loknum samkeppnisviðræðum við þá tvo bjóðendur sem buðu í verkið í upphaflegu útboði.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Fréttin segir ekki frá frestum eða frekari meðferð málsins. Heimild: <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/tilbodi-thg-verk-i-bru-yfir-djupafjord-tekid" target="_blank" rel="noopener noreferrer">frétt Vegagerðarinnar</a>.</p>
-<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">2</span></summary><ol class="related-list">
-<li id="vesturbyggd_2612002F" data-severity="monitor"><span class="related-date">14.12.2026</span> <a href="https://www.vesturbyggd.is/stjornsysla/baejarstjorn-og-nefndir/fundargerdir/baejarrad/2612002F/">Vesturbyggð þrýstir á að lokið verði við Vestfjarðaveg um Gufudalssveit</a> <span class="related-meta">Vesturbyggð · Til eftirlits</span></li>
-<li id="vegagerdin_bruarsmidi-i-gufudalssveit" data-severity="monitor"><span class="related-date">20.11.2026</span> <a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/bruarsmidi-i-gufudalssveit">Breytt hönnun brúa á Vestfjarðavegi um Gufudalssveit vegna jarðvegsaðstæðna</a> <span class="related-meta">Vegagerðin · Til eftirlits</span></li>
-</ol></details>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vegagerð, Náttúruvernd, Fiskeldi og sjávarútvegur</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://vegagerdin.is">Vegagerðin</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 23.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Djúpifjörður, Gufudalssveit, Reykhólahreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
 </div>
 
 ---

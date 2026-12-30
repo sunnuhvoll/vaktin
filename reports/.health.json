@@ -1,5 +1,5 @@
 {
-  "run_start": "2026-12-30T06:54:35.966519",
+  "run_start": "2026-12-30T23:40:03.783818",
   "sources": {
     "samradsgatt": {
       "status": "ok",
@@ -27,9 +27,9 @@
     },
     "orkustofnun": {
       "status": "ok",
-      "items": 0,
-      "fetched": 0,
-      "last_new": "2026-12-23T19:15:12"
+      "items": 1,
+      "fetched": 1,
+      "last_new": "2026-12-30T23:43:13"
     },
     "althingi": {
       "status": "ok",
@@ -51,9 +51,9 @@
     },
     "mast": {
       "status": "ok",
-      "items": 0,
+      "items": 2,
       "fetched": 20,
-      "last_new": "2026-12-28T22:52:10"
+      "last_new": "2026-12-30T23:43:13"
     },
     "hafrannsoknastofnun": {
       "status": "ok",
@@ -75,9 +75,9 @@
     },
     "urskurdarnefnd": {
       "status": "ok",
-      "items": 0,
+      "items": 2,
       "fetched": 100,
-      "last_new": "2026-12-22T19:32:44"
+      "last_new": "2026-12-30T23:43:13"
     },
     "logbirtingablad": {
       "status": "error",
@@ -138,9 +138,9 @@
     },
     "ferdamalastofa": {
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "fetched": 12,
-      "last_new": "2026-12-18T17:49:55"
+      "last_new": "2026-12-30T23:43:13"
     },
     "reykjavik": {
       "status": "ok",
@@ -181,9 +181,9 @@
     },
     "skagafjordur": {
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "fetched": 58,
-      "last_new": "2026-12-22T19:32:44"
+      "last_new": "2026-12-30T23:43:13"
     },
     "vesturbyggd": {
       "status": "ok",
@@ -369,9 +369,9 @@
     },
     "hunabyggd": {
       "status": "ok",
-      "items": 0,
-      "fetched": 500,
-      "last_new": "2026-12-18T22:17:10"
+      "items": 1,
+      "fetched": 501,
+      "last_new": "2026-12-30T23:43:13"
     },
     "hunathing_vestra": {
       "status": "ok",
@@ -521,11 +521,21 @@
       "last_new": "2026-10-17T18:25:58"
     }
   },
-  "analysis": {},
+  "analysis": {
+    "total": 8,
+    "relevant": 2,
+    "not_relevant": 6,
+    "failed": 0,
+    "skipped_no_content": 0,
+    "no_content_sources": {},
+    "no_content_urls": {},
+    "failed_sources": {},
+    "failed_details": []
+  },
   "errors": [
-    "No new items for a long time: ust (73 d), natturufraedistofnun (73 d), hafnarfjordur (73 d), mosfellsbaer (73 d), olfus (73 d), dalabyggd (73 d), eyja_og_miklaholtshreppur (73 d), skorradalshreppur (73 d), bolungarvik (73 d), sudavik (71 d), fljotsdalshreppur (73 d), floahreppur (73 d), grimsnes_og_grafningshreppur (73 d), skaftarhreppur (61 d), arborg (73 d)",
+    "No new items for a long time: ust (74 d), natturufraedistofnun (74 d), hafnarfjordur (74 d), mosfellsbaer (74 d), olfus (74 d), dalabyggd (74 d), eyja_og_miklaholtshreppur (74 d), skorradalshreppur (74 d), bolungarvik (74 d), sudavik (72 d), fljotsdalshreppur (74 d), floahreppur (74 d), grimsnes_og_grafningshreppur (74 d), skaftarhreppur (62 d), arborg (74 d)",
     "Sources failed: logbirtingablad (3 failed request(s), first: HTTP 403 (https://files.logbirtingablad.is/adverts/issues/2026/lbl-239-2026.pdf)); stjornartidindi_b (1 failed request(s), first: HTTP 403 (https://api.stjornartidindi.is/api/v1/rss/b-deild)); stjornartidindi_c (1 failed request(s), first: HTTP 403 (https://api.stjornartidindi.is/api/v1/rss/c-deild)); akureyri (3 failed request(s), first: HTTP 429 (https://www.akureyri.is/stjornskipulag/fundargerdir)); hornafjordur (1 failed request(s), first: HTTP 404 (https://www.hornafjordur.is/stjornsysla/stjorn/fundargerdir/SearchMeetings.aspx)); fjardabyggd (1 failed request(s), first: HTTP 404 (https://www.fjardabyggd.is/stjornsysla/utgafa-tolfraedi/fundargerdir)); dalvikurbyggd (1 failed request(s), first: HTTP 404 (https://www.dalvikurbyggd.is/is/stjornsysla/stjornkerfi/fundargerdir)); vestmannaeyjar (2 failed request(s), first: ConnectTimeout (https://ibuagatt.vestmannaeyjar.is/meetingsearch/searchmeetings.aspx)); asahreppur (1 failed request(s), first: HTTP 404 (https://www.asahreppur.is/fundargerdir))"
   ],
-  "run_end": "2026-12-30T06:57:41.242602",
+  "run_end": "2026-12-30T23:43:39.629011",
   "ok": false
 }

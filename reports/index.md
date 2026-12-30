@@ -5,11 +5,11 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 30.12.2026 kl. 06:57</em></p>
+<p><em>Síðast uppfært: 30.12.2026 kl. 23:43</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
-<p>Fjöldi virkra mála: <strong><span id="total-count">465</span></strong> (675 skjöl)</p>
+<p>Fjöldi virkra mála: <strong><span id="total-count">467</span></strong> (677 skjöl)</p>
 
 <p><a href="archive/">Sjá eldri mánuði í skjalasafni</a></p>
 
@@ -17,7 +17,18 @@ title: Virk mál
 <div id="filter-target"></div>
 <div class="reports-list">
 <div class="severity-section" data-severity="critical">
-<h2>Aðkallandi mál <span class="group-count">19</span></h2>
+<h2>Aðkallandi mál <span class="group-count">20</span></h2>
+<div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11396" data-region="vesturland" data-source="urskurdarnefnd" data-date="2026-12-30" data-category="vindorka;orkuframkvæmdir;umhverfismat" data-severity="critical">
+<p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">30.12.2026</span></p>
+<h3><a href="https://uua.is/urleits/uua2611008-vindorkugardur-ad-hrodnyjarstodum/">ÚUA staðfestir frávísun umsóknar um virkjunarleyfi fyrir vindorkuver á Hróðnýjarstöðum</a></h3>
+<p class="source-title">UUA2611008 Vindorkugarður að Hróðnýjarstöðum</p>
+<p class="dek">Ekki má veita virkjunarleyfi fyrir 77,4 MW vindorkuverinu Storm I fyrr en það hefur verið flokkað í rammaáætlun.</p>
+<p class="summary">Úrskurðarnefnd umhverfis- og auðlindamála <strong>hafnaði kröfu Stormorku ehf.</strong> um að ógilda ákvörðun Umhverfis- og orkustofnunar frá 6. nóvember 2026. Með henni var vísað frá umsókn um virkjunarleyfi fyrir vindorkuverið Storm I á Hróðnýjarstöðum í Dalabyggð. Fyrsti áfangi versins átti að vera 18 vindmyllur, samtals 77,4 MW. Frávísunin stendur og virkjunarleyfi verður ekki veitt að svo stöddu.
+
+Nefndin taldi að lög nr. 66/2026 um breytingu á lögum nr. 48/2011 um verndar- og orkunýtingaráætlun hefðu öðlast gildi strax og án fyrirvara um umsóknir í vinnslu, og þau gilda því um umsóknina. Vindorkuver með 10 MW afl eða meira eða mannvirki hærri en 30 m falla undir rammaáætlun. Óflokkaðar virkjunarhugmyndir eru í sömu stöðu og hugmyndir í biðflokki, og því er óheimilt að veita leyfi tengd orkuvinnslu. Staða virkjunarhugmyndar innan flokkunarkerfisins þarf að liggja fyrir áður en leyfismeðferð getur hafist. Nefndin benti á að samkvæmt 2. mgr. 9. gr. laga nr. 48/2011 má senda beiðni um umfjöllun verkefnisstjórnar rammaáætlunar til Umhverfis- og orkustofnunar. Úrskurðurinn er fordæmisgefandi fyrir önnur vindorkuverkefni sem hafa ekki verið flokkuð í rammaáætlun.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Úrskurðurinn er endanlegur á stjórnsýslustigi og frávísun umsóknarinnar stendur. Framkvæmdaraðili getur sent beiðni um að verkefnisstjórn rammaáætlunar fjalli um virkjunarhugmyndina til Umhverfis- og orkustofnunar, sbr. 2. og 3. mgr. 9. gr. laga nr. 48/2011. Gögn: <a href="https://uua.is/urleits/uua2611008-vindorkugardur-ad-hrodnyjarstodum/" target="_blank" rel="noopener noreferrer">úrskurður ÚUA í máli nr. UUA2611008</a>. Fyrir liggur einnig álit Húsnæðis-, mannvirkja- og skipulagsstofnunar frá 13. júlí 2026 um matsskýrslu framkvæmdaraðila.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vindorka, Orkuframkvæmdir, Umhverfismat</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hróðnýjarstaðir, Dalabyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
+</div>
 <div class="issue-item" id="lbl_2026_199_20261029019A" data-region="vestfirdir" data-source="logbirtingablad skipulagsgatt skipulagsstofnun strandabyggd" data-date="2026-12-28" data-category="skipulagsmál;orkuframkvæmdir;víðerni;vatnsvernd;vegagerð;umhverfismat;jökulár" data-severity="critical">
 <p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">18.11.2026</span></p>
 <h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-199-2026.pdf">Breyting á deiliskipulagi Kvíslatunguvirkjunar í Strandabyggð auglýst</a></h3>
@@ -303,7 +314,18 @@ Einar E. Einarsson (Framsókn) lét bóka að Skatastaðavirkjun væri „besti 
 </div>
 </div>
 <div class="severity-section" data-severity="important">
-<h2>Mikilvæg mál <span class="group-count">73</span></h2>
+<h2>Mikilvæg mál <span class="group-count">74</span></h2>
+<div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11394" data-region="vesturland" data-source="urskurdarnefnd" data-date="2026-12-30" data-category="vindorka;orkuframkvæmdir" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">30.12.2026</span></p>
+<h3><a href="https://uua.is/urleits/uua2612007-vindorkugardur-ad-hrodnyjarstodum/">ÚUA fellir úr gildi gjaldtöku vegna umsóknar um virkjunarleyfi á Hróðnýjarstöðum</a></h3>
+<p class="source-title">UUA2612007 Vindorkugarður að Hróðnýjarstöðum</p>
+<p class="dek">Ekki má rukka fyrir vinnu við umsókn um virkjunarleyfi sem er vísað frá. Lögin heimila gjald aðeins þegar leyfi er veitt.</p>
+<p class="summary">Úrskurðarnefnd umhverfis- og auðlindamála felldi úr gildi ákvörðun Umhverfis- og orkustofnunar frá 3. desember 2026. Með henni hafði stofnunin hafnað kröfu Stormorku ehf. um að fella niður reikning upp á 269.920 kr. vegna vinnu við umsókn um virkjunarleyfi fyrir vindorkuverið <strong>Storm I</strong> á Hróðnýjarstöðum í Dalabyggð. Stofnunin hafði áður vísað umsókninni frá án efnislegrar meðferðar. Nefndin telur að 33. gr. raforkulaga nr. 65/2003 heimili aðeins gjald fyrir útgefið virkjunarleyfi. Gjaldskrá nr. 1033/2025 geti ekki aukið við þá heimild og gjaldtakan brjóti því gegn lögmætisreglunni.
+
+Nefndin tók ekki afstöðu til kröfu um endurgreiðslu, enda tekur hún ekki nýjar ákvarðanir í málum. Úrskurðurinn breytir engu um stöðu vindorkuversins sjálfs, því virkjunarleyfisumsókninni var vísað frá. Hann gefur þó fordæmi um hvenær Umhverfis- og orkustofnun má innheimta gjald vegna leyfisumsókna samkvæmt raforkulögum.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Úrskurðurinn er endanlegur á stjórnsýslustigi. Krafa um endurgreiðslu reikningsins kemur til kasta Umhverfis- og orkustofnunar. Úrskurðinn má lesa á vef ÚUA: <a href="https://uua.is/urleits/uua2612007-vindorkugardur-ad-hrodnyjarstodum/" target="_blank" rel="noopener noreferrer">Úrskurður UUA2612007</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vindorka, Orkuframkvæmdir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hróðnýjarstaðir, Dalabyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
+</div>
 <div class="issue-item" id="vegagerdin_tilbodi-thg-verk-i-bru-yfir-djupafjord-tekid" data-region="landsvitt vestfirdir" data-source="vegagerdin vesturbyggd" data-date="2026-12-23" data-category="vegagerð;náttúruvernd;fiskeldi og sjávarútvegur" data-severity="important">
 <p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">23.12.2026</span></p>
 <h3><a href="https://vegagerdin.is/vegagerdin/starfsemi/frettir/tilbodi-thg-verk-i-bru-yfir-djupafjord-tekid">ÞG Verk byggir 210 m brú yfir Djúpafjörð og 4,6 km veg í Gufudalssveit</a></h3>
