@@ -5,7 +5,7 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 29.12.2026 kl. 20:16</em></p>
+<p><em>Síðast uppfært: 30.12.2026 kl. 06:57</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
@@ -236,7 +236,7 @@ Samkvæmt fréttinni var fyrra umsagnarferlið um drög að tillögunum frá 12.
 <h3><a href="https://island.is/s/hms/gagnagrunnur-umhverfismats/tunguarvirkjun-i-thistilfirdi-langanesbyggd-24-11-2026">Tunguárvirkjun í Þistilfirði ekki háð mati á umhverfisáhrifum</a></h3>
 <p class="source-title">Tunguárvirkjun í Þistilfirði, Langanesbyggð</p>
 <p class="dek">Skipulagsstofnun telur að vatnsaflsvirkjun í Tunguá þurfi ekki umhverfismat. Ákvörðunin hefur ekki verið kærð.</p>
-<p class="deadline" data-deadline="2026-12-29"><strong>Frestur:</strong> <span class="deadline-date">29.12.2026</span></p>
+<p class="deadline" data-deadline="2026-12-24"><strong>Frestur:</strong> <span class="deadline-date">24.12.2026</span></p>
 <p class="summary">Skipulagsstofnun hefur ákveðið að fyrirhuguð Tunguárvirkjun í Þistilfirði í Langanesbyggð sé ekki háð mati á umhverfisáhrifum. Samkvæmt <a href="https://island.is/s/hms/gagnagrunnur-umhverfismats/tunguarvirkjun-i-thistilfirdi-langanesbyggd-24-11-2026" target="_blank" rel="noopener noreferrer">gagnagrunni umhverfismats</a> hefur ákvörðunin ekki verið kærð.
 
 Í tilkynningunni kemur ekki fram hversu stór virkjunin er, né hvort henni fylgi inntakslón, stífla eða veita. Vatnsaflsvirkjun tekur þó jafnan vatn úr farvegi árinnar og breytir rennsli á þeim kafla. Það getur haft áhrif á vatnalíf og landslag við ána. Án umhverfismats fer málið næst í skipulags- og leyfisferli hjá sveitarfélaginu.</p>
@@ -2553,7 +2553,7 @@ Verði heildarafli aukinn mega grænlensk skip aðeins veiða 35.000 tonn sunnan
 <h3><a href="https://www.skipulagsgatt.is/issues/2026/1401/">Deiliskipulag ferðaþjónustu að Horni í Hornafirði auglýst að nýju</a></h3>
 <p class="source-title">[1401/2026] Horn - Deiliskipulag</p>
 <p class="dek">Óbreytt tillaga sem heimilar frekari uppbyggingu ferðaþjónustu við Horn er auglýst aftur vegna tímamarka.</p>
-<p class="deadline" data-deadline="2026-12-29"><strong>Frestur:</strong> <span class="deadline-date">29.12.2026</span></p>
+<p class="deadline" data-deadline="2027-01-20"><strong>Frestur:</strong> <span class="deadline-date">20.01.2027</span></p>
 <p class="summary">Sveitarfélagið Hornafjörður auglýsir að nýju tillögu að nýju deiliskipulagi að Horni. Fyrri auglýsing rann út á tíma en tillagan er óbreytt frá lokaafgreiðslu fyrri meðferðar (mál nr. 279/2025). Deiliskipulagið setur ramma utan um núverandi byggð og starfsemi og heimilar uppbyggingu í samræmi við skilmála aðalskipulags til að efla ferðaþjónustu á svæðinu, sem flokkast sem afþreyingar- og ferðamannasvæði og verslun og þjónusta.
 
 Horn er á ströndinni austan Hafnar, undir Vestrahorni og við Stokksnes, í landslagi sem dregur að sér marga ferðamenn. Bæjarstjórn ákvað að falla frá gerð lýsingar og forkynningar, þar sem allar meginforsendur deiliskipulagsins liggja fyrir í aðalskipulagi. Tillagan var samþykkt til auglýsingar með sjö atkvæðum.</p>
