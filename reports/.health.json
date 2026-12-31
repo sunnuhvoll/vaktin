@@ -1,10 +1,10 @@
 {
-  "run_start": "2026-12-30T23:40:03.783818",
+  "run_start": "2026-12-31T06:56:36.149270",
   "sources": {
     "samradsgatt": {
       "status": "ok",
       "items": 0,
-      "fetched": 65,
+      "fetched": 64,
       "last_new": "2026-12-28T22:52:10"
     },
     "skipulagsgatt": {
@@ -27,7 +27,7 @@
     },
     "orkustofnun": {
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "fetched": 1,
       "last_new": "2026-12-30T23:43:13"
     },
@@ -51,7 +51,7 @@
     },
     "mast": {
       "status": "ok",
-      "items": 2,
+      "items": 0,
       "fetched": 20,
       "last_new": "2026-12-30T23:43:13"
     },
@@ -75,7 +75,7 @@
     },
     "urskurdarnefnd": {
       "status": "ok",
-      "items": 2,
+      "items": 0,
       "fetched": 100,
       "last_new": "2026-12-30T23:43:13"
     },
@@ -132,13 +132,13 @@
     },
     "heradsdomar": {
       "status": "ok",
-      "items": 0,
-      "fetched": 0,
-      "last_new": "2026-12-23T19:15:12"
+      "items": 1,
+      "fetched": 1,
+      "last_new": "2026-12-31T06:59:27"
     },
     "ferdamalastofa": {
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "fetched": 12,
       "last_new": "2026-12-30T23:43:13"
     },
@@ -170,7 +170,7 @@
     "gardabaer": {
       "status": "ok",
       "items": 0,
-      "fetched": 16,
+      "fetched": 1,
       "last_new": "2026-12-22T19:32:44"
     },
     "mosfellsbaer": {
@@ -181,7 +181,7 @@
     },
     "skagafjordur": {
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "fetched": 58,
       "last_new": "2026-12-30T23:43:13"
     },
@@ -322,7 +322,7 @@
     "skorradalshreppur": {
       "status": "stale",
       "items": 0,
-      "fetched": 32,
+      "fetched": 31,
       "last_new": "2026-10-17T18:25:58"
     },
     "stykkisholmur": {
@@ -369,7 +369,7 @@
     },
     "hunabyggd": {
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "fetched": 501,
       "last_new": "2026-12-30T23:43:13"
     },
@@ -522,9 +522,9 @@
     }
   },
   "analysis": {
-    "total": 8,
-    "relevant": 2,
-    "not_relevant": 6,
+    "total": 1,
+    "relevant": 0,
+    "not_relevant": 1,
     "failed": 0,
     "skipped_no_content": 0,
     "no_content_sources": {},
@@ -536,6 +536,6 @@
     "No new items for a long time: ust (74 d), natturufraedistofnun (74 d), hafnarfjordur (74 d), mosfellsbaer (74 d), olfus (74 d), dalabyggd (74 d), eyja_og_miklaholtshreppur (74 d), skorradalshreppur (74 d), bolungarvik (74 d), sudavik (72 d), fljotsdalshreppur (74 d), floahreppur (74 d), grimsnes_og_grafningshreppur (74 d), skaftarhreppur (62 d), arborg (74 d)",
     "Sources failed: logbirtingablad (3 failed request(s), first: HTTP 403 (https://files.logbirtingablad.is/adverts/issues/2026/lbl-239-2026.pdf)); stjornartidindi_b (1 failed request(s), first: HTTP 403 (https://api.stjornartidindi.is/api/v1/rss/b-deild)); stjornartidindi_c (1 failed request(s), first: HTTP 403 (https://api.stjornartidindi.is/api/v1/rss/c-deild)); akureyri (3 failed request(s), first: HTTP 429 (https://www.akureyri.is/stjornskipulag/fundargerdir)); hornafjordur (1 failed request(s), first: HTTP 404 (https://www.hornafjordur.is/stjornsysla/stjorn/fundargerdir/SearchMeetings.aspx)); fjardabyggd (1 failed request(s), first: HTTP 404 (https://www.fjardabyggd.is/stjornsysla/utgafa-tolfraedi/fundargerdir)); dalvikurbyggd (1 failed request(s), first: HTTP 404 (https://www.dalvikurbyggd.is/is/stjornsysla/stjornkerfi/fundargerdir)); vestmannaeyjar (2 failed request(s), first: ConnectTimeout (https://ibuagatt.vestmannaeyjar.is/meetingsearch/searchmeetings.aspx)); asahreppur (1 failed request(s), first: HTTP 404 (https://www.asahreppur.is/fundargerdir))"
   ],
-  "run_end": "2026-12-30T23:43:39.629011",
+  "run_end": "2026-12-31T06:59:32.774110",
   "ok": false
 }

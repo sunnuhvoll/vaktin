@@ -5,7 +5,7 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 30.12.2026 kl. 23:43</em></p>
+<p><em>Síðast uppfært: 31.12.2026 kl. 06:59</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
@@ -984,7 +984,6 @@ Seyðishólar eru gígaþyrping, og eldvörp njóta sérstakrar verndar samkvæm
 <h3><a href="https://www.hvalfjardarsveit.is/is/stjornsysla/fundargerdir-og-skyrslur/allar-fundargerdir/umhverfis-skipulags-natturuverndar-og-landbunadarnefnd/1622">Upplifunarmiðstöð í Fellsenda og smávirkjun í Kúhallará til afgreiðslu í Hvalfjarðarsveit</a></h3>
 <p class="source-title">04.11.2026 - Umhverfis- skipulags- náttúruverndar- og landbúnaðarnefnd 71. fundur</p>
 <p class="dek">Nefndin vill auglýsa 16 ha verslunar- og þjónustusvæði við Fellsenda og afgreiða aftur deiliskipulag með smávirkjun í Kúhallará.</p>
-<p class="deadline" data-deadline="2026-12-30"><strong>Frestur:</strong> <span class="deadline-date">30.12.2026</span></p>
 <p class="summary">Umhverfis-, skipulags-, náttúruverndar- og landbúnaðarnefnd Hvalfjarðarsveitar leggur til að <strong>breyting á aðalskipulagi og nýtt deiliskipulag fyrir Fellsenda</strong> verði auglýst. Þar yrði skilgreint um 16 ha verslunar- og þjónustusvæði (VÞ22) undir fornbílasafn, veitingar, sali, gistingu fyrir allt að 50 manns og afþreyingu utandyra. Einnig eru í tillögunni stígar milli Eiðisvatns og Akrafjalls, undirgöng undir Hringveg 1 og endurheimt votlendis. Sameiginlegt umhverfismat og samgöngumat fylgja tillögunum. Nefndin leggur líka til að ekki verði haldin sérstök kynning á deiliskipulaginu á vinnslustigi.
 
 Nefndin samþykkti einnig deiliskipulag Þórisstaða, sem nær til frístundabyggðar og <strong>smávirkjunar í Kúhallará</strong>, eftir athugasemdir HMS. Þær vörðuðu fjarlægð byggingarreita frá ánni, afmörkun vatnsbóla og vatnsverndarsvæða, fráveitu og minjavernd. Í öðrum liðum fundarins var fjallað um aðalskipulagsbreytingu vegna afnáms þynningarsvæðis iðjuveranna á Grundartanga, þar sem nefndin samþykkti að fá ráðgjafa í umhverfismálum. Þá var rætt um umsóknir í Framkvæmdasjóð ferðamannastaða vegna gönguleiða og náttúruverndar við Glym í Botnsá og um verulega deiliskipulagsbreytingu við Hafnarfjall II.</p>
