@@ -71090,5 +71090,93 @@
     "orgs": [
       "landvernd"
     ]
+  },
+  "stjornartidindi_b_7600f87b-6da0-4f04-88b9-8915050f00f0": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Skipulagsmál",
+      "Orkuframkvæmdir"
+    ],
+    "headline_is": "Bíldudalslína lögð í jörð ofan Bíldudals – breyting á aðalskipulagi Vesturbyggðar",
+    "dek_is": "Um 1,5 km af loftlínu verður skipt út fyrir 66 kV jarðstreng vegna fyrirhugaðra ofanflóðavarna.",
+    "summary_is": "Húsnæðis-, mannvirkja- og skipulagsstofnun (HMS) staðfesti 14. desember 2026 óverulega breytingu á aðalskipulagi Vesturbyggðar 2018–2035. Bæjarstjórn samþykkti hana 25. nóvember 2026. Samkvæmt breytingunni verður um 1,5 km kafli Bíldudalslínu ofan við þéttbýlið á Bíldudal lagður í jörð sem 66 kV jarðstrengur og núverandi loftlína á kaflanum tekin niður.\nBreytingin er gerð vegna fyrirhugaðra varna gegn snjóflóðum og skriðuföllum ofan við Bíldudal. Strenglögnin felur í sér jarðrask í hlíðinni ofan byggðarinnar. Þegar loftlínan fer hverfa hins vegar möstur og línur úr landslaginu.",
+    "action_needed": "Breytingin var afgreidd sem óveruleg samkvæmt 2. mgr. 36. gr. skipulagslaga nr. 123/2010. HMS hefur staðfest hana og hún tók gildi við birtingu í B-deild Stjórnartíðinda 30. desember 2026. Auglýsingin er á <a href='https://www.island.is/stjornartidindi/nr/7600f87b-6da0-4f04-88b9-8915050f00f0'>Stjórnartíðindum, B-deild nr. 1628/2026</a>.",
+    "deadline": null,
+    "location": "Bíldudalur, Vesturbyggð",
+    "project_is": "Bíldudalslína",
+    "case_refs": [
+      "stjornartidindi:B-1628/2026"
+    ],
+    "item_id": "stjornartidindi_b_7600f87b-6da0-4f04-88b9-8915050f00f0",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1628/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/7600f87b-6da0-4f04-88b9-8915050f00f0",
+    "date": "Wed, 30 Dec 2026 12:50:42 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "vestfirdir",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_e186fcec-0156-4ec2-9502-7fba75bf1983": {
+    "relevant": true,
+    "severity": "important",
+    "categories": [
+      "Skipulagsmál",
+      "Ferðaþjónusta",
+      "Víðerni"
+    ],
+    "headline_is": "Aðalskipulagsbreyting staðfest: stækkun ferðamannasvæðis við Tjaldafell",
+    "dek_is": "Svæðið AF51 stækkar í tæplega 15 ha og gistirúmum fjölgar úr 100 í allt að 190",
+    "summary_is": "HMS staðfesti 14. desember 2026 breytingu á <em>Aðalskipulagi Grímsnes- og Grafningshrepps 2020–2032</em> sem sveitarstjórn samþykkti 4. nóvember 2026. Með breytingunni stækkar afþreyingar- og ferðamannasvæði AF51 á skálasvæðinu við Tjaldafell í tæplega 15 ha. Ástæðan er áform um frekari uppbyggingu gistiþjónustu á svæðinu.\nLóðum fjölgar úr 10 í 13, gistirúmum úr 100 í allt að 190 og sett eru ákvæði um byggingarheimildir á lóðum. Tjaldafell er í lítt byggðu landi á jaðri hálendisins norðan Þingvalla. Breytingin gerir ráð fyrir nærri tvöföldun gistirýmis og meiri mannvirkjagerð á svæðinu.",
+    "action_needed": "Breytingin tók gildi við birtingu auglýsingar nr. 1627/2026 í B-deild Stjórnartíðinda 30. desember 2026. Málsmeðferð var samkvæmt 1. mgr. 36. gr. skipulagslaga nr. 123/2010. Næsta skref í uppbyggingunni er deiliskipulag fyrir svæðið. Gögn: <a href='https://www.island.is/stjornartidindi/nr/e186fcec-0156-4ec2-9502-7fba75bf1983'>Auglýsing nr. 1627/2026 í Stjórnartíðindum</a>.",
+    "deadline": null,
+    "location": "Tjaldafell, Grímsnes- og Grafningshreppi",
+    "project_is": "Ferðamannasvæði AF51 við Tjaldafell",
+    "case_refs": [
+      "stjornartidindi:B-1627/2026"
+    ],
+    "item_id": "stjornartidindi_b_e186fcec-0156-4ec2-9502-7fba75bf1983",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1627/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/e186fcec-0156-4ec2-9502-7fba75bf1983",
+    "date": "Wed, 30 Dec 2026 12:50:39 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "sudurland",
+    "orgs": [
+      "landvernd"
+    ]
+  },
+  "stjornartidindi_b_11ecfdc2-fb73-42e0-b1df-9d2ce2fe9363": {
+    "relevant": true,
+    "severity": "monitor",
+    "categories": [
+      "Loftslagsmál",
+      "Mengun"
+    ],
+    "headline_is": "Reglugerð um aðlögunarkerfi við landamæri vegna kolefnis (CBAM) tekur gildi",
+    "dek_is": "Fjórar EES-framkvæmdarreglugerðir um CBAM-skrána og viðurkennda skýrslugjafa eru innleiddar. Þær gilda frá 1. janúar 2027.",
+    "summary_is": "Umhverfis-, orku- og loftslagsráðuneytið hefur gefið út <a href='https://www.island.is/stjornartidindi/nr/11ecfdc2-fb73-42e0-b1df-9d2ce2fe9363'>reglugerð nr. 1600/2026</a> um aðlögunarkerfi við landamæri vegna kolefnis (CBAM). Með henni eru innleiddar framkvæmdarreglugerðir ESB 2024/3210 og 2025/2550 um CBAM-skrána og 2025/486 og 2025/2549 um skilyrði og málsmeðferð vegna stöðu viðurkennds CBAM-skýrslugjafa. Reglugerðin er sett með stoð í lögum nr. 116/2026.",
+    "action_needed": "Reglugerðin var birt í B-deild Stjórnartíðinda 30. desember 2026 og tekur gildi 1. janúar 2027. Textinn er í <a href='https://www.island.is/stjornartidindi/nr/11ecfdc2-fb73-42e0-b1df-9d2ce2fe9363'>auglýsingu í Stjórnartíðindum</a>.",
+    "deadline": null,
+    "location": null,
+    "project_is": "Aðlögunarkerfi við landamæri vegna kolefnis (CBAM)",
+    "case_refs": [
+      "stjornartidindi:B-1600/2026"
+    ],
+    "item_id": "stjornartidindi_b_11ecfdc2-fb73-42e0-b1df-9d2ce2fe9363",
+    "source_id": "stjornartidindi_b",
+    "title": "B deild 1600/2026",
+    "url": "https://www.island.is/stjornartidindi/nr/11ecfdc2-fb73-42e0-b1df-9d2ce2fe9363",
+    "date": "Wed, 30 Dec 2026 11:41:17 +0000",
+    "analysis_v": 2,
+    "text_v": 2,
+    "region": "landsvitt",
+    "orgs": [
+      "landvernd"
+    ]
   }
 }

@@ -5,11 +5,11 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 31.12.2026 kl. 06:59</em></p>
+<p><em>Síðast uppfært: 31.12.2026 kl. 20:09</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.11.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
-<p>Fjöldi virkra mála: <strong><span id="total-count">467</span></strong> (677 skjöl)</p>
+<p>Fjöldi virkra mála: <strong><span id="total-count">470</span></strong> (680 skjöl)</p>
 
 <p><a href="archive/">Sjá eldri mánuði í skjalasafni</a></p>
 
@@ -314,7 +314,17 @@ Einar E. Einarsson (Framsókn) lét bóka að Skatastaðavirkjun væri „besti 
 </div>
 </div>
 <div class="severity-section" data-severity="important">
-<h2>Mikilvæg mál <span class="group-count">74</span></h2>
+<h2>Mikilvæg mál <span class="group-count">75</span></h2>
+<div class="issue-item" id="stjornartidindi_b_e186fcec-0156-4ec2-9502-7fba75bf1983" data-region="sudurland" data-source="stjornartidindi_b" data-date="2026-12-30" data-category="skipulagsmál;ferðaþjónusta;víðerni" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">30.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/e186fcec-0156-4ec2-9502-7fba75bf1983">Aðalskipulagsbreyting staðfest: stækkun ferðamannasvæðis við Tjaldafell</a></h3>
+<p class="source-title">B deild 1627/2026</p>
+<p class="dek">Svæðið AF51 stækkar í tæplega 15 ha og gistirúmum fjölgar úr 100 í allt að 190</p>
+<p class="summary">HMS staðfesti 14. desember 2026 breytingu á <em>Aðalskipulagi Grímsnes- og Grafningshrepps 2020–2032</em> sem sveitarstjórn samþykkti 4. nóvember 2026. Með breytingunni stækkar afþreyingar- og ferðamannasvæði AF51 á skálasvæðinu við Tjaldafell í tæplega 15 ha. Ástæðan er áform um frekari uppbyggingu gistiþjónustu á svæðinu.
+Lóðum fjölgar úr 10 í 13, gistirúmum úr 100 í allt að 190 og sett eru ákvæði um byggingarheimildir á lóðum. Tjaldafell er í lítt byggðu landi á jaðri hálendisins norðan Þingvalla. Breytingin gerir ráð fyrir nærri tvöföldun gistirýmis og meiri mannvirkjagerð á svæðinu.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingin tók gildi við birtingu auglýsingar nr. 1627/2026 í B-deild Stjórnartíðinda 30. desember 2026. Málsmeðferð var samkvæmt 1. mgr. 36. gr. skipulagslaga nr. 123/2010. Næsta skref í uppbyggingunni er deiliskipulag fyrir svæðið. Gögn: <a href="https://www.island.is/stjornartidindi/nr/e186fcec-0156-4ec2-9502-7fba75bf1983" target="_blank" rel="noopener noreferrer">Auglýsing nr. 1627/2026 í Stjórnartíðindum</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta, Víðerni</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Tjaldafell, Grímsnes- og Grafningshreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+</div>
 <div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11394" data-region="vesturland" data-source="urskurdarnefnd" data-date="2026-12-30" data-category="vindorka;orkuframkvæmdir" data-severity="important">
 <p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://uua.is/urleits/uua2612007-vindorkugardur-ad-hrodnyjarstodum/">ÚUA fellir úr gildi gjaldtöku vegna umsóknar um virkjunarleyfi á Hróðnýjarstöðum</a></h3>
@@ -1296,7 +1306,26 @@ Sólbrekka ehf. óskar eftir þróunarsamningi til 24 mánaða um landsvæði vi
 </div>
 </div>
 <div class="severity-section" data-severity="monitor">
-<h2>Til eftirlits <span class="group-count">373</span></h2>
+<h2>Til eftirlits <span class="group-count">375</span></h2>
+<div class="issue-item" id="stjornartidindi_b_7600f87b-6da0-4f04-88b9-8915050f00f0" data-region="vestfirdir" data-source="stjornartidindi_b" data-date="2026-12-30" data-category="skipulagsmál;orkuframkvæmdir" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/7600f87b-6da0-4f04-88b9-8915050f00f0">Bíldudalslína lögð í jörð ofan Bíldudals – breyting á aðalskipulagi Vesturbyggðar</a></h3>
+<p class="source-title">B deild 1628/2026</p>
+<p class="dek">Um 1,5 km af loftlínu verður skipt út fyrir 66 kV jarðstreng vegna fyrirhugaðra ofanflóðavarna.</p>
+<p class="summary">Húsnæðis-, mannvirkja- og skipulagsstofnun (HMS) staðfesti 14. desember 2026 óverulega breytingu á aðalskipulagi Vesturbyggðar 2018–2035. Bæjarstjórn samþykkti hana 25. nóvember 2026. Samkvæmt breytingunni verður um 1,5 km kafli Bíldudalslínu ofan við þéttbýlið á Bíldudal lagður í jörð sem 66 kV jarðstrengur og núverandi loftlína á kaflanum tekin niður.
+Breytingin er gerð vegna fyrirhugaðra varna gegn snjóflóðum og skriðuföllum ofan við Bíldudal. Strenglögnin felur í sér jarðrask í hlíðinni ofan byggðarinnar. Þegar loftlínan fer hverfa hins vegar möstur og línur úr landslaginu.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingin var afgreidd sem óveruleg samkvæmt 2. mgr. 36. gr. skipulagslaga nr. 123/2010. HMS hefur staðfest hana og hún tók gildi við birtingu í B-deild Stjórnartíðinda 30. desember 2026. Auglýsingin er á <a href="https://www.island.is/stjornartidindi/nr/7600f87b-6da0-4f04-88b9-8915050f00f0" target="_blank" rel="noopener noreferrer">Stjórnartíðindum, B-deild nr. 1628/2026</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Orkuframkvæmdir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Bíldudalur, Vesturbyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vestfirðir</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_11ecfdc2-fb73-42e0-b1df-9d2ce2fe9363" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-12-30" data-category="loftslagsmál;mengun" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/11ecfdc2-fb73-42e0-b1df-9d2ce2fe9363">Reglugerð um aðlögunarkerfi við landamæri vegna kolefnis (CBAM) tekur gildi</a></h3>
+<p class="source-title">B deild 1600/2026</p>
+<p class="dek">Fjórar EES-framkvæmdarreglugerðir um CBAM-skrána og viðurkennda skýrslugjafa eru innleiddar. Þær gilda frá 1. janúar 2027.</p>
+<p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur gefið út <a href="https://www.island.is/stjornartidindi/nr/11ecfdc2-fb73-42e0-b1df-9d2ce2fe9363" target="_blank" rel="noopener noreferrer">reglugerð nr. 1600/2026</a> um aðlögunarkerfi við landamæri vegna kolefnis (CBAM). Með henni eru innleiddar framkvæmdarreglugerðir ESB 2024/3210 og 2025/2550 um CBAM-skrána og 2025/486 og 2025/2549 um skilyrði og málsmeðferð vegna stöðu viðurkennds CBAM-skýrslugjafa. Reglugerðin er sett með stoð í lögum nr. 116/2026.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Reglugerðin var birt í B-deild Stjórnartíðinda 30. desember 2026 og tekur gildi 1. janúar 2027. Textinn er í <a href="https://www.island.is/stjornartidindi/nr/11ecfdc2-fb73-42e0-b1df-9d2ce2fe9363" target="_blank" rel="noopener noreferrer">auglýsingu í Stjórnartíðindum</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Loftslagsmál, Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://www.horgarsveit.is/is/stjornsysla/stjornsysla/fundargerdir/sveitarstjorn/sveitarstjorn-fundur-nr-213">Færanleg malbikunarstöð á Skútum og breytt notkun lóðar á vatnsverndarsvæði í Hörgársveit</a></h3>

@@ -5,7 +5,7 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 31.12.2026 kl. 06:59</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 31.12.2026 kl. 20:09</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
 <p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.11.2026</span></p>
@@ -13,19 +13,19 @@ title: Vaktin — Náttúruverndareftirlit
 </div>
 <div class="status-card">
 <p class="status-card-head eyebrow"><span>Staðan núna</span> <span>31.12.2026</span></p>
-<p class="status-total"><span class="status-total-num">467</span> <span class="status-total-label">virk mál</span></p>
+<p class="status-total"><span class="status-total-num">470</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
 <li data-severity="critical">Aðkallandi <b>20</b></li>
-<li data-severity="important">Mikilvæg <b>74</b></li>
-<li data-severity="monitor">Til eftirlits <b>373</b></li>
+<li data-severity="important">Mikilvæg <b>75</b></li>
+<li data-severity="monitor">Til eftirlits <b>375</b></li>
 </ul>
 </div>
 </section>
 
 <section class="facts">
 <div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.11.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">31.12.2026 kl. 06:56</p></div>
-<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">61 af 85 í lagi</a> &middot; 24 með frávik</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">31.12.2026 kl. 20:01</p></div>
+<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">64 af 85 í lagi</a> &middot; 21 með frávik</p></div>
 </section>
 
 <nav class="quick" aria-label="Flýtileiðir">
@@ -88,6 +88,26 @@ Deiliskipulagið nær til vinnsluhola, rannsóknarholu, niðurdælingarhola, man
 
 <p class="section-lede">Nýjustu færslurnar sem eru nú virkar í kerfinu.</p>
 
+<div class="issue-item" id="stjornartidindi_b_7600f87b-6da0-4f04-88b9-8915050f00f0" data-region="vestfirdir" data-source="stjornartidindi_b" data-date="2026-12-30" data-category="skipulagsmál;orkuframkvæmdir" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/7600f87b-6da0-4f04-88b9-8915050f00f0">Bíldudalslína lögð í jörð ofan Bíldudals – breyting á aðalskipulagi Vesturbyggðar</a></h3>
+<p class="source-title">B deild 1628/2026</p>
+<p class="dek">Um 1,5 km af loftlínu verður skipt út fyrir 66 kV jarðstreng vegna fyrirhugaðra ofanflóðavarna.</p>
+<p class="summary">Húsnæðis-, mannvirkja- og skipulagsstofnun (HMS) staðfesti 14. desember 2026 óverulega breytingu á aðalskipulagi Vesturbyggðar 2018–2035. Bæjarstjórn samþykkti hana 25. nóvember 2026. Samkvæmt breytingunni verður um 1,5 km kafli Bíldudalslínu ofan við þéttbýlið á Bíldudal lagður í jörð sem 66 kV jarðstrengur og núverandi loftlína á kaflanum tekin niður.
+Breytingin er gerð vegna fyrirhugaðra varna gegn snjóflóðum og skriðuföllum ofan við Bíldudal. Strenglögnin felur í sér jarðrask í hlíðinni ofan byggðarinnar. Þegar loftlínan fer hverfa hins vegar möstur og línur úr landslaginu.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingin var afgreidd sem óveruleg samkvæmt 2. mgr. 36. gr. skipulagslaga nr. 123/2010. HMS hefur staðfest hana og hún tók gildi við birtingu í B-deild Stjórnartíðinda 30. desember 2026. Auglýsingin er á <a href="https://www.island.is/stjornartidindi/nr/7600f87b-6da0-4f04-88b9-8915050f00f0" target="_blank" rel="noopener noreferrer">Stjórnartíðindum, B-deild nr. 1628/2026</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Orkuframkvæmdir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Bíldudalur, Vesturbyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vestfirðir</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_e186fcec-0156-4ec2-9502-7fba75bf1983" data-region="sudurland" data-source="stjornartidindi_b" data-date="2026-12-30" data-category="skipulagsmál;ferðaþjónusta;víðerni" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">30.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/e186fcec-0156-4ec2-9502-7fba75bf1983">Aðalskipulagsbreyting staðfest: stækkun ferðamannasvæðis við Tjaldafell</a></h3>
+<p class="source-title">B deild 1627/2026</p>
+<p class="dek">Svæðið AF51 stækkar í tæplega 15 ha og gistirúmum fjölgar úr 100 í allt að 190</p>
+<p class="summary">HMS staðfesti 14. desember 2026 breytingu á <em>Aðalskipulagi Grímsnes- og Grafningshrepps 2020–2032</em> sem sveitarstjórn samþykkti 4. nóvember 2026. Með breytingunni stækkar afþreyingar- og ferðamannasvæði AF51 á skálasvæðinu við Tjaldafell í tæplega 15 ha. Ástæðan er áform um frekari uppbyggingu gistiþjónustu á svæðinu.
+Lóðum fjölgar úr 10 í 13, gistirúmum úr 100 í allt að 190 og sett eru ákvæði um byggingarheimildir á lóðum. Tjaldafell er í lítt byggðu landi á jaðri hálendisins norðan Þingvalla. Breytingin gerir ráð fyrir nærri tvöföldun gistirýmis og meiri mannvirkjagerð á svæðinu.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingin tók gildi við birtingu auglýsingar nr. 1627/2026 í B-deild Stjórnartíðinda 30. desember 2026. Málsmeðferð var samkvæmt 1. mgr. 36. gr. skipulagslaga nr. 123/2010. Næsta skref í uppbyggingunni er deiliskipulag fyrir svæðið. Gögn: <a href="https://www.island.is/stjornartidindi/nr/e186fcec-0156-4ec2-9502-7fba75bf1983" target="_blank" rel="noopener noreferrer">Auglýsing nr. 1627/2026 í Stjórnartíðindum</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta, Víðerni</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Tjaldafell, Grímsnes- og Grafningshreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
+</div>
 <div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11394" data-region="vesturland" data-source="urskurdarnefnd" data-date="2026-12-30" data-category="vindorka;orkuframkvæmdir" data-severity="important">
 <p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">30.12.2026</span></p>
 <h3><a href="https://uua.is/urleits/uua2612007-vindorkugardur-ad-hrodnyjarstodum/">ÚUA fellir úr gildi gjaldtöku vegna umsóknar um virkjunarleyfi á Hróðnýjarstöðum</a></h3>
@@ -98,6 +118,15 @@ Deiliskipulagið nær til vinnsluhola, rannsóknarholu, niðurdælingarhola, man
 Nefndin tók ekki afstöðu til kröfu um endurgreiðslu, enda tekur hún ekki nýjar ákvarðanir í málum. Úrskurðurinn breytir engu um stöðu vindorkuversins sjálfs, því virkjunarleyfisumsókninni var vísað frá. Hann gefur þó fordæmi um hvenær Umhverfis- og orkustofnun má innheimta gjald vegna leyfisumsókna samkvæmt raforkulögum.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Úrskurðurinn er endanlegur á stjórnsýslustigi. Krafa um endurgreiðslu reikningsins kemur til kasta Umhverfis- og orkustofnunar. Úrskurðinn má lesa á vef ÚUA: <a href="https://uua.is/urleits/uua2612007-vindorkugardur-ad-hrodnyjarstodum/" target="_blank" rel="noopener noreferrer">Úrskurður UUA2612007</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vindorka, Orkuframkvæmdir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hróðnýjarstaðir, Dalabyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
+</div>
+<div class="issue-item" id="stjornartidindi_b_11ecfdc2-fb73-42e0-b1df-9d2ce2fe9363" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-12-30" data-category="loftslagsmál;mengun" data-severity="monitor">
+<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
+<h3><a href="https://www.island.is/stjornartidindi/nr/11ecfdc2-fb73-42e0-b1df-9d2ce2fe9363">Reglugerð um aðlögunarkerfi við landamæri vegna kolefnis (CBAM) tekur gildi</a></h3>
+<p class="source-title">B deild 1600/2026</p>
+<p class="dek">Fjórar EES-framkvæmdarreglugerðir um CBAM-skrána og viðurkennda skýrslugjafa eru innleiddar. Þær gilda frá 1. janúar 2027.</p>
+<p class="summary">Umhverfis-, orku- og loftslagsráðuneytið hefur gefið út <a href="https://www.island.is/stjornartidindi/nr/11ecfdc2-fb73-42e0-b1df-9d2ce2fe9363" target="_blank" rel="noopener noreferrer">reglugerð nr. 1600/2026</a> um aðlögunarkerfi við landamæri vegna kolefnis (CBAM). Með henni eru innleiddar framkvæmdarreglugerðir ESB 2024/3210 og 2025/2550 um CBAM-skrána og 2025/486 og 2025/2549 um skilyrði og málsmeðferð vegna stöðu viðurkennds CBAM-skýrslugjafa. Reglugerðin er sett með stoð í lögum nr. 116/2026.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Reglugerðin var birt í B-deild Stjórnartíðinda 30. desember 2026 og tekur gildi 1. janúar 2027. Textinn er í <a href="https://www.island.is/stjornartidindi/nr/11ecfdc2-fb73-42e0-b1df-9d2ce2fe9363" target="_blank" rel="noopener noreferrer">auglýsingu í Stjórnartíðindum</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Loftslagsmál, Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
 </div>
 <div class="issue-item" id="horgarsveit_sveitarstjorn-fundur-nr-213" data-region="nordurland" data-source="horgarsveit" data-date="2026-12-30" data-category="skipulagsmál;mengun;vatnsvernd" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
@@ -123,37 +152,6 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 Önnur atriði yfirlitsins snúa að velferð búfjár, hrossa og gæludýra, t.d. vörslusviptingum og sektum. Þau tengjast ekki náttúruvernd. Yfirlitið er birt í <a href="https://www.mast.is/is/um-mast/frettir/frettir/stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agust-og-september-2026" target="_blank" rel="noopener noreferrer">frétt Matvælastofnunar</a>.</p>
 <p class="action"><strong>Frestir og gögn:</strong> Yfirlitið er birt í <a href="https://www.mast.is/is/um-mast/frettir/frettir/stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agust-og-september-2026" target="_blank" rel="noopener noreferrer">frétt Matvælastofnunar</a>. Þar kemur ekki fram hvaða fiskeldisfyrirtæki var sektað né hvaða eldissvæði á í hlut.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Fiskeldi og sjávarútvegur</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.mast.is">Matvælastofnun (MAST)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 28.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
-</div>
-<div class="issue-item" id="umhverfisraduneytid_2026-12-23" data-region="landsvitt" data-source="umhverfisraduneytid" data-date="2026-12-28" data-category="loftslagsmál" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">28.12.2026</span></p>
-<h3><a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-23">Samráði lokið um fyrstu heildstæðu loftslagsstefnu Íslands – drög væntanleg 2027</a></h3>
-<p class="source-title">Áfanga lokið í samráði um fyrstu loftslagsstefnu Íslands</p>
-<p class="dek">Niðurstöður fimm vinnufunda liggja fyrir. Drög að stefnunni fara í Samráðsgátt snemma árs 2027.</p>
-<p class="summary">Ráðgefandi stýrihópur um samráð vegna fyrstu heildstæðu loftslagsstefnu Íslands hefur lokið störfum. Fulltrúi umhverfis- og náttúruverndarsamtaka sat í hópnum. Haldnir voru fimm vinnufundir um megináherslur stefnunnar: orkuskipti, náttúrumiðaðar lausnir, tæknilausnir og nýsköpun, innviði og hlutverk sveitarfélaga og réttlát umskipti. Sjálfbærnistofnun Háskóla Íslands tók niðurstöðurnar saman. Þar var nokkur samhljómur um langtímasýn og um að loftslagsmarkmiðum fylgi raunhæfar og fjármagnaðar aðgerðir.
-
-Kveðið er á um gerð stefnunnar í frumvarpi til nýrra <strong>loftslagslaga</strong> sem ráðherra lagði fram í október 2026. Í stefnunni eiga að vera skammtímamarkmið til eins árs, millimarkmið til fimm ára og langtímamarkmið til 25 ára. Hún á að vera grunnur aðgerða til að draga úr losun og aðlagast loftslagsbreytingum. Þar sem orkuskipti og náttúrumiðaðar lausnir eru meðal megináherslna getur stefnan til lengri tíma haft áhrif á orkuframkvæmdir og landnotkun.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Lokasamantekt Sjálfbærnistofnunar Háskóla Íslands um vinnufundina hefur verið birt á vef Stjórnarráðsins (<a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-23" target="_blank" rel="noopener noreferrer">frétt ráðuneytisins</a>). Stefnt er að því að birta drög að loftslagsstefnunni í Samráðsgátt stjórnvalda snemma árs 2027. Þá gefst almenningi og hagaðilum kostur á að senda umsagnir.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Loftslagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.stjornarradid.is/raduneyti/umhverfis-orku-og-loftslagsraduneytid/">Umhverfis-, orku- og loftslagsráðuneytið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 28.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Ísland</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
-</div>
-<div class="issue-item" id="lbl_2026_238_20261223001A" data-region="vesturland" data-source="logbirtingablad" data-date="2026-12-28" data-category="skipulagsmál;mengun" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">28.12.2026</span></p>
-<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-238-2026.pdf">Þjónustustöð N1 í Fossnesi og íbúðabyggð Langadæl á Stokkseyri – deiliskipulag í Árborg</a></h3>
-<p class="source-title">Lbl. 238/2026: Auglýsing um skipulag - Sveitarfélagið Árborg</p>
-<p class="dek">Ný lóð fyrir eldsneytis- og þjónustustöð N1 með nýrri aðkomu frá Ölfusvegi á Selfossi. Athugasemdafrestur er til 5. febrúar 2027.</p>
-<p class="deadline" data-deadline="2027-02-05"><strong>Frestur:</strong> <span class="deadline-date">05.02.2027</span></p>
-<p class="summary">Sveitarfélagið Árborg auglýsir tvær deiliskipulagstillögur. Önnur þeirra er breyting á deiliskipulagi Fossness og Mýrarlands á Selfossi. Þar er skilgreind ný lóð fyrir þjónustustöð N1 með byggingarreit, byggingarheimildum og nýrri aðkomu frá Ölfusvegi. Í eldsneytisstöðvum er meðhöndlað olíuefni, en tillagan segir ekki hversu langt lóðin er frá Ölfusá.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Tillögurnar eru auglýstar frá 23. desember 2026 til og með 5. febrúar 2027. Þær liggja frammi á skrifstofu skipulagsfulltrúa að Austurvegi 67 á Selfossi og eru einnig birtar á www.arborg.is og <a href="https://www.skipulagsgatt.is" target="_blank" rel="noopener noreferrer">Skipulagsgátt</a>. Athugasemdum má skila undir viðeigandi máli í Skipulagsgátt, skriflega á skrifstofu skipulagsfulltrúa eða í tölvupósti á skipulag@arborg.is. Frestur til athugasemda er til og með 5. febrúar 2027. Kæra má ákvörðunina til ÚUA innan mánaðar frá því að auglýsing um gildistöku birtist í B-deild Stjórnartíðinda. Auglýsingin sjálf er í <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-238-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaði 238/2026</a>.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 28.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Fossnes og Mýrar, Selfossi, Sveitarfélaginu Árborg</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
-</div>
-<div class="issue-item" id="stjornartidindi_b_61d69325-da63-40e5-95e4-65ace60c8b05" data-region="landsvitt" data-source="stjornartidindi_b" data-date="2026-12-23" data-category="skipulagsmál" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">23.12.2026</span></p>
-<h3><a href="https://www.island.is/stjornartidindi/nr/61d69325-da63-40e5-95e4-65ace60c8b05">Deiliskipulag Vaðlabrekku stækkað vegna íbúðarlóðar Halllands 7 á Svalbarðsströnd</a></h3>
-<p class="source-title">B deild 1490/2026</p>
-<p class="dek">Skipulagssvæðið stækkar til norðurs með einni rúmlega 4.000 m² íbúðarlóð. Breytingin hefur þegar tekið gildi.</p>
-<p class="summary">Sveitarstjórn Svalbarðsstrandarhrepps samþykkti 10. nóvember 2026 breytingu á deiliskipulagi Vaðlabrekku. Með henni stækkar skipulagssvæðið til norðurs og þar bætist við íbúðarlóðin Hallland 7 (L222164). Lóðin er 4.007 m² og liggur að Blásölum til suðurs.
-Á lóðinni er byggingarreitur fyrir tveggja hæða íbúðarhús með sambyggðri bílgeymslu, að hámarki 400 m² og 9 m á hæð. Aðkoma verður úr norðri um landið Hallland (L152900). Um er að ræða eina íbúðarlóð við núverandi byggð og áhrif á náttúru eru takmörkuð.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Breytingin öðlaðist gildi með <a href="https://www.island.is/stjornartidindi/nr/61d69325-da63-40e5-95e4-65ace60c8b05" target="_blank" rel="noopener noreferrer">auglýsingu nr. 1490/2026 í B-deild Stjórnartíðinda</a> þann 23. desember 2026. Að öðru leyti gildir greinargerð gildandi deiliskipulags.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Skipulagsmál</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 23.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Vaðlabrekka, Hallland 7, Svalbarðsstrandarhreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
 </div>
 
 ---
