@@ -1,10 +1,10 @@
 {
-  "run_start": "2026-12-31T20:01:49.360819",
+  "run_start": "2027-01-01T07:20:43.809976",
   "sources": {
     "samradsgatt": {
       "status": "ok",
       "items": 0,
-      "fetched": 64,
+      "fetched": 63,
       "last_new": "2026-12-28T22:52:10"
     },
     "skipulagsgatt": {
@@ -80,16 +80,17 @@
       "last_new": "2026-12-30T23:43:13"
     },
     "logbirtingablad": {
-      "status": "ok",
-      "items": 17,
+      "status": "error",
+      "items": 0,
       "fetched": 0,
+      "error": "10 failed request(s), first: HTTP 404 (https://files.logbirtingablad.is/adverts/issues/2027/lbl-100-2027.pdf)",
       "last_new": "2026-12-31T20:05:48"
     },
     "stjornartidindi_b": {
       "status": "ok",
-      "items": 100,
+      "items": 19,
       "fetched": 100,
-      "last_new": "2026-12-31T20:05:48"
+      "last_new": "2027-01-01T07:23:30"
     },
     "stjornartidindi_c": {
       "status": "ok",
@@ -259,7 +260,7 @@
     "olfus": {
       "status": "stale",
       "items": 0,
-      "fetched": 15,
+      "fetched": 14,
       "last_new": "2026-10-17T18:25:58"
     },
     "seltjarnarnes": {
@@ -519,9 +520,9 @@
     }
   },
   "analysis": {
-    "total": 117,
-    "relevant": 3,
-    "not_relevant": 114,
+    "total": 19,
+    "relevant": 2,
+    "not_relevant": 17,
     "failed": 0,
     "skipped_no_content": 0,
     "no_content_sources": {},
@@ -531,8 +532,8 @@
   },
   "errors": [
     "No new items for a long time: ust (75 d), natturufraedistofnun (75 d), hafnarfjordur (75 d), mosfellsbaer (75 d), olfus (75 d), dalabyggd (75 d), eyja_og_miklaholtshreppur (75 d), skorradalshreppur (75 d), bolungarvik (75 d), sudavik (73 d), fljotsdalshreppur (75 d), floahreppur (75 d), grimsnes_og_grafningshreppur (75 d), skaftarhreppur (63 d), arborg (75 d)",
-    "Sources failed: akureyri (3 failed request(s), first: HTTP 429 (https://www.akureyri.is/stjornskipulag/fundargerdir)); hornafjordur (1 failed request(s), first: HTTP 404 (https://www.hornafjordur.is/stjornsysla/stjorn/fundargerdir/SearchMeetings.aspx)); fjardabyggd (1 failed request(s), first: HTTP 404 (https://www.fjardabyggd.is/stjornsysla/utgafa-tolfraedi/fundargerdir)); dalvikurbyggd (1 failed request(s), first: HTTP 404 (https://www.dalvikurbyggd.is/is/stjornsysla/stjornkerfi/fundargerdir)); vestmannaeyjar (2 failed request(s), first: ConnectTimeout (https://ibuagatt.vestmannaeyjar.is/meetingsearch/searchmeetings.aspx)); asahreppur (1 failed request(s), first: HTTP 404 (https://www.asahreppur.is/fundargerdir))"
+    "Sources failed: logbirtingablad (10 failed request(s), first: HTTP 404 (https://files.logbirtingablad.is/adverts/issues/2027/lbl-100-2027.pdf)); akureyri (3 failed request(s), first: HTTP 429 (https://www.akureyri.is/stjornskipulag/fundargerdir)); hornafjordur (1 failed request(s), first: HTTP 404 (https://www.hornafjordur.is/stjornsysla/stjorn/fundargerdir/SearchMeetings.aspx)); fjardabyggd (1 failed request(s), first: HTTP 404 (https://www.fjardabyggd.is/stjornsysla/utgafa-tolfraedi/fundargerdir)); dalvikurbyggd (1 failed request(s), first: HTTP 404 (https://www.dalvikurbyggd.is/is/stjornsysla/stjornkerfi/fundargerdir)); vestmannaeyjar (2 failed request(s), first: ConnectTimeout (https://ibuagatt.vestmannaeyjar.is/meetingsearch/searchmeetings.aspx)); asahreppur (1 failed request(s), first: HTTP 404 (https://www.asahreppur.is/fundargerdir))"
   ],
-  "run_end": "2026-12-31T20:09:51.163142",
+  "run_end": "2027-01-01T07:24:15.096428",
   "ok": false
 }

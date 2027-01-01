@@ -5,27 +5,27 @@ title: Vaktin — Náttúruverndareftirlit
 
 <section class="hero">
 <div class="hero-text">
-<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 31.12.2026 kl. 20:09</p>
+<p class="eyebrow">Náttúruverndareftirlit &middot; Uppfært 01.01.2027 kl. 07:24</p>
 <h1 class="hero-title">Vaktin <span class="hero-title-sub">Sjálfvirk vöktun opinberra mála er varða náttúruvernd.</span></h1>
 <p class="hero-lede">Vaktin sýnir ný og virk mál sem geta skipt náttúruverndarsamtök máli. Gögnin eru dregin beint úr nýjustu keyrslu kerfisins.</p>
-<p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.11.2026</span></p>
+<p class="hero-actions"><a class="btn" href="reports/">Skoða virk mál <span aria-hidden="true">→</span></a> <span class="eyebrow hero-note">Virk mál frá 01.12.2026</span></p>
 <form class="hero-search search-field" action="reports/" method="get" role="search"><label class="sr-only" for="hero-search-input">Leita í málum</label><input class="search-input" id="hero-search-input" type="search" name="q" placeholder="Leita í málum og skjalasafni" enterkeyhint="search" autocomplete="off"></form>
 </div>
 <div class="status-card">
-<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>31.12.2026</span></p>
-<p class="status-total"><span class="status-total-num">470</span> <span class="status-total-label">virk mál</span></p>
+<p class="status-card-head eyebrow"><span>Staðan núna</span> <span>01.01.2027</span></p>
+<p class="status-total"><span class="status-total-num">259</span> <span class="status-total-label">virk mál</span></p>
 <ul class="status-rows">
-<li data-severity="critical">Aðkallandi <b>20</b></li>
-<li data-severity="important">Mikilvæg <b>75</b></li>
-<li data-severity="monitor">Til eftirlits <b>375</b></li>
+<li data-severity="critical">Aðkallandi <b>11</b></li>
+<li data-severity="important">Mikilvæg <b>36</b></li>
+<li data-severity="monitor">Til eftirlits <b>212</b></li>
 </ul>
 </div>
 </section>
 
 <section class="facts">
-<div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.11.2026</p></div>
-<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">31.12.2026 kl. 20:01</p></div>
-<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">64 af 85 í lagi</a> &middot; 21 með frávik</p></div>
+<div class="fact"><p class="eyebrow">Virkt tímabil</p><p class="fact-value">Frá 01.12.2026</p></div>
+<div class="fact"><p class="eyebrow">Nýjasta keyrsla</p><p class="fact-value">01.01.2027 kl. 07:20</p></div>
+<div class="fact"><p class="eyebrow">Gagnalindir</p><p class="fact-value"><a href="sources/">63 af 85 í lagi</a> &middot; 22 með frávik</p></div>
 </section>
 
 <nav class="quick" aria-label="Flýtileiðir">
@@ -50,23 +50,6 @@ Nefndin taldi að lög nr. 66/2026 um breytingu á lögum nr. 48/2011 um verndar
 <p class="action"><strong>Frestir og gögn:</strong> Úrskurðurinn er endanlegur á stjórnsýslustigi og frávísun umsóknarinnar stendur. Framkvæmdaraðili getur sent beiðni um að verkefnisstjórn rammaáætlunar fjalli um virkjunarhugmyndina til Umhverfis- og orkustofnunar, sbr. 2. og 3. mgr. 9. gr. laga nr. 48/2011. Gögn: <a href="https://uua.is/urleits/uua2611008-vindorkugardur-ad-hrodnyjarstodum/" target="_blank" rel="noopener noreferrer">úrskurður ÚUA í máli nr. UUA2611008</a>. Fyrir liggur einnig álit Húsnæðis-, mannvirkja- og skipulagsstofnunar frá 13. júlí 2026 um matsskýrslu framkvæmdaraðila.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Vindorka, Orkuframkvæmdir, Umhverfismat</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hróðnýjarstaðir, Dalabyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vesturland</span></span></div>
 </div>
-<div class="issue-item" id="lbl_2026_199_20261029019A" data-region="vestfirdir" data-source="logbirtingablad skipulagsgatt skipulagsstofnun strandabyggd" data-date="2026-12-28" data-category="skipulagsmál;orkuframkvæmdir;víðerni;vatnsvernd;vegagerð;umhverfismat;jökulár" data-severity="critical">
-<p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">18.11.2026</span></p>
-<h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-199-2026.pdf">Breyting á deiliskipulagi Kvíslatunguvirkjunar í Strandabyggð auglýst</a></h3>
-<p class="source-title">Lbl. 199/2026: Auglýsing um skipulag - Strandabyggð</p>
-<p class="dek">Vinnuvegir verða færðir og efnistökusvæðum, framkvæmdareitum og mannvirkjum breytt. Frestur til athugasemda er til 11. desember.</p>
-<p class="deadline" data-deadline="2027-01-26"><strong>Frestur:</strong> <span class="deadline-date">26.01.2027</span></p>
-<p class="summary">Sveitarstjórn Strandabyggðar samþykkti 13. október 2026 að auglýsa tillögu að breytingu á deiliskipulagi <strong>Kvíslatunguvirkjunar</strong>, samkvæmt 1. mgr. 43. gr. skipulagslaga nr. 123/2010. Í breytingunni felst að vinnuvegir verða færðir til og breytingar gerðar á efnistökusvæðum, framkvæmdareitum, lóðamörkum og mannvirkjum.
-
-Kvíslatunguvirkjun er vatnsaflsvirkjun með miðlun og veitum á heiðum Stranda, á lítt snortnu landi. Tilfærsla vinnuvega og breytt efnistaka getur breytt umfangi rasks á svæðinu frá því sem gildandi deiliskipulag gerir ráð fyrir.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Tillagan er aðgengileg í Skipulagsgátt, mál nr. 1242/2026. Þar má skila skriflegum athugasemdum til og með 11. desember 2026. Auglýsingin birtist í <a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-199-2026.pdf" target="_blank" rel="noopener noreferrer">Lögbirtingablaðinu nr. 199/2026</a>.</p>
-<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">3</span></summary><ol class="related-list">
-<li id="skipgatt_5829" data-severity="important"><span class="related-date">28.12.2026</span> <a href="https://www.skipulagsgatt.is/issues/2026/1474/">Jarðstrengur frá Kvíslatunguvirkjun í Selárdal til Hólmavíkur – matsskylda</a> <span class="related-meta">Skipulagsgátt · Mikilvægt</span></li>
-<li id="skip_4lBtYeHFa3TwvP1pX4POqN" data-severity="important"><span class="related-date">01.12.2026</span> <a href="https://island.is/s/hms/gagnagrunnur-umhverfismats/kvislatunguvirkjun-breytingar-a-efnistoku-1-12-2026">Breytt efnistaka vegna Kvíslatunguvirkjunar ekki háð umhverfismati</a> <span class="related-meta">Skipulagsstofnun (HMS) · Mikilvægt</span></li>
-<li id="strandabyggd_sveitarstjorn-strandabyggdar-1397" data-severity="critical"><span class="related-date">11.11.2026</span> <a href="https://www.strandabyggd.is/stjornsysla/fundargerdir/sveitarstjorn-strandabyggdar/sveitarstjorn-strandabyggdar-1397">Kvíslatunguvirkjun í kynningarferli í Skipulagsgátt – Strandabyggð fær umsögn HMS</a> <span class="related-meta">Strandabyggð · Aðkallandi</span></li>
-</ol></details>
-<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Orkuframkvæmdir, Víðerni, Vatnsvernd, Vegagerð, Umhverfismat, Jökulár</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 18.11.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Strandabyggð, Strandir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vestfirðir</span></span></div>
-</div>
 <div class="issue-item" id="lbl_2026_235_20261218017A" data-region="sudurnes" data-source="logbirtingablad grindavik" data-date="2026-12-23" data-category="skipulagsmál;umhverfismat;orkuframkvæmdir;náttúruvernd;vatnsvernd" data-severity="critical">
 <p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">23.12.2026</span></p>
 <h3><a href="https://files.logbirtingablad.is/adverts/issues/2026/lbl-235-2026.pdf">Skipulagstillögur um jarðhitanýtingu í Eldvörpum auglýstar ásamt umhverfismatsskýrslu</a></h3>
@@ -83,6 +66,17 @@ Deiliskipulagið nær til vinnsluhola, rannsóknarholu, niðurdælingarhola, man
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Umhverfismat, Orkuframkvæmdir, Náttúruvernd, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://logbirtingablad.is">Lögbirtingablaðið</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 23.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Eldvörp, Grindavík, Reykjanesskagi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurnes</span></span></div>
 </div>
+<div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11390" data-region="landsvitt" data-source="urskurdarnefnd" data-date="2026-12-22" data-category="umhverfismat;orkuframkvæmdir;náttúruvernd;jökulár;víðerni;votlendi;vatnsvernd;fuglalíf;líffræðilegur fjölbreytileiki" data-severity="critical">
+<p class="kicker"><span class="kicker-sev">Aðkallandi</span> <span class="kicker-date">22.12.2026</span></p>
+<h3><a href="https://uua.is/urleits/uua2609006-thjorsarkvisl-2/">ÚUA fellir aftur úr gildi ákvörðun um að veiting Austurkvíslar sé ekki matsskyld</a></h3>
+<p class="source-title">UUA2609006 Þjórsárkvísl</p>
+<p class="dek">Ekki er búið að sýna fram á að veiting Austurkvíslar í friðlandi Þjórsárvera hafi ekki umtalsverð umhverfisáhrif. Ákvörðun HMS fellur úr gildi öðru sinni.</p>
+<p class="summary">Úrskurðarnefnd umhverfis- og auðlindamála felldi 21. desember 2026 úr gildi ákvörðun HMS frá 28. ágúst 2026 um að veiting Landsvirkjunar á Austurkvísl Þjórsárkvísla í fyrri farveg skuli ekki háð mati á umhverfisáhrifum. Kærendur voru Landvernd, Náttúrugrið og Vinir Þjórsárvera. Þetta er í annað sinn sem ákvörðun um matsskyldu framkvæmdarinnar er felld úr gildi, en áður felldi nefndin ákvörðun Skipulagsstofnunar frá 4. júlí 2025 úr gildi í máli nr. UUA2602014. Framkvæmdin felst í tæplega 600 m langri og 50 m breiðri rás og leiðigarði innan friðlands Þjórsárvera, sem er Ramsar-svæði á miðhálendinu. Á meðan engin gild matsskylduákvörðun liggur fyrir eru ekki forsendur fyrir leyfisveitingu.
+
+Að mati nefndarinnar var mótsögn í ákvörðun HMS. Stofnunin taldi verndargildi svæðisins mjög hátt en áhrifin samt óveruleg. Samkvæmt friðlýsingarskilmálum (auglýsingu nr. 870/2017) á svæðið að fá að þróast eftir náttúrulegum lögmálum, og inngrip í vatnafar getur því tæplega talist eðlileg breyting. Endurtekin inngrip vegna viðhalds leiðigarðsins, sem talinn er duga í 5–10 ár, eru fremur rök fyrir því að áhrifin séu umtalsverð. Nefndin vísaði til varúðarreglunnar og sagði að á svo verðmætu svæði þurfi minna til svo framkvæmd teljist líkleg til að hafa umtalsverð áhrif. Nefndin gagnrýndi einnig að HMS leitaði ekki nýrra umsagna um viðbótargögnin og að ekki væri stofnað nýtt mál í Skipulagsgátt, svo áskrifendur fengu enga tilkynningu.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Úrskurðurinn er endanlegur á stjórnsýslustigi. Til að framkvæmdin geti haldið áfram þarf HMS að taka nýja ákvörðun um matsskyldu, eða framkvæmdin þarf að fara í umhverfismat samkvæmt 21.–24. gr. laga nr. 111/2021. Úrskurðurinn er birtur á vef nefndarinnar: <a href="https://uua.is/urleits/uua2609006-thjorsarkvisl-2/" target="_blank" rel="noopener noreferrer">úrskurður ÚUA í máli nr. UUA2609006</a>.</p>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Umhverfismat, Orkuframkvæmdir, Náttúruvernd, Jökulár, Víðerni, Votlendi, Vatnsvernd, Fuglalíf, Líffræðilegur fjölbreytileiki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://uua.is">Úrskurðarnefnd umhverfis- og auðlindamála</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 22.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Þjórsárver, Austurkvísl Þjórsárkvísla ofan Þjórsárlóns, Skeiða- og Gnúpverjahreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+</div>
 
 ## Nýjustu mál
 
@@ -90,22 +84,22 @@ Deiliskipulagið nær til vinnsluhola, rannsóknarholu, niðurdælingarhola, man
 
 <div class="issue-item" id="stjornartidindi_b_7600f87b-6da0-4f04-88b9-8915050f00f0" data-region="vestfirdir" data-source="stjornartidindi_b" data-date="2026-12-30" data-category="skipulagsmál;orkuframkvæmdir" data-severity="monitor">
 <p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">30.12.2026</span></p>
-<h3><a href="https://www.island.is/stjornartidindi/nr/7600f87b-6da0-4f04-88b9-8915050f00f0">Bíldudalslína lögð í jörð ofan Bíldudals – breyting á aðalskipulagi Vesturbyggðar</a></h3>
+<h3><a href="https://www.island.is/stjornartidindi/nr/7600f87b-6da0-4f04-88b9-8915050f00f0">Bíldudalslína lögð í jörð ofan við Bíldudal – breyting á aðalskipulagi staðfest</a></h3>
 <p class="source-title">B deild 1628/2026</p>
-<p class="dek">Um 1,5 km af loftlínu verður skipt út fyrir 66 kV jarðstreng vegna fyrirhugaðra ofanflóðavarna.</p>
-<p class="summary">Húsnæðis-, mannvirkja- og skipulagsstofnun (HMS) staðfesti 14. desember 2026 óverulega breytingu á aðalskipulagi Vesturbyggðar 2018–2035. Bæjarstjórn samþykkti hana 25. nóvember 2026. Samkvæmt breytingunni verður um 1,5 km kafli Bíldudalslínu ofan við þéttbýlið á Bíldudal lagður í jörð sem 66 kV jarðstrengur og núverandi loftlína á kaflanum tekin niður.
-Breytingin er gerð vegna fyrirhugaðra varna gegn snjóflóðum og skriðuföllum ofan við Bíldudal. Strenglögnin felur í sér jarðrask í hlíðinni ofan byggðarinnar. Þegar loftlínan fer hverfa hins vegar möstur og línur úr landslaginu.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Breytingin var afgreidd sem óveruleg samkvæmt 2. mgr. 36. gr. skipulagslaga nr. 123/2010. HMS hefur staðfest hana og hún tók gildi við birtingu í B-deild Stjórnartíðinda 30. desember 2026. Auglýsingin er á <a href="https://www.island.is/stjornartidindi/nr/7600f87b-6da0-4f04-88b9-8915050f00f0" target="_blank" rel="noopener noreferrer">Stjórnartíðindum, B-deild nr. 1628/2026</a>.</p>
+<p class="dek">Um 1,5 km loftlínu ofan við Bíldudal verður skipt út fyrir 66 kV jarðstreng vegna fyrirhugaðra ofanflóðavarna.</p>
+<p class="summary">Húsnæðis-, mannvirkja- og skipulagsstofnun staðfesti 14. desember 2026 óverulega breytingu á <strong>aðalskipulagi Vesturbyggðar 2018–2035</strong>. Bæjarstjórn samþykkti hana 25. nóvember 2026. Samkvæmt breytingunni verður um 1,5 km kafli Bíldudalslínu ofan við þéttbýlið á Bíldudal lagður í jörð sem 66 kV jarðstrengur og núverandi loftlína tekin niður á þeim kafla.
+Breytingin er gerð vegna fyrirhugaðra varna gegn snjóflóðum og skriðuföllum ofan við Bíldudal. Hún var afgreidd sem óveruleg breyting samkvæmt 2. mgr. 36. gr. skipulagslaga nr. 123/2010. Framkvæmdin er lítil í sniðum og nær við þéttbýli, en lagning strengsins felur í sér jarðrask í hlíðinni ofan við byggðina.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingin tók gildi við birtingu auglýsingar nr. 1628/2026 í B-deild Stjórnartíðinda 30. desember 2026. Í auglýsingunni kemur hvorki fram frestur til athugasemda né kæruleið. Auglýsingin er á <a href="https://www.island.is/stjornartidindi/nr/7600f87b-6da0-4f04-88b9-8915050f00f0" target="_blank" rel="noopener noreferrer">vef Stjórnartíðinda</a>.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Orkuframkvæmdir</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Bíldudalur, Vesturbyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vestfirðir</span></span></div>
 </div>
 <div class="issue-item" id="stjornartidindi_b_e186fcec-0156-4ec2-9502-7fba75bf1983" data-region="sudurland" data-source="stjornartidindi_b" data-date="2026-12-30" data-category="skipulagsmál;ferðaþjónusta;víðerni" data-severity="important">
 <p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">30.12.2026</span></p>
-<h3><a href="https://www.island.is/stjornartidindi/nr/e186fcec-0156-4ec2-9502-7fba75bf1983">Aðalskipulagsbreyting staðfest: stækkun ferðamannasvæðis við Tjaldafell</a></h3>
+<h3><a href="https://www.island.is/stjornartidindi/nr/e186fcec-0156-4ec2-9502-7fba75bf1983">Staðfest stækkun ferðamannasvæðis við Tjaldafell og fjölgun gistirúma í 190</a></h3>
 <p class="source-title">B deild 1627/2026</p>
-<p class="dek">Svæðið AF51 stækkar í tæplega 15 ha og gistirúmum fjölgar úr 100 í allt að 190</p>
-<p class="summary">HMS staðfesti 14. desember 2026 breytingu á <em>Aðalskipulagi Grímsnes- og Grafningshrepps 2020–2032</em> sem sveitarstjórn samþykkti 4. nóvember 2026. Með breytingunni stækkar afþreyingar- og ferðamannasvæði AF51 á skálasvæðinu við Tjaldafell í tæplega 15 ha. Ástæðan er áform um frekari uppbyggingu gistiþjónustu á svæðinu.
-Lóðum fjölgar úr 10 í 13, gistirúmum úr 100 í allt að 190 og sett eru ákvæði um byggingarheimildir á lóðum. Tjaldafell er í lítt byggðu landi á jaðri hálendisins norðan Þingvalla. Breytingin gerir ráð fyrir nærri tvöföldun gistirýmis og meiri mannvirkjagerð á svæðinu.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Breytingin tók gildi við birtingu auglýsingar nr. 1627/2026 í B-deild Stjórnartíðinda 30. desember 2026. Málsmeðferð var samkvæmt 1. mgr. 36. gr. skipulagslaga nr. 123/2010. Næsta skref í uppbyggingunni er deiliskipulag fyrir svæðið. Gögn: <a href="https://www.island.is/stjornartidindi/nr/e186fcec-0156-4ec2-9502-7fba75bf1983" target="_blank" rel="noopener noreferrer">Auglýsing nr. 1627/2026 í Stjórnartíðindum</a>.</p>
+<p class="dek">HMS hefur staðfest breytingu á aðalskipulagi. Skálasvæðið stækkar í tæpa 15 ha og gistirúmum fjölgar nær um helming.</p>
+<p class="summary">Húsnæðis-, mannvirkja- og skipulagsstofnun staðfesti 14. desember 2026 breytingu á <strong>aðalskipulagi Grímsnes- og Grafningshrepps 2020–2032</strong>, sem sveitarstjórn samþykkti 4. nóvember 2026. Afþreyingar- og ferðamannasvæðið AF51 á skálasvæðinu við Tjaldafell stækkar í tæplega 15 ha vegna áforma um meiri gistiþjónustu. Lóðum fjölgar úr 10 í 13, gistirúmum úr 100 í allt að 190, og ný ákvæði eru sett um byggingarheimildir á lóðunum.
+Tjaldafell er skálasvæði í lítt byggðu landi við jaðar hálendisins norðan Þingvalla. Stækkunin eykur mannvirkjagerð og umferð ferðamanna á svæðinu og getur haft áhrif á ásýnd lands og víðerni í grenndinni.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Breytingin tók gildi með birtingu í B-deild Stjórnartíðinda 30. desember 2026 (<a href="https://www.island.is/stjornartidindi/nr/e186fcec-0156-4ec2-9502-7fba75bf1983" target="_blank" rel="noopener noreferrer">auglýsing nr. 1627/2026</a>). Hún var afgreidd samkvæmt 1. mgr. 36. gr. skipulagslaga nr. 123/2010. Í auglýsingunni kemur enginn frestur fram. Nánari uppbygging verður útfærð í deiliskipulagi.</p>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Ferðaþjónusta, Víðerni</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://island.is/stjornartidindi">Stjórnartíðindi B-deild</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Tjaldafell, Grímsnes- og Grafningshreppi</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Suðurland</span></span></div>
 </div>
 <div class="issue-item" id="urskurdarnefnd__post_type_urleit_posts_p_11394" data-region="vesturland" data-source="urskurdarnefnd" data-date="2026-12-30" data-category="vindorka;orkuframkvæmdir" data-severity="important">
@@ -142,16 +136,20 @@ Einnig var samþykkt að grenndarkynna breytingu á Fornahvammi (L239409) úr fr
 </ol></details>
 <div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Skipulagsmál, Mengun, Vatnsvernd</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.horgarsveit.is">Hörgársveit</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 30.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Hörgársveit – Skútar (Moldhaugaháls), Fornihvammur, Lónsbakki</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Norðurland</span></span></div>
 </div>
-<div class="issue-item" id="mast_stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agu" data-region="landsvitt" data-source="mast" data-date="2026-12-28" data-category="fiskeldi og sjávarútvegur" data-severity="monitor">
-<p class="kicker"><span class="kicker-sev">Til eftirlits</span> <span class="kicker-date">28.12.2026</span></p>
-<h3><a href="https://www.mast.is/is/um-mast/frettir/frettir/stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agust-og-september-2026">MAST sektar fiskeldisfyrirtæki um 1 milljón kr. vegna sjúks eldisfisks í kví</a></h3>
-<p class="source-title">Stjórnvaldsákvarðanir Matvælastofnunar í dýravelferðarmálum o.fl. í júní, júlí, ágúst og september 2026</p>
-<p class="dek">Fyrirtækið fjarlægði ekki og aflífaði sjúkan og slasaðan eldisfisk úr kví í tæka tíð.</p>
-<p class="summary">Matvælastofnun hefur birt yfirlit yfir stjórnvaldsákvarðanir sínar í dýravelferðarmálum frá júní til september 2026. Þar á meðal er <strong>1.000.000 kr. stjórnvaldssekt</strong> á fiskeldisfyrirtæki fyrir að hafa ekki fjarlægt og aflífað sjúkan og slasaðan eldisfisk úr kví í tæka tíð. Hvorki fyrirtækið né eldissvæðið eru nafngreind.
+<div class="issue-item" id="skipgatt_5829" data-region="vestfirdir" data-source="skipulagsgatt skipulagsstofnun" data-date="2026-12-28" data-category="orkuframkvæmdir;umhverfismat" data-severity="important">
+<p class="kicker"><span class="kicker-sev">Mikilvægt</span> <span class="kicker-date">28.12.2026</span></p>
+<h3><a href="https://www.skipulagsgatt.is/issues/2026/1474/">Jarðstrengur frá Kvíslatunguvirkjun í Selárdal til Hólmavíkur – matsskylda</a></h3>
+<p class="source-title">[1474/2026] Lagning jarðstrengs frá Kvíslatunguvirkjun til Hólmavíkur</p>
+<p class="dek">Orkubú Vestfjarða hyggst leggja 20 km langan 33 kV jarðstreng, að mestu meðfram vegum.</p>
+<p class="deadline" data-deadline="2027-01-26"><strong>Frestur:</strong> <span class="deadline-date">26.01.2027</span></p>
+<p class="summary">Orkubú Vestfjarða hefur sent tilkynningu um framkvæmd til ákvörðunar um matsskyldu. Fyrirhugað er að leggja 33 kV jarðstreng um 20 km leið frá <strong>Kvíslatunguvirkjun</strong> í Selárdal til Hólmavíkur í Strandabyggð. Strengurinn á að flytja orku frá virkjuninni inn á dreifikerfið.
 
-Önnur atriði yfirlitsins snúa að velferð búfjár, hrossa og gæludýra, t.d. vörslusviptingum og sektum. Þau tengjast ekki náttúruvernd. Yfirlitið er birt í <a href="https://www.mast.is/is/um-mast/frettir/frettir/stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agust-og-september-2026" target="_blank" rel="noopener noreferrer">frétt Matvælastofnunar</a>.</p>
-<p class="action"><strong>Frestir og gögn:</strong> Yfirlitið er birt í <a href="https://www.mast.is/is/um-mast/frettir/frettir/stjornvaldsakvardanir-matvaelastofnunar-i-dyravelferdarmalum-ofl-i-juni-juli-agust-og-september-2026" target="_blank" rel="noopener noreferrer">frétt Matvælastofnunar</a>. Þar kemur ekki fram hvaða fiskeldisfyrirtæki var sektað né hvaða eldissvæði á í hlut.</p>
-<div class="meta"><span class="meta-part"><strong>Flokkur:</strong> Fiskeldi og sjávarútvegur</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.mast.is">Matvælastofnun (MAST)</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 28.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Allt landið</span></span></div>
+Samkvæmt tilkynningunni liggur strengurinn að mestu meðfram vegum. Þar sem hann víkur frá vegsvæði getur jarðrask haft áhrif á gróður, votlendi og vatnsföll á leiðinni. Framkvæmdin er fylgiframkvæmd virkjunarinnar.</p>
+<p class="action"><strong>Frestir og gögn:</strong> Umsagnarfrestur í Skipulagsgátt (mál nr. 1474/2026) er til 26. janúar 2027. Gögn málsins eru á <a href="https://www.skipulagsgatt.is/issues/2026/1474/" target="_blank" rel="noopener noreferrer">Skipulagsgátt</a>. Eftir það tekur Skipulagsstofnun ákvörðun um hvort framkvæmdin sé háð mati á umhverfisáhrifum.</p>
+<details class="related" open><summary>Fleiri skjöl um málið <span class="related-count">1</span></summary><ol class="related-list">
+<li id="skip_4lBtYeHFa3TwvP1pX4POqN" data-severity="important"><span class="related-date">01.12.2026</span> <a href="https://island.is/s/hms/gagnagrunnur-umhverfismats/kvislatunguvirkjun-breytingar-a-efnistoku-1-12-2026">Breytt efnistaka vegna Kvíslatunguvirkjunar ekki háð umhverfismati</a> <span class="related-meta">Skipulagsstofnun (HMS) · Mikilvægt</span></li>
+</ol></details>
+<div class="meta"><span class="meta-part"><strong>Flokkar:</strong> Orkuframkvæmdir, Umhverfismat</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Heimild:</strong> <a href="https://www.skipulagsgatt.is">Skipulagsgátt</a></span> <span class="meta-sep">&middot;</span> <span class="meta-part meta-date"><strong>Dagsetning:</strong> 28.12.2026</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><strong>Staðsetning:</strong> Selárdalur–Hólmavík, Strandabyggð</span> <span class="meta-sep">&middot;</span> <span class="meta-part"><span class="region-tag">Vestfirðir</span></span></div>
 </div>
 
 ---
