@@ -5,7 +5,7 @@ title: Virk mál
 
 <h1>Virk mál</h1>
 
-<p><em>Síðast uppfært: 01.01.2027 kl. 07:24</em></p>
+<p><em>Síðast uppfært: 01.01.2027 kl. 20:13</em></p>
 
 <p>Virk mál eru birt frá og með <strong>01.12.2026</strong> (fyrsti dagur síðasta mánaðar).</p>
 
